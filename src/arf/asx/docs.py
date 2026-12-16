@@ -47,7 +47,7 @@ _NOT_FULL_YEAR = re.compile(
     r"\b1H\b|\bH1\b|\bHY\b|december half|10-Q", re.I)
 # never a periodic document
 _NOT_DOC = re.compile(
-    r"letter|availab|online|notification|mailing|d[ei]spatch|reminder|presentation|webcast|teleconference|"
+    r"\bletter|availab|online|notification|mailing|d[ei]spatch|reminder|presentation|webcast|teleconference|"
     r"briefing|speech|address|media release|investor call|conference call|timetable|request|extension|requirements|"
     r"waiver|delay|deferral|relief|summary of|highlights|key dates|calendar|form 11-k|\b8-K\b|"
     r"proxy statement|update on|results? (announcement|commentary|release)|investor (pack|report)", re.I)
@@ -70,6 +70,11 @@ _CONCISE = re.compile(r"concise", re.I)
 _PART = re.compile(r"\bpart\s*(\d+|one|two|three|four|i{1,3}|iv)\b|\((\d) of (\d)\)|\b(\d) of (\d)\b", re.I)
 _WORDNUM = {"one": 1, "two": 2, "three": 3, "four": 4, "i": 1, "ii": 2, "iii": 3, "iv": 4}
 _CORRECTION = re.compile(r"correct|amend|addend|errat|replacement|revised|re-?issue|updated", re.I)
+_RESULTS = re.compile(r"\bresults?\b(?! of\b)", re.I)
+_RESULTS_FY = re.compile(r"full[- ]year|annual|year ended|year ending|financial year|\bFY\s?\d{2,4}\b|\b(?:19|20)\d\d\b",
+                         re.I)
+_RESULTS_OTHER = re.compile(r"drill|assay|explor|production|operat|sales|trial|study|auction|tender|vote|poll|"
+                            r"election|offer|survey|test", re.I)
 
 RANK = {"annual_report": 0, "annual_report_sec": 1, "full_year_statements": 2, "appendix_4e": 3,
         "preliminary_final": 3, "annual_report_concise": 4, "full_year_statements_nohint": 5, "results_doc": 6}
@@ -96,8 +101,11 @@ def classify(headline: str) -> str | None:
         return "annual_report_sec"
     if _FY_STATEMENTS.search(h):
         return "full_year_statements" if _FY_HINT.search(h) else "full_year_statements_nohint"
-    if re.search(r"(annual|full[- ]year|FY\s?\d\d) (results|disclosures)$", h, re.I):
-        return "results_doc"  # e.g. 'AIA - FY22 Annual Results' (full annual report pack); used only if >= 40 pages
+    if re.search(r"(annual|full[- ]year|FY\s?\d\d) (results|disclosures)$", h, re.I) or (
+            _RESULTS.search(h) and _RESULTS_FY.search(h) and not _RESULTS_OTHER.search(h)):
+        # e.g. 'AIA - FY22 Annual Results', 'QBE 2010 Results', 'Results for the Year Ended 31 March 2018' (full
+        # statements pack of NZ/dual-listed issuers); used only if >= 40 pages and nothing better was lodged
+        return "results_doc"
     return None
 
 
@@ -208,12 +216,18 @@ def ticker_codes(uni_row, issuers: pd.DataFrame) -> list[str]:
 
 
 def candidates_for(ticker: str, codes: list[str]) -> list[dict]:
+    """Classified full-year candidates. Rows without a page count (entity-API rows of former codes) take it from
+    the document's page text once downloaded, so short notices drop out at the next selection round."""
     out = []
     for code in codes:
         with (ANN_DIR / f"{code}.csv").open() as f:
             for r in csv.DictReader(f):
                 kind = classify(r["headline"])
                 if kind:
+                    if not r["pages"].strip():
+                        done = DOCS_DIR / ticker / "pages" / r["ids_id"] / "_done.json"
+                        if done.exists():
+                            r["pages"] = str(json.loads(done.read_text())["pages"])
                     out.append(r | {"ticker": ticker, "kind": kind, "d": date.fromisoformat(r["date"]),
                                     "part": part_number(r["headline"])})
     return out
@@ -371,7 +385,9 @@ def coverage_rows(u, idx_t: pd.DataFrame, ann_dates: list[str], stop: str = "") 
     fye = months.most_common(1)[0][0] if months else 6
     ann_dates = sorted(ann_dates)
     first_ann, last_ann = (ann_dates[0], ann_dates[-1]) if ann_dates else ("", "")
-    listed = u.listed_date or first_ann
+    # no ASX listing date (delisted cases): the first announcement stands in, unless history under a former code
+    # is missing (then the company was listed before it and every year from FY2008 is expected)
+    listed = u.listed_date or ("" if u.former_codes else first_ann)
     have = {int(r.fiscal_year): r for r in idx_t.itertuples()}
     horizon = date.fromisoformat(min(TODAY, last_ann or TODAY))
     last_due = max([y for y in range(FIRST_FY, int(TODAY[:4]) + 1)

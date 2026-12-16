@@ -6,3 +6,5 @@ data/asx/docs/**/pages/
 data/sec/raw/
 models/
 *.pt
+output/current/paths.parquet
+.scratch/

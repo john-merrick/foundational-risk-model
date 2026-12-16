@@ -12,8 +12,10 @@ never enter (and frames keep their own report date). `fiscal_year`/`period_end` 
 period the value relates to.
 
 Derived quantities (all in reporting-currency millions before ratioing; ratios are unit-free so no FX is needed):
-- EBIT = reported `ebit`; else profit_before_tax + finance_costs − finance_income − share_of_associates
+- Statutory EBIT = reported `ebit`; else profit_before_tax + finance_costs − finance_income − share_of_associates
   (finance_income and share_of_associates count as nil when not presented; PBT and finance_costs required).
+- EBIT = statutory EBIT + impairment_expense (nil when not presented): lender covenants measure earnings before
+  non-cash impairments, so a write-down year is not read as an earnings collapse.
 - EBITDA = EBIT + d_and_a.
 - Borrowings = borrowings_current + borrowings_noncurrent (excl. leases; a missing side counts as nil when the other is
   presented; both missing → unknown). Net debt (bank basis) = borrowings − cash.
@@ -118,7 +120,8 @@ def compute_features(w: pd.DataFrame, prev: pd.DataFrame, country: pd.Series) ->
     rev, ta = g("revenue"), g("total_assets")
     fin_inc = g("finance_income").fillna(0.0)
     assoc = g("share_of_associates").fillna(0.0)
-    ebit = g("ebit").combine_first(g("profit_before_tax") + g("finance_costs") - fin_inc - assoc)
+    ebit = (g("ebit").combine_first(g("profit_before_tax") + g("finance_costs") - fin_inc - assoc)
+            + g("impairment_expense").fillna(0.0))
     ebitda = ebit + g("d_and_a")
     borrowings = _sum_parts(g("borrowings_current"), g("borrowings_noncurrent"))
     net_debt = borrowings - g("cash")
@@ -236,7 +239,7 @@ def load_asx_facts(root="data") -> pd.DataFrame:
     """All ASX fact CSVs concatenated, minus rows flagged unreliable (`DROP_CHECKS`)."""
     from pathlib import Path
     files = sorted(Path(root, "asx", "facts").glob("*.csv"))
-    facts = pd.concat([pd.read_csv(f, dtype={"doc_ids_id": str, "page": str, "check": str}) for f in files],
+    facts = pd.concat([pd.read_csv(f, dtype={"ticker": str, "doc_ids_id": str, "page": str, "check": str}) for f in files],
                       ignore_index=True)
     return drop_unreliable(facts).reset_index(drop=True)
 
@@ -246,7 +249,8 @@ def load_asx_events(root="data") -> pd.DataFrame | None:
     files = sorted(Path(root, "asx", "events").glob("*.csv"))
     if not files:
         return None
-    return pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
+    return pd.concat([pd.read_csv(f, dtype={"ticker": str, "code": str, "ids_id": str}) for f in files],
+                     ignore_index=True)
 
 
 def load_macro(root="data") -> pd.DataFrame | None:

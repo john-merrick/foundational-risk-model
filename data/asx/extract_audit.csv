@@ -1,74 +1,194 @@
 audit_set,ticker,fy,basis,field,extracted,verified,page,ok,note
-sample,GPT,2019,comparative,receivables_current,46.9,46.9,72,1,
-sample,STO,2019,current,borrowings_current,196.0,196.0,64,1,
-sample,BHP,2016,current,retained_earnings,49542.0,49542.0,159,1,
-sample,LLC,2009,current,payables_current,3797.2,3797.2,157,1,
-sample,CBA,2019,current,interest_paid,15695.0,15695.0,119,1,
-sample,SCG,2020,current,lease_liabilities_noncurrent,119.5,119.5,65,1,
-sample,SCG,2019,comparative,npat_attributable,1179.5,1179.5,63,1,
-sample,SCG,2019,comparative,lease_principal_paid,5.0,5.0,67,1,
-sample,WES,2015,current,capex_ppe,2239.0,2239.0,94,1,combined PP&E+intangibles line (documented rule)
-sample,QAN,2021,current,payables_current,1813.0,1813.0,70,1,
-sample,LLC,2008,comparative,share_of_associates,23.6,23.6,156,1,
-sample,CBA,2018,comparative,income_tax_paid,4791.0,4791.0,119,1,
-sample,SCG,2020,current,ppe,51.8,51.8,65,1,
-sample,BHP,2015,comparative,cfo,19296.0,19296.0,160,1,
-sample,QAN,2021,current,cfo,-386.0,-386.0,73,1,
-sample,QBE,2018,current,equity_attributable,8381.0,8381.0,93,1,
-sample,WES,2014,comparative,borrowings_current,745.0,745.0,93,1,
-sample,BHP,2015,comparative,employee_expense,4537.0,4971.0,172,0,only wages line returned; components sum 5100 less exploration 129 = 4971
-sample,WOW,2012,current,other_income,223.5,223.5,97,1,'Other revenue' presented separately below gross profit
-sample,SCG,2019,comparative,share_of_associates,119.9,119.9,63,1,label lost in pdftotext layout; row verified by position
-sample,LLC,2009,current,capex_ppe,35.3,35.3,160,1,
-sample,WOW,2012,current,retained_earnings,4163.4,4163.4,100,1,
-sample,LLC,2008,comparative,shares_on_issue,401.1,401.1,197,1,
-sample,WES,2014,comparative,d_and_a,1082.0,1082.0,91,1,
-sample,CBA,2019,current,npat,8590.0,8590.0,114,1,derived: continuing 8372 + discontinued 218
-sample,MQG,2019,current,debt_repaid,270.0,270.0,110,1,redemption of loan capital
-sample,BHP,2015,comparative,income_tax_paid,4373.0,4373.0,160,1,
-sample,BHP,2015,comparative,borrowings_noncurrent,27969.0,27969.0,159,1,
-sample,BHP,2015,comparative,equity_attributable,64768.0,64768.0,159,1,
-sample,WES,2015,current,interest_paid,283.0,283.0,94,1,
-sample,STO,2018,comparative,income_tax_paid,69.0,69.0,65,1,
-sample,BHP,2015,comparative,profit_before_tax,8056.0,8056.0,158,1,
-sample,QAN,2021,current,borrowings_noncurrent,5861.0,5861.0,70,1,
-sample,WOW,2011,comparative,interest_paid,332.1,332.1,101,1,
-sample,LLC,2008,comparative,inventories,2105.4,2105.4,157,1,current 773.1 + non-current 1332.3
-sample,QAN,2020,comparative,finance_income,33.0,33.0,68,1,
-sample,GPT,2019,comparative,retained_earnings,3123.5,3123.5,72,1,stapled group: Trust retained earnings line (accumulated losses of other stapled entities 815.9 shown separately)
-sample,QAN,2021,current,dividends_paid,0.0,0.0,73,1,printed as dash
-sample,WES,2015,current,income_tax_paid,1102.0,1102.0,94,1,
-sample,BHP,2016,current,npat_attributable,-6385.0,-6385.0,158,1,
-sample,BHP,2016,current,debt_repaid,2788.0,2788.0,160,1,
-sample,STO,2018,comparative,total_equity,7279.0,7279.0,64,1,
-sample,QAN,2021,current,lease_interest,75.0,75.0,85,1,
-sample,STO,2019,current,acquisitions,177.0,177.0,65,1,
-sample,BHP,2016,current,borrowings_noncurrent,31768.0,31768.0,159,1,
-sample,SCG,2020,current,dividends_paid,591.0,591.0,67,1,
-sample,LLC,2008,comparative,cash,842.8,842.8,157,1,
-sample,BHP,2016,current,other_income,444.0,444.0,158,1,
-sample,CBA,2018,comparative,total_equity,67860.0,67860.0,116,1,
-sample,QBE,2018,current,retained_earnings,1921.0,1921.0,93,1,
-sample,QBE,2017,comparative,capex_intangibles,87.0,87.0,95,1,
-sample,BHP,2016,current,dividends_paid,4130.0,4130.0,160,1,
-sample,LLC,2009,current,finance_income,102.1,102.1,156,1,
-sample,CBA,2018,comparative,deposits,622234.0,622234.0,116,1,
-sample,QBE,2018,current,income_tax_expense,72.0,72.0,92,1,
-sample,BHP,2016,current,total_current_liabilities,12340.0,12340.0,159,1,
-sample,STO,2019,current,intangibles,481.0,481.0,64,1,goodwill only intangible line
-sample,GPT,2019,comparative,other_income,581.1,,71,0,subtotal 'fair value adjustments and other income' includes share of associates and fair value gains
-sample,LLC,2008,comparative,borrowings_noncurrent,929.3,929.3,157,1,
-sample,WES,2015,current,share_of_associates,82.0,82.0,91,1,
-sample,WES,2015,current,impairment_expense,41.0,41.0,91,1,
-sample,BHP,2016,current,equity_attributable,54290.0,54290.0,159,1,
-sample,STO,2019,current,retained_earnings,-2093.0,-2093.0,64,1,
-sample,STO,2019,current,debt_proceeds,592.0,592.0,65,1,
-sample,QAN,2021,current,debt_proceeds,937.0,937.0,73,1,
-sample,BHP,2016,current,cash,10319.0,10319.0,159,1,
-sample,LLC,2008,comparative,total_assets,8549.5,8549.5,157,1,
-sample,BHP,2016,current,income_tax_expense,-1052.0,-1052.0,158,1,printed as benefit
-sample,STO,2019,current,profit_before_tax,1018.0,1018.0,62,1,
-sample,GPT,2019,comparative,cash,104.2,104.2,72,1,
-sample,MQG,2018,comparative,income_tax_paid,483.0,483.0,110,1,
-sample,QBE,2017,comparative,dividends_paid,537.0,537.0,95,1,
-sample,GPT,2019,comparative,borrowings_noncurrent,3419.4,3419.4,72,1,
+sample,GPT,2019,comparative,receivables_current,46.9,46.9,72,1.0,
+sample,STO,2019,current,borrowings_current,196.0,196.0,64,1.0,
+sample,BHP,2016,current,retained_earnings,49542.0,49542.0,159,1.0,
+sample,LLC,2009,current,payables_current,3797.2,3797.2,157,1.0,
+sample,CBA,2019,current,interest_paid,15695.0,15695.0,119,1.0,
+sample,SCG,2020,current,lease_liabilities_noncurrent,119.5,119.5,65,1.0,
+sample,SCG,2019,comparative,npat_attributable,1179.5,1179.5,63,1.0,
+sample,SCG,2019,comparative,lease_principal_paid,5.0,5.0,67,1.0,
+sample,WES,2015,current,capex_ppe,2239.0,2239.0,94,1.0,combined PP&E+intangibles line (documented rule)
+sample,QAN,2021,current,payables_current,1813.0,1813.0,70,1.0,
+sample,LLC,2008,comparative,share_of_associates,23.6,23.6,156,1.0,
+sample,CBA,2018,comparative,income_tax_paid,4791.0,4791.0,119,1.0,
+sample,SCG,2020,current,ppe,51.8,51.8,65,1.0,
+sample,BHP,2015,comparative,cfo,19296.0,19296.0,160,1.0,
+sample,QAN,2021,current,cfo,-386.0,-386.0,73,1.0,
+sample,QBE,2018,current,equity_attributable,8381.0,8381.0,93,1.0,
+sample,WES,2014,comparative,borrowings_current,745.0,745.0,93,1.0,
+sample,BHP,2015,comparative,employee_expense,4537.0,4971.0,172,0.0,only wages line returned; components sum 5100 less exploration 129 = 4971
+sample,WOW,2012,current,other_income,223.5,223.5,97,1.0,'Other revenue' presented separately below gross profit
+sample,SCG,2019,comparative,share_of_associates,119.9,119.9,63,1.0,label lost in pdftotext layout; row verified by position
+sample,LLC,2009,current,capex_ppe,35.3,35.3,160,1.0,
+sample,WOW,2012,current,retained_earnings,4163.4,4163.4,100,1.0,
+sample,LLC,2008,comparative,shares_on_issue,401.1,401.1,197,1.0,
+sample,WES,2014,comparative,d_and_a,1082.0,1082.0,91,1.0,
+sample,CBA,2019,current,npat,8590.0,8590.0,114,1.0,derived: continuing 8372 + discontinued 218
+sample,MQG,2019,current,debt_repaid,270.0,270.0,110,1.0,redemption of loan capital
+sample,BHP,2015,comparative,income_tax_paid,4373.0,4373.0,160,1.0,
+sample,BHP,2015,comparative,borrowings_noncurrent,27969.0,27969.0,159,1.0,
+sample,BHP,2015,comparative,equity_attributable,64768.0,64768.0,159,1.0,
+sample,WES,2015,current,interest_paid,283.0,283.0,94,1.0,
+sample,STO,2018,comparative,income_tax_paid,69.0,69.0,65,1.0,
+sample,BHP,2015,comparative,profit_before_tax,8056.0,8056.0,158,1.0,
+sample,QAN,2021,current,borrowings_noncurrent,5861.0,5861.0,70,1.0,
+sample,WOW,2011,comparative,interest_paid,332.1,332.1,101,1.0,
+sample,LLC,2008,comparative,inventories,2105.4,2105.4,157,1.0,current 773.1 + non-current 1332.3
+sample,QAN,2020,comparative,finance_income,33.0,33.0,68,1.0,
+sample,GPT,2019,comparative,retained_earnings,3123.5,3123.5,72,1.0,stapled group: Trust retained earnings line (accumulated losses of other stapled entities 815.9 shown separately)
+sample,QAN,2021,current,dividends_paid,0.0,0.0,73,1.0,printed as dash
+sample,WES,2015,current,income_tax_paid,1102.0,1102.0,94,1.0,
+sample,BHP,2016,current,npat_attributable,-6385.0,-6385.0,158,1.0,
+sample,BHP,2016,current,debt_repaid,2788.0,2788.0,160,1.0,
+sample,STO,2018,comparative,total_equity,7279.0,7279.0,64,1.0,
+sample,QAN,2021,current,lease_interest,75.0,75.0,85,1.0,
+sample,STO,2019,current,acquisitions,177.0,177.0,65,1.0,
+sample,BHP,2016,current,borrowings_noncurrent,31768.0,31768.0,159,1.0,
+sample,SCG,2020,current,dividends_paid,591.0,591.0,67,1.0,
+sample,LLC,2008,comparative,cash,842.8,842.8,157,1.0,
+sample,BHP,2016,current,other_income,444.0,444.0,158,1.0,
+sample,CBA,2018,comparative,total_equity,67860.0,67860.0,116,1.0,
+sample,QBE,2018,current,retained_earnings,1921.0,1921.0,93,1.0,
+sample,QBE,2017,comparative,capex_intangibles,87.0,87.0,95,1.0,
+sample,BHP,2016,current,dividends_paid,4130.0,4130.0,160,1.0,
+sample,LLC,2009,current,finance_income,102.1,102.1,156,1.0,
+sample,CBA,2018,comparative,deposits,622234.0,622234.0,116,1.0,
+sample,QBE,2018,current,income_tax_expense,72.0,72.0,92,1.0,
+sample,BHP,2016,current,total_current_liabilities,12340.0,12340.0,159,1.0,
+sample,STO,2019,current,intangibles,481.0,481.0,64,1.0,goodwill only intangible line
+sample,GPT,2019,comparative,other_income,581.1,,71,0.0,subtotal 'fair value adjustments and other income' includes share of associates and fair value gains
+sample,LLC,2008,comparative,borrowings_noncurrent,929.3,929.3,157,1.0,
+sample,WES,2015,current,share_of_associates,82.0,82.0,91,1.0,
+sample,WES,2015,current,impairment_expense,41.0,41.0,91,1.0,
+sample,BHP,2016,current,equity_attributable,54290.0,54290.0,159,1.0,
+sample,STO,2019,current,retained_earnings,-2093.0,-2093.0,64,1.0,
+sample,STO,2019,current,debt_proceeds,592.0,592.0,65,1.0,
+sample,QAN,2021,current,debt_proceeds,937.0,937.0,73,1.0,
+sample,BHP,2016,current,cash,10319.0,10319.0,159,1.0,
+sample,LLC,2008,comparative,total_assets,8549.5,8549.5,157,1.0,
+sample,BHP,2016,current,income_tax_expense,-1052.0,-1052.0,158,1.0,printed as benefit
+sample,STO,2019,current,profit_before_tax,1018.0,1018.0,62,1.0,
+sample,GPT,2019,comparative,cash,104.2,104.2,72,1.0,
+sample,MQG,2018,comparative,income_tax_paid,483.0,483.0,110,1.0,
+sample,QBE,2017,comparative,dividends_paid,537.0,537.0,95,1.0,
+sample,GPT,2019,comparative,borrowings_noncurrent,3419.4,3419.4,72,1.0,
+random_model,ALD,2020,current,inventories,1333.6,1333.6,84,1.0,"independent check by default-tier model reading cited page: Current inventories (note C2) for 2020 are 1,333.6 in millions of dollars. The balance sheet shows no non-current inventories, so the total is the current amount only. The 2019 comparative was 2,109.5"
+random_model,SMR,2015,current,total_equity,58.758,58.758,50,1.0,"independent check by default-tier model reading cited page: Total equity attributable to owners of Stanmore Coal Limited (no NCI); equals net assets, 2015 column, $'000."
+random_model,SNZ,2013,current,npat,34.223,34.223,16,1.0,"independent check by default-tier model reading cited page: Group profit for the period 2013 from the income statement, in $000. All of it comes from continuing operations."
+random_model,NWH,2013,current,other_income,-2.975,-2.975,72,1.0,"independent check by default-tier model reading cited page: Line 'Other income / (loss)' (note 7), 2013 column, in $'000. It is a net loss, so the value is kept negative as reported."
+random_model,RDX,2025,current,debt_proceeds,0.271,0.271,50,1.0,"independent check by default-tier model reading cited page: Line is 'Proceeds/(repayment) of borrowings' (note 36), a net figure. FY2025 is a net inflow of 271 ($'000). FY2024 was a net repayment of (33,477). Gross proceeds are not shown separately on this pag"
+random_model,DXS,2011,current,total_assets,1881.941,1881.941,12,1.0,"independent check by default-tier model reading cited page: Total assets is from the 2011 column of the Consolidated Statement of Financial Position as at 30 June 2011, shown in $'000. Caution: this page is for DEXUS Industrial Trust, which is one sub-trust of"
+random_model,SGH_6353,2011,current,income_tax_paid,2.539,2.539,62,1.0,"independent check by default-tier model reading cited page: Taken from the line ""Income tax (paid)/refunded"" in the 2011 column, shown in $'000. The bracketed amount means tax was paid. Under the convention that a positive value means paid, it is recorded as 2"
+random_model,DYL,2017,current,total_current_liabilities,0.612925,0.612925,37,1.0,"independent check by default-tier model reading cited page: Consolidated Statement of Financial Position at 30 June 2017, 2017 column, in $ units."
+random_model,JBH,2019,current,impairment_expense,1.5,1.5,85,1.0,"independent check by default-tier model reading cited page: Taken from the 2019 column of Note 16(b), the reconciliation of net operating cash flow to profit: 'Impairment of plant and equipment' is 1.5 ($m). The 2018 comparative is 0.7. This page shows no othe"
+random_model,GNE,2015,current,debt_proceeds,193.0,193.0,55,1.0,"independent check by default-tier model reading cited page: From the PFI comparison cash flow statement (Note 28), 2015 Actual column; the PFI column shows nil."
+random_model,SHL,2017,current,income_tax_paid,95.905,95.905,52,1.0,"independent check by default-tier model reading cited page: Cash Flow Statement, 2017 column, $'000. The outflow is printed in brackets and reported as a positive amount paid, per the definition."
+random_model,STO,2022,current,cfo,4558.0,4558.0,73,1.0,"independent check by default-tier model reading cited page: Net cash provided by operating activities, 2022 column, US$million (note 4.1(b)). Prior year 2,272."
+random_model,MEZ,2015,current,lease_interest,6.0,6.0,69,1.0,"independent check by default-tier model reading cited page: Note C8 reports a finance lease interest expense of $6 million for FY2015, included in finance costs. The prior-year figure was $4 million."
+random_model,TNE,2020,current,npat,62.945,62.945,57,1.0,"independent check by default-tier model reading cited page: Taken from the 'Profit for the year' line of the consolidated income statement for the year ended 30 September 2020. The page is in $'000. The 2019 comparative is 58,459."
+random_model,RWC,2021,current,impairment_expense,8.617,8.617,94,1.0,"independent check by default-tier model reading cited page: Note 6 Other expenses, FY2021: impairment of PP&E and right-of-use assets $8,617k; impairment of intangible assets is nil (-). Total = 8,617k."
+random_model,FPH,2009,current,shares_on_issue,509.530912,509.530912,69,1.0,"independent check by default-tier model reading cited page: Total number of shares on issue at 31 March 2009 (consolidated/parent, Note 20), before deducting 788,965 treasury shares (the net figure would be 508,741,947)."
+random_model,CSL,2013,current,npat_attributable,1216.3,1216.3,73,1.0,"independent check by default-tier model reading cited page: 'Profit attributable to members of the parent company', FY2013 column, US$m."
+random_model,FLT,2021,current,capex_ppe,3.376,3.376,50,1.0,"independent check by default-tier model reading cited page: Cash flow statement, FY2021 column ($'000): Payments for property, plant and equipment (3,376). Prior year (42,663) excluded."
+random_model,RHC,2022,current,shares_on_issue,228.9,228.9,87,1.0,"independent check by default-tier model reading cited page: Note 7.a Issued and paid up capital: 228.9m ordinary shares on issue at 30 June 2022, the same as in 2021. This is the gross count; 1.1m treasury shares have not been deducted."
+random_model,EMR,2011,current,acquisitions,2.744806,,35,,"independent check by default-tier model reading cited page: The cash flow statement has no line for buying businesses or subsidiaries. ""Payments for equity investments"" of (2,744,806) is a payment for equity investments, not a business acquisition net of cash "
+random_model,WES,2012,current,borrowings_current,1621.0,1621.0,92,1.0,"independent check by default-tier model reading cited page: Current liabilities: Interest-bearing loans and borrowings (Note 19), 2012 column, $m. Note 19 may include finance leases; the balance sheet does not show these separately."
+random_model,AUB,2022,current,intangibles,622.51,622.51,79,1.0,independent check by default-tier model reading cited page: Taken from the 'Intangible assets and goodwill' line (Note 12) in the Consolidated Statement of Financial Position as at 30 June 2022. The page reports figures in $'000.
+random_model,RCR,2009,current,cost_of_sales,545.568,545.568,58,1.0,"independent check by default-tier model reading cited page: Consolidated income statement, FY2009 column, $000."
+random_model,TCL,2011,current,npat_attributable,112.467,112.467,52,1.0,"independent check by default-tier model reading cited page: Profit attributable to ordinary equity holders of the stapled group, FY2011, $'000."
+random_model,FLT,2021,current,revenue,395.907,395.907,48,1.0,"independent check by default-tier model reading cited page: Revenue (note A2) for FY2021 from the consolidated statement of profit or loss, reported in $'000. Other income of 280,009 is not included."
+random_model,RMD,2023,current,total_assets,6751.708,6751.708,67,1.0,"independent check by default-tier model reading cited page: Total assets at June 30, 2023 from consolidated balance sheet (US$ thousands); matches total liabilities and stockholders' equity."
+random_model,DXS,2014,current,total_assets,9750.9,9750.9,39,1.0,"independent check by default-tier model reading cited page: Total assets, 2014 column, from the DEXUS Diversified Trust Consolidated Statement of Financial Position ($m). 362.4 + 9,388.5 = 9,750.9."
+random_model,CWY,2023,current,ppe,1577.9,1577.9,75,1.0,"independent check by default-tier model reading cited page: Consolidated Balance Sheet at 30 June 2023, PP&E (note 20), 2023 column in $'M. Right-of-use assets (609.4) are shown separately and excluded."
+random_model,MND,2025,current,cost_of_sales,1999.44,1999.44,95,1.0,independent check by default-tier model reading cited page: Taken from the 'Cost of services rendered' line in the FY2025 column. The statement uses a function-of-expense format with a gross profit subtotal. Figures are in $'000.
+random_model,JBH,2025,current,lease_interest,35.3,35.3,69,1.0,"independent check by default-tier model reading cited page: Note 6 Expenses, Finance costs: 'Interest on leases' 2025 column $m (2024: 29.2)."
+random_model,EMR,2025,current,shares_on_issue,657.590123,657.590123,96,1.0,"independent check by default-tier model reading cited page: Note 20(a): fully paid ordinary shares at 30 June 2025 were 657,590,123. The prior-year figure was 656,112,660."
+random_model,PMV,2015,current,shares_on_issue,156.38,156.38,103,1.0,"independent check by default-tier model reading cited page: Note 19(a): Shares on issue at 25 July 2015, NO. ('000) column."
+random_model,GNS,2009,current,equity_issued,334.393,334.393,46,1.0,"independent check by default-tier model reading cited page: Consolidated 2009 'Share issue proceeds' (gross; issue costs of 18,788 shown separately)."
+random_model,MTS,2014,current,total_liabilities,2609.7,2609.7,70,1.0,"independent check by default-tier model reading cited page: TOTAL LIABILITIES, 2014 column, $m. Checks: 1,638.1 + 971.6 = 2,609.7; 4,203.7 - 1,594.0 = 2,609.7."
+random_model,ZIM,2015,current,capex_ppe,84.526,84.526,51,1.0,"independent check by default-tier model reading cited page: Group statement of cash flows, 2015 column, 'Purchase of property, plant and equipment' (note 31), US$000. Reported as a positive amount."
+random_model,XRO,2015,current,finance_costs,0.025,0.025,21,1.0,"independent check by default-tier model reading cited page: Interest expense on the income statement for FY2015 (note 14), shown in $000s; reported as a positive amount."
+random_model,EVT,2020,current,income_tax_paid,26.454,26.454,41,1.0,"independent check by default-tier model reading cited page: From the 'Income tax paid' line under operating activities in the statement of cash flows, FY2020 column, in $'000. The page prints it as an outflow, (26,454). I reported it as a positive 26.454 becau"
+random_model,TAH,2015,current,cfo,399.7,399.7,61,1.0,"independent check by default-tier model reading cited page: Net cash flows from operating activities, FY2015 column ($m). Prior year 387.4."
+random_model,AZJ,2025,current,debt_repaid,981.0,981.0,57,1.0,"independent check by default-tier model reading cited page: Repayment of borrowings, FY2025 column, consolidated cash flow statement ($m). Prior year (1,695)."
+random_model,REH,2018,current,retained_earnings,1268.617,1268.617,45,1.0,"independent check by default-tier model reading cited page: Consolidated Statement of Financial Position as at 30 June 2018, Retained earnings (Note 18), 2018 column in $000s."
+random_model,WTC,2022,current,dividends_paid,26.5,26.5,105,1.0,"independent check by default-tier model reading cited page: Dividends paid (Note 6) in financing activities, FY2022 column, $M."
+random_model,ORI,2022,current,payables_current,1091.7,1477.3,130,0.0,"independent check by default-tier model reading cited page: The page shows no combined line for trade and other payables, so I added the two current lines: trade payables of 1,091.7 and other payables of 385.6, both $m for FY2022. Other liabilities (60.5) are "
+random_model,SUL,2023,current,total_assets,3102.9,3102.9,98,1.0,"independent check by default-tier model reading cited page: Total assets, consolidated balance sheet as at 1 July 2023, 2023 column ($m)."
+random_model,EBO,2013,current,cfo,26.415,26.415,18,1.0,"independent check by default-tier model reading cited page: Group column, FY2013, 'Net cash inflow from operating activities' in the cash flow statement ($'000)."
+random_model,GNS,2010,current,npat,28.498,28.498,61,1.0,"independent check by default-tier model reading cited page: Profit for the period (continuing 23,877 + discontinued 4,622; printed total 28,498, rounding diff of 1). $'000."
+random_model,TCL,2022,current,npat,16.0,16.0,125,1.0,"independent check by default-tier model reading cited page: The FY2022 profit for the year from continuing and discontinued operations is $16M, as shown in the consolidated statement of comprehensive income. This total includes non-controlling interests. The p"
+random_model,RIO,2013,current,intangibles,5421.0,6770.0,33,0.0,"independent check by default-tier model reading cited page: Sum of goodwill (1,349) and intangible assets (5,421), 2013 column, US$m."
+random_model,FLT,2012,current,payables_current,1037.042,1037.042,31,1.0,"independent check by default-tier model reading cited page: Current trade and other payables at 30 June 2012 (consolidated, $'000). The 2011 comparative was restated for client cash and client creditors (note 1)."
+random_model,L1G,2021,current,ppe,2.777,2.777,58,1.0,"independent check by default-tier model reading cited page: Reported as 'Fixed assets' (note 9) on the 30 June 2021 consolidated statement of financial position, in $'000. The right-of-use assets line (6,767) is shown separately and was left out."
+random_model,TEN,2012,current,income_tax_expense,10.148,10.148,2,1.0,"independent check by default-tier model reading cited page: Income tax (expense) for continuing operations, FY ended 31 Aug 2012, $'000. Recorded as positive because it is an expense."
+random_model,COH,2013,current,total_current_assets,405.222,405.222,41,1.0,"independent check by default-tier model reading cited page: Taken from the Cochlear Limited consolidated balance sheet as at 30 June 2013, using the 2013 column. The page states figures in $000."
+random_model,PRU,2012,current,total_equity,359.867892,359.867892,53,1.0,"independent check by default-tier model reading cited page: Consolidated statement of financial position at 30 June 2012, presented in whole dollars ($). Total equity equals net assets."
+random_model,GMG,2018,current,npat_attributable,1098.2,1098.2,184,1.0,"independent check by default-tier model reading cited page: Goodman consolidated column, FY2018: 'Profit attributable to Securityholders' 1,098.2 ($M). Excludes other NCI 4.6. GIT column (711.3) not used."
+random_model,MQG,2019,current,acquisitions,2437.0,2437.0,110,1.0,"independent check by default-tier model reading cited page: Consolidated 2019 column. The line combines payments for associates (including capital contributions), subsidiaries and businesses, net of cash acquired, so it is broader than subsidiaries and busines"
+random_model,ANN,2015,current,cfo,199.5,199.5,78,1.0,"independent check by default-tier model reading cited page: Net cash provided by operating activities, FY2015 column (US$m). Prior year 220.9."
+random_model,SOL,2016,current,borrowings_noncurrent,35.558,35.558,44,1.0,"independent check by default-tier model reading cited page: Non-current interest bearing liabilities (note 23) at 31 July 2016, in $'000. This figure may include lease liabilities. The page does not break out leases separately."
+random_model,YAL,2012,current,lease_interest,0.589,0.589,78,1.0,"independent check by default-tier model reading cited page: Note 6(c) Finance costs: 'Finance lease charges' 589 ($'000) for 2012 (2011: 11,088). Pre-AASB 16 finance lease interest."
+random_model,HVN,2024,current,lease_liabilities_current,152.228,152.228,84,1.0,"independent check by default-tier model reading cited page: Current liabilities - Lease liabilities (Note 19), June 2024 column, $000."
+random_model,AGO,2009,current,revenue,26.427892,26.427892,53,1.0,"independent check by default-tier model reading cited page: Consolidated revenue for the year ended 30 June 2009, in whole dollars. The Company column shows the same figure. The 2008 comparative was nil. Other income and interest are excluded."
+random_model,QAN,2022,current,income_tax_expense,-331.0,-331.0,69,1.0,"independent check by default-tier model reading cited page: Printed as 'Income tax benefit' 331 ($M) for 2022. It is a benefit, so under the positive-is-expense convention it is recorded as -331. Loss before tax (1,191) plus the 331 benefit gives the (860) los"
+random_model,RRL,2014,current,inventories,43.045,43.045,50,1.0,"independent check by default-tier model reading cited page: Current inventories 43,045 ($'000) for 2014. No non-current inventories line on the balance sheet, so total = current."
+random_model,LLC,2019,current,intangibles,1457.0,1457.0,68,1.0,"independent check by default-tier model reading cited page: The Statement of Financial Position shows Intangible assets (Note 31) of $1,457m at June 2019. The prior-year figure was $1,421m. The column is headed $m, so the page reports in millions."
+random_model,CMM,2017,current,employee_expense,1.048075,1.048075,19,1.0,"independent check by default-tier model reading cited page: Employee benefits expense (Note 3), FY2017 column, shown in whole dollars ($). The 2016 comparative is (685,981). Share-based payments of 545,221 are a separate line and are not included."
+random_model,BPT,2019,current,total_equity,2374.4,2374.4,79,1.0,"independent check by default-tier model reading cited page: Total equity at 30 June 2019, consolidated statement of financial position; equals net assets."
+random_model,RGN,2022,current,shares_on_issue,1116.28626,1116.28626,111,1.0,"independent check by default-tier model reading cited page: Closing balance of stapled securities on issue at 30 June 2022 (SCA Property Group & Retail Trust), from Securities on Issue table."
+random_model,EHL,2019,current,cfo,169.464,169.464,45,1.0,"independent check by default-tier model reading cited page: Net cash from operating activities, 2019 column, $'000 (Note 29)."
+random_model,WBC,2014,current,income_tax_expense,3115.0,3115.0,91,1.0,"independent check by default-tier model reading cited page: Taken from the 2014 A$ column (reporting currency). The US$ convenience translation column, (2,722), was not used. The figure is printed in brackets as a deduction and recorded as a positive expense."
+random_model,GNE,2012,current,lease_principal_paid,3.461,3.461,31,1.0,"independent check by default-tier model reading cited page: Group 2012 column, 'Repayment of principal on finance lease liabilities' in financing activities, $000."
+random_model,COL,2026,current,interest_paid,100.0,526.0,126,0.0,definition ambiguity (lease interest shown separately)
+random_model,MGR,2013,current,employee_expense,96.9,96.9,47,1.0,"independent check by default-tier model reading cited page: The 'Employee benefits expenses' line in the consolidated statement of comprehensive income shows 96.9 for 2013 and 94.3 for 2012. The page is in $m, so the 2013 figure is $96.9m."
+random_model,CMM,2026,current,npat_attributable,282.194,282.194,89,1.0,"independent check by default-tier model reading cited page: The FY2026 figure is the line ""Profit attributable to members of the parent entity"" in the consolidated statement of profit or loss, shown in $'000. It equals profit before tax of 404,788 less income "
+random_model,NHC,2022,current,cfo,1138.637,1138.637,97,1.0,"independent check by default-tier model reading cited page: Net Cash Inflow from Operating Activities, FY2022 column, $000."
+random_model,JHX,2020,current,total_assets,4028.3,4028.3,102,1.0,"independent check by default-tier model reading cited page: Consolidated Balance Sheet, Total assets at 31 March 2020 (Millions of US dollars); matches total liabilities and shareholders' equity."
+random_model,ZIP,2024,current,cash,121.346,121.346,95,1.0,"independent check by default-tier model reading cited page: From the Consolidated Statement of Financial Position, 30 June 2024 column ($'000). Restricted cash of 231,660 is listed on its own line and is not included."
+random_model,WDS,2025,current,equity_attributable,35914.0,35914.0,181,1.0,"independent check by default-tier model reading cited page: From the consolidated statement of financial position, line 'Equity attributable to equity holders of the parent', 2025 column, US$m."
+random_model,ALK,2014,current,total_current_assets,40.811,40.811,51,1.0,"independent check by default-tier model reading cited page: Consolidated balance sheet as at 30 June 2014, $'000. Current-year column used; the restated 2013 comparative was 109,057."
+random_model,TWE,2022,current,finance_costs,122.9,122.9,79,1.0,"independent check by default-tier model reading cited page: Gross finance costs, FY2022 column, from the consolidated statement of profit or loss (in $m). Net finance costs were (71.4) after finance income of 51.5."
+random_model,REA,2025,current,income_tax_expense,242.0,242.0,107,1.0,"independent check by default-tier model reading cited page: Consolidated Income Statement, FY2025 column ($M). Printed in parentheses as a deduction; under the positive=expense convention it's reported as 242.0. Check: 911.4 - 242.0 = 669.4 profit."
+random_model,FMG,2025,current,interest_paid,326.0,361.0,175,0.0,definition ambiguity (finance costs paid shown separately)
+random_model,NXT,2020,current,npat_attributable,-45.174,-45.174,54,1.0,"independent check by default-tier model reading cited page: Loss attributable to owners of NEXTDC Limited, FY2020 column, $'000."
+random_model,NXT,2016,current,total_current_assets,221.434,221.434,62,1.0,"independent check by default-tier model reading cited page: Consolidated Balance Sheet as at 30 June 2016, $'000. Sum check: 191,393+18,070+11,971=221,434."
+random_model,IMD,2009,current,inventories,26.535,26.535,48,1.0,"independent check by default-tier model reading cited page: Consolidated current inventories at 30 June 2009 (Note 8). No non-current inventories shown, so the total equals the current figure."
+random_model,CHC,2013,current,inventories,10.848,10.848,59,1.0,"independent check by default-tier model reading cited page: Charter Hall Group consolidated column, 2013. Inventories appear under non-current assets only (Note 15). There are no current inventories, so the total is 10,848 ($'000)."
+random_model,ANN,2019,current,intangibles,1082.6,1082.6,70,1.0,"independent check by default-tier model reading cited page: Non-current 'Intangible assets' (Note 9) in the Consolidated Balance Sheet at 30 June 2019, stated in US$m. The prior-year figure was 1,028.4."
+random_model,AMC,2023,current,borrowings_noncurrent,6653.0,6653.0,68,1.0,"independent check by default-tier model reading cited page: Long-term debt, less current portion, as of June 30, 2023 (consolidated balance sheet, $ in millions). Operating lease liabilities are reported separately and not included."
+random_model,ALD,2009,current,debt_repaid,9569.244,9569.244,99,1.0,"independent check by default-tier model reading cited page: Taken from the consolidated 2009 column, 'Repayments of borrowings' line, stated in thousands of dollars. The separate finance lease principal repayment of 2,750 is not included."
+random_model,CYL,2015,current,total_current_liabilities,0.678103,0.678103,31,1.0,"independent check by default-tier model reading cited page: From the Consolidated Statement of Financial Position as at 30 June 2015. The figures are in whole dollars ($). The 2015 column shows 678,103 (2014: 285,356)."
+random_model,GMG,2021,current,npat_attributable,2311.9,2311.9,124,1.0,"independent check by default-tier model reading cited page: Goodman consolidated column, FY2021: 'Profit for the year attributable to Securityholders'. This combines profit attributable to GL (300.2) and profit attributable to other entities stapled to GL (2,0"
+random_model,DRR,2026,current,retained_earnings,140.121,140.121,63,1.0,"independent check by default-tier model reading cited page: Retained Earnings line in the consolidated statement of financial position as at 30 June 2026, in $'000. The prior-year figure was 108,084."
+random_model,MEZ,2019,current,revenue,3491.0,3491.0,108,1.0,"independent check by default-tier model reading cited page: Operating revenue (Note A2), FY2019 column, $M. Interest income shown separately, excluded."
+random_model,QIN,2017,current,receivables_current,42.069,42.069,40,1.0,"independent check by default-tier model reading cited page: Current assets: Trade and other receivables (Note 5), 2017 column, $'000. Non-current receivables 60,067 excluded."
+random_model,MCY,2023,current,cash,75.0,75.0,34,1.0,"independent check by default-tier model reading cited page: In the Consolidated Balance Sheet as at 30 June 2023, cash and cash equivalents (note D4) is 75 for 2023, shown in $M. The restated 2022 figure is 65."
+random_model,ARB,2018,current,materials_expense,188.167,188.167,17,1.0,"independent check by default-tier model reading cited page: Materials and consumables used, FY2018 column, $'000."
+random_model,BFL,2023,current,profit_before_tax,1553.393,1553.393,67,1.0,"independent check by default-tier model reading cited page: Consolidated 2023 column, K'000 (PGK). Bank-only figure 1,426,271 not used."
+random_model,DNL,2018,current,receivables_current,311.5,311.5,60,1.0,"independent check by default-tier model reading cited page: Current assets: Trade and other receivables, 2018 column ($mill). Non-current 12.6 excluded."
+random_model,TPG,2023,current,equity_attributable,11617.0,11617.0,75,1.0,"independent check by default-tier model reading cited page: The 'Equity attributable to owners of the Company' line shows 11,617 for 2023, in $m. The prior-year figure was 11,900."
+random_model,NSR,2024,current,cfo,184.417,184.417,35,1.0,"independent check by default-tier model reading cited page: Net cash flows from operating activities, FY2024 column ($'000). Prior year 188,311."
+random_model,RDX,2024,current,lease_liabilities_current,6.331,6.331,50,1.0,"independent check by default-tier model reading cited page: Taken from the Current liabilities section of the consolidated statement of financial position, line ""Lease liabilities"" (note 19), 2024 column, in $'000. The 2023 comparative is 5,768. The page label"
+random_model,NHF,2018,current,revenue,2186.9,2186.9,49,1.0,"independent check by default-tier model reading cited page: nib is an insurer, and the page shows no total revenue line, so premium revenue (top line, FY2018, $m) is used. Alternatives: net premium revenue 2,162.6; adding other underwriting revenue, other inco"
+random_model,PNI,2017,current,ppe,0.139,0.139,48,1.0,"independent check by default-tier model reading cited page: Property, plant and equipment, non-current assets, 2017 column, $'000."
+random_model,SOL,2024,current,impairment_expense,38.7,38.7,74,1.0,"independent check by default-tier model reading cited page: 'Impairment expense' line in the Consolidated Statement of Comprehensive Income for FY2024 (notes 9, 11, 12). It is printed as (38.7) in $m and reported here as a positive 38.7. The prior-year figure "
+random_model,SGH,2014,current,shares_on_issue,302.691886,302.691886,116,1.0,"independent check by default-tier model reading cited page: Ordinary shares fully paid at 30 June 2014 (Note 20). This excludes the 4,963,640 TELYS4 preference shares. The 2013 comparative was 308,160,281."
+random_model,SGH_6353,2021,current,total_current_assets,211.353,211.353,36,1.0,"independent check by default-tier model reading cited page: Consolidated Statement of Financial Position, 30 June 2021 column, $'000."
+random_model,PDN,2022,current,revenue,4.7,4.7,25,1.0,"independent check by default-tier model reading cited page: Revenue (Note 9) for FY2022, from the Consolidated Income Statement in US$'000. Other income of 999 is excluded."
+random_model,MND,2025,current,npat,83.747,83.747,95,1.0,"independent check by default-tier model reading cited page: Profit after income tax for FY2025, total including non-controlling interests (83,721 attributable to parent + 26 NCI). No discontinued operations shown."
+random_model,BRG,2026,current,capex_ppe,43.857,43.857,80,1.0,"independent check by default-tier model reading cited page: ""Purchase of property, plant and equipment"" in the investing activities section of the consolidated cash flow statement, 30 June 2026 column, stated in $'000. The prior year figure was (44,676)."
+random_model,LNW,2023,current,total_equity,765.0,765.0,75,1.0,"independent check by default-tier model reading cited page: Total stockholders' equity as of Dec 31, 2023 (incl. noncontrolling interest of nil); equals L&W stockholders' equity of 765."
+random_model,QAN,2008,current,total_liabilities,13965.2,13965.2,77,1.0,"independent check by default-tier model reading cited page: Qantas Group (consolidated) column, 2008. Parent entity Qantas figure is 14,371.1."
+random_model,ASB,2020,current,income_tax_paid,13.584,13.584,64,1.0,"independent check by default-tier model reading cited page: Austal FY2020 cash flow statement, 'Income tax refunded / (paid)' (13,584) in $'000. This is a payment, so it is shown as positive 13.584m under the positive = paid convention."
+random_model,GNE,2022,current,receivables_current,243.1,243.1,52,1.0,independent check by default-tier model reading cited page: Current 'Receivables and prepayments' (Note C1) of $243.1m in the 2022 column of the consolidated balance sheet. This line includes prepayments. The 2021 restated comparative was 341.3. The non-curren
+random_model,TLX,2025,current,payables_current,150.349,150.349,295,1.0,"independent check by default-tier model reading cited page: Current liabilities - Trade and other payables (Note 24), 2025 column, US$'000."
+random_model,AUB,2019,current,capex_ppe,7.171,7.171,35,1.0,"independent check by default-tier model reading cited page: The figure comes from the line ""Payment for plant and equipment and capitalised projects"" in the 2019 column, stated in $'000. This line also covers capitalised projects, so it may be more than plant "
+random_model,CPU,2025,current,capex_ppe,43.576,43.576,53,1.0,"independent check by default-tier model reading cited page: Found on the consolidated cash flow statement, investing activities, line ""Payments for property, plant and equipment"". FY2025 is (43,576) in $000, which is 43.576 million USD as a positive magnitude."
+random_model,NHF,2022,current,income_tax_expense,57.0,57.0,50,1.0,"independent check by default-tier model reading cited page: Income tax expense in the FY2022 column of the Consolidated Income Statement (note 8). It is shown in brackets as a deduction, so it is recorded here as a positive expense of 57.0. Check: 190.8 - 57.0"
+random_model,EOS,2016,current,total_assets,17.078542,17.078542,24,1.0,"independent check by default-tier model reading cited page: Consolidated total assets as at 31 Dec 2016, in dollars ($). Company-only column (4,701,680) not used."
+random_model,DYL,2008,current,cash,57.055701,57.055701,43,1.0,"independent check by default-tier model reading cited page: Consolidated 2008 column, balance sheet in $ (units). Company-only figure 54,614,411 not used."
+random_model,NWH,2008,current,ppe,123.356,123.356,35,1.0,"independent check by default-tier model reading cited page: Consolidated 2008 column, Property, plant and equipment (Note 13), $'000."
+random_model,ZIM,2025,current,finance_income,1.794,1.794,87,1.0,"independent check by default-tier model reading cited page: Group finance income, FY ended 30 June 2025 (note 9), US$000. Prior year 3 191."
+random_model,DOW,2023,current,income_tax_expense,44.2,44.2,75,1.0,independent check by default-tier model reading cited page: Income tax expense for FY2023 is shown as (44.2) $'m. It's a deduction: a loss before tax of (341.5) becomes a loss after tax of (385.7). So it's an expense and is reported as positive 44.2.
+random_model,ALX,2019,current,total_equity,3403.031,3403.031,68,1.0,"independent check by default-tier model reading cited page: Total equity of ALX (consolidated stapled group) at 31 Dec 2019, $'000. ATLAX Group column (192,536) not used."

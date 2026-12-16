@@ -113,7 +113,8 @@ gives joint scenarios for portfolio use).
 A sampled path **breaches** in a year if any of the following hold for that year's frame:
 - `nonfin`: net debt/EBITDA > 4.0x, or EBITDA ≤ 0, or interest cover < 1.5x, or an `administration`, `covenant`
   or `going_concern` event token.
-- `reit`: (borrowings − cash)/total assets > 45%, or interest cover < 2.0x, or any of the event tokens above.
+- `reit`: (borrowings − cash)/total assets > 45%, or any of the event tokens above (interest-cover rule removed
+  2026-12-17, see §10).
 - `bank`, `insurer`, `divfin`: NPAT < 0, or equity/assets falls by more than 25% year on year, or an
   `administration` event token.
 Outputs per company and origin: P(breach within 1 and 2 years), distance to distress (median path's headroom to the
@@ -163,3 +164,19 @@ in pretraining; financials use simplified breach rules.
 
 ## 10. Change log
 - 2026-12-16: v1 frozen.
+- 2026-12-16 (before any model output was compared with outcomes; prompted by label composition, not scorer
+  results): (a) the non-financial EBITDA ≤ 0 and interest-cover rules, and the REIT cover rule, apply only when the
+  company has net debt (borrowings > cash) — 66 of 109 EBITDA ≤ 0 breaches were net-cash pre-profit companies, which
+  is not lender distress (their distress is captured by going-concern events); (b) EBIT and EBITDA add back
+  `impairment_expense`, matching lender covenant definitions — statutory EBIT made impairment years look like
+  earnings collapses (e.g. EVN FY2016 cover 0.49 with a 27% EBITDA margin). Effect on labels: share of company-years
+  in breach 20.1% → 13.3%; 2-year onset rate among at-risk origins 24% → 13.4%. The label is reported as
+  "covenant-level financial stress"; administrations and lender-driven recapitalisations are reported separately as
+  severe distress.
+- 2026-12-17 (before any model output was compared with outcomes): removed the REIT interest-cover < 2.0x rule.
+  Statutory REIT EBIT includes fair-value movements on investment property (e.g. DXS FY2024 EBIT margin −95%),
+  which lender interest-cover covenants exclude; revaluations are not an extracted field, so the rule labelled
+  revaluation years as distress (48 of 59 REIT breaches). REITs are now in breach on gearing > 45% or distress events.
+- 2026-12-17: extraction audit added — 120 randomly sampled extracted values re-read from the cited page by a
+  stronger model (`audit_set=random_model` in `data/asx/extract_audit.csv`), in addition to the 73-value manual
+  development audit.

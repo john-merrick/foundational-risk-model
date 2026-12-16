@@ -1,0 +1,535 @@
+{
+ "bootstrap": [
+  {
+   "a": "model_p_breach_2y",
+   "b": "scorecard_2y",
+   "n": 1728,
+   "diff": 0.017,
+   "ci95": [
+    -0.041,
+    0.08
+   ],
+   "share_positive": 0.71
+  },
+  {
+   "a": "model_p_breach_2y",
+   "b": "leverage_rank",
+   "n": 1648,
+   "diff": 0.123,
+   "ci95": [
+    0.053,
+    0.193
+   ],
+   "share_positive": 1.0
+  },
+  {
+   "a": "model_p_breach_2y",
+   "b": "altman_z2",
+   "n": 1171,
+   "diff": 0.11,
+   "ci95": [
+    0.035,
+    0.187
+   ],
+   "share_positive": 0.997
+  },
+  {
+   "a": "model_p_breach_2y",
+   "b": "structural_lite_2y",
+   "n": 1395,
+   "diff": 0.124,
+   "ci95": [
+    0.066,
+    0.181
+   ],
+   "share_positive": 1.0
+  }
+ ],
+ "recalibration": {
+  "origins": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "n": 1233,
+  "onsets": 156,
+  "base_rate": 0.1265,
+  "base_brier": 0.1105,
+  "brier_raw": 0.1104,
+  "brier_recal": 0.1054,
+  "brier_scorecard": 0.11,
+  "mean_raw": 0.1824,
+  "mean_recal": 0.1262,
+  "auc_raw": 0.723
+ },
+ "cases": [
+  {
+   "ticker": "OCV",
+   "name": "OCTAVIAR LIMITED (formerly MFS Limited)",
+   "event_date": "2008-09-15",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "AFG",
+   "name": "ALLCO FINANCE GROUP LIMITED",
+   "event_date": "2008-11-04",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "ABS",
+   "name": "A.B.C. LEARNING CENTRES LIMITED",
+   "event_date": "2008-11-06",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "BNB",
+   "name": "BABCOCK & BROWN LIMITED",
+   "event_date": "2009-03-13",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "TIM",
+   "name": "TIMBERCORP LIMITED",
+   "event_date": "2009-04-23",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "GTP",
+   "name": "GREAT SOUTHERN LIMITED",
+   "event_date": "2009-05-18",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "CNP",
+   "name": "CENTRO PROPERTIES GROUP (now CNPR GROUP)",
+   "event_date": "2011-11-22",
+   "event_type": "creditor_scheme",
+   "scored": []
+  },
+  {
+   "ticker": "KZL",
+   "name": "KAGARA LIMITED",
+   "event_date": "2012-04-30",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "HST",
+   "name": "HASTIE GROUP LIMITED",
+   "event_date": "2012-05-28",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "GNS",
+   "name": "GUNNS LIMITED",
+   "event_date": "2012-09-25",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "BBG",
+   "name": "BILLABONG INTERNATIONAL LIMITED",
+   "event_date": "2013-09-19",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2012,
+     "p2y": 0.91,
+     "rank": 8,
+     "n": 135,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "MBN",
+   "name": "MIRABELA NICKEL LIMITED",
+   "event_date": "2014-02-26",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2012,
+     "p2y": 0.962,
+     "rank": 6,
+     "n": 135,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "DML",
+   "name": "DISCOVERY METALS LIMITED",
+   "event_date": "2015-02-27",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2012,
+     "p2y": 0.042,
+     "rank": 115,
+     "n": 135,
+     "in_breach": true
+    },
+    {
+     "origin": 2013,
+     "p2y": 0.448,
+     "rank": 25,
+     "n": 143,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "DSH",
+   "name": "DSHE HOLDINGS LIMITED (Dick Smith)",
+   "event_date": "2016-01-05",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2014,
+     "p2y": 0.308,
+     "rank": 45,
+     "n": 154,
+     "in_breach": false
+    }
+   ]
+  },
+  {
+   "ticker": "ARI",
+   "name": "ARRIUM LIMITED (now A.C.N. 004 410 833 LIMITED)",
+   "event_date": "2016-04-07",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2012,
+     "p2y": 0.24,
+     "rank": 35,
+     "n": 135,
+     "in_breach": false
+    },
+    {
+     "origin": 2013,
+     "p2y": 0.614,
+     "rank": 17,
+     "n": 143,
+     "in_breach": true
+    },
+    {
+     "origin": 2014,
+     "p2y": 0.146,
+     "rank": 87,
+     "n": 154,
+     "in_breach": false
+    }
+   ]
+  },
+  {
+   "ticker": "AGO",
+   "name": "ATLAS IRON LIMITED",
+   "event_date": "2016-04-22",
+   "event_type": "creditor_scheme",
+   "scored": [
+    {
+     "origin": 2012,
+     "p2y": 0.042,
+     "rank": 115,
+     "n": 135,
+     "in_breach": false
+    },
+    {
+     "origin": 2013,
+     "p2y": 0.1,
+     "rank": 84,
+     "n": 143,
+     "in_breach": false
+    },
+    {
+     "origin": 2014,
+     "p2y": 0.228,
+     "rank": 56,
+     "n": 154,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "EHL",
+   "name": "EMECO HOLDINGS LIMITED",
+   "event_date": "2016-09-23",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2013,
+     "p2y": 0.16,
+     "rank": 53,
+     "n": 143,
+     "in_breach": false
+    },
+    {
+     "origin": 2014,
+     "p2y": 0.33,
+     "rank": 41,
+     "n": 154,
+     "in_breach": false
+    },
+    {
+     "origin": 2015,
+     "p2y": 0.546,
+     "rank": 34,
+     "n": 160,
+     "in_breach": false
+    }
+   ]
+  },
+  {
+   "ticker": "BLY",
+   "name": "BOART LONGYEAR GROUP LTD",
+   "event_date": "2017-04-03",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2013,
+     "p2y": 0.442,
+     "rank": 26,
+     "n": 143,
+     "in_breach": true
+    },
+    {
+     "origin": 2014,
+     "p2y": 0.984,
+     "rank": 6,
+     "n": 154,
+     "in_breach": true
+    },
+    {
+     "origin": 2015,
+     "p2y": 0.942,
+     "rank": 4,
+     "n": 160,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "TEN",
+   "name": "TEN NETWORK HOLDINGS LIMITED",
+   "event_date": "2017-06-14",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2014,
+     "p2y": 0.99,
+     "rank": 2,
+     "n": 154,
+     "in_breach": true
+    },
+    {
+     "origin": 2015,
+     "p2y": 0.662,
+     "rank": 19,
+     "n": 160,
+     "in_breach": true
+    },
+    {
+     "origin": 2016,
+     "p2y": 0.756,
+     "rank": 19,
+     "n": 168,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "SGH_6353",
+   "name": "SLATER & GORDON LIMITED",
+   "event_date": "2017-06-29",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2014,
+     "p2y": 0.128,
+     "rank": 95,
+     "n": 154,
+     "in_breach": false
+    },
+    {
+     "origin": 2015,
+     "p2y": 0.566,
+     "rank": 32,
+     "n": 160,
+     "in_breach": true
+    },
+    {
+     "origin": 2016,
+     "p2y": 0.908,
+     "rank": 10,
+     "n": 168,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "PDN",
+   "name": "PALADIN ENERGY LTD",
+   "event_date": "2017-07-03",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2014,
+     "p2y": 0.99,
+     "rank": 2,
+     "n": 154,
+     "in_breach": true
+    },
+    {
+     "origin": 2015,
+     "p2y": 0.9,
+     "rank": 7,
+     "n": 160,
+     "in_breach": true
+    },
+    {
+     "origin": 2016,
+     "p2y": 0.93,
+     "rank": 8,
+     "n": 168,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "QIN",
+   "name": "QUINTIS LIMITED",
+   "event_date": "2018-01-22",
+   "event_type": "administration",
+   "scored": []
+  },
+  {
+   "ticker": "RCR",
+   "name": "RCR TOMLINSON LIMITED",
+   "event_date": "2018-11-22",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2015,
+     "p2y": 0.128,
+     "rank": 112,
+     "n": 160,
+     "in_breach": false
+    },
+    {
+     "origin": 2016,
+     "p2y": 0.442,
+     "rank": 41,
+     "n": 168,
+     "in_breach": false
+    },
+    {
+     "origin": 2017,
+     "p2y": 0.278,
+     "rank": 56,
+     "n": 172,
+     "in_breach": false
+    }
+   ]
+  },
+  {
+   "ticker": "RFG",
+   "name": "RETAIL FOOD GROUP LIMITED",
+   "event_date": "2019-10-11",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2016,
+     "p2y": 0.404,
+     "rank": 44,
+     "n": 168,
+     "in_breach": false
+    },
+    {
+     "origin": 2017,
+     "p2y": 0.304,
+     "rank": 49,
+     "n": 172,
+     "in_breach": false
+    },
+    {
+     "origin": 2018,
+     "p2y": 0.612,
+     "rank": 19,
+     "n": 180,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "VAH",
+   "name": "VIRGIN AUSTRALIA HOLDINGS LIMITED",
+   "event_date": "2020-04-21",
+   "event_type": "administration",
+   "scored": [
+    {
+     "origin": 2016,
+     "p2y": 0.952,
+     "rank": 6,
+     "n": 168,
+     "in_breach": true
+    },
+    {
+     "origin": 2017,
+     "p2y": 0.95,
+     "rank": 4,
+     "n": 172,
+     "in_breach": true
+    },
+    {
+     "origin": 2018,
+     "p2y": 0.658,
+     "rank": 17,
+     "n": 180,
+     "in_breach": true
+    }
+   ]
+  },
+  {
+   "ticker": "SDA",
+   "name": "SPEEDCAST INTERNATIONAL LIMITED",
+   "event_date": "2020-04-23",
+   "event_type": "recapitalisation",
+   "scored": [
+    {
+     "origin": 2016,
+     "p2y": 0.77,
+     "rank": 18,
+     "n": 168,
+     "in_breach": true
+    },
+    {
+     "origin": 2017,
+     "p2y": 0.752,
+     "rank": 13,
+     "n": 172,
+     "in_breach": true
+    },
+    {
+     "origin": 2018,
+     "p2y": 0.826,
+     "rank": 8,
+     "n": 180,
+     "in_breach": true
+    }
+   ]
+  }
+ ]
+}

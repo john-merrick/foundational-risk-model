@@ -59,7 +59,7 @@ def asx_facts() -> pd.DataFrame:
 
 @lru_cache(maxsize=1)
 def universe() -> pd.DataFrame:
-    return pd.read_csv(ROOT / "data/universe/universe.csv")
+    return pd.read_csv(ROOT / "data/universe/universe.csv", dtype={"ticker": str})
 
 
 @lru_cache(maxsize=1)
@@ -87,7 +87,7 @@ def frames_at(cutoff=None) -> pd.DataFrame:
 
 def cases_table() -> pd.DataFrame | None:
     p = ROOT / "data/universe/distress_cases.csv"
-    return pd.read_csv(p).rename(columns={"ticker": "company"}) if p.exists() else None
+    return pd.read_csv(p, dtype={"ticker": str}).rename(columns={"ticker": "company"}) if p.exists() else None
 
 
 # ---- macro scenarios -----------------------------------------------------------------------------------------------
@@ -244,8 +244,64 @@ def cmd_current(_):
     _save_timings()
 
 
+def report_inputs() -> None:
+    """Write `output/data_coverage.json` and `output/ops.json` from the coverage files and run logs."""
+    cov = pd.read_csv(ROOT / "data/asx/docs/coverage.csv", dtype={"ticker": str})
+    exp = cov[cov["expected"].eq(1)]
+    log = pd.read_csv(ROOT / "data/asx/extract_log.csv")
+    log = log[log["chars_in"].fillna(0) > 0]
+    facts = F_.load_asx_facts(ROOT / "data")
+    cur = facts[facts["basis"].eq("current")]
+    audit = pd.read_csv(ROOT / "data/asx/extract_audit.csv")
+    manual = audit[audit["audit_set"].eq("sample")]
+    rand = audit[audit["audit_set"].eq("random_model")]
+    sec = pd.read_parquet(ROOT / "data/sec/facts.parquet", columns=["ticker", "fiscal_year", "basis"])
+    sec = sec[sec["basis"].eq("current")]
+    frames = frames_at(None)
+    ev = events_table()
+    rows = [
+        ("ASX universe", f"{cov['ticker'].nunique()} companies (200 current ASX 200 + "
+                         f"{cov['ticker'].nunique() - 200} historical distress cases)"),
+        ("Annual reports found / expected", f"{int(exp['status'].eq('found').sum()):,} / {len(exp):,} "
+                                            f"({exp['status'].eq('found').mean():.1%}), FY2008–FY2026"),
+        ("Reports extracted by language model", f"{log['ids_id'].nunique():,}"),
+        ("Extracted values (current year, after dropping failed checks)", f"{len(cur):,}"),
+        ("Hand-audited values correct (development sample)",
+         f"{int(manual['ok'].sum())} / {len(manual)} ({manual['ok'].mean():.1%})"),
+        ("Random audit: values confirmed by independent re-read of cited page",
+         f"{int(rand['ok'].sum())} / {len(rand)} ({rand['ok'].sum() / max(len(rand), 1):.1%})"),
+        ("Company-years with model frames (ASX)", f"{len(frames):,} across {frames['company'].nunique()} companies"),
+        ("Distress events (administration / covenant / going concern)",
+         " / ".join(str(int(ev["event_type"].eq(t).sum())) for t in ("administration", "covenant", "going_concern"))),
+        ("US SEC pretraining data", f"{sec['ticker'].nunique():,} companies, "
+                                    f"{len(sec.drop_duplicates(['ticker', 'fiscal_year'])):,} company-years"),
+    ]
+    (OUT / "data_coverage.json").write_text(json.dumps({"table": [{"Item": a, "Value": b} for a, b in rows]},
+                                                       indent=1))
+    t = pd.read_csv(OUT / "timings.csv") if (OUT / "timings.csv").exists() else pd.DataFrame(
+        columns=["stage", "seconds"])
+
+    def mins(stage, agg="mean"):
+        s = t.loc[t["stage"].eq(stage), "seconds"]
+        return f"{getattr(s, agg)() / 60:.1f} min" if len(s) else "n/a"
+    cost = log["est_cost"].sum()
+    per = cost / max(log["ids_id"].nunique(), 1)
+    ops = [
+        ("Extraction cost (all reports, estimated)", f"US${cost:,.0f} (US${per:.3f} per report)"),
+        ("Extraction cost per reporting season (~200 new reports)", f"~US${200 * per:,.0f}"),
+        ("SEC pretraining per checkpoint (local)", f"{mins('pretrain')} average, {mins('pretrain', 'max')} largest"),
+        ("ASX fine-tune per cutoff", mins("finetune")),
+        ("Scoring ~200 companies × 500 paths × 2 years", mins("sample")),
+        ("Hardware", "one laptop (Apple M5, 24 GB); no GPU server or cloud needed"),
+    ]
+    (OUT / "ops.json").write_text(json.dumps({"table": [{"Item": a, "Value": b} for a, b in ops]}, indent=1))
+
+
 def cmd_report(_):
-    from . import report
+    from . import exploratory, narrative, report
+    report_inputs()
+    exploratory.run()
+    narrative.build()
     print(report.build())
 
 

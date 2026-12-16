@@ -33,7 +33,7 @@ CSS = """
 body{font:15px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2933;max-width:1080px;margin:32px auto;
 padding:0 20px}h1{font-size:28px;margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid #e4e7eb;padding-bottom:4px}
 h3{margin-top:22px}.sub{color:#7b8794;margin-top:0}table{border-collapse:collapse;margin:10px 0 16px;font-size:13px}
-th,td{border-bottom:1px solid #e4e7eb;padding:5px 9px;text-align:right;white-space:nowrap}th{background:#f5f7fa}
+th,td{border-bottom:1px solid #e4e7eb;padding:5px 9px;text-align:right;vertical-align:top}th{background:#f5f7fa}
 td:first-child,th:first-child{text-align:left}.wrap{overflow-x:auto}.kpi{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}
 .kpi div{border:1px solid #e4e7eb;border-radius:8px;padding:10px 14px;min-width:150px}.kpi b{display:block;font-size:22px}
 .pass{color:#2f9e44;font-weight:600}.fail{color:#d64545;font-weight:600}img{max-width:100%}
@@ -144,43 +144,55 @@ def chart_pit(gen: pd.DataFrame) -> str:
     return _png(fig)
 
 
-def case_study_table(scores: pd.DataFrame, cases: pd.DataFrame) -> pd.DataFrame:
-    """For each verified severe case: model probability and rank in each of the 3 origin years before the event."""
-    if cases.empty or "model_p_breach_2y" not in scores:
-        return pd.DataFrame()
+def case_study_table(exp: dict) -> pd.DataFrame:
+    """Verified severe cases: model 2-year probability and within-origin rank at the last 3 origins before the event.
+    "B" marks origins where the company was already in covenant-level breach on its latest accounts."""
     rows = []
-    s = scores.copy()
-    s["rank"] = s.groupby("origin_year")["model_p_breach_2y"].rank(ascending=False)
-    s["n"] = s.groupby("origin_year")["model_p_breach_2y"].transform("count")
-    for c in cases.itertuples(index=False):
-        ev = pd.Timestamp(c.event_date)
-        g = s[(s["company"] == c.ticker) & (pd.to_datetime(s["available_date"]) < ev)].sort_values("origin_year")
-        if g.empty:
-            rows.append({"Company": f"{c.name} ({c.ticker})", "Event": f"{ev:%Y-%m} {c.event_type}",
-                         "Scored before event": "no (no frame before the event in the data)"})
-            continue
-        row = {"Company": f"{c.name} ({c.ticker})", "Event": f"{ev:%Y-%m} {c.event_type}",
-               "Scored before event": "yes"}
-        for k, (_, r) in enumerate(g.tail(3).iloc[::-1].iterrows()):
-            row[f"T-{k + 1} origin"] = int(r["origin_year"])
-            row[f"T-{k + 1} P(2y)"] = pct(r["model_p_breach_2y"]) if pd.notna(r["model_p_breach_2y"]) else ""
-            row[f"T-{k + 1} rank"] = f"{int(r['rank'])}/{int(r['n'])}" if pd.notna(r["rank"]) else ""
+    for c in exp.get("cases", []):
+        row = {"Company": f"{c['name'].title()} ({c['ticker']})", "Event": f"{c['event_date'][:7]} {c['event_type']}"}
+        if not c["scored"]:
+            row["T-1"] = "not scored: no report in the data before the event (failed pre-FY2009 or before FY2012 origin)"
+        for k, s in enumerate(reversed(c["scored"])):
+            row[f"T-{k + 1}"] = (f"FY{s['origin']}: {pct(s['p2y'])} (rank {s['rank']}/{s['n']})"
+                                 f"{' B' if s['in_breach'] else ''}")
         rows.append(row)
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows).fillna("")
 
 
 def build(path: Path = OUT / "report.html") -> Path:
     bt = OUT / "backtest"
-    scores = pd.read_csv(bt / "scores.csv")
+    scores = pd.read_csv(bt / "scores.csv", dtype={"company": str})
     gen = pd.read_csv(bt / "generative.csv") if (bt / "generative.csv").exists() else pd.DataFrame()
     summ = pd.read_csv(bt / "summary.csv")
     base = json.loads((bt / "summary_meta.json").read_text())
-    cur = pd.read_csv(OUT / "current" / "scores.csv")
+    exp = json.loads((bt / "exploratory.json").read_text()) if (bt / "exploratory.json").exists() else {}
+    cur = pd.read_csv(OUT / "current" / "scores.csv", dtype={"company": str})
     ops = json.loads((OUT / "ops.json").read_text()) if (OUT / "ops.json").exists() else {}
     cov = json.loads((OUT / "data_coverage.json").read_text()) if (OUT / "data_coverage.json").exists() else {}
-    cases_path = ROOT / "data" / "universe" / "distress_cases.csv"
-    cases = pd.read_csv(cases_path) if cases_path.exists() else pd.DataFrame()
     narrative = json.loads((OUT / "narrative.json").read_text()) if (OUT / "narrative.json").exists() else {}
+    cur_cols = {"company": "Ticker", "name": "Name", "group": "Group", "fiscal_year": "Latest FY",
+                "p_breach_1y": "P(stress) 1y", "p_breach_2y": "P(stress) 2y", "dtd": "Distance to distress",
+                "nd_ebitda": "Net debt/EBITDA", "interest_cover": "Interest cover", "main_driver": "Main rule"}
+    cur_fmt = {"P(stress) 1y": pct, "P(stress) 2y": pct, "Distance to distress": f2, "Net debt/EBITDA": f2,
+               "Interest cover": f2}
+    watch = cur[~cur["in_breach_now"].astype(bool)].head(20)[list(cur_cols)].rename(columns=cur_cols)
+    breached = cur[cur["in_breach_now"].astype(bool)][list(cur_cols)].rename(columns=cur_cols)
+    boot = pd.DataFrame(exp.get("bootstrap", []))
+    if not boot.empty:
+        boot = pd.DataFrame({"Comparison": "Model vs " + boot["b"].map(
+            {"scorecard_2y": LABELS["scorecard"], "leverage_rank": LABELS["leverage_rank"],
+             "altman_z2": LABELS["altman_z2"], "structural_lite_2y": LABELS["structural_lite"]}),
+            "Company-origins": boot["n"], "AUC difference": boot["diff"].map(f3),
+            "95% interval (company bootstrap)": boot["ci95"].map(lambda v: f"{v[0]:+.3f} to {v[1]:+.3f}"),
+            "Share of resamples model ahead": boot["share_positive"].map(pct)})
+    rc = exp.get("recalibration", {})
+    recal_tbl = pd.DataFrame([
+        {"Version": "Model, raw", "Mean predicted": pct(rc["mean_raw"]), "Brier": f3(rc["brier_raw"])},
+        {"Version": "Model, recalibrated walk-forward", "Mean predicted": pct(rc["mean_recal"]),
+         "Brier": f3(rc["brier_recal"])},
+        {"Version": LABELS["scorecard"], "Mean predicted": "", "Brier": f3(rc["brier_scorecard"])},
+        {"Version": "Base rate (no information)", "Mean predicted": pct(rc["base_rate"]), "Brier": f3(rc["base_brier"])},
+    ]) if rc else pd.DataFrame()
 
     m = summ.set_index("scorer")
     model_auc = m.loc["model", "auc"] if "model" in m.index else np.nan
@@ -227,10 +239,21 @@ def build(path: Path = OUT / "report.html") -> Path:
                                                          coverage_95=("hit95", "mean")).reset_index(),
                     {"crps": f3, "coverage_80": pct, "coverage_95": pct}) if not gen.empty else "",
              "<h3>4.4 Case studies: verified severe distress</h3>",
-             _table(case_study_table(scores, cases)), narrative.get("cases_html", ""),
+             _table(case_study_table(exp)), narrative.get("cases_html", ""),
+             "<h3>4.5 Exploratory analyses (after the pre-registered test; they do not change the result)</h3>",
+             narrative.get("exploratory_html", ""),
+             _table(boot) if not boot.empty else "",
+             _table(recal_tbl) if not recal_tbl.empty else "",
+             f'<p class="note">Recalibration evaluated on origins {rc.get("origins", [None])[0]}–'
+             f'{rc.get("origins", [None])[-1]} ({rc.get("n", 0)} company-origins, {rc.get("onsets", 0)} onsets), '
+             "fitted at each origin only on origins whose outcomes were known by its cutoff.</p>" if rc else "",
              "<h2>5. Today</h2>", narrative.get("today_html", ""),
-             _table(cur.head(25), {c: pct for c in cur.columns if c.startswith("p_")} | {"dtd": f2}),
-             '<p class="note">Full list: <code>output/current/scores.csv</code>.</p>',
+             f"<h3>5.1 Not currently in breach: highest 2-year stress probability</h3>",
+             _table(watch, cur_fmt),
+             f"<h3>5.2 Already at covenant-level stress on latest accounts ({len(breached)} companies)</h3>",
+             _table(breached, cur_fmt),
+             '<p class="note">Full list: <code>output/current/scores.csv</code>; sampled paths (joint scenarios for '
+             "portfolio use): <code>output/current/paths.parquet</code>.</p>",
              "<h2>6. Operating it</h2>", narrative.get("ops_html", ""),
              _table(pd.DataFrame(ops.get("table", []))) if ops.get("table") else "",
              "<h2>7. Limitations</h2>", narrative.get("limits_html", ""),

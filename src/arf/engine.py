@@ -23,11 +23,12 @@ COVER_CAP = 100.0
 ND_EBITDA_MAX = 4.0
 COVER_MIN_NONFIN = 1.5
 REIT_GEARING_MAX = 0.45
-COVER_MIN_REIT = 2.0
+# No REIT interest-cover rule: statutory REIT EBIT includes property revaluations, which lender ICR tests exclude,
+# and revaluations are not extracted (SPEC §10, 2026-12-17).
 FIN_EQUITY_DROP = 0.25
 
 NONFIN_RULES = ("ebitda_nonpositive", "nd_ebitda_high", "cover_low")
-REIT_RULES = ("gearing_high", "cover_low_reit")
+REIT_RULES = ("gearing_high",)
 FIN_RULES = ("loss", "equity_drop")
 
 
@@ -51,11 +52,13 @@ def rule_flags(frames: pd.DataFrame, prev: pd.DataFrame | None = None) -> pd.Dat
     reit = g.eq("reit")
     fin = g.isin(("bank", "insurer", "divfin"))
     cover = _col(frames, "interest_cover")
-    out["ebitda_nonpositive"] = nonfin & _flag(_col(frames, "ebitda_margin") <= 0)
+    # Earnings and cover rules describe lender distress, so they apply only with net debt (borrowings > cash).
+    # Net-cash companies (pre-profit biotech, explorers, tech) are caught by the going-concern event instead.
+    has_debt = _flag(_col(frames, "gearing") > 0)
+    out["ebitda_nonpositive"] = nonfin & has_debt & _flag(_col(frames, "ebitda_margin") <= 0)
     out["nd_ebitda_high"] = nonfin & _flag(_col(frames, "nd_ebitda") > ND_EBITDA_MAX)
-    out["cover_low"] = nonfin & _flag(cover < COVER_MIN_NONFIN)
+    out["cover_low"] = nonfin & has_debt & _flag(cover < COVER_MIN_NONFIN)
     out["gearing_high"] = reit & _flag(_col(frames, "gearing") > REIT_GEARING_MAX)
-    out["cover_low_reit"] = reit & _flag(cover < COVER_MIN_REIT)
     out["loss"] = fin & _flag(_col(frames, "roa") < 0)
     if prev is not None:
         ratio = _col(frames, "equity_assets") / _col(prev, "equity_assets")
@@ -89,8 +92,7 @@ def headroom(frames: pd.DataFrame) -> pd.Series:
     cover = _col(frames, "interest_cover").clip(upper=COVER_CAP)
     nd_room = ((ND_EBITDA_MAX - nd) / ND_EBITDA_MAX).where(nd.notna(), -1.0 * (margin <= 0))
     nonfin = pd.concat([margin / 0.10, nd_room, (cover - COVER_MIN_NONFIN) / COVER_MIN_NONFIN], axis=1).min(axis=1)
-    reit = pd.concat([(REIT_GEARING_MAX - _col(frames, "gearing")) / REIT_GEARING_MAX,
-                      (cover - COVER_MIN_REIT) / COVER_MIN_REIT], axis=1).min(axis=1)
+    reit = (REIT_GEARING_MAX - _col(frames, "gearing")) / REIT_GEARING_MAX
     fin = _col(frames, "roa") / 0.01
     return nonfin.where(g.eq("nonfin"), reit.where(g.eq("reit"), fin))
 

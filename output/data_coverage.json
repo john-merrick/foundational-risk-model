@@ -1,0 +1,40 @@
+{
+ "table": [
+  {
+   "Item": "ASX universe",
+   "Value": "225 companies (200 current ASX 200 + 25 historical distress cases)"
+  },
+  {
+   "Item": "Annual reports found / expected",
+   "Value": "3,127 / 3,344 (93.5%), FY2008\u2013FY2026"
+  },
+  {
+   "Item": "Reports extracted by language model",
+   "Value": "3,089"
+  },
+  {
+   "Item": "Extracted values (current year, after dropping failed checks)",
+   "Value": "98,769"
+  },
+  {
+   "Item": "Hand-audited values correct (development sample)",
+   "Value": "71 / 73 (97.3%)"
+  },
+  {
+   "Item": "Random audit: values confirmed by independent re-read of cited page",
+   "Value": "115 / 120 (95.8%)"
+  },
+  {
+   "Item": "Company-years with model frames (ASX)",
+   "Value": "3,318 across 222 companies"
+  },
+  {
+   "Item": "Distress events (administration / covenant / going concern)",
+   "Value": "94 / 35 / 62"
+  },
+  {
+   "Item": "US SEC pretraining data",
+   "Value": "11,040 companies, 95,928 company-years"
+  }
+ ]
+}

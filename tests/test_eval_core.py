@@ -7,7 +7,7 @@ from arf import benchmarks, engine, labels, metrics
 
 def _frame(**kw):
     base = dict(company="A", group="nonfin", fiscal_year=2015, period_end="2015-06-30",
-                available_date="2015-08-20", ebitda_margin=0.2, nd_ebitda=1.0, interest_cover=8.0, gearing=np.nan,
+                available_date="2015-08-20", ebitda_margin=0.2, nd_ebitda=1.0, interest_cover=8.0, gearing=0.2,
                 roa=0.05, equity_assets=0.5)
     base.update(kw)
     return base
@@ -23,8 +23,11 @@ def test_breach_rules_by_group():
         _frame(group="bank", roa=-0.001, nd_ebitda=50.0),
         _frame(ev_covenant=1),
         _frame(group="bank", ev_covenant=1),  # covenant events do not apply to banks
+        _frame(ebitda_margin=-0.3, nd_ebitda=np.nan, gearing=-0.4),  # net cash: no lender distress
+        _frame(interest_cover=0.5, gearing=-0.1),
+        _frame(ebitda_margin=-0.3, gearing=-0.4, ev_going_concern=1),
     ])
-    assert engine.breach(f).tolist() == [False, True, True, True, True, True, True, False]
+    assert engine.breach(f).tolist() == [False, True, True, True, True, True, True, False, False, False, True]
 
 
 def test_equity_drop_needs_previous_year():

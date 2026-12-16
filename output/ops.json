@@ -1,0 +1,28 @@
+{
+ "table": [
+  {
+   "Item": "Extraction cost (all reports, estimated)",
+   "Value": "US$275 (US$0.089 per report)"
+  },
+  {
+   "Item": "Extraction cost per reporting season (~200 new reports)",
+   "Value": "~US$18"
+  },
+  {
+   "Item": "SEC pretraining per checkpoint (local)",
+   "Value": "53.0 min average, 101.2 min largest"
+  },
+  {
+   "Item": "ASX fine-tune per cutoff",
+   "Value": "0.7 min"
+  },
+  {
+   "Item": "Scoring ~200 companies \u00d7 500 paths \u00d7 2 years",
+   "Value": "1.4 min"
+  },
+  {
+   "Item": "Hardware",
+   "Value": "one laptop (Apple M5, 24 GB); no GPU server or cloud needed"
+  }
+ ]
+}
