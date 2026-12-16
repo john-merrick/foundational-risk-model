@@ -8,3 +8,7 @@ models/
 *.pt
 output/current/paths.parquet
 .scratch/
+deck/node_modules/
+deck/render/
+deck/slides/
+deck/package-lock.json
