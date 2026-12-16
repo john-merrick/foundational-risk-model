@@ -1,0 +1,25 @@
+ticker,code,date,event_type,headline,ids_id,method
+VAH,VAH,2013-04-22,capital_raise,Virgin Australia Makes Share Placement To Singapore Airlines,01401765,rule
+VAH,VAH,2013-11-14,capital_raise,$350M ProRata Accelerated Non-Renounceable Entitlement Offer,01465494,rule
+VAH,VAH,2013-11-15,capital_raise,Completion of Institutional Component of Entitlement Offer,01465982,rule
+VAH,VAH,2013-11-21,capital_raise,Board to Continue Current Structure for Entitlement Offer,01468101,rule
+VAH,VAH,2013-11-25,capital_raise,Retail Entitlement Offer Booklet,01469179,rule
+VAH,VAH,2013-11-29,capital_raise,Shares Issued Under the Institutional Entitlement Offer,01471763,rule
+VAH,VAH,2013-12-12,capital_raise,Virgin Australia Completes Retail Entitlement Offer,01476166,rule
+VAH,VAH,2013-12-17,capital_raise,Virgin Australia Completes Entitlement Offer,01477447,rule
+VAH,VAH,2016-06-23,capital_raise,VAH completes A$159 million placement to HNA,01751132,rule
+VAH,VAH,2016-07-06,capital_raise,Entitlement Offer Investor Presentation,01755150,rule
+VAH,VAH,2016-07-14,capital_raise,VAH Completes despatch of Entitlement Offer Booklet,01757396,rule
+VAH,VAH,2016-08-02,capital_raise,Entitlement Offer Completion & Top Up Placement Announcement,01763431,rule
+VAH,VAH,2016-08-04,capital_raise,VAH completes its A$852 million Entitlement Offer,01764237,rule
+VAH,VAH,2016-09-20,capital_raise,VAH Completes A$89 million Placement to HNA,01780552,rule
+VAH,VAH,2020-04-16,suspension,Suspension from Official Quotation,02225305,rule
+VAH,VAH,2020-04-21,administration,Virgin Australia enters Voluntary Administration,02226694,rule
+VAH,VAH,2020-04-30,administration,VAH Administrator statement post first creditors meeting,02230527,judge
+VAH,VAH,2020-06-26,administration,VAH (Administrators appointed)- Sale and Implementation Deed,02248455,rule
+VAH,VAH,2020-06-30,administration,VAH-Declaration by Voluntary Administrators about shares,02249408,rule
+VAH,VAH,2020-08-25,administration,VAH(Administrator appointed)- Release of Report to Creditors,02271198,rule
+VAH,VAH,2020-09-04,administration,VAH - Outcome of Second Creditor Meeting,02277430,judge
+VAH,VAH,2020-10-23,administration,VAH - Circular to Creditors and Shareholders,02298062,judge
+VAH,VAH,2020-11-16,delisting,TRANSFER OF SHARES AND DELISTING,02309290,rule
+VAH,VAH,2020-11-17,delisting,Removal from Official List,02309550,rule

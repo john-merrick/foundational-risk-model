@@ -1,0 +1,49 @@
+ticker,code,date,event_type,headline,ids_id,method
+ARG,ARG,2007-02-22,capital_raise,Despatch of rights issue documents,00695881,rule
+ARG,ARG,2007-03-15,capital_raise,Rights Issue despatch date extended,00703216,rule
+ARG,ARG,2007-08-21,capital_raise,DRP and SPP share price,00750450,rule
+ARG,ARG,2007-09-06,capital_raise,Copy of SPP form forwarded to shareholders,00756885,rule
+ARG,ARG,2007-10-09,capital_raise,Results of Share Purchase Plan,00767890,rule
+ARG,ARG,2008-02-19,capital_raise,DRP and SPP share price,00813327,rule
+ARG,ARG,2008-03-04,capital_raise,Copy of SPP form forwarded to shareholders,00819481,rule
+ARG,ARG,2008-04-08,capital_raise,Results of Share Purchase Plan,00830438,rule
+ARG,ARG,2008-08-21,capital_raise,DRP and SPP share price,00871685,rule
+ARG,ARG,2008-09-05,capital_raise,Copy of SPP form forwarded to shareholders,00877571,rule
+ARG,ARG,2008-10-10,capital_raise,Results of Share Purchase Plan,00889231,rule
+ARG,ARG,2009-02-19,capital_raise,DRP and SPP share price,00928837,rule
+ARG,ARG,2009-03-04,capital_raise,Copy of SPP form forwarded to shareholders,00933708,rule
+ARG,ARG,2009-04-06,capital_raise,Results of Share Purchase Plan,00942194,rule
+ARG,ARG,2009-08-20,capital_raise,DRP and SPP,00979415,rule
+ARG,ARG,2010-02-18,capital_raise,Share Purchase Plan,01038568,rule
+ARG,ARG,2010-03-03,capital_raise,Share Purchase Plan,01043486,rule
+ARG,ARG,2010-04-06,capital_raise,Share Purchase Plan price,01052760,rule
+ARG,ARG,2010-04-14,capital_raise,Share Purchase Plan results,01054734,rule
+ARG,ARG,2011-02-22,capital_raise,Share Purchase Plan,01153268,rule
+ARG,ARG,2011-03-07,capital_raise,Share Purchase Plan,01158988,rule
+ARG,ARG,2011-03-31,capital_raise,Share Purchase Plan price,01167017,rule
+ARG,ARG,2011-04-15,capital_raise,Share Purchase Plan results and allotment,01171603,rule
+ARG,ARG,2013-02-18,capital_raise,Share Purchase Plan,01382871,rule
+ARG,ARG,2013-03-04,capital_raise,Share Purchase Plan details,01388219,rule
+ARG,ARG,2013-03-25,capital_raise,Share Purchase Plan price,01394614,rule
+ARG,ARG,2013-04-09,capital_raise,Share Purchase Plan results,01398347,rule
+ARG,ARG,2014-02-18,capital_raise,Share Purchase Plan,01492203,rule
+ARG,ARG,2014-03-05,capital_raise,Share Purchase Plan details,01498019,rule
+ARG,ARG,2014-03-26,capital_raise,Share Purchase Plan final price,01504229,rule
+ARG,ARG,2014-04-08,capital_raise,Share Purchase Plan results,01507601,rule
+ARG,ARG,2015-06-30,capital_raise,Results of new listed investment company IPO capital raising,01637283,rule
+ARG,ARG,2015-08-20,capital_raise,Share Purchase Plan,01652642,rule
+ARG,ARG,2015-09-02,capital_raise,2015 Share Purchase Plan details,01658138,rule
+ARG,ARG,2015-09-24,capital_raise,2015 Share Purchase Plan final price,01664748,rule
+ARG,ARG,2015-10-07,capital_raise,2015 Share Purchase Plan results,01669615,rule
+ARG,ARG,2015-11-03,capital_raise,Executive Performance Rights issue,01681307,rule
+ARG,ARG,2016-08-25,capital_raise,Share Purchase Plan,01771612,rule
+ARG,ARG,2016-09-09,capital_raise,2016 Share Purchase Plan details,01777444,rule
+ARG,ARG,2016-09-29,capital_raise,2016 Share Purchase Plan final price,01783790,rule
+ARG,ARG,2016-10-11,capital_raise,2016 Share Purchase Plan results,01788106,rule
+ARG,ARG,2018-02-20,capital_raise,Share Purchase Plan 2018,01952261,rule
+ARG,ARG,2018-03-09,capital_raise,2018 Share Purchase Plan details,01960138,rule
+ARG,ARG,2018-03-28,capital_raise,2018 Share Purchase Plan final price,01966378,rule
+ARG,ARG,2018-04-11,capital_raise,2018 Share Purchase Plan results,01970076,rule
+ARG,ARG,2022-03-08,capital_raise,Share Purchase Plan,02496664,rule
+ARG,ARG,2022-03-11,capital_raise,Share Purchase Plan documents,02497945,rule
+ARG,ARG,2022-03-29,capital_raise,Share Purchase Plan results,02504013,rule

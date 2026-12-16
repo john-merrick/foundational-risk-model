@@ -1,0 +1,28 @@
+ticker,code,date,event_type,headline,ids_id,method
+EMR,EMR,2007-05-21,capital_raise,Placement,00722565,rule
+EMR,EMR,2007-07-02,capital_raise,Allotment of Securities - Private Placement,00735205,rule
+EMR,EMR,2008-01-17,capital_raise,Placement to raise $2.025 million,00803601,rule
+EMR,EMR,2008-06-06,capital_raise,Share Placement to raise $3 Million,00848800,rule
+EMR,EMR,2010-03-30,capital_raise,PLACEMENT TO PROGRESS U.S. EXPLORATION PROGRAM,01051033,rule
+EMR,EMR,2010-06-25,capital_raise,PLACEMENT - SECONDARY TRADING NOTICE,01074481,rule
+EMR,EMR,2010-08-02,capital_raise,Capital Raising to Fund NW Alice Drilling Program,01084687,rule
+EMR,EMR,2010-08-19,capital_raise,Allotment of Placement Shares and Options,01089383,rule
+EMR,EMR,2010-08-30,capital_raise,Allotment of Placement Shares and Options,01092712,rule
+EMR,EMR,2010-09-09,capital_raise,Closure of Non-Renounceable Entitlements Issue,01096496,rule
+EMR,EMR,2011-03-30,capital_raise,EMR Share Placement Underwritten,01166372,rule
+EMR,EMR,2011-12-16,capital_raise,Emerald Capital Raising and Company Update,01253422,rule
+EMR,EMR,2012-03-26,capital_raise,Completion of Capital Raising,01282205,rule
+EMR,EMR,2012-06-12,refinancing,Debt refinance and activity update,01304641,rule
+EMR,EMR,2012-09-27,capital_raise,Emerald Oil Inc. - Equity Raising,01337435,rule
+EMR,EMR,2013-07-30,suspension,Suspension from Official Quotation,01428716,rule
+EMR,EMR,2014-06-11,capital_raise,Proposed Placement,01524647,rule
+EMR,EMR,2016-03-31,suspension,Suspension from Official Quotation,01726963,rule
+EMR,EMR,2018-09-21,going_concern,"Going concern material uncertainty, FY2018 report p.34",02025280,report_text
+EMR,EMR,2018-10-30,capital_raise,Capital Raising Presentation,02041124,rule
+EMR,EMR,2018-11-01,capital_raise,Successful $27M Placement for Okvau Development Activities,02043312,rule
+EMR,EMR,2018-11-12,capital_raise,Share Purchase Plan - Offer Letter,02046775,rule
+EMR,EMR,2020-01-20,capital_raise,Capital Raising Presentation - January 2020,02194129,rule
+EMR,EMR,2020-01-23,suspension,Suspension from Official Quotation,02194942,rule
+EMR,EMR,2020-01-24,capital_raise,Successful A$75M Share Placement for the Okvau Gold Project,02195273,rule
+EMR,EMR,2021-12-01,suspension,Suspension from Official Quotation,02460612,rule
+EMR,EMR,2022-01-12,suspension,Suspension from Official Quotation,02474871,rule

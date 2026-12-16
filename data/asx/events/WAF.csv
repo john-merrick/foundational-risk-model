@@ -1,0 +1,22 @@
+ticker,code,date,event_type,headline,ids_id,method
+WAF,WAF,2011-03-25,capital_raise,$7m Capital Raising,01165107,rule
+WAF,WAF,2012-08-31,capital_raise,$4.4 M Capital Raising to Accelerate Sartenga Discovery,01328681,rule
+WAF,WAF,2013-08-01,suspension,Suspension from Official Quotation,01430506,rule
+WAF,WAF,2013-08-22,capital_raise,West African Resources completes 10% placement raising $3m,01436145,rule
+WAF,WAF,2014-03-26,capital_raise,West African Resources completes 10% placement raising $3m,01504079,rule
+WAF,WAF,2015-09-30,going_concern,"Going concern material uncertainty, FY2015 report p.27",01666744,report_text
+WAF,WAF,2015-12-31,capital_raise,Share Purchase Plan Offer,01700690,rule
+WAF,WAF,2016-02-05,capital_raise,West African Completes Capital Raising,01709219,rule
+WAF,WAF,2016-04-15,capital_raise,$12.5 Million Raised in Heavily Oversubscribed Placement,01731545,rule
+WAF,WAF,2017-06-23,capital_raise,WAF Announces C$15m Bought Deal Private Placement Financing,01867889,rule
+WAF,WAF,2017-06-26,capital_raise,Increase in Bought Deal Private Placement to C$17.25 m,01868217,rule
+WAF,WAF,2018-05-15,capital_raise,Completion of A$35 million share placement,01981459,rule
+WAF,WAF,2018-12-05,capital_raise,Capital Raising Presentation December 2018,02056722,rule
+WAF,WAF,2018-12-06,capital_raise,West African announces successful A$43.2m Placement,02057127,rule
+WAF,WAF,2018-12-14,capital_raise,Completion of A$43.2 million share placement,02059721,rule
+WAF,WAF,2021-10-26,capital_raise,WAF to Acquire 6.8Moz Kiaka Gold Project and Equity Raising,02440990,rule
+WAF,WAF,2021-11-08,capital_raise,Share Purchase Plan Booklet,02448528,rule
+WAF,WAF,2021-11-29,capital_raise,Share Purchase Plan Closes Oversubscribed,02458814,rule
+WAF,WAF,2022-02-10,capital_raise,Completion of Tranche 2 Placement,02485533,rule
+WAF,WAF,2024-07-04,capital_raise,Kiaka Owner Mining FS Update & Capital Raising Presentation,02825279,rule
+WAF,WAF,2025-09-01,suspension,Suspension from Quotation,02989363,rule

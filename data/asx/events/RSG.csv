@@ -1,0 +1,37 @@
+ticker,code,date,event_type,headline,ids_id,method
+RSG,RSG,2007-10-01,capital_raise,Renounceable Rights Issue,00765031,rule
+RSG,RSG,2007-10-02,capital_raise,Renounceable Rights Issue - Letter to Shareholders,00765628,rule
+RSG,RSG,2007-10-12,capital_raise,Letter to S/holders - Rights Issue Offer,00769140,rule
+RSG,RSG,2007-11-02,capital_raise,Renounceable Rights Issue - Shortfall Notice,00778910,rule
+RSG,RSG,2008-10-07,suspension,Suspension from Official Quotation,00887928,rule
+RSG,RSG,2008-10-13,capital_raise,Letter to S/holders - Renounceable Rights Issue,00889690,rule
+RSG,RSG,2008-10-22,suspension,Suspension from Official Quotation,00892899,rule
+RSG,RSG,2008-10-28,capital_raise,Market Update - Capital Raising,00896160,rule
+RSG,RSG,2008-11-11,capital_raise,Market Update - Capital Raising,00901604,rule
+RSG,RSG,2008-11-18,capital_raise,Capital Raising,00904041,rule
+RSG,RSG,2009-01-02,capital_raise,Capital Raising Completed,00917353,rule
+RSG,RSG,2009-01-23,capital_raise,Share Placement,00921082,rule
+RSG,RSG,2009-01-28,capital_raise,Capital Raising Appendix B,00922073,rule
+RSG,RSG,2009-02-03,capital_raise,Additional Share Placement,00924383,rule
+RSG,RSG,2009-05-15,suspension,Suspension from Official Quotation,00953331,rule
+RSG,RSG,2009-09-01,suspension,Suspension from Official Quotation,00983871,rule
+RSG,RSG,2009-09-04,capital_raise,Capital Raising,00985191,rule
+RSG,RSG,2009-09-23,capital_raise,Capital Raising Expanded,00990678,rule
+RSG,RSG,2009-10-16,capital_raise,Capital Raising Approved and Closed,00999321,rule
+RSG,RSG,2009-10-22,capital_raise,Capital Raising and Debt Restructure Completed,01001376,rule
+RSG,RSG,2010-09-20,capital_raise,Equity Raising and Removal of Gold Hedges,01099361,rule
+RSG,RSG,2011-12-21,suspension,Suspension from Official Quotation - RSGG,01255163,rule
+RSG,RSG,2012-01-06,delisting,Removal from Official List,01258173,rule
+RSG,RSG,2012-07-19,capital_raise,RIGHTS ISSUE TO RAISE UP TO $1.73 MILLION,01315106,rule
+RSG,RSG,2013-11-29,administration,Resolute Signs Noble Deed of Company Arrangement,01472018,rule
+RSG,RSG,2020-01-21,capital_raise,Resolute equity raising to repay bridge loan,02194283,rule
+RSG,RSG,2020-01-23,capital_raise,Tranche 1 Institutional Placement Completed,02194937,rule
+RSG,RSG,2020-02-03,capital_raise,Share Purchase Plan Offer Booklet,02198431,rule
+RSG,RSG,2020-02-26,capital_raise,Completion of Share Purchase Plan,02207152,rule
+RSG,RSG,2020-03-20,refinancing,Successful Debt Refinancing,02216578,rule
+RSG,RSG,2020-03-26,refinancing,Completion of Debt Refinancing,02218610,rule
+RSG,RSG,2020-04-08,capital_raise,Issue of Tranche 2 Placement Shares,02223429,rule
+RSG,RSG,2020-05-13,capital_raise,Tranche 2 Placement Completed,02235014,rule
+RSG,RSG,2022-11-14,capital_raise,Institutional Offer Complete Underwriting Increase to A$164m,02597480,rule
+RSG,RSG,2022-11-17,capital_raise,Retail Entitlement Offer Open For Acceptance,02599322,rule
+RSG,RSG,2022-12-07,capital_raise,Successful completion of retail entitlement offer,02609523,rule

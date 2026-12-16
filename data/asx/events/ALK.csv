@@ -1,0 +1,27 @@
+ticker,code,date,event_type,headline,ids_id,method
+ALK,ALK,2007-11-19,capital_raise,A$12.9 Million 1 for 5 Rights Issue,00784233,rule
+ALK,ALK,2007-11-20,capital_raise,Rights issue - letter to shareholders,00784864,rule
+ALK,ALK,2007-11-30,capital_raise,Rights issue - despatch of documents,00790432,rule
+ALK,ALK,2007-12-24,capital_raise,Rights Issue - Supplementary Prospectus,00799392,rule
+ALK,ALK,2007-12-28,capital_raise,Rights issue - undersubscriptions,00799751,rule
+ALK,ALK,2008-01-02,capital_raise,Rights issue - allotment to acceptors,00800008,rule
+ALK,ALK,2011-02-11,capital_raise,Alkane raises $21 million by way of Placement,01150063,rule
+ALK,ALK,2012-03-01,capital_raise,Entitlement offer booklet,01274594,rule
+ALK,ALK,2012-03-06,capital_raise,Company Insight - Explains $107 million capital raising,01275935,rule
+ALK,ALK,2012-03-13,capital_raise,Entitlement Offer - letter to ineligible shareholders,01278346,rule
+ALK,ALK,2012-03-14,capital_raise,Cleansing statement - placement,01278596,rule
+ALK,ALK,2012-04-02,capital_raise,Entitlement offer - shortfall,01284386,rule
+ALK,ALK,2012-04-05,capital_raise,Entitlement Offer - allotment to acceptors,01285937,rule
+ALK,ALK,2012-04-23,capital_raise,Cleansing statement - placement,01289719,rule
+ALK,ALK,2012-06-18,capital_raise,Company Insight Progress After Capital Raising,01306173,rule
+ALK,ALK,2014-06-16,capital_raise,Completion of Institutional Equity Placement,01525490,rule
+ALK,ALK,2016-04-26,capital_raise,Alkane launches $16M capital raising to progress DZP,01733728,rule
+ALK,ALK,2016-04-27,capital_raise,Letter to Shareholders - entitlement offer,01734237,rule
+ALK,ALK,2016-05-04,capital_raise,"Entitlement offer, despatch of offer documents",01737973,rule
+ALK,ALK,2016-05-26,capital_raise,"Entitlement offer, notification of undersubscriptions",01743980,rule
+ALK,ALK,2016-05-30,capital_raise,"Entitlement Offer, confirmation of allotment",01744778,rule
+ALK,ALK,2016-07-01,capital_raise,Entitlement offer - placement of shortfall,01754080,rule
+ALK,ALK,2019-04-30,capital_raise,CAI:Calidus to raise $2.16m via Placement at premium to mark,02099913,rule
+ALK,ALK,2019-11-28,capital_raise,Launches Non-Renounceable Issue,02178874,rule
+ALK,ALK,2019-12-10,capital_raise,Extension to Closing Date of Non-Renounceable Issue,02184151,rule
+ALK,ALK,2019-12-23,capital_raise,Completion of Capital Raising and Shortfall Notification,02188778,rule

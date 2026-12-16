@@ -1,0 +1,14 @@
+ticker,code,date,event_type,headline,ids_id,method
+BPT,BPT,2008-06-02,capital_raise,Capital Raising Announcement,00847273,rule
+BPT,BPT,2008-06-04,suspension,Suspension from Official Quotation,00848011,rule
+BPT,BPT,2008-06-06,capital_raise,BPT successfully completes placement of $191 million,00848874,rule
+BPT,BPT,2008-06-13,capital_raise,New share issue - June 2008 Placement Compliance Notice,00850572,rule
+BPT,BPT,2008-06-23,capital_raise,Share Purchase Plan Application Form and Information,00853186,rule
+BPT,BPT,2012-03-27,capital_raise,Beach announces A$345 million capital raising,01282452,rule
+BPT,BPT,2012-04-04,capital_raise,Retail Entitlement Offer and Acceptance Form,01285394,rule
+BPT,BPT,2012-04-05,capital_raise,Funding received from Entitlement Offer and CN Issue,01285829,rule
+BPT,BPT,2012-04-26,capital_raise,Beach completes retail component of Entitlement Offer,01290826,rule
+BPT,BPT,2017-08-21,dividend_suspension,Suspension of Dividend Reinvestment Plan,01885627,rule
+BPT,BPT,2017-10-02,capital_raise,Results of Institutional Entitlement Offer,01903114,rule
+BPT,BPT,2017-10-19,capital_raise,Results of retail entitlement offer,01909934,rule
+BPT,BPT,2022-03-02,capital_raise,BAS:Bass Expands in Cooper Basin & Completes $1.2m Placement,02494527,rule

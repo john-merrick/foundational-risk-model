@@ -1,0 +1,28 @@
+ticker,code,date,event_type,headline,ids_id,method
+SDF,SDF,2015-02-16,capital_raise,1H FY15 results & equity raising for acquisitions,01599123,rule
+SDF,SDF,2015-02-17,capital_raise,ASX Notice - Accelerated Non-Renounceable Entitlement Offer,01599608,rule
+SDF,SDF,2015-02-18,capital_raise,"Placement, Insto Entitlement Offer successfully completes",01599936,rule
+SDF,SDF,2015-03-09,capital_raise,Successful final component completion-$300M equity raising,01606546,rule
+SDF,SDF,2017-12-04,capital_raise,Acquisition of Whitbread and equity raising,01929711,rule
+SDF,SDF,2017-12-05,capital_raise,Successful completion of $100 million placement,01930327,rule
+SDF,SDF,2017-12-11,capital_raise,Steadfast announces major terms of Share Purchase Plan,01932336,rule
+SDF,SDF,2017-12-15,capital_raise,Steadfast SPP Offer Information Line,01934581,rule
+SDF,SDF,2018-01-25,capital_raise,"Completion of SPP, Appendices 3B & 3Y",01944105,rule
+SDF,SDF,2019-08-21,capital_raise,FY19 Financial Results and Equity Raising,02136095,rule
+SDF,SDF,2019-08-22,capital_raise,Successful completion of Institutional Placement,02136788,rule
+SDF,SDF,2019-08-27,capital_raise,Placement - s708A notice,02138636,rule
+SDF,SDF,2021-08-16,capital_raise,"FY21 results, placement & Coverforce acquisition",02407148,rule
+SDF,SDF,2021-08-17,capital_raise,Successful completion of Institutional Placement,02407744,rule
+SDF,SDF,2021-08-20,capital_raise,Institution Placement s708A notice,02409364,rule
+SDF,SDF,2021-08-24,capital_raise,SPP opens today,02410715,rule
+SDF,SDF,2021-09-20,capital_raise,SPP Completion,02423717,rule
+SDF,SDF,2022-08-17,capital_raise,"FY22 Financial Results, placement, SPP, IBA acquisition",02554035,rule
+SDF,SDF,2022-08-18,capital_raise,Steadfast Announces Successful Completion of Placement,02554863,rule
+SDF,SDF,2022-08-23,capital_raise,Institution Placement s708A notice,02556869,rule
+SDF,SDF,2022-09-06,capital_raise,SPP Opens Today,02564421,rule
+SDF,SDF,2022-10-03,capital_raise,Results of SPP,02576792,rule
+SDF,SDF,2023-11-17,capital_raise,Steadfast Announces Successful Completion of Placement,02741718,rule
+SDF,SDF,2023-11-22,capital_raise,Institutional Placement s.708A notice,02743790,rule
+SDF,SDF,2023-11-23,capital_raise,2023 SPP Open,02744408,rule
+SDF,SDF,2023-12-20,capital_raise,Completion of 2023 Share Purchase Plan,02756764,rule
+SDF,SDF,2023-12-22,capital_raise,Update on completion of 2023 Share Purchase Plan,02757957,rule

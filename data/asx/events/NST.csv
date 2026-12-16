@@ -1,0 +1,31 @@
+ticker,code,date,event_type,headline,ids_id,method
+NST,NST,2008-09-08,capital_raise,Capital raisings for gold and base metal projects,00878245,rule
+NST,NST,2008-09-24,capital_raise,Non-Renounceable Issue - prospectus,00883418,rule
+NST,NST,2008-09-25,capital_raise,Rights issue -option holder letter,00883944,rule
+NST,NST,2008-09-26,capital_raise,Rights issue - shareholder letter,00884476,rule
+NST,NST,2008-10-09,capital_raise,Rights issue prospectus despatch,00889082,rule
+NST,NST,2008-10-20,capital_raise,Rights issue - extension of closing date,00892285,rule
+NST,NST,2008-11-26,capital_raise,Cancellation of rights issue,00907643,rule
+NST,NST,2009-03-20,capital_raise,Capital raising,00938121,rule
+NST,NST,2009-07-06,capital_raise,Placement - first tranche completed,00966723,rule
+NST,NST,2009-07-10,capital_raise,Cleansing statement re placement,00967927,rule
+NST,NST,2009-09-07,capital_raise,Non-Renounceable Issue-announcement,00986031,rule
+NST,NST,2009-09-09,capital_raise,Placement - tranche 2 completed,00986397,rule
+NST,NST,2009-09-16,capital_raise,Non-Renounceable Issue - replacement prospectus,00988802,rule
+NST,NST,2009-09-22,capital_raise,Rights issue - despatch of offer documents to shareholders,00990447,rule
+NST,NST,2009-10-09,capital_raise,Non-Renounceable Issue-undersubscriptions,00997180,rule
+NST,NST,2009-10-15,capital_raise,Rights issue - allotment to acceptors,00998990,rule
+NST,NST,2009-11-05,capital_raise,Non-Renounceable Issue-allotment of shortfall,01008224,rule
+NST,NST,2010-04-29,suspension,Suspension from Official Quotation,01059311,rule
+NST,NST,2010-05-13,capital_raise,Capital raising for Paulsens Gold Mine Acquisition,01063531,rule
+NST,NST,2010-05-17,capital_raise,Share Purchase Plan to Shareholders,01064504,rule
+NST,NST,2010-05-31,capital_raise,Share Purchase Plan extension and letter to shareholders,01068167,rule
+NST,NST,2012-05-28,suspension,Suspension from Official Quotation,01300826,rule
+NST,NST,2014-01-24,capital_raise,$100M Equity Raising Amid Strong Support,01485363,rule
+NST,NST,2014-02-05,capital_raise,Share Purchase Plan,01489214,rule
+NST,NST,2014-02-27,capital_raise,SPP Closes Oversubscribed with Strong Support,01496128,rule
+NST,NST,2018-09-03,capital_raise,Placement closes heavily oversubscribed,02018016,rule
+NST,NST,2019-12-18,capital_raise,Completion of Placement,02186731,rule
+NST,NST,2019-12-24,capital_raise,Share Purchase Plan Offer Open and Offer Booklet,02189021,rule
+NST,NST,2020-01-30,capital_raise,Share Purchase Plan Offer Closes Oversubscribed,02196560,rule
+NST,NST,2020-02-05,capital_raise,Share Purchase Plan allotment and refunds completed,02199550,rule

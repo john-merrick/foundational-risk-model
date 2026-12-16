@@ -1,0 +1,58 @@
+                        Notes to the Consolidated Financial Statements continued
+
+
+
+
+                        The Group had net financial assets denominated in USD of $26,288,924 (FY25: $1,646,423). Based on this exposure,
+                        had the Australian dollar weakened by 5% (2025: 5%) against these foreign currencies with all other variables held
+                        constant, the Group’s comprehensive loss before tax for the year would have been $1,324,272 higher (2025: $82,321
+                        higher). The percentage change is the expected overall volatility of the significant currencies, which is based on
+                        management’s assessment of reasonable possible fluctuations taking into consideration movements over the last
+                        6 months of each year and the spot rate at each reporting date. The realised foreign exchange loss recognised
+                        through the Income Statement for the year ended 30 June 2026 was $204,044 (2025: $60,326).
+
+                        Credit risk
+                        Credit risk arises from the financial assets of the Group, which comprise cash and cash equivalents and trade and
+
+
+
+
+For personal use only
+                        other receivables. The Group’s exposure to credit risk arises from potential default of the counter party, with a maximum
+                        exposure equal to the carrying amount of these instruments. The Group’s exposure to credit risk is immaterial.
+
+                        Liquidity risk
+                        The Group’s objective is to maintain a balance between continuity of funding and flexibility through capital raising.
+                        The Group mitigates liquidity risk by ensuring it has sufficient funds on hand to meet its working capital and investment
+                        objectives, while also focusing on improving its operational cash flow.
+                        The table below summarises the maturity profile of the Group’s financial liabilities based on contractual
+                        undiscounted payments:
+                                                                           On      Less than       3 to 12        1 to 5
+                                                                       demand      3 months       months         years     > 5 years         Total
+                         Year ended 30 June 2026                            $              $             $             $           $            $
+                         Lease liabilities (Note 12)                          –       288,116     737,026     2,191,603             –   3,216,745
+                         Trade and other payables (Note 14)              58,539    2,447,320      (88,562)            –             –    2,417,297
+                         At 30 June 2026                                 58,539    2,735,436     648,464     2,191,603              –   5,634,042
+
+                                                                           On      Less than       3 to 12        1 to 5
+                                                                       demand      3 months       months         years     > 5 years         Total
+                         Year ended 30 June 2025                            $              $             $             $           $            $
+                         Lease liabilities (Note 12)                          –       262,157     829,139    3,216,745              –   4,308,041
+                         Trade and other payables (Note 14)            1,531,089    1,011,538    1,587,129            –             –    4,129,756
+                         At 30 June 2025                              1,531,089    1,273,695    2,416,268    3,216,745              –   8,437,797
+
+
+                        21.2 Fair value estimation
+                        Trade and other receivables
+                        Trade receivables are non-interest bearing and generally on 30 days terms. An allowance for expected credit losses
+                        is made where there is objective evidence that a trade receivable is impaired. Fair value approximates carrying
+                        amount due to their short-term nature.
+
+                        Trade and other payables
+                        Trade payables are non-interest bearing and are normally settled on 30 days terms. Due to the short-term nature
+                        of these payables, their carrying value is assumed to approximate their fair value.
+
+
+
+
+                        94 | 4DMEDICAL

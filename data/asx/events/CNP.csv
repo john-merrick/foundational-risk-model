@@ -1,0 +1,13 @@
+ticker,code,date,event_type,headline,ids_id,method
+CNP,CNP,2007-03-07,capital_raise,Institutional Placement Cleansing Statement,00700632,rule
+CNP,CNP,2007-03-29,capital_raise,CER ann: Institutional Allotment Under Equity Raising,00706950,rule
+CNP,CNP,2007-12-17,refinancing,Centro Earnings Revision and Refinancing Update,00795963,rule
+CNP,CNP,2008-04-21,capital_raise,Letter Confirming and Clarifying Recapitalisation Process,00834046,rule
+CNP,CNP,2008-08-25,capital_raise,Recapitalisation Update,00872466,rule
+CNP,CNP,2008-12-16,covenant,Centro Agrees Stabilisation Plan with Financiers,00914014,judge
+CNP,CNP,2009-12-04,refinancing,CNP - Centro Managed Funds Refinance CMBS Facility,01019566,rule
+CNP,CNP,2010-11-04,capital_raise,Centro restructure and recapitalisation update,01117489,rule
+CNP,CNP,2011-11-11,administration,Hybrid lenders scheme of arrangement,01240304,judge
+CNP,CNP,2011-11-18,administration,CNP update on Senior Lenders Schemes of Arrangement,01242874,judge
+CNP,CNP,2011-11-23,suspension,Suspension from Official Quotation,01244124,rule
+CNP,CNP,2013-01-31,delisting,Removal From the Official List,01377777,rule

@@ -1,0 +1,29 @@
+ticker,code,date,event_type,headline,ids_id,method
+FBU,FBU,2007-05-24,capital_raise,Placement of Shares,00723721,rule
+FBU,FBU,2007-09-21,capital_raise,FBL completes another US debt private placement,00761390,rule
+FBU,FBU,2009-04-02,capital_raise,FBL announces successful institutional share placement,00941373,rule
+FBU,FBU,2009-04-08,capital_raise,Cleansing Statement - Share Purchase Plan,00943130,rule
+FBU,FBU,2009-04-14,capital_raise,Share Purchase Plan and Top-Up documents,00943931,rule
+FBU,FBU,2009-05-05,capital_raise,Share Purchase Plan Oversubscribed,00950293,rule
+FBU,FBU,2009-05-06,capital_raise,SPP and Top-Up offer close oversubsribed,00950777,rule
+FBU,FBU,2009-05-20,capital_raise,Share Purchase Plan issue price and scaling,00954415,rule
+FBU,FBU,2009-05-21,capital_raise,Shares issued under Share Purchase Plan,00954914,rule
+FBU,FBU,2012-01-13,capital_raise,FBU completes placement of debt to US investors,01259413,rule
+FBU,FBU,2012-02-24,capital_raise,Completion of a Yen 10 billion long term debt placement,01272136,rule
+FBU,FBU,2018-02-12,suspension,Suspension from Official Quotation,01949465,rule
+FBU,FBU,2018-03-01,capital_raise,Waiver granted by US Private Placement noteholders,01957587,rule
+FBU,FBU,2018-04-17,capital_raise,Entitlement Offer of Ordinary Shares,01971744,rule
+FBU,FBU,2018-04-18,capital_raise,FBU successfully completes institutional entitlement offer,01972458,rule
+FBU,FBU,2018-04-27,capital_raise,Notice of issue of shares in relation to Capital Raising,01974953,rule
+FBU,FBU,2018-05-04,capital_raise,Retail Entitlement Offer closes on 11 May - Reminder letter,01978567,rule
+FBU,FBU,2018-05-16,capital_raise,Fletcher Building successfully completes entitlement offer,01981894,rule
+FBU,FBU,2018-05-18,capital_raise,Notice of issue of shares in relation to Capital Raising,01982743,rule
+FBU,FBU,2023-10-13,suspension,Suspension from Quotation,02725062,rule
+FBU,FBU,2024-02-14,suspension,Suspension from Quotation,02772666,rule
+FBU,FBU,2024-09-23,capital_raise,Equity Raising Announcement,02856592,rule
+FBU,FBU,2024-09-24,capital_raise,Completion of Institutional Component of Equity Raising,02857427,rule
+FBU,FBU,2024-09-25,capital_raise,Announcement of A$ Offer Price for Retail Entitlement Offer,02857753,rule
+FBU,FBU,2024-09-26,capital_raise,Retail Entitlement Offer Opens,02858375,rule
+FBU,FBU,2024-09-30,capital_raise,Capital Change - Placement & Institutional Entitlement Offer,02860075,rule
+FBU,FBU,2024-10-11,capital_raise,Fletcher Building completes Retail Entitlement Offer,02866095,rule
+FBU,FBU,2024-10-15,capital_raise,Capital Change Notice for Retail Entitlement Offer,02867429,rule

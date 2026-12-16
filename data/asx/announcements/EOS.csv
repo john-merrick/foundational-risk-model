@@ -1,0 +1,975 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+EOS,2007-01-08,16:15,0,Appendix 3B,8,00683718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00683718
+EOS,2007-01-12,15:53,0,Change of Director's Interest Notice,2,00684841,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00684841
+EOS,2007-01-25,16:09,1,Commitments Test Entity - Fourth Quarter Report,5,00687638,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00687638
+EOS,2007-02-13,12:30,0,Appendix 3B,8,00692657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00692657
+EOS,2007-02-26,08:28,0,EOS Release New Military Products at IDEX 2007,3,00696601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00696601
+EOS,2007-02-28,16:18,1,Preliminary Final Report,111,00698496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00698496
+EOS,2007-03-02,09:05,0,Standard and Poors Announces March Quarterly Rebalance,5,00699429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00699429
+EOS,2007-03-15,10:22,0,MST ann: Weapon System on Schedule with Latest Live Firings,2,00702971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00702971
+EOS,2007-03-16,13:57,0,Cancellation of unlisted options,1,00703585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00703585
+EOS,2007-03-29,10:46,0,Annual Report,72,00706959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00706959
+EOS,2007-04-10,09:58,1,CEO Bulletin and First Quarter Overview,3,00709702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00709702
+EOS,2007-04-10,13:12,0,MST's ann Redback Firings on Target,2,00709857,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00709857
+EOS,2007-04-23,15:12,1,Commitments Test Entity - First Quarter Report,5,00713769,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00713769
+EOS,2007-05-02,11:52,0,Notice of General Meeting,28,00717377,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00717377
+EOS,2007-05-03,09:19,1,US Patent for Autonomous Weapon System Granted,2,00717668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00717668
+EOS,2007-05-07,09:57,1,Trading Halt,2,00718575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00718575
+EOS,2007-05-08,16:31,0,Appendix 3B,8,00719193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00719193
+EOS,2007-05-08,16:32,0,Section 708A(5)(e) Notice,1,00719194,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00719194
+EOS,2007-05-08,17:12,1,Completion of Share Placement,1,00719225,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00719225
+EOS,2007-05-30,12:59,1,EOS wins Weapon System Contract,1,00725485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00725485
+EOS,2007-05-31,09:14,0,CEO Presentation at AGM,21,00725746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00725746
+EOS,2007-05-31,12:25,0,Results of AGM,2,00725911,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00725911
+EOS,2007-05-31,18:01,0,Appendix 3B - Issue of Unlisted Options,8,00726121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726121
+EOS,2007-06-01,15:38,0,Change of Director's Interest Notice,2,00726466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726466
+EOS,2007-06-01,15:38,0,Change of Director's Interest Notice,1,00726467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726467
+EOS,2007-06-01,15:43,0,Change of Director's Interest Notice,2,00726471,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726471
+EOS,2007-06-01,15:43,0,Change of Director's Interest Notice,3,00726472,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726472
+EOS,2007-06-01,15:43,0,Change of Director's Interest Notice,2,00726474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726474
+EOS,2007-06-04,14:43,0,Replacement Change of Director's Interest Notice,2,00726865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00726865
+EOS,2007-06-21,13:17,0,MST's ann: MST Passes 30 June Performance Milestones,4,00731861,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00731861
+EOS,2007-07-09,08:33,1,EOS wins Weapon System Contract for Holland,2,00737196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00737196
+EOS,2007-07-17,15:07,0,Cancellation of Unlisted Employee Options,1,00739652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00739652
+EOS,2007-07-26,09:01,1,Appendix 4C - quarterly,5,00742071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00742071
+EOS,2007-08-23,09:53,1,Trading Halt,2,00751295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00751295
+EOS,2007-08-27,09:55,1,US Army Awards CROWS Production Order,2,00752294,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00752294
+EOS,2007-08-31,16:28,1,Half Yearly Report and Accounts,26,00755045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00755045
+EOS,2007-09-26,09:18,1,Recon Protests CROWS Production Order,1,00762825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00762825
+EOS,2007-10-30,11:07,1,Appendix 4C - quarterly,5,00776401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00776401
+EOS,2007-11-13,16:19,0,Cancellation of Employee Options,1,00782433,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00782433
+EOS,2007-11-26,15:00,0,Appendix 3B,8,00787267,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00787267
+EOS,2007-12-03,14:36,1,EOS Wins Second Australian Army Order,2,00791014,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00791014
+EOS,2007-12-18,08:37,1,EOS Military Business Update,1,00796447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00796447
+EOS,2008-01-03,08:58,0,US Army Crows Protest Determined,1,00800290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00800290
+EOS,2008-01-31,11:40,1,Appendix 4C - quarterly,5,00807656,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00807656
+EOS,2008-02-29,13:46,1,Preliminary Final Report,23,00818188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00818188
+EOS,2008-03-26,11:46,1,Military Business Update,4,00826165,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00826165
+EOS,2008-03-31,15:37,0,Full Year Statutory Accounts,109,00827662,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00827662
+EOS,2008-04-18,08:56,1,Appendix 4C - quarterly,6,00833519,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00833519
+EOS,2008-04-21,11:56,0,Notice of Annual General Meeting/Proxy Form,8,00834059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00834059
+EOS,2008-04-21,12:11,0,Annual Report to shareholders,64,00834065,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00834065
+EOS,2008-05-19,16:13,0,Cancellation of Unlisted Employee Options,1,00843374,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00843374
+EOS,2008-05-27,16:50,1,Space Surveillance Teaming Agreement with OHB Systems AG,2,00845760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00845760
+EOS,2008-05-30,08:57,0,CEO Presentation for AGM,4,00846736,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00846736
+EOS,2008-05-30,12:39,0,Results of AGM,2,00846924,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00846924
+EOS,2008-06-12,14:17,0,Change of Director`s Interest Notice,2,00850319,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00850319
+EOS,2008-06-18,11:11,0,Change of Director`s Interest Notice,2,00851870,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00851870
+EOS,2008-07-31,09:45,1,Appendix 4C - quarterly,5,00864971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00864971
+EOS,2008-08-27,12:26,1,Half Yearly Report and Accounts,25,00873652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00873652
+EOS,2008-10-27,14:21,1,Appendix 4C - quarterly,5,00895203,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00895203
+EOS,2008-12-23,09:35,0,Cancellation of Unlisted Employee Options,1,00915919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00915919
+EOS,2009-01-30,12:13,1,Appendix 4C - quarterly,5,00922966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00922966
+EOS,2009-02-26,15:37,1,Preliminary Final Report,21,00931405,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00931405
+EOS,2009-03-31,14:14,0,Full Year Statutory Accounts,111,00940703,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00940703
+EOS,2009-04-02,08:26,1,Telescope Update,2,00941364,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00941364
+EOS,2009-04-06,14:10,0,Expiry of Unlisted Options,1,00942353,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00942353
+EOS,2009-04-28,13:20,1,Appendix 4C - quarterly,5,00947458,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00947458
+EOS,2009-05-01,09:31,0,Resignation of Robert Schuitema,1,00949517,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00949517
+EOS,2009-05-01,09:35,0,Notice of Annual General Meeting/Proxy Form,7,00949522,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00949522
+EOS,2009-05-01,10:13,0,Expiry of unlisted employee options,1,00949546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00949546
+EOS,2009-05-01,11:56,0,Final Director`s Interest Notice,2,00949591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00949591
+EOS,2009-05-08,08:53,0,Appointment of Peter Leahy as a Director,1,00951374,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00951374
+EOS,2009-05-08,08:54,0,Initial Director`s Interest Notice,2,00951376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00951376
+EOS,2009-05-22,12:50,1,EOS Defence Business Update,4,00955221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00955221
+EOS,2009-05-29,13:18,0,CEO Presentation at AGM,11,00957045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00957045
+EOS,2009-05-29,15:53,0,Results of Meeting,2,00957131,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00957131
+EOS,2009-06-15,15:32,0,Cancellation of Employee Options,1,00960661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00960661
+EOS,2009-06-18,17:07,0,Change of Director`s Interest Notice Fred Bart,3,00961816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00961816
+EOS,2009-07-31,11:44,1,Appendix 4C - quarterly,5,00973537,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00973537
+EOS,2009-08-04,10:06,0,Australian Commitment to GMT and space research,2,00974695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00974695
+EOS,2009-08-31,17:47,1,Half Yearly Report and Accounts,26,00983614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00983614
+EOS,2009-09-14,11:21,0,Update on EOS Weapons Systems Business,3,00987786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00987786
+EOS,2009-10-01,14:07,0,Expiry of Unlisted Options,1,00994439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00994439
+EOS,2009-10-01,15:08,0,Cancellation of unlisted options,1,00994481,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=00994481
+EOS,2009-10-21,11:36,0,Change of Director`s Interest Notice,2,01000760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01000760
+EOS,2009-10-29,10:46,1,Appendix 4C - quarterly,5,01004622,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01004622
+EOS,2009-12-03,08:26,1,EOS Acquires US Remote Weapon Systems Business,4,01018904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01018904
+EOS,2009-12-10,09:38,0,Appendix 3B Issue of Options to Staff,7,01021225,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01021225
+EOS,2009-12-10,10:08,1,EOS Wins Major Weapon Systems Contracts,1,01021266,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01021266
+EOS,2010-01-05,08:26,0,Change in substantial holding,11,01027231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01027231
+EOS,2010-01-29,09:09,1,Appendix 4C - quarterly,5,01032488,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01032488
+EOS,2010-02-26,11:50,1,Preliminary Final Report,23,01041990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01041990
+EOS,2010-03-30,16:00,0,Full Year Statutory Accounts,120,01051291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01051291
+EOS,2010-04-15,17:24,0,EOS Business Update,3,01055326,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01055326
+EOS,2010-04-16,09:55,0,Notice of Annual General Meeting/Proxy Form,8,01055453,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01055453
+EOS,2010-04-29,10:58,1,Appendix 4C - quarterly,5,01058869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01058869
+EOS,2010-05-05,16:15,0,Change of Director`s Interest Notice,2,01061593,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01061593
+EOS,2010-05-05,16:19,0,Change in substantial holding,3,01061597,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01061597
+EOS,2010-05-20,09:45,1,Teams with Northrop Grumman,2,01065375,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01065375
+EOS,2010-05-27,08:30,0,CEO Address to the Annual General Meeting,24,01067137,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01067137
+EOS,2010-05-27,11:04,0,Results of Meeting,2,01067263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01067263
+EOS,2010-06-01,10:03,0,Change of Director`s Interest Notice,2,01068443,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01068443
+EOS,2010-06-28,08:27,1,Military Business Update and new orders,2,01074575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01074575
+EOS,2010-07-09,08:26,1,US Army Seeks Sources for CROWS,1,01078049,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01078049
+EOS,2010-07-19,14:51,1,EOS to Build World`s First Automated Space Debris Tracker,2,01080209,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01080209
+EOS,2010-07-28,12:29,1,Appendix 4C - quarterly,5,01082658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01082658
+EOS,2010-08-02,11:12,1,New Weapon System Contract Awarded to EOS,2,01084833,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01084833
+EOS,2010-08-23,09:00,1,Key Milesone Achieved in New Mexico Telescope Project,1,01090290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01090290
+EOS,2010-08-27,11:58,1,Half Yearly Report and Accounts,27,01092390,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01092390
+EOS,2010-10-13,09:08,1,EOS Production Positioned for CROWS,2,01107290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01107290
+EOS,2010-10-26,14:18,1,Appendix 4C - quarterly,5,01112548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01112548
+EOS,2010-11-10,10:19,0,EOS Space Debris Technology Approaches Application,2,01119082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01119082
+EOS,2010-11-15,14:48,0,Investor Presentation by CEO in Singapore,38,01120783,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01120783
+EOS,2010-11-16,10:56,1,EOS Releases First Wirelessly Networked Weapon Station,3,01121187,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01121187
+EOS,2010-11-19,13:12,0,CEO Presentation Land Warfare Conference 2010 Brisbane,8,01122783,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01122783
+EOS,2010-11-23,09:58,1,EOS Launch of ADR Level 1 Program,2,01123644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01123644
+EOS,2010-11-26,15:52,0,Change of Director`s Interest Notice,2,01125959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01125959
+EOS,2010-11-26,15:53,0,Change in substantial holding,3,01125961,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01125961
+EOS,2010-12-24,11:18,0,Securities Trading Policy,6,01137431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01137431
+EOS,2011-01-28,17:50,1,Appendix 4C - quarterly,5,01145569,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01145569
+EOS,2011-02-21,09:34,1,US Army Announces CROWS Acquisition Strategy,2,01152782,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01152782
+EOS,2011-02-28,14:45,1,Preliminary Final Report,24,01156409,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01156409
+EOS,2011-03-11,10:13,1,US Army Clarifies CROWS Acquisition Strategy,2,01160750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01160750
+EOS,2011-03-14,11:29,0,Full Year Statutory Accounts,119,01161210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01161210
+EOS,2011-04-18,09:56,0,Annual Report to shareholders,92,01172077,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01172077
+EOS,2011-04-18,16:30,0,Notice of Annual General Meeting/Proxy Form,8,01172324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01172324
+EOS,2011-04-29,09:38,1,Appendix 4C - quarterly,5,01175336,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01175336
+EOS,2011-05-30,14:30,0,EOS Company Update 30 May 2011,27,01184870,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01184870
+EOS,2011-05-31,10:41,0,Results of Meeting,2,01185159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01185159
+EOS,2011-06-01,15:13,0,Expiry of Unlisted Options,1,01185787,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01185787
+EOS,2011-06-01,16:38,0,Amended Results of Annual General Meeting,3,01185834,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01185834
+EOS,2011-07-27,15:54,1,Appendix 4C - quarterly,5,01200975,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01200975
+EOS,2011-07-28,09:24,1,Remote Weapon System Business Update,3,01201213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01201213
+EOS,2011-08-05,15:33,0,Cancellation of Unlisted Options,1,01204800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01204800
+EOS,2011-08-24,13:08,1,EOS Wins Space Contract,3,01210315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01210315
+EOS,2011-08-30,17:03,1,Half Yearly Report and Accounts,27,01212733,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01212733
+EOS,2011-09-08,15:55,1,Remote Weapon System Business Update,4,01216344,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01216344
+EOS,2011-09-19,10:54,0,Director Appointment/Resignation,3,01219218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01219218
+EOS,2011-09-19,10:55,0,Initial Director`s Interest Notice,2,01219220,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01219220
+EOS,2011-10-27,10:21,1,Appendix 4C - quarterly,5,01233629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01233629
+EOS,2011-12-06,13:58,1,CROWS Remote Weapon System Program Update,3,01250301,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01250301
+EOS,2011-12-15,15:13,0,Cancellation of Unlisted Employee Options,1,01253258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01253258
+EOS,2012-01-31,13:09,1,Appendix 4C - quarterly,5,01263851,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01263851
+EOS,2012-02-28,16:18,1,EOS awarded Defence Contract,2,01273463,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01273463
+EOS,2012-02-29,10:53,1,Preliminary Final Report,22,01273883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01273883
+EOS,2012-03-30,10:20,1,CROWS Remote Weapon System Program Update,2,01283719,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01283719
+EOS,2012-03-30,10:43,0,Full Year Statutory Accounts,114,01283733,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01283733
+EOS,2012-04-20,13:06,0,Annual Report to shareholders,92,01289303,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01289303
+EOS,2012-04-20,13:09,0,Notice of Annual General Meeting/Proxy Form,7,01289305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01289305
+EOS,2012-04-23,13:03,1,Appendix 4C - quarterly,5,01289749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01289749
+EOS,2012-05-31,08:26,1,CEO Address to Shareholders at AGM,20,01301890,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01301890
+EOS,2012-05-31,11:14,0,Results of Meeting,2,01302043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01302043
+EOS,2012-06-07,10:22,0,Cancellation of Unlisted Employee Options,1,01303876,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01303876
+EOS,2012-07-06,08:34,1,EOS and Hyundai join forces for Remote Weapons Systems,3,01312106,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01312106
+EOS,2012-07-24,10:03,1,Appendix 4C - quarterly,5,01315972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01315972
+EOS,2012-08-20,08:56,1,US Army Crows Program,2,01324201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01324201
+EOS,2012-08-24,08:25,1,Half Yearly Report and Accounts,27,01325970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01325970
+EOS,2012-10-10,10:43,1,EOS Awarded Defence Contract,2,01341936,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01341936
+EOS,2012-10-24,13:37,1,Appendix 4C - quarterly,5,01346999,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01346999
+EOS,2013-01-18,12:25,0,Cancellation of Unlisted Options,1,01374645,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01374645
+EOS,2013-01-31,12:03,1,Appendix 4C - quarterly,5,01377816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01377816
+EOS,2013-01-31,14:22,0,Change of Director's Interest Notice - Dr Ben Greene,2,01378045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01378045
+EOS,2013-02-27,10:06,1,Preliminary Final Report,26,01386396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01386396
+EOS,2013-03-28,09:46,0,Full Year Statutory Accounts,116,01395669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01395669
+EOS,2013-04-12,11:38,0,Notice of Annual General Meeting/Proxy Form,5,01399483,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01399483
+EOS,2013-04-15,16:33,0,Annual Report to shareholders,88,01400023,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01400023
+EOS,2013-04-30,10:31,1,Appendix 4C - quarterly,5,01404202,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01404202
+EOS,2013-05-07,12:07,1,Response to ASX Appendix 4C Query,4,01406999,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01406999
+EOS,2013-05-29,08:26,1,CEO Address for AGM,17,01412924,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01412924
+EOS,2013-05-29,11:15,0,Results of Meeting,2,01413048,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01413048
+EOS,2013-06-26,16:59,1,EOS awarded PIC Innovation Grant of $3.4m,2,01420170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01420170
+EOS,2013-07-26,13:11,1,Appendix 4C - quarterly,5,01428049,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01428049
+EOS,2013-07-30,11:32,0,Cancellation of Unlisted Options,1,01428853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01428853
+EOS,2013-08-30,15:28,1,Half Yearly Report and Accounts,27,01439508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01439508
+EOS,2013-10-22,15:21,1,Appendix 4C - quarterly,5,01455945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01455945
+EOS,2013-10-30,15:41,1,New Weapon Systems and Collaboration with St Kinetics,5,01459950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01459950
+EOS,2013-12-10,11:17,0,Expiry of Unlisted Options,1,01475412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01475412
+EOS,2014-01-24,14:55,1,Appendix 4C - quarterly,5,01485443,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01485443
+EOS,2014-02-28,08:27,1,Preliminary Final Report,24,01496379,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01496379
+EOS,2014-03-19,10:35,0,Full Year Statutory Accounts,113,01502269,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01502269
+EOS,2014-04-03,12:54,0,Notice of Annual General Meeting/Proxy Form,5,01506535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01506535
+EOS,2014-04-03,15:39,0,Annual Report to shareholders,88,01506600,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01506600
+EOS,2014-04-24,10:43,1,Appendix 4C - quarterly,5,01511348,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01511348
+EOS,2014-05-30,08:29,0,CEO Address to Shareholders,15,01521765,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01521765
+EOS,2014-05-30,12:26,0,Results of Meeting,2,01521915,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01521915
+EOS,2014-07-31,15:22,1,Appendix 4C - quarterly,5,01538607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01538607
+EOS,2014-08-05,14:42,1,EOS Space Sector Update,5,01540105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01540105
+EOS,2014-08-08,12:29,1,Response to ASX Appendix 4C Query,4,01541096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01541096
+EOS,2014-08-25,09:22,1,Trading Halt,2,01545616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01545616
+EOS,2014-08-26,08:59,1,EOS and Lockheed Martin enter Space Collaboration Agreement,4,01546088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01546088
+EOS,2014-08-29,11:31,1,Half Yearly Report and Accounts,26,01548100,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01548100
+EOS,2014-09-23,16:38,1,Response to ASX Price Query,3,01555386,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01555386
+EOS,2014-10-17,11:01,1,Appendix 4C - quarterly,5,01563361,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01563361
+EOS,2015-01-28,16:25,1,Appendix 4C - quarterly,5,01593683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01593683
+EOS,2015-02-19,08:28,1,Defence Sector Update,8,01600293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01600293
+EOS,2015-02-27,12:17,1,Preliminary Final Report,20,01603741,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01603741
+EOS,2015-03-06,12:20,1,EOS wins contract to Upgrade ADF Weapon Systems,3,01606117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01606117
+EOS,2015-03-26,11:59,0,Full Year Statutory Accounts,102,01611625,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01611625
+EOS,2015-04-17,10:22,0,Notice of Annual General Meeting/Proxy Form,5,01616882,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01616882
+EOS,2015-04-17,10:28,0,Annual Report to shareholders,74,01616884,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01616884
+EOS,2015-04-30,10:15,1,Appendix 4C - quarterly,5,01620688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01620688
+EOS,2015-05-14,10:42,1,EOS Team wins Export Contract for Weapon Systems,3,01625199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01625199
+EOS,2015-05-28,08:31,1,EOS wins new contract for Weapon Systems,1,01628855,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01628855
+EOS,2015-05-29,08:42,0,CEO Presentation at AGM on 29 May 2015,9,01629279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01629279
+EOS,2015-05-29,11:27,0,Results of Meeting,2,01629409,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01629409
+EOS,2015-06-02,10:26,0,Change of Director's Interest Notice,2,01630159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01630159
+EOS,2015-07-21,10:53,1,Appendix 4C - quarterly,5,01642799,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01642799
+EOS,2015-08-27,15:24,1,Half Yearly Report and Accounts,25,01655648,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01655648
+EOS,2015-10-28,10:12,1,Appendix 4C - quarterly,5,01677608,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01677608
+EOS,2015-12-02,08:27,1,EOS Space Sector Update,4,01692195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01692195
+EOS,2015-12-29,09:37,0,Notice of Extraordinary General Meeting/Proxy Form,36,01700146,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01700146
+EOS,2016-01-29,10:01,1,Appendix 4C - quarterly,5,01706688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01706688
+EOS,2016-02-05,10:58,0,Results of Meeting,2,01709323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01709323
+EOS,2016-02-11,14:42,0,Issue of Unlisted Options,13,01710957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01710957
+EOS,2016-02-12,11:03,0,Change of Director's Interest Notice Ian Dennis,2,01711194,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711194
+EOS,2016-02-12,11:04,0,Change of Director's Interest Notice Mark Ureda,2,01711196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711196
+EOS,2016-02-12,11:05,0,Change of Director's Interest Notice Peter Leahy,2,01711198,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711198
+EOS,2016-02-12,11:06,0,Change of Director's Interest Notice Fred Bart,3,01711199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711199
+EOS,2016-02-12,11:06,0,Change of Director's Interest Notice Kevin Scully,2,01711200,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711200
+EOS,2016-02-12,11:12,0,Change of Director's Interest Notice Ben Greene,3,01711203,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711203
+EOS,2016-02-12,11:27,0,Change of Director's Interest Notice Ben Greene (Amended),3,01711206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711206
+EOS,2016-02-29,13:58,1,Preliminary Final Report,18,01717519,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01717519
+EOS,2016-03-11,12:15,0,Appendix 4G Corporate Governance,24,01721607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721607
+EOS,2016-03-11,12:19,0,Full Year Statutory Accounts,89,01721609,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721609
+EOS,2016-04-15,11:45,1,Appendix 4C - quarterly,5,01731592,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731592
+EOS,2016-04-22,11:22,0,EOS appoints Air Marshal (retired) Geoff Brown to Board,2,01733475,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01733475
+EOS,2016-04-27,08:28,0,Notice of General Meeting/Proxy Form,8,01734254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01734254
+EOS,2016-05-09,16:14,0,Initial Director's Interest Notice Geoff Brown,2,01739108,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01739108
+EOS,2016-05-27,13:48,1,Response to ASX Price query,4,01744337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744337
+EOS,2016-05-30,09:01,0,CEO Address for AGM by Dr Ben Greene,20,01744613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744613
+EOS,2016-05-30,12:44,0,Results of Meeting,2,01744777,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744777
+EOS,2016-05-30,14:41,0,Appendix 3B,13,01744827,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744827
+EOS,2016-05-30,14:53,0,Change of Director's Interest Notice,2,01744832,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744832
+EOS,2016-06-06,17:35,0,Change of Director's Interest Notice,3,01746768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01746768
+EOS,2016-07-25,16:59,1,Appendix 4C - quarterly,5,01760130,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01760130
+EOS,2016-08-26,13:43,1,Half Yearly Report and Accounts,25,01772159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01772159
+EOS,2016-10-27,14:36,1,Appendix 4C - quarterly,5,01794824,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01794824
+EOS,2016-12-02,10:31,1,Sales of Next Generation Weapon Systems Expand,2,01809291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01809291
+EOS,2017-01-30,09:29,1,Appendix 4C - quarterly,5,01822964,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01822964
+EOS,2017-02-01,08:28,1,EOS Space Data Facility Achieves Initial Operations,3,01824705,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01824705
+EOS,2017-02-28,10:54,1,Preliminary Final Report,18,01833840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01833840
+EOS,2017-03-03,08:44,1,EOS Defence Systems Sector receives order,1,01835543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01835543
+EOS,2017-03-27,08:27,1,EOS Defence Systems Sector receives order,1,01842023,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01842023
+EOS,2017-03-27,10:25,1,Placement of $8.5m,1,01842151,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01842151
+EOS,2017-03-30,08:25,0,Appendix 3B and Secondary Trading Exemption,14,01843196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01843196
+EOS,2017-03-31,13:21,0,Full Year Statutory Accounts,98,01843823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01843823
+EOS,2017-04-10,09:21,0,Notice of Annual General Meeting/Proxy Form,7,01846520,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01846520
+EOS,2017-04-10,14:40,0,Annual Report to shareholders,72,01846708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01846708
+EOS,2017-04-24,10:41,1,Appendix 4C - quarterly,5,01849904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01849904
+EOS,2017-05-11,09:27,1,EOS Defence Systems pursues new orders,1,01856487,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01856487
+EOS,2017-05-12,08:38,1,CEO Presentation at AGM,21,01856801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01856801
+EOS,2017-05-12,11:12,0,Results of Meeting,2,01856903,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01856903
+EOS,2017-05-12,11:19,0,Final Director's Interest Notice,2,01856905,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01856905
+EOS,2017-05-22,17:56,0,EOS Presentation,39,01859299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01859299
+EOS,2017-06-21,15:59,1,EOS Defence Systems Executes Order,2,01867320,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01867320
+EOS,2017-07-28,11:31,1,Appendix 4C - quarterly,5,01877935,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01877935
+EOS,2017-08-28,12:32,1,Half Year Accounts,24,01888998,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01888998
+EOS,2017-09-14,10:11,1,EOS DEFENCE ORDERS AND CAPACITY EXPAND,3,01896007,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01896007
+EOS,2017-09-19,09:26,1,Trading Halt,2,01897362,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01897362
+EOS,2017-09-19,16:40,1,Oversubscribed placement raises $20.9m,2,01897609,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01897609
+EOS,2017-09-22,13:41,0,Becoming a substantial holder,5,01898990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01898990
+EOS,2017-09-22,16:45,0,Appendix 3B and Secondary Trading Exemption,13,01899126,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01899126
+EOS,2017-09-28,17:21,0,Becoming a substantial holder,5,01901448,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01901448
+EOS,2017-10-23,11:37,1,Appendix 4C - quarterly,5,01911029,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01911029
+EOS,2017-10-23,15:02,0,Notice of Extraordinary General Meeting/Proxy Form,5,01911136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01911136
+EOS,2017-11-06,16:42,0,Change in substantial holding,8,01918469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01918469
+EOS,2017-11-07,18:39,0,Change in substantial holding,2,01918884,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01918884
+EOS,2017-11-10,08:38,0,Ceasing to be a substantial holder,5,01919928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01919928
+EOS,2017-11-10,12:37,0,Ceasing to be a substantial holder,5,01920134,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01920134
+EOS,2017-11-17,17:09,0,Becoming a substantial holder,10,01922961,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922961
+EOS,2017-11-22,18:35,0,Ceasing to be a substantial holder,5,01924756,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01924756
+EOS,2017-11-23,18:44,0,Becoming a substantial holder,11,01925419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01925419
+EOS,2017-12-01,11:35,0,Results of Meeting,1,01929272,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01929272
+EOS,2017-12-20,10:18,0,Director Appointment/Resignation,1,01935851,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01935851
+EOS,2017-12-20,10:42,0,Final Director's Interest Notice,2,01935871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01935871
+EOS,2018-01-04,17:10,0,Change in substantial holding,6,01939218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01939218
+EOS,2018-01-09,18:43,0,Ceasing to be a substantial holder,6,01940170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01940170
+EOS,2018-01-24,15:26,1,Appendix 4C - quarterly,5,01943627,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01943627
+EOS,2018-01-29,08:54,1,Trading halt,2,01944249,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01944249
+EOS,2018-01-30,11:23,1,EOS Wins A$410m Defence Export Order,3,01944968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01944968
+EOS,2018-01-30,11:24,0,Suspension Request,1,01944971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01944971
+EOS,2018-01-31,09:29,1,Suspension from Official Quotation,1,01945523,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01945523
+EOS,2018-02-05,08:45,0,Request for Extension of Suspension,1,01947468,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01947468
+EOS,2018-02-06,09:39,0,EOS Company Presentation,42,01947921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01947921
+EOS,2018-02-06,10:10,1,Oversubscribed placement raises $60m plus SPP of $5m,2,01947956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01947956
+EOS,2018-02-06,10:11,1,Reinstatement to Official Quotation,1,01947955,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01947955
+EOS,2018-02-06,14:22,0,EOS Restructures Management Team,3,01948029,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01948029
+EOS,2018-02-07,11:34,1,Security Purchase Plan,12,01948413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01948413
+EOS,2018-02-12,08:41,0,Appendix 3B and Secondary Trading Exemption,13,01949460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949460
+EOS,2018-02-12,08:53,0,Notice of Extraordinary General Meeting/Proxy Form,5,01949469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949469
+EOS,2018-02-28,14:26,1,Preliminary Final Report,21,01956653,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01956653
+EOS,2018-03-01,08:56,0,Change of Director's Interest Notice Geoff Brown,2,01957276,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01957276
+EOS,2018-03-09,08:28,1,S&P DJ Indices Announces March Quarterly Rebalance,8,01960129,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01960129
+EOS,2018-03-13,10:34,0,Results of Meeting,1,01961096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01961096
+EOS,2018-03-15,09:38,1,EOS selects Huntsville Alabama for USA Expansion,2,01962067,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01962067
+EOS,2018-03-16,09:54,0,Appendix 3B and Secondary Trading Exemption,13,01962583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01962583
+EOS,2018-03-21,12:59,0,Appendix 3B re Share Purchase Plan,12,01964092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964092
+EOS,2018-03-21,13:11,0,Change of Director's Interest Notice Ben Greene,3,01964095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964095
+EOS,2018-03-21,13:11,0,Change of Director's Interest Notice Fred Bart,3,01964096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964096
+EOS,2018-03-21,13:11,0,Change of Director's Interest Notice Ian Dennis,3,01964097,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964097
+EOS,2018-03-21,13:13,0,Change of Director's Interest Notice Peter Leahy,2,01964098,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964098
+EOS,2018-03-22,15:50,0,Full Year Statutory Accounts,95,01964615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964615
+EOS,2018-03-23,11:09,0,Director Appointment - Kate Lundy,2,01964897,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01964897
+EOS,2018-03-26,09:35,0,Notice of Annual General Meeting/Proxy Form,15,01965242,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01965242
+EOS,2018-03-26,11:18,0,Initial Director's Interest Notice Kate Lundy,2,01965323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01965323
+EOS,2018-03-28,14:17,0,Annual Report to shareholders,72,01966278,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01966278
+EOS,2018-04-23,09:02,1,EOS Surges Towards 2018 Goals,5,01973484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01973484
+EOS,2018-04-23,09:08,1,Appendix 4C - quarterly,5,01973499,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01973499
+EOS,2018-04-24,08:23,0,AGM Presentation,20,01973919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01973919
+EOS,2018-04-24,11:56,0,Results of Meeting,3,01974136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01974136
+EOS,2018-06-01,15:03,0,Appendix 4G Corporate Governance,14,01987171,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01987171
+EOS,2018-06-15,08:27,1,Defence Update,4,01990647,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01990647
+EOS,2018-06-20,18:00,0,Issue of Loan Funded Shares and Appendix 3B,16,01992256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992256
+EOS,2018-06-21,13:41,0,Appendix 3Y Dr Ben Greene,3,01992528,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992528
+EOS,2018-06-21,13:45,0,Appendix 3Y Fred Bart,3,01992531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992531
+EOS,2018-06-21,13:47,0,Appendix 3Y Peter Leahy,3,01992533,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992533
+EOS,2018-06-21,13:48,0,Appendix 3Y Kate Lundy,2,01992534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992534
+EOS,2018-06-21,13:48,0,Appendix 3Y Ian Dennis,3,01992535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992535
+EOS,2018-06-21,13:50,0,Appendix 3Y Geoffrey Brown,3,01992538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992538
+EOS,2018-07-30,16:30,1,Appendix 4C - quarterly,5,02003791,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02003791
+EOS,2018-08-01,12:18,1,Space Capability Update,3,02005449,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02005449
+EOS,2018-08-24,14:33,1,EOS wins Australian Defence Program,2,02013755,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02013755
+EOS,2018-08-30,10:18,1,Half Year Accounts,33,02016327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016327
+EOS,2018-09-12,11:06,0,Change of Director's Interest Notice - Kate Lundy,2,02021524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02021524
+EOS,2018-09-24,10:32,1,Market Update 24 September 2018,14,02025535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02025535
+EOS,2018-10-08,11:43,0,Change of Director's Interest Notice Ian Dennis,3,02031728,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02031728
+EOS,2018-10-15,15:36,0,Change of Director's Interest Notice Fred Bart,3,02034353,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02034353
+EOS,2018-10-24,08:31,1,Appendix 4C - quarterly,5,02038024,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02038024
+EOS,2018-11-26,14:23,0,Change of Director's Interest Notice - Fred Bart,4,02052225,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02052225
+EOS,2018-12-20,16:42,0,Becoming a substantial holder,3,02062147,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062147
+EOS,2019-01-30,17:53,0,Change in substantial holding,3,02070344,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02070344
+EOS,2019-01-31,15:43,1,Appendix 4C - quarterly,5,02071228,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02071228
+EOS,2019-02-04,12:38,0,Lapse of Unlisted Employee Options,2,02072361,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072361
+EOS,2019-02-14,10:07,1,Significant Market Developments for EOS Space Systems,2,02075424,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02075424
+EOS,2019-02-19,14:21,1,Demand Increases for EOS Defence Products,3,02076928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076928
+EOS,2019-02-27,12:29,1,Preliminary Final Report,21,02080641,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02080641
+EOS,2019-02-28,09:59,1,EOS Launches New Turret for Armoured Vehicles,3,02081270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081270
+EOS,2019-03-06,14:41,1,EOS teams with Hanwha for Aust Armoured Vehicle Requirement,3,02083712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083712
+EOS,2019-03-06,16:51,0,Change in substantial holding,10,02083825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083825
+EOS,2019-03-06,16:58,0,Ceasing to be a substantial holder,2,02083832,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083832
+EOS,2019-03-08,17:32,0,Full Year Statutory Accounts,116,02084738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02084738
+EOS,2019-03-12,09:24,1,EOS Market Update 12 March 2019,12,02085273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02085273
+EOS,2019-03-14,14:54,0,Appendix 4G,14,02086378,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086378
+EOS,2019-03-14,15:04,0,Annual Report to shareholders,86,02086382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086382
+EOS,2019-03-14,16:56,0,Amended Annual Report,86,02086485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086485
+EOS,2019-04-05,16:49,0,Change of Director's Interest Notice Geoff Brown,3,02093905,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02093905
+EOS,2019-04-10,08:28,0,Change of Director's Interest Notice Geoffrey Brown,2,02094912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02094912
+EOS,2019-04-10,16:33,1,Sale of Defence Products Statement,1,02095186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02095186
+EOS,2019-04-18,10:36,0,Notice of Annual General Meeting/Proxy Form,5,02097658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097658
+EOS,2019-04-24,09:05,1,Appendix 4C - quarterly,5,02098429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02098429
+EOS,2019-05-30,12:41,1,EOS Growth Accelerates to Exceed 45% Beyond 2020,3,02110074,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110074
+EOS,2019-05-30,15:28,0,EOS Market Update and AGM Presentation for 31 May 2019,19,02110155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110155
+EOS,2019-05-31,11:41,0,Results of Meeting,2,02110447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110447
+EOS,2019-06-21,16:18,0,Ceasing to be a substantial holder,6,02116397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02116397
+EOS,2019-07-16,17:39,1,EOS Satellite Achieves 21 Years Operation,4,02123759,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123759
+EOS,2019-07-26,13:40,1,Appendix 4C - quarterly,5,02126709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02126709
+EOS,2019-07-26,15:34,1,EOS Exports of Defence Products,2,02126758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02126758
+EOS,2019-08-30,14:12,1,Half Yearly Report and Accounts,31,02141337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02141337
+EOS,2019-09-09,16:36,0,Change of Director's Interest Notice - Fred Bart,4,02144918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144918
+EOS,2019-09-09,16:39,0,Change of Director's Interest Notice - Ian DEnnis,3,02144923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144923
+EOS,2019-09-09,16:40,0,Change of Director's Interest Notice - Ben Greene,3,02144925,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144925
+EOS,2019-09-09,16:41,0,Change of Director's Interest Notice - Peter Leahy,3,02144928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144928
+EOS,2019-09-13,15:57,0,Response to ASX Appendix 3Y Query,3,02146787,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146787
+EOS,2019-09-17,08:57,1,EOS Turret Down-Selected in LAND 400 Phase 3 Competition,2,02147606,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02147606
+EOS,2019-09-19,09:41,1,EOS Refutes Media Speculation,1,02148637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02148637
+EOS,2019-09-30,08:57,1,EOS Establishes Space Communications Business,5,02152862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02152862
+EOS,2019-10-01,10:00,1,EOS Communication Systems Acquires EM Solutions,4,02154101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02154101
+EOS,2019-10-01,17:04,1,Supplementary information re EM Solutions Acquisition,1,02154362,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02154362
+EOS,2019-10-11,15:13,0,Appendix 3B,12,02158108,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02158108
+EOS,2019-10-11,16:08,0,Cleansing Notice,1,02158149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02158149
+EOS,2019-10-17,17:12,1,Supplementary information re EM Solutions Acquisition,3,02160453,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160453
+EOS,2019-10-31,10:00,1,Appendix 4C - quarterly,5,02167096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02167096
+EOS,2019-11-21,08:33,1,Trading Halt,2,02175478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175478
+EOS,2019-11-21,08:43,1,Upgraded FY2020 guidance and capital raising,6,02175492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175492
+EOS,2019-11-21,08:45,1,Investor Presentation,34,02175495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175495
+EOS,2019-11-22,08:25,1,Successful completion of A$68m institutional placement,3,02176105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02176105
+EOS,2019-11-27,08:20,0,Appendix 3B,12,02178026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02178026
+EOS,2019-11-28,08:26,0,Cleansing Notice under Section 708(a)(5)(e),1,02178729,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02178729
+EOS,2019-11-28,09:14,1,Security Purchase Plan,18,02178804,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02178804
+EOS,2019-11-29,15:59,0,Ceasing to be a substantial holder - Fred Bart,3,02180168,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180168
+EOS,2019-11-29,19:50,0,Becoming a substantial holder,4,02180477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180477
+EOS,2019-12-11,15:03,1,EOS Completes Share Purchase Plan,2,02184470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02184470
+EOS,2019-12-13,09:43,0,Appendix 3B,12,02185298,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185298
+EOS,2019-12-16,08:25,0,Appendix 3Y - Ben Greene,3,02185716,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185716
+EOS,2019-12-16,08:26,0,Appendix 3Y - Fred Bart,4,02185717,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185717
+EOS,2019-12-16,08:26,0,Appendix 3Y - Geoff Brown,3,02185718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185718
+EOS,2019-12-16,08:26,0,Appendix 3Y - Ian Dennis,3,02185720,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185720
+EOS,2019-12-16,08:27,0,Appendix 3Y - Peter Leahy,3,02185721,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185721
+EOS,2019-12-16,08:27,0,Appendix 3Y - Kate Lundy,2,02185722,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185722
+EOS,2019-12-18,09:50,1,Department of Defence signs contract with EOS,2,02186786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02186786
+EOS,2019-12-24,14:07,0,Change in substantial holding,2,02189162,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02189162
+EOS,2020-01-14,09:10,0,EOS Appoints New Directors to Key US Subsidiary,2,02192577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02192577
+EOS,2020-01-28,09:23,1,EOS Acquires US Space Communications Business,5,02195664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02195664
+EOS,2020-01-31,11:42,1,Appendix 4C - quarterly,5,02197607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02197607
+EOS,2020-02-04,09:45,0,Change of Director's Interest Notice - Ian Dennis,3,02199050,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199050
+EOS,2020-02-04,09:53,0,Notice of Extraordinary General Meeting/Proxy Form,6,02199062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199062
+EOS,2020-02-05,14:14,0,Amended Notice of Extraordinary General Meeting,7,02199544,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199544
+EOS,2020-02-07,10:34,0,Change of Director's Interest Notice - Peter Leahy,3,02200196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200196
+EOS,2020-02-28,08:20,1,Preliminary Final Report,24,02208285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02208285
+EOS,2020-02-28,08:20,1,2019 Results Presentation,30,02208288,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02208288
+EOS,2020-02-28,09:53,0,EOS 2019 Results Presentation Conference Call Details,1,02208526,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02208526
+EOS,2020-03-06,11:00,0,Results of Meeting,2,02211394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02211394
+EOS,2020-03-24,15:18,1,EOS' Response to COVID-19 and Action Plan,1,02217817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02217817
+EOS,2020-03-31,12:14,0,Full Year Statutory Accounts,130,02220317,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220317
+EOS,2020-03-31,13:14,0,Corporate Governance Statement,19,02220345,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220345
+EOS,2020-03-31,13:23,0,Appendix 4G,14,02220352,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220352
+EOS,2020-04-07,12:07,0,Annual Report to shareholders,104,02223079,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223079
+EOS,2020-04-07,17:26,0,Change in substantial holding,2,02223215,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223215
+EOS,2020-04-09,16:55,0,Amended 2019 Annual Report,105,02224179,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224179
+EOS,2020-04-15,09:02,1,Trading Halt,2,02224893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224893
+EOS,2020-04-15,09:12,1,Equity raising to enhance liquidity and fund ongoing growth,7,02224907,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224907
+EOS,2020-04-15,09:15,1,Equity Raising Investor Presentation,26,02224914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224914
+EOS,2020-04-15,10:04,0,Proposed issue of Securities - EOS,11,02224982,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224982
+EOS,2020-04-16,08:56,1,Completion of A$134 million institutional placement,3,02225287,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02225287
+EOS,2020-04-20,12:51,0,Appendix 2A,14,02226409,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02226409
+EOS,2020-04-21,09:08,0,EOS Placement Cleansing Notice,1,02226718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02226718
+EOS,2020-04-22,09:08,1,Security Purchase Plan,18,02227129,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227129
+EOS,2020-04-23,08:48,1,EOS Expands Space Communications Backlog,3,02227506,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227506
+EOS,2020-04-24,08:42,0,Notice of Annual General Meeting/Proxy Form,44,02227933,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227933
+EOS,2020-04-27,12:56,0,Amended Notice of Annual General Meeting,45,02228575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02228575
+EOS,2020-04-30,11:39,1,Appendix 4C - quarterly,7,02230368,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02230368
+EOS,2020-05-12,11:19,1,Close of Share Purchase Plan,1,02234541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234541
+EOS,2020-05-12,15:33,0,Appendix 2A,14,02234642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234642
+EOS,2020-05-15,10:38,0,Change of Director's Interest Notice - Ben Greene,3,02235706,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235706
+EOS,2020-05-15,10:39,0,Change of Director's Interest Notice - Geoffrey Brown,3,02235707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235707
+EOS,2020-05-15,10:40,0,Change of Director's Interest Notice - Ian Dennis,3,02235709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235709
+EOS,2020-05-15,10:41,0,Change of Director's Interest Notice - Kate Lundy,2,02235714,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235714
+EOS,2020-05-15,10:42,0,Change of Director's Interest Notice - Peter Leahy,3,02235716,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235716
+EOS,2020-05-18,14:55,0,Proposed issue of Securities - EOS,5,02236229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236229
+EOS,2020-05-18,16:53,0,Appendix 3G,14,02236290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236290
+EOS,2020-05-19,10:29,0,Appendix 2A,14,02236563,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236563
+EOS,2020-05-19,13:03,0,Becoming a substantial holder - EOS Loan Plan Pty Ltd,4,02236610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236610
+EOS,2020-05-19,13:06,0,Becoming a substantial holder - Electro Optic Systems Holdin,5,02236611,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236611
+EOS,2020-05-28,14:42,0,Change of Director's Interest Notice - Fred Bart,3,02239419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239419
+EOS,2020-05-28,16:06,1,EOS Completes Acquisition of Satellite Communications Busine,6,02239450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239450
+EOS,2020-05-29,08:48,1,CEO Presentation for AGM,31,02239637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239637
+EOS,2020-05-29,11:01,0,Results of Meeting,5,02239785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239785
+EOS,2020-05-29,12:16,0,New Constitution adopted on 29 May 2020,42,02239813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239813
+EOS,2020-05-29,15:11,0,Proposed issue of Securities - EOS,5,02239895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239895
+EOS,2020-05-29,15:35,0,Appendix 2A,15,02239908,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239908
+EOS,2020-06-02,12:00,0,Change of Director's Interest Notice - Dr Ben Greene,3,02240858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240858
+EOS,2020-06-02,12:02,0,Change of Director's Interest Notice - Peter Leahy,3,02240859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240859
+EOS,2020-06-02,12:03,0,Change of Director's Interest Notice - Fred Bart,3,02240860,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240860
+EOS,2020-06-02,12:04,0,Change of Director's Interest Notice - Ian Dennis,3,02240861,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240861
+EOS,2020-06-02,12:05,0,Change of Director's Interest Notice - Kate Lundy,2,02240862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240862
+EOS,2020-06-02,12:06,0,Change of Director's Interest Notice - Geoffrey Brown,3,02240863,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240863
+EOS,2020-06-04,09:53,0,Change in substantial holding - EOS Loan Plan Pty Ltd,4,02241617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241617
+EOS,2020-06-04,09:54,0,Change in substantial holding - EOSH,4,02241622,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241622
+EOS,2020-06-05,16:30,0,Becoming a substantial holder - Ben Greene,4,02242256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02242256
+EOS,2020-06-09,08:13,0,Becoming a substantial holder,27,02242442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02242442
+EOS,2020-06-12,08:16,1,S&P DJI Announces June 2020 Quarterly Rebalance,10,02243842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02243842
+EOS,2020-06-22,13:53,0,EOS Appoints CEO for Communications Systems Sector,3,02246700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02246700
+EOS,2020-06-22,17:39,0,Change in substantial holding,28,02246807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02246807
+EOS,2020-07-02,09:33,1,Trading Halt,2,02250829,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250829
+EOS,2020-07-03,18:08,1,EOS in contract negotiations with Commonwealth Government,2,02251640,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02251640
+EOS,2020-07-09,08:35,0,EOS Appoints Chief Strategy Officer - Neil Carter,2,02253295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253295
+EOS,2020-07-31,08:38,1,Activity Statement and Appendix 4c,8,02261009,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02261009
+EOS,2020-08-04,16:43,0,Change in substantial holding,2,02262975,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02262975
+EOS,2020-08-10,09:41,0,Proposed issue of Securities - EOS,5,02264793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264793
+EOS,2020-08-10,09:55,0,Appendix 2A,14,02264814,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264814
+EOS,2020-08-18,15:34,0,Revised Securities Trading Policy,6,02268097,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268097
+EOS,2020-08-21,08:22,0,1H20 Results Reporting Date and Conference Call,2,02269707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02269707
+EOS,2020-08-31,08:38,1,Half Yearly Report and Accounts,33,02274412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02274412
+EOS,2020-08-31,08:38,1,Half Year Results Investor Presentation,22,02274415,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02274415
+EOS,2020-09-03,08:22,0,Ceasing to be a substantial holder,1,02276681,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276681
+EOS,2020-09-04,18:04,0,Change in substantial holding,30,02277642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02277642
+EOS,2020-09-07,19:09,0,Ceasing to be a substantial holder,9,02278233,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02278233
+EOS,2020-09-08,12:30,1,EOS Releases New Counter Drone Product,3,02278489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02278489
+EOS,2020-09-10,08:48,1,Delivery of Major Overseas Contract Resumed,2,02279291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279291
+EOS,2020-09-15,09:18,1,RWS Contract for European Remotely Operated Combat Vehicle,2,02280918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02280918
+EOS,2020-09-30,08:42,1,EOS Completes Commonwealth Government Contract Negotiations,2,02287155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02287155
+EOS,2020-09-30,16:10,0,Appendix 3Y - Ian Dennis,3,02287723,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02287723
+EOS,2020-10-14,13:04,0,Proposed issue of Securities - EOS,5,02293671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02293671
+EOS,2020-10-14,13:50,0,Appendix 2A,14,02293696,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02293696
+EOS,2020-10-16,09:47,0,EOS Awarded AU$5.1m Commonwealth Space Contract,2,02294639,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294639
+EOS,2020-10-30,11:10,0,EOS Celebrates First Production Unit in the USA,2,02302261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02302261
+EOS,2020-10-30,12:52,1,Appendix 4C - quarterly,8,02302436,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02302436
+EOS,2020-11-10,16:12,0,Change of Director's Interest Notice - Ian Dennis,3,02306962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02306962
+EOS,2020-11-11,08:44,1,EOS Update on EM Solutions Acquisitions,3,02307165,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307165
+EOS,2020-11-12,12:26,0,EOS Spacelink Webinar to be held on 24 November 2020,1,02307919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307919
+EOS,2020-11-16,11:08,0,Proposed issue of Securities - EOS,6,02309168,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02309168
+EOS,2020-11-16,12:31,0,Appendix 3G,14,02309239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02309239
+EOS,2020-11-24,09:25,1,Spacelink Webinar,24,02312612,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02312612
+EOS,2020-12-14,08:54,1,EOS awarded $34m contract for the C4 Edge Program by C of A,5,02321631,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321631
+EOS,2020-12-21,10:58,1,Update to FY2020 Profit Guidance,3,02324916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02324916
+EOS,2021-01-04,11:53,0,Appointment of David Black as a Director,2,02327894,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02327894
+EOS,2021-01-04,11:53,0,Initial Director's Interest Notice - David Black,2,02327895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02327895
+EOS,2021-01-28,12:18,1,Appendix 4C - quarterly,10,02334518,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02334518
+EOS,2021-02-09,13:07,0,2020 Full Year Results Reporting Date and Investor Webinar,2,02339382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02339382
+EOS,2021-02-15,09:57,0,EOS Appoints Chief Financial Officer,2,02341190,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341190
+EOS,2021-02-26,08:26,1,Preliminary Final Report,30,02347138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347138
+EOS,2021-02-26,08:26,1,FY2020 Results Presentation,23,02347139,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347139
+EOS,2021-03-01,14:36,0,Change of Director's Interest Notice - David Black,3,02348541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02348541
+EOS,2021-03-16,16:33,0,Appendix 3G,14,02354266,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354266
+EOS,2021-03-16,16:46,0,Proposed issue of Securities - EOS,5,02354278,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354278
+EOS,2021-03-16,17:34,0,Appendix 2A,15,02354319,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354319
+EOS,2021-03-17,16:05,0,Change in substantial holding - EOSH,6,02354784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354784
+EOS,2021-03-17,16:06,0,Change in substantial holding - EOS Loan Plan Pty Ltd,4,02354786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354786
+EOS,2021-03-31,10:33,0,Appendix 4G,14,02359326,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02359326
+EOS,2021-03-31,10:36,0,Corporate Governance Statement,19,02359328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02359328
+EOS,2021-03-31,11:50,0,Full Year Statutory Accounts,146,02359367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02359367
+EOS,2021-04-09,08:21,1,Guide Star Laser,4,02361865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02361865
+EOS,2021-04-12,12:00,0,Director Appointment/Resignation - Ian Dennis,2,02362581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02362581
+EOS,2021-04-15,12:07,0,Annual Report to shareholders,126,02363942,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02363942
+EOS,2021-04-23,15:56,0,Notice of General Meeting/Proxy Form,18,02366649,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02366649
+EOS,2021-04-30,08:13,1,Appendix 4C - quarterly,9,02369141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02369141
+EOS,2021-05-07,16:47,0,Change of Director's Interest Notice - Dr Ben Greene,3,02372778,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02372778
+EOS,2021-05-12,09:00,1,EOS Cash Receipts Accelerate,2,02373840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02373840
+EOS,2021-05-27,10:00,1,Diehl Defence Teaming Agreement,2,02378840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02378840
+EOS,2021-05-28,08:23,1,AGM Presentation and 2021 Financial Guidance,27,02379135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379135
+EOS,2021-05-28,13:16,0,Results of Meeting,2,02379378,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379378
+EOS,2021-05-28,15:10,0,Ian Dennis Retirement and appoint of new Joint Co Secretary,3,02379439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379439
+EOS,2021-05-28,15:11,0,Final Director's Interest Notice Ian Dennis,2,02379441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379441
+EOS,2021-05-28,15:43,0,Change of Registered office,1,02379472,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379472
+EOS,2021-05-31,15:03,0,EOS AGM Recording Link,2,02379987,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379987
+EOS,2021-06-02,14:53,0,Proposed issue of Securities - EOS,5,02381046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381046
+EOS,2021-06-02,15:26,0,Appendix 2A,15,02381062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381062
+EOS,2021-06-02,15:36,0,Change of Director's Interest Notice,3,02381066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381066
+EOS,2021-07-16,11:20,1,Market Update - New Contract Award,2,02396177,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02396177
+EOS,2021-07-23,10:15,1,Quarterly Activities/Appendix 4C Cash Flow Report,11,02398401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02398401
+EOS,2021-07-27,09:44,0,Director Resignation and Appointment of Chairperson,2,02399452,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02399452
+EOS,2021-07-27,09:51,0,Final Director's Interest Notice,2,02399470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02399470
+EOS,2021-07-28,17:13,0,Notification regarding unquoted securities - EOS,7,02400289,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02400289
+EOS,2021-08-02,08:57,1,SpaceLink Selected for International Space Station Demo,3,02402439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02402439
+EOS,2021-08-03,08:54,1,EOS and Nova Systems form the Sovereign Missile Alliance,4,02402969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02402969
+EOS,2021-08-06,12:45,0,Webinar Recording for Sovereign Missile Alliance,2,02404477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02404477
+EOS,2021-08-06,13:40,0,Notice of 1H21 Results Reporting Date and Webinar,2,02404503,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02404503
+EOS,2021-08-26,16:50,0,EM Solutions secures $15m orders from NATO Navies,3,02412978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412978
+EOS,2021-08-30,09:54,1,Half Yearly Report and Accounts,32,02414412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02414412
+EOS,2021-08-30,09:55,1,Half Year Results Investor Presentation,29,02414414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02414414
+EOS,2021-09-03,11:02,0,Change of Director's Interest Notice - Peter Leahy AO,3,02417466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417466
+EOS,2021-09-06,08:55,0,Change of Director's Interest Notice - Kate Lundy,3,02417865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417865
+EOS,2021-09-27,08:20,0,Change of Director's Interest Notice - Geoffrey Brown,3,02426265,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02426265
+EOS,2021-10-13,10:00,1,Pause in Trading,1,02434934,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02434934
+EOS,2021-10-13,12:19,1,EOS / SpaceLink Update - Satellite Manufacturing Contract,2,02435031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02435031
+EOS,2021-10-20,10:45,1,EOS and SpaceLink Sign Authority to Proceed with OHB,2,02438261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438261
+EOS,2021-10-25,09:45,1,Trading Halt,3,02440378,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02440378
+EOS,2021-10-27,09:13,1,Significant Cash Receipt and Updates on Guidance and Funding,5,02441935,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02441935
+EOS,2021-10-27,09:16,0,EOS Shareholder Update & Conference Call Invitation,2,02441945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02441945
+EOS,2021-10-27,09:27,0,SpaceLink Investor Webinar Invitation for 29 October 21,2,02441978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02441978
+EOS,2021-10-27,09:37,1,SpaceLink Investor Presentation and Update,26,02442017,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02442017
+EOS,2021-10-27,11:00,1,Quarterly Activities/Appendix 4C Cash Flow Report,11,02442142,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02442142
+EOS,2021-11-12,11:51,0,JobKeeper Payment Notification,2,02451375,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451375
+EOS,2021-12-07,09:50,0,Appointment of Deena Shiff as Director,2,02463360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02463360
+EOS,2021-12-09,10:52,0,C4 Edge Successful Demonstration,3,02464724,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02464724
+EOS,2022-01-19,11:53,0,EOS appoints Deputy Chief Executive Officer,2,02476937,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02476937
+EOS,2022-01-31,17:19,1,Quarterly Activities/Appendix 4C Cash Flow Report,8,02481521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02481521
+EOS,2022-02-18,09:16,0,2021 Full Year Results Reporting Date and Investor Webinar,2,02488278,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02488278
+EOS,2022-02-25,09:24,1,SpaceLink Accelerates Satellite Rollout,4,02491975,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02491975
+EOS,2022-02-28,09:41,1,Preliminary Final Report,29,02492981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02492981
+EOS,2022-02-28,09:42,1,FY2021 Results Presentation,34,02492983,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02492983
+EOS,2022-03-04,17:02,1,S&P DJI Announces March 2022 Quarterly Rebalance,10,02495881,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02495881
+EOS,2022-03-15,13:15,0,Initial Director's Interest Notice - Deena Shiff,2,02499210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02499210
+EOS,2022-03-17,09:58,0,EOS to Undertake Strategic Review,2,02500280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500280
+EOS,2022-03-29,09:15,1,EFA issues USD$80 million letter of support for SpaceLink,3,02503815,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02503815
+EOS,2022-03-31,15:43,0,Appendix 4G,13,02505117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02505117
+EOS,2022-03-31,16:42,0,Corporate Governance Statement,23,02505173,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02505173
+EOS,2022-03-31,16:51,0,Full Year Statutory Accounts,118,02505183,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02505183
+EOS,2022-03-31,17:01,1,Adjustments to Preliminary Final Report,4,02505198,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02505198
+EOS,2022-04-06,10:32,0,SMA selected as Sovereign Guided Weapons Enterprise Partner,2,02507505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02507505
+EOS,2022-04-08,15:52,0,CFO Resignation and Transition,2,02508865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508865
+EOS,2022-04-26,11:24,0,Annual Report to shareholders,148,02513414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02513414
+EOS,2022-04-28,15:04,0,Notice of Annual General Meeting/Proxy Form,12,02514950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02514950
+EOS,2022-04-29,09:45,1,Quarterly Activities/Appendix 4C Cash Flow Report,8,02515684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02515684
+EOS,2022-05-10,09:06,1,EOS achieves Directed Energy drone defence milestone,5,02519992,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02519992
+EOS,2022-05-13,11:02,0,EOS Selected as Government Furnished Equipment Provider,2,02521401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02521401
+EOS,2022-05-17,14:27,0,EOS collaboration awarded Federal and NSW Government Funding,3,02522406,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02522406
+EOS,2022-05-27,08:59,1,AGM Presentation,30,02525665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02525665
+EOS,2022-05-30,08:17,0,Results of Meeting,3,02526094,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02526094
+EOS,2022-06-28,09:14,1,Trading Halt,2,02535819,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02535819
+EOS,2022-06-29,14:09,1,Successful A$15 million placement and launch of SPP,5,02536433,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02536433
+EOS,2022-06-29,14:10,0,Proposed issue of securities - EOS,10,02536434,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02536434
+EOS,2022-07-04,08:30,0,Application for quotation of securities - EOS,5,02538007,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538007
+EOS,2022-07-04,13:23,0,Notice of initial substantial holding from SOL,3,02538277,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538277
+EOS,2022-07-05,09:39,0,EOS Placement Cleansing Notice,1,02538726,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538726
+EOS,2022-07-05,13:50,1,Share Purchase Plan,12,02538914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538914
+EOS,2022-07-05,16:06,0,Correction: Notice of initial substantial holding from SOL,4,02538954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538954
+EOS,2022-07-05,16:33,0,Notice of initial substantial holding from BKW,8,02538986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538986
+EOS,2022-07-11,17:13,1,CEO Succession Planning Update,2,02540876,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02540876
+EOS,2022-07-13,09:17,0,EOS appoints new Chief Financial Officer,2,02541513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02541513
+EOS,2022-07-19,09:13,0,Interim Acting Chief Financial Officer Update,2,02543189,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02543189
+EOS,2022-07-21,08:48,1,EOS announces appointment of new CEO,2,02544002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02544002
+EOS,2022-07-22,10:17,0,Update on CEO Contract Terms,2,02544485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02544485
+EOS,2022-07-25,15:22,0,Application for quotation of securities - EOS,5,02545086,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02545086
+EOS,2022-07-25,15:39,1,Close of Share Purchase Plan,2,02545095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02545095
+EOS,2022-07-29,13:56,1,Quarterly Activities/Appendix 4C Cash Flow Report,8,02547681,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02547681
+EOS,2022-07-29,13:56,1,Strategic Review Update,3,02547682,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02547682
+EOS,2022-08-03,15:44,0,Change of Director's Interest Notice - Ben Greene,3,02549540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549540
+EOS,2022-08-03,15:44,0,Change of Director's Interest Notice - David Black,3,02549541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549541
+EOS,2022-08-03,15:45,0,Change of Director's Interest Notice - Geoff Brown,3,02549542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549542
+EOS,2022-08-03,15:45,0,Change of Director's Interest Notice - Kate Lundy,3,02549543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549543
+EOS,2022-08-03,15:46,0,Change of Director's Interest Notice - Peter Leahy,3,02549545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549545
+EOS,2022-08-23,17:58,0,Appointment of Company Secretary,2,02556912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02556912
+EOS,2022-08-26,07:55,0,Resignation of Company Secretary,2,02558712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02558712
+EOS,2022-09-01,09:47,1,Suspension from Official Quotation,1,02562785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02562785
+EOS,2022-09-08,09:19,1,Appendix 4D & Half Year Financial Statements,40,02565694,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565694
+EOS,2022-09-08,09:19,1,FY22 Half Year Results,7,02565695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565695
+EOS,2022-09-08,09:19,0,2022 Half Year Results Investor Webinar,2,02565697,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565697
+EOS,2022-09-08,09:39,0,Investor Presentation,23,02565729,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565729
+EOS,2022-09-08,09:57,1,Reinstatement to Official Quotation,1,02565763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565763
+EOS,2022-09-13,11:01,0,Appointment of Non-executive Director,2,02567413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567413
+EOS,2022-09-13,14:45,0,Initial Director's Interest Notice - Mr Robert Kaye,2,02567533,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567533
+EOS,2022-09-26,08:47,1,Update on Financing,2,02572254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02572254
+EOS,2022-10-04,08:53,1,Update on Financing - Further Extension,2,02577139,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02577139
+EOS,2022-10-07,16:55,1,Update on Financing - Further Extension,2,02579577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02579577
+EOS,2022-10-13,08:49,1,New Financing Facilities and Strategic Growth Options,7,02581575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02581575
+EOS,2022-10-13,11:49,0,Application for quotation of securities - EOS,6,02581796,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02581796
+EOS,2022-10-13,12:58,0,Notice under section 708A(5)(e) of the Corporations Act,1,02581843,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02581843
+EOS,2022-10-17,12:12,0,Change in substantial holding from SOL,4,02583261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02583261
+EOS,2022-10-31,09:38,1,Business Activity Statement & Appendix 4C - Sep-22 Qtr,16,02591152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02591152
+EOS,2022-11-16,10:22,0,EOS ceases investment in SpaceLink & initiates ABC process,2,02598739,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02598739
+EOS,2022-11-22,14:08,0,Change of Director's Interest Notice - Mr Robert Kaye,2,02601450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02601450
+EOS,2022-11-24,10:51,0,Peter Leahy steps down & Garry Hounsell appointed Chair,2,02602694,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602694
+EOS,2022-11-24,11:30,0,Initial Director's Interest Notice - Mr Garry Hounsell,2,02602730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602730
+EOS,2022-11-24,11:41,0,Change of Director's Interest Notice - Ms Kate Lundy,2,02602746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602746
+EOS,2022-11-24,11:42,0,Final Director's Interest Notice - Mr Peter Leahy,2,02602749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602749
+EOS,2022-11-24,16:23,0,Change of Director's Interest Notice - Mr Garry Hounsell,2,02603000,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02603000
+EOS,2022-11-28,15:05,0,Change of Director's Interest Notice - Mr Geoffrey Brown,4,02604532,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02604532
+EOS,2022-12-20,08:36,0,Change of Director's Interest Notice - Mr Geoff Brown,3,02614581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614581
+EOS,2022-12-20,08:37,0,Change of Director's Interest Notice - Dr Ben Greene,3,02614582,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614582
+EOS,2022-12-20,08:38,0,Change of Director's Interest Notice - Ms Kate Lundy,3,02614583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614583
+EOS,2023-01-05,16:26,0,Change of Director's Interest Notice - Mr Geoff Brown,3,02618843,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618843
+EOS,2023-01-05,16:27,0,Chnage of Director's Interest Notice - Dr Ben Greene,3,02618844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618844
+EOS,2023-01-05,16:27,0,Change of Director's Interest Notice - Ms Kate Lundy,3,02618845,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618845
+EOS,2023-01-24,16:30,0,Resignation of Non-executive Director,2,02623707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02623707
+EOS,2023-01-30,09:54,1,Business Activity Statement & Appendix 4C - Dec-22 Qtr,14,02625170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02625170
+EOS,2023-02-01,16:50,0,Final Director's Interest Notice - Ms Deena Shiff,2,02627125,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02627125
+EOS,2023-02-23,16:51,0,FY2022 Reporting Date and Investor Call,2,02635465,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02635465
+EOS,2023-02-28,08:44,1,Appendix 4E and Preliminary Final Report,42,02637436,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02637436
+EOS,2023-02-28,08:45,1,Investor Presentation,21,02637438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02637438
+EOS,2023-02-28,08:46,1,2022 Full Year Results,11,02637448,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02637448
+EOS,2023-03-03,17:03,1,S&P DJI Announces March 2023 Quarterly Rebalance,8,02639800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02639800
+EOS,2023-03-16,08:59,0,Ceasing to be a substantial holder,5,02644376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02644376
+EOS,2023-03-20,16:24,0,Resignation of Non-executive Director,1,02645725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645725
+EOS,2023-03-22,16:17,0,Date of AGM and closing date for director nominations,1,02646627,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02646627
+EOS,2023-03-24,12:46,0,Resignation of Dr Ben Greene as Director,1,02647469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02647469
+EOS,2023-03-30,11:01,0,Final Director's Interest Notice - Dr Ben Greene,2,02649294,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649294
+EOS,2023-03-30,19:55,0,Annual Financial Report,139,02649544,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649544
+EOS,2023-03-30,19:56,0,Appendix 4G and Corporate Governance Statement,40,02649545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649545
+EOS,2023-04-03,08:59,1,Conditional Contract Secured To Supply Ukraine (US$80m),3,02650496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02650496
+EOS,2023-04-11,08:35,0,Notification of cessation of securities - EOS,5,02652852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652852
+EOS,2023-04-17,08:30,0,2022 Annual Report,157,02654729,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654729
+EOS,2023-04-17,09:03,1,Q1 Cash Outcome and New Business Opportunities,4,02654785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654785
+EOS,2023-04-21,08:32,0,Notice of Annual General Meeting and Voting Form,31,02656664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02656664
+EOS,2023-04-26,08:50,1,Second Conditional Contract to Supply Ukraine (US$40m),3,02657744,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02657744
+EOS,2023-04-26,13:25,0,Becoming a substantial holder,5,02658026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02658026
+EOS,2023-04-28,14:45,1,Business Activity Statement & Appendix 4C - Mar-23 Qtr,13,02660016,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02660016
+EOS,2023-05-12,14:08,0,EOS launches Slinger Counter-Drone Product,3,02665549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02665549
+EOS,2023-05-19,12:20,1,EMS division secures contract valued at up to A$202m,3,02667811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02667811
+EOS,2023-05-22,15:38,0,Mr Robert Nicholson appointed as non-executive director,1,02668342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02668342
+EOS,2023-05-23,08:34,1,2023 AGM - Chair's Address,5,02668550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02668550
+EOS,2023-05-23,08:35,1,2023 AGM - CEO Presentation,10,02668551,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02668551
+EOS,2023-05-23,13:08,0,2023 AGM - Results of Meeting,2,02668755,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02668755
+EOS,2023-05-24,18:57,0,Initial Director's Interest Notice - Mr Robert Nicholson,2,02669330,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02669330
+EOS,2023-06-13,09:59,1,Pause in Trading,1,02675412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02675412
+EOS,2023-06-13,10:23,1,EOS Secures Contract (approximately A$51m) to Supply RWS,3,02675439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02675439
+EOS,2023-07-06,08:20,0,Change of Director's Interest Notice - Mr David Black,2,02683926,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02683926
+EOS,2023-07-07,12:13,1,Cash Update and New Guarantee Facilities to Support Growth,4,02684667,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02684667
+EOS,2023-07-27,16:47,0,Land 400 Phase 3 Update,3,02691055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02691055
+EOS,2023-07-31,08:40,1,Business Activity Statement & Appendix 4C - Jun-23 Qtr,15,02691940,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02691940
+EOS,2023-07-31,09:03,1,Investor Presentation,23,02692028,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02692028
+EOS,2023-08-09,08:49,0,EOS ceases work on proposed Satellite Manufacturing Hub,3,02695777,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02695777
+EOS,2023-08-22,08:20,0,2023 Half Year Results Reporting Date & Investor Call,2,02700178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700178
+EOS,2023-08-28,10:15,0,EOS Rescheduled Half Year Results Investor Call,2,02703450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02703450
+EOS,2023-08-28,11:46,1,1H 2023 Unaudited Results Presentation,31,02703529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02703529
+EOS,2023-08-31,11:43,1,Appendix 4D and Interim Financial Report,38,02706050,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02706050
+EOS,2023-09-04,17:07,0,EOS Clarifies Slinger Sales to Ukrain,3,02707752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02707752
+EOS,2023-09-05,09:00,1,EOS Repays Debt Instalment as Planned,3,02707945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02707945
+EOS,2023-09-13,18:39,0,Change of Director's Interest Notice - Mr Geoffrey Brown,3,02711712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711712
+EOS,2023-09-13,18:42,0,Change of Director's Interest Notice - Mr Robert Nicholson,2,02711715,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711715
+EOS,2023-09-21,08:52,0,Change of Director's Interest Register - Ms Kate Lundy,3,02714661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02714661
+EOS,2023-09-22,15:03,0,Change of Director's Interest Notice - Mr Robert Nicholson,2,02715524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02715524
+EOS,2023-09-27,08:28,0,Investor Update,36,02716989,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02716989
+EOS,2023-10-02,08:25,0,Change of Director's Interest Notice - Ms Kate Lundy,2,02719815,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02719815
+EOS,2023-10-02,08:25,0,Change of Director's Interest Notice - Mr Geoffrey Brown,2,02719818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02719818
+EOS,2023-10-09,10:43,1,EOS in Commercial Dispute with Lender WHSP,2,02723045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723045
+EOS,2023-10-10,08:15,0,Notification of cessation of securities - EOS,5,02723347,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723347
+EOS,2023-10-13,18:49,0,EOS update re lender WHSP dispute,2,02725553,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02725553
+EOS,2023-10-30,09:09,1,EOS update re dispute with lender WHSP,3,02732538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02732538
+EOS,2023-10-30,09:25,1,Business Activity Statement & Appendix 4C - Sep-2023 Qtr,14,02732588,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02732588
+EOS,2023-11-03,16:45,1,EOS update re dispute with lender WHSP,2,02736309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02736309
+EOS,2023-11-10,17:32,1,EOS update re dispute with lender WHSP,2,02738967,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02738967
+EOS,2023-11-13,09:47,1,New A$28m R600 Contract,3,02739327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02739327
+EOS,2023-11-24,18:17,1,EOS update re dispute with lender WHSP,2,02745621,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745621
+EOS,2023-12-01,08:53,1,EOS expects 2023 revenue of $210m to $230m,3,02748966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02748966
+EOS,2023-12-11,08:33,1,EOS update re dispute with lender WHSP,2,02752601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02752601
+EOS,2023-12-12,08:47,1,Appointment of Managing Director,1,02753191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02753191
+EOS,2023-12-14,09:53,0,Initial Director's Interest Notice - Dr Andreas Schwer,2,02754417,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02754417
+EOS,2023-12-14,09:58,0,Securities Trading Policy,16,02754427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02754427
+EOS,2023-12-18,08:32,0,Grant of Incentives,2,02755458,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02755458
+EOS,2023-12-22,13:58,1,EOS Resolves Dispute With Lender WHSP,2,02758261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758261
+EOS,2023-12-22,14:12,0,Notification regarding unquoted securities - EOS,8,02758269,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758269
+EOS,2023-12-27,08:57,1,EOS secures A$25m RWS order for Western European Customer,3,02758659,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758659
+EOS,2024-01-29,08:35,1,Sale of Slinger Counter-Drone Systems (A$15m),3,02766483,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02766483
+EOS,2024-01-30,09:45,1,Business Activity Statement & Appendix 4C - Dec-2023 Qtr,15,02767217,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02767217
+EOS,2024-01-30,19:32,0,EOS Investor Call - Recent Announcements,2,02767560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02767560
+EOS,2024-01-31,09:40,0,Investor Call - Correction,2,02767946,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02767946
+EOS,2024-01-31,10:39,0,Investor Call Presentation - 31 January 2024,36,02768058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02768058
+EOS,2024-02-12,14:24,1,Response to ASX Price Query,3,02772095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02772095
+EOS,2024-02-26,13:54,0,2023 Reporting Date and Investor Call,2,02777733,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02777733
+EOS,2024-02-27,08:46,1,EOS Finalises Debt Amendment,2,02778096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778096
+EOS,2024-02-28,08:43,1,Appendix 4E and Preliminary Final Report,141,02778757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778757
+EOS,2024-02-28,08:44,1,2023 Full Year Results,8,02778758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778758
+EOS,2024-02-28,08:45,1,Investor Presentation,29,02778761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778761
+EOS,2024-02-28,08:46,0,Appendix 4G and Corporate Governance Statement,40,02778765,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778765
+EOS,2024-03-01,17:03,1,S&P DJI Announces March 2024 Quarterly Rebalance,8,02780943,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02780943
+EOS,2024-03-21,09:17,1,Trading Halt,2,02787857,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787857
+EOS,2024-03-22,09:10,1,EOS announces $35m fully underwritten placement and $5m SPP,4,02788243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02788243
+EOS,2024-03-22,09:11,1,Investor Presentation - Accelerating Growth,31,02788245,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02788245
+EOS,2024-03-22,09:45,0,Proposed issue of securities - EOS,9,02788322,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02788322
+EOS,2024-03-25,08:43,1,Successful completion of $35m institutional placement,3,02788738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02788738
+EOS,2024-03-26,13:46,0,Date of AGM and closing date for director nominations,1,02789466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789466
+EOS,2024-03-26,13:47,0,Appointment of Joint Company Secretary,1,02789467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789467
+EOS,2024-03-28,10:20,0,Application for quotation of securities - EOS,5,02790431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02790431
+EOS,2024-04-02,08:51,0,Notice under section 708A(5)(e) of Corporations Act,1,02791210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791210
+EOS,2024-04-02,09:04,1,Share Purchase Plan Opens,14,02791221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791221
+EOS,2024-04-04,10:38,0,EOS Upgrades Leadership Capability,3,02792457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02792457
+EOS,2024-04-09,17:01,0,Notification of cessation of securities - EOS,4,02794295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02794295
+EOS,2024-04-10,08:36,1,EOS Repays Second Debt Instalment on Schedule,2,02794441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02794441
+EOS,2024-04-15,09:38,1,EOS Diversifies Revenue Base with New Contracts ($24m),2,02795950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795950
+EOS,2024-04-17,16:50,1,Close of share purchase plan,2,02797101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797101
+EOS,2024-04-19,10:03,0,2023 Annual Report,155,02797835,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797835
+EOS,2024-04-19,10:03,0,Notice of Annual General Meeting and Voting Form,66,02797836,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797836
+EOS,2024-04-22,10:10,0,Application for quotation of securities - EOS,6,02798392,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798392
+EOS,2024-04-23,08:27,0,Change of Director's Interest Notice - Mr David Black,2,02798700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798700
+EOS,2024-04-23,08:27,0,Change of Director's Interest Notice - Mr Geoff Brown,2,02798702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798702
+EOS,2024-04-23,08:29,0,Change of Director's Interest Notice - Ms Kate Lundy,2,02798721,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798721
+EOS,2024-04-24,08:25,0,Change of Director's Interest Notice - Mr Garry Hounsell,2,02799214,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799214
+EOS,2024-04-24,08:26,0,Change of Director's Interest Notice - Mr Robert Nicholson,2,02799222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799222
+EOS,2024-04-30,10:49,1,Business Activity Statement & Appendix 4C - Mar 2024 Qtr,17,02801729,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02801729
+EOS,2024-05-20,08:42,1,2024 Investor Day Presentation,40,02808843,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808843
+EOS,2024-05-21,08:36,0,AGM - CEO's Address,16,02809376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809376
+EOS,2024-05-21,08:37,0,AGM - Chairman's Address,4,02809377,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809377
+EOS,2024-05-21,13:55,0,AGM - Results of Meeting,2,02809580,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809580
+EOS,2024-05-24,16:21,0,Change of registry address notification,1,02811099,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02811099
+EOS,2024-05-31,11:08,0,Change in Company Secretary,1,02813476,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813476
+EOS,2024-06-03,08:43,0,Notification regarding unquoted securities - EOS,7,02813906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813906
+EOS,2024-06-03,08:53,0,Change of Director's Interest Notice - Dr Andreas Schwer,2,02813929,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813929
+EOS,2024-07-10,08:57,0,Notification of cessation of securities - EOS,4,02827226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02827226
+EOS,2024-07-16,09:17,1,EOS announces 92% increase in 1H 2024 revenue,3,02828968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02828968
+EOS,2024-07-26,08:59,1,Business Activity Statement & Appendix 4C - June 2024 Qtr,17,02832449,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02832449
+EOS,2024-07-26,08:59,0,Change of Share Registry,2,02832451,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02832451
+EOS,2024-07-31,08:15,0,Ceasing to be a substantial holder,5,02834153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834153
+EOS,2024-07-31,08:47,1,EOS announces new $9m contract to develop Space Capabilities,2,02834243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834243
+EOS,2024-08-22,17:07,0,2024 Half-year Results Reporting Date and Investor Call,2,02842918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842918
+EOS,2024-08-27,08:37,1,Appendix 4D and Half-year Financial Report,33,02844529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844529
+EOS,2024-08-27,08:41,1,Investor Presentation,32,02844546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844546
+EOS,2024-08-30,12:17,0,Notification regarding unquoted securities - EOS,10,02847492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02847492
+EOS,2024-10-09,10:32,0,Notification of cessation of securities - EOS,5,02865332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865332
+EOS,2024-10-31,08:11,1,Quarterly Activity Report & Appendix 4C - Sept 24 quarter,12,02875680,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02875680
+EOS,2024-11-21,18:01,1,EOS announces divestment of EM Solutions for $144m,4,02885253,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885253
+EOS,2024-11-21,18:08,1,EM Solutions divestment - investor presentation,23,02885257,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885257
+EOS,2024-11-21,18:11,0,Investor call details - EM Solutions divestment,2,02885261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885261
+EOS,2024-12-06,12:14,0,Unmarketable Parcel Share Sale Facility,9,02892741,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892741
+EOS,2024-12-23,09:29,1,EOS announces $34m of new orders,2,02899416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02899416
+EOS,2025-01-03,11:05,0,Notification of cessation of securities - EOS,4,02901561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02901561
+EOS,2025-01-20,18:27,1,EM Solutions sale completion expected 31 Jan 2025,2,02905856,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02905856
+EOS,2025-01-31,12:06,1,Completion of EM Solutions Divestment and Repayment of Debt,2,02909426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909426
+EOS,2025-01-31,12:20,1,Quarterly Activity Report & Appendix 4C - Dec 24,14,02909444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909444
+EOS,2025-02-24,12:32,0,2024 Reporting Date and Investor Call,2,02917890,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02917890
+EOS,2025-02-25,08:12,1,Appendix 4E and 2024 Financial Report,128,02918237,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918237
+EOS,2025-02-25,08:17,1,2024 Results Investor Presentation,39,02918253,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918253
+EOS,2025-02-25,08:21,0,2024 Corporate Governance Statement and Appendix 4G,38,02918258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918258
+EOS,2025-03-11,08:48,0,Change of Director's Interest Notice - Ms Kate Lundy,2,02924615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02924615
+EOS,2025-03-21,15:50,0,Date of AGM and Closing date for director nominations,1,02929046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02929046
+EOS,2025-03-26,12:31,0,Change in substantial holding,2,02930451,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02930451
+EOS,2025-04-07,16:58,0,Notification of cessation of securities - EOS,6,02935289,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02935289
+EOS,2025-04-17,10:35,0,Notice of Annual General Meeting/Proxy Form,87,02939285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939285
+EOS,2025-04-17,10:58,0,Annual Report to shareholders,140,02939303,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939303
+EOS,2025-04-29,10:33,1,Quarterly Activity Report and Appendix 4C - March 2025,15,02942071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02942071
+EOS,2025-04-30,10:57,1,2025 Investor Day Presentation,55,02942970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02942970
+EOS,2025-05-19,08:37,1,New Slinger Counter Drone Order for Euro31m (A$53m),2,02949420,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949420
+EOS,2025-05-20,08:42,0,2025 AGM Chair's Address,5,02949885,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949885
+EOS,2025-05-20,08:43,0,2025 AGM - CEO Presentation,18,02949886,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949886
+EOS,2025-05-20,12:00,0,Results of Meeting,3,02950052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02950052
+EOS,2025-06-06,17:01,0,Change of Director's Interest Notice - Dr Andreas Schwer,2,02956379,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02956379
+EOS,2025-06-10,08:17,0,Notification regarding unquoted securities - EOS,8,02956514,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02956514
+EOS,2025-06-20,16:09,0,Change of Director's Interest Notice,2,02960515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02960515
+EOS,2025-06-25,16:13,0,Response to ASX Appendix 3Y Query,4,02962003,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02962003
+EOS,2025-06-30,08:33,1,1H Trading Update,3,02963318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02963318
+EOS,2025-06-30,11:35,1,Receipt of A$60m on Finalisation of Existing Contract,2,02963615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02963615
+EOS,2025-07-01,13:22,0,Notification of cessation of securities - EOS,5,02964504,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02964504
+EOS,2025-07-01,13:25,0,Change in Directors Interests - Mr David Black,2,02964505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02964505
+EOS,2025-07-31,09:19,1,Quarterly Activity Report and Appendix 4C - June 2025,15,02974990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02974990
+EOS,2025-08-05,08:35,1,EOS secures order for 100kW high power laser weapon (A$125m),2,02976854,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02976854
+EOS,2025-08-05,13:18,0,Investor Webinar Details - Laser Weapon Order,2,02977056,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02977056
+EOS,2025-08-06,17:51,1,Investor Webinar Materials-High Energy Laser Weapon 7th Aug,22,02977683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02977683
+EOS,2025-08-12,19:25,0,Becoming a substantial holder,4,02979624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02979624
+EOS,2025-08-22,08:14,0,2025 Half-year Reporting Date and Investor Call,2,02983671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983671
+EOS,2025-08-22,09:14,1,Appendix 4D and Half-year Financial Report,36,02983784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983784
+EOS,2025-08-22,09:15,1,Investor Presentation,40,02983791,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983791
+EOS,2025-08-27,13:24,1,EOS part of Successful LAND 156 Bid Team,2,02986502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986502
+EOS,2025-08-29,09:29,0,EOS LAND 156 Additional Information,4,02988227,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02988227
+EOS,2025-09-05,17:08,1,S&P DJI Announces September 2025 Quarterly Rebalance,7,02991966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991966
+EOS,2025-09-10,13:06,0,Updated Securities Trading Policy,17,02993555,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02993555
+EOS,2025-09-23,09:27,0,EOS commences trading on Frankfurt Open Market,2,02998723,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02998723
+EOS,2025-09-24,18:56,0,Ceasing to be a substantial holder,2,02999730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02999730
+EOS,2025-09-25,18:40,0,Change in substantial holding from SOL,4,03000450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03000450
+EOS,2025-09-29,09:19,1,Full Year 2025 Outlook and Contract Backlog,3,03001596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03001596
+EOS,2025-10-02,12:06,0,Notification of cessation of securities - EOS,5,03004461,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03004461
+EOS,2025-10-06,08:29,1,EOS Secures LAND 400-3 RWS contract ($108m),2,03005568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03005568
+EOS,2025-10-31,10:27,1,Quarterly Activity Report and Appendix 4C - September 2025,12,03019146,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019146
+EOS,2025-11-13,08:18,0,Notification regarding unquoted securities - EOS,5,03024761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03024761
+EOS,2025-11-17,08:25,1,NEW SLINGER COUNTER-DRONE ORDER (A$20M) AND BACKLOG UPDATE,3,03026914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03026914
+EOS,2025-11-17,11:02,0,Notification regarding unquoted securities - EOS,7,03027184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03027184
+EOS,2025-11-19,13:20,1,Acquisition of New Interceptor Capability,4,03028566,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03028566
+EOS,2025-11-19,17:37,0,Webinar Details - Investor Update,2,03028957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03028957
+EOS,2025-11-20,09:12,1,Investor Presentation,20,03029241,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03029241
+EOS,2025-11-26,08:41,1,Interceptor Acquisition Completion,2,03032035,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03032035
+EOS,2025-11-26,09:07,1,EOS Statement on Settlement of ASIC Investigation,3,03032071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03032071
+EOS,2025-12-15,08:59,1,EOS enters US$80m Conditional High Energy Laser Contract,3,03041025,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03041025
+EOS,2025-12-17,08:28,0,Change of Company Address,1,03042053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03042053
+EOS,2025-12-19,08:28,1,New RWS Order for North American Customer valued at US$21m,3,03043250,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043250
+EOS,2025-12-23,14:37,1,EOS secures A$33m contract to support US Army,3,03044889,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03044889
+EOS,2025-12-30,08:27,0,Minimum Shareholding Policy,3,03045987,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03045987
+EOS,2026-01-07,16:41,0,Notification regarding unquoted securities - EOS,5,03048000,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048000
+EOS,2026-01-08,10:28,0,Notification of cessation of securities - EOS,4,03048226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048226
+EOS,2026-01-12,09:19,1,EOS announces acquisition of MARSS,7,03048928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048928
+EOS,2026-01-12,09:25,1,Investor Presentation - MARSS acquisition,24,03048939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048939
+EOS,2026-01-12,17:42,0,Appendix 3B,22,03049154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049154
+EOS,2026-01-13,12:43,0,Appendix 3B revision,22,03049382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049382
+EOS,2026-01-27,09:21,1,Quarterly Activity Report and Appendix 4C - December 2025,14,03052813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052813
+EOS,2026-02-02,08:20,1,Response to Media Articles,3,03055470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055470
+EOS,2026-02-06,11:13,1,Pause in Trading,1,03057603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03057603
+EOS,2026-02-06,11:51,1,Trading Halt,2,03057622,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03057622
+EOS,2026-02-10,10:36,1,Response to Grizzly Research Report,15,03058629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03058629
+EOS,2026-02-17,17:42,0,2025 Reporting Date and Investor Call,2,03061294,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061294
+EOS,2026-02-23,08:56,1,Appendix 4E and 2025 Financial Report,137,03063175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063175
+EOS,2026-02-23,09:24,1,2025 Results Investor Presentation,34,03063231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063231
+EOS,2026-02-23,09:38,0,2025 Corporate Governance Statement and Appendix 4G,38,03063293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063293
+EOS,2026-02-26,13:53,0,Notification regarding unquoted securities - EOS,8,03065743,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065743
+EOS,2026-02-27,09:55,0,Notification of cessation of securities - EOS,4,03066385,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066385
+EOS,2026-02-27,10:00,0,Change of Director's Interest Notice,2,03066407,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066407
+EOS,2026-02-27,10:14,0,Ceasing to be a substantial holder,2,03066427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066427
+EOS,2026-03-02,08:23,1,Growth Funding Update,3,03067046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03067046
+EOS,2026-03-02,08:27,1,New RWS Orders and Market Update,3,03067063,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03067063
+EOS,2026-03-04,17:49,0,Becoming a substantial holder,45,03068426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068426
+EOS,2026-03-05,12:56,0,Notification regarding unquoted securities - EOS,6,03068787,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068787
+EOS,2026-03-09,08:13,0,Notification regarding unquoted securities - EOS,6,03069546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03069546
+EOS,2026-03-12,10:03,1,Goldrone Contract Disclosure Review,3,03071237,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071237
+EOS,2026-03-13,10:13,1,Counter-Drone Orders (US$45m),3,03071716,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071716
+EOS,2026-03-13,11:01,0,Notification regarding unquoted securities - EOS,6,03071736,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071736
+EOS,2026-03-17,09:36,0,Notification regarding unquoted securities - EOS,6,03072981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072981
+EOS,2026-03-17,15:14,0,Notification regarding unquoted securities - EOS,6,03073109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073109
+EOS,2026-03-17,15:17,0,Change of Director's Interest Notice - Dr Andreas Schwer,2,03073113,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073113
+EOS,2026-03-17,15:23,1,Share Options Exercised and Planned Divestment of Shares,3,03073114,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073114
+EOS,2026-03-17,15:54,0,Date of AGM and Closing date for director nominations,2,03073121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073121
+EOS,2026-03-17,17:43,0,Ceasing to be a substantial holder,11,03073199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073199
+EOS,2026-03-20,10:47,0,Change of Director's Interest Notice - Dr Andreas Schwer,2,03074308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074308
+EOS,2026-03-20,10:48,0,Change of Director's Interest Notice - Garry Hounsell,2,03074309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074309
+EOS,2026-03-20,10:51,0,Change of Director's Interest Notice - Kate Lundy,2,03074313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074313
+EOS,2026-03-20,10:53,0,Update re Management Divestment of Shares,3,03074314,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074314
+EOS,2026-03-20,15:06,0,Becoming a substantial holder,44,03074418,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074418
+EOS,2026-03-23,08:11,0,Becoming a substantial holder,29,03074601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074601
+EOS,2026-03-25,08:18,0,Ceasing to be a substantial holder,22,03075521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075521
+EOS,2026-03-25,09:21,0,Notification regarding unquoted securities - EOS,6,03075638,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075638
+EOS,2026-03-26,08:14,0,Becoming a substantial holder,4,03076006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076006
+EOS,2026-03-31,08:58,0,Notification regarding unquoted securities - EOS,5,03077667,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03077667
+EOS,2026-03-31,10:49,1,New US Orders (A$17m) and Korea Conditional Contract Update,3,03077809,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03077809
+EOS,2026-03-31,10:56,0,Change of Director's Interest Notice - Robert Nicholson,2,03077819,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03077819
+EOS,2026-03-31,10:57,0,Notification of cessation of securities - EOS,4,03077820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03077820
+EOS,2026-04-02,15:09,0,Ceasing to be a substantial holder,9,03079170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079170
+EOS,2026-04-08,18:06,1,Update - Resolution of ASIC Proceedings,2,03080546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03080546
+EOS,2026-04-10,12:37,0,Response to ASX Letter about Director Trading,7,03081426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081426
+EOS,2026-04-10,16:14,0,Becoming a substantial holder,47,03081519,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081519
+EOS,2026-04-17,10:47,0,Notice of Annual General Meeting/Proxy Form,71,03083732,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083732
+EOS,2026-04-17,10:51,0,2025 Annual Report to shareholders,145,03083737,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083737
+EOS,2026-04-22,12:54,0,Ceasing to be a substantial holder,9,03085180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085180
+EOS,2026-04-24,16:34,0,Becoming a substantial holder,60,03086240,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086240
+EOS,2026-04-27,18:04,0,Ceasing to be a substantial holder,7,03086614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086614
+EOS,2026-04-28,15:29,0,Becoming a substantial holder,60,03087084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03087084
+EOS,2026-04-30,09:12,1,Quarterly Activity Report and Appendix 4C - March 2026 qtr,13,03088287,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088287
+EOS,2026-04-30,15:54,0,Ceasing to be a substantial holder,8,03088829,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088829
+EOS,2026-05-05,17:32,0,Becoming a substantial holder,64,03090684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090684
+EOS,2026-05-07,17:13,0,Ceasing to be a substantial holder,6,03091767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091767
+EOS,2026-05-14,08:18,0,Becoming a substantial holder,66,03093701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093701
+EOS,2026-05-15,08:16,0,Ceasing to be a substantial holder,6,03094144,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094144
+EOS,2026-05-15,09:53,1,MARSS Business and Transaction Update,6,03094323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094323
+EOS,2026-05-18,09:11,1,Trading Halt,2,03094749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094749
+EOS,2026-05-18,10:15,1,Capital Raising to Support Growth Opportunities,9,03094865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094865
+EOS,2026-05-18,10:17,1,Investor Presentation - Capital Raising,37,03094866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094866
+EOS,2026-05-18,13:52,0,Proposed issue of securities - EOS,9,03094952,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03094952
+EOS,2026-05-19,10:05,1,2026 AGM Chair's Address,5,03095306,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095306
+EOS,2026-05-19,10:05,1,2026 AGM - CEO Presentation,11,03095307,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095307
+EOS,2026-05-19,10:05,1,2026 AGM - People and Culture Committee Chair Address,5,03095308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095308
+EOS,2026-05-19,13:46,0,Results of Meeting,3,03095379,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095379
+EOS,2026-05-19,16:53,0,Becoming a substantial holder,68,03095447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095447
+EOS,2026-05-20,09:47,1,$150m Placement Complete & $40m Strategic Placement launched,5,03095761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095761
+EOS,2026-05-20,09:47,0,Proposed issue of securities - EOS,5,03095763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095763
+EOS,2026-05-20,17:25,0,Becoming a substantial holder,5,03095978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095978
+EOS,2026-05-21,08:43,1,Completion of MARSS Acquisition,2,03096124,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096124
+EOS,2026-05-21,08:44,0,Notification regarding unquoted securities - EOS,7,03096127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096127
+EOS,2026-05-21,17:23,0,Ceasing to be a substantial holder,4,03096429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096429
+EOS,2026-05-22,09:36,0,Application for quotation of securities - EOS,6,03096628,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096628
+EOS,2026-05-22,15:09,0,Notification regarding unquoted securities - EOS,8,03096746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096746
+EOS,2026-05-25,08:27,0,Notice under section 708A(5)(e) of the Corporations Act,1,03097021,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097021
+EOS,2026-05-25,08:31,1,Share Purchase Plan Opens,12,03097026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097026
+EOS,2026-05-25,17:10,0,Becoming a substantial holder,5,03097299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097299
+EOS,2026-05-25,17:22,0,Ceasing to be a substantial holder,4,03097311,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097311
+EOS,2026-05-26,17:49,0,Ceasing to be a substantial holder,11,03097753,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097753
+EOS,2026-05-26,18:54,0,Change of Director's Interest Notice - David Black,2,03097792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097792
+EOS,2026-05-27,08:23,0,Ceasing to be a substantial holder,3,03097845,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097845
+EOS,2026-05-27,08:26,0,Notice of Extraordinary General Meeting,16,03097863,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097863
+EOS,2026-05-27,09:03,0,Change in substantial holding from SOL,4,03097922,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097922
+EOS,2026-05-28,08:49,0,Appointment of Non-Executive Directors,3,03098368,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03098368
+EOS,2026-05-29,18:39,0,Notification regarding unquoted securities - EOS,6,03099335,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099335
+EOS,2026-06-01,09:39,0,Initial Director's Interest Notice - Kathryn Toohey,2,03099604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099604
+EOS,2026-06-01,09:40,0,Initial Director's Interest Notice - Catherine Roberts,2,03099605,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099605
+EOS,2026-06-04,17:51,0,Becoming a substantial holder,78,03101290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101290
+EOS,2026-06-05,17:12,1,S&P DJI Announces June 2026 Quarterly Rebalance,2,03101750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101750
+EOS,2026-06-12,09:39,1,Completion and Upsize of Share Purchase Plan,3,03103493,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103493
+EOS,2026-06-12,09:42,0,Update - Proposed issue of securities - EOS,9,03103496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103496
+EOS,2026-06-15,09:03,1,Business Update and Revenue Guidance,3,03103979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103979
+EOS,2026-06-16,09:23,0,Application for quotation of securities - EOS,6,03104478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104478
+EOS,2026-06-17,10:04,1,MARSS selected as BAE C2 Provider,2,03104956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104956
+EOS,2026-06-17,10:27,0,Change of Director's Interest Notice - David Black,2,03104966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104966
+EOS,2026-06-17,10:29,0,Change of Director's Interest Notice - Geoff Brown,2,03104968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104968
+EOS,2026-06-17,10:30,0,Change of Director's Interest Notice - Garry Hounsell,2,03104970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104970
+EOS,2026-06-17,10:30,0,Change of Director's Interest Notice - Robert Nicholson,2,03104971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104971
+EOS,2026-06-17,10:32,0,Change of Director's Interest Notice - Kate Lundy,2,03104972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104972
+EOS,2026-06-18,10:07,1,Pause in Trading,1,03105395,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105395
+EOS,2026-06-18,11:35,1,Trading Halt,2,03105430,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105430
+EOS,2026-06-19,10:15,1,RWS order (US$124m) and UAE JV laser & RWS,4,03105800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105800
+EOS,2026-06-22,11:04,0,Notification regarding unquoted securities - EOS,5,03106372,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106372
+EOS,2026-06-23,14:55,0,Ceasing to be a substantial holder,16,03106875,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106875
+EOS,2026-06-25,17:27,0,Becoming a substantial holder,89,03107950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107950
+EOS,2026-06-26,12:07,0,Results of Meeting,2,03108280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108280
+EOS,2026-06-26,15:44,0,Change of Director's Interest Notice - Catherine Roberts,2,03108376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108376
+EOS,2026-06-26,17:01,0,Change of Director's Interest Notice - Kathryn Toohey,2,03108467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108467
+EOS,2026-06-29,18:05,0,Ceasing to be a substantial holder,5,03109088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109088
+EOS,2026-06-30,18:18,0,Becoming a substantial holder,89,03109729,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109729
+EOS,2026-07-01,08:27,0,Change of Director's Interest Notice - Andreas Schwer,2,03109949,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109949
+EOS,2026-07-01,08:27,0,Notification of cessation of securities - EOS,4,03109954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109954
+EOS,2026-07-01,17:07,0,Ceasing to be a substantial holder,5,03110451,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110451
+EOS,2026-07-02,08:40,1,New Sales Orders (A$38m),2,03110665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110665
+EOS,2026-07-02,17:21,0,Becoming a substantial holder,91,03111099,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111099
+EOS,2026-07-03,10:51,0,Application for quotation of securities - EOS,6,03111414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111414
+EOS,2026-07-03,11:00,0,Notice under section 708A(5)(e) of the Corporations Act 2001,1,03111419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111419
+EOS,2026-07-06,09:04,0,Response to ASX Appendix 3Y Query,5,03111900,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111900
+EOS,2026-07-15,18:21,0,Change in substantial holding,20,03115352,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115352
+EOS,2026-07-21,17:09,0,Ceasing to be a substantial holder,12,03116838,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116838
+EOS,2026-07-24,16:57,0,Becoming a substantial holder,86,03118065,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118065
+EOS,2026-07-27,09:27,1,Quarterly Activities/Appendix 4C and updated Revenue Outlook,16,03118338,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118338
+EOS,2026-07-31,17:04,0,Change in substantial holding,7,03120904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120904
+EOS,2026-08-03,17:17,0,Change in substantial holding,5,03121480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03121480
+EOS,2026-08-19,17:47,0,Change in substantial holding,19,03127112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127112
+EOS,2026-08-24,17:27,0,1H 2026 Reporting Date and Investor Call,2,03129169,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129169
+EOS,2026-08-25,08:25,1,"Appendix 4D, Half-year Financial Report and Revenue Update",44,03129388,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129388
+EOS,2026-08-25,08:32,1,Investor Presentation,33,03129404,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129404
+EOS,2026-08-25,17:22,0,Proposed issue of securities - EOS,5,03129872,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129872
+EOS,2026-08-31,09:10,0,Proposed issue of securities - EOS,5,03133053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133053
+EOS,2026-08-31,09:12,0,Notification regarding unquoted securities - EOS,5,03133059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133059
+EOS,2026-09-01,09:40,0,Response to Media Article,2,03134093,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134093
+EOS,2026-09-02,16:14,0,Notification regarding unquoted securities - EOS,5,03134908,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134908
+EOS,2026-09-04,09:22,0,Notification regarding unquoted securities - EOS,5,03135772,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135772
+EOS,2026-09-07,09:29,0,Notification regarding unquoted securities - EOS,5,03136439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136439
+EOS,2026-09-18,12:26,0,Notification regarding unquoted securities - EOS,5,03141066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141066
+EOS,2026-09-22,13:15,0,Notification regarding unquoted securities - EOS,6,03142191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142191
+EOS,2026-09-24,08:20,0,Becoming a substantial holder,6,03143075,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143075
+EOS,2026-09-28,11:21,0,Becoming a substantial holder,5,03144677,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144677
+EOS,2026-09-28,16:58,0,Ceasing to be a substantial holder,4,03144840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144840
+EOS,2026-10-09,09:09,1,New Nation-Wide Counter Drone Contract (A$700m),4,03150442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150442
+EOS,2026-10-09,17:40,0,Becoming a substantial holder,5,03150800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150800
+EOS,2026-10-12,09:07,0,Update on Contract for Nation-wide Counter-drone Defence,2,03150995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150995
+EOS,2026-10-15,17:58,0,Change in substantial holding,5,03153002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153002
+EOS,2026-10-16,14:50,0,Becoming a substantial holder,4,03153442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153442
+EOS,2026-10-21,14:59,0,Change in substantial holding,5,03155240,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155240
+EOS,2026-10-26,09:17,1,Quarterly Activity Report and Appendix 4C - Sept 2026 qtr,13,03156903,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156903
+EOS,2026-11-06,16:20,0,Ceasing to be a substantial holder,3,03163115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163115
+EOS,2026-11-09,08:22,1,NEW MIDDLE EAST COUNTER DRONE ORDER (US$16M),2,03163337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163337
+EOS,2026-11-10,13:06,1,UPDATE ON CONTRACT FOR MIDDLE EAST COUNTER DRONE ORDER,2,03164102,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03164102
+EOS,2026-11-18,10:52,0,Notification regarding unquoted securities - EOS,5,03167166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167166
+EOS,2026-12-01,09:33,1,UPDATE ON KUWAIT CONTRACT,3,03173311,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173311
+EOS,2026-12-11,14:50,0,Becoming a substantial holder,3,03177913,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177913
+EOS,2026-12-11,15:29,1,Business Update,4,03177925,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177925

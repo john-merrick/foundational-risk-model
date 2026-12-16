@@ -1,0 +1,820 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+PTM,2008-12-08,16:40,0,Funds Under Management November 2008,,00911764,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00911764-2A533078
+PTM,2009-01-09,16:38,0,Funds Under Management December 2008,,00918613,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00918613-2A536203
+PTM,2009-02-09,17:07,0,Funds Under Management January 2009,,00925802,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00925802-2A539069
+PTM,2009-02-20,16:20,1,Half Yearly Report and Accounts,,00929334,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00929334-2A540733
+PTM,2009-02-23,10:56,0,31 December 2008 Broker Analyst Briefing Slides,,00929614,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00929614-2A540869
+PTM,2009-03-06,16:46,0,Funds Under Management February 2009,,00934545,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00934545-2A543229
+PTM,2009-04-08,11:47,0,Funds Under Management March 2009,,00943061,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00943061-2A546814
+PTM,2009-05-08,08:53,0,Funds Under Management April 2009,,00951373,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00951373-2A550001
+PTM,2009-06-02,09:47,1,Response to ASX Price Query,,00957648,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00957648-2A552523
+PTM,2009-06-09,16:36,0,Funds Under Management May 2009,,00959276,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00959276-2A553165
+PTM,2009-06-24,12:05,0,New Issue of Securities,,00963168,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00963168-2A554888
+PTM,2009-07-09,12:28,0,Funds Under Management June 2009,,00967651,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00967651-2A556667
+PTM,2009-07-09,12:34,1,Results update June 2009,,00967652,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00967652-2A556668
+PTM,2009-07-09,16:16,0,Correction of May comparative Funds Under Management,,00967745,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00967745-2A556695
+PTM,2009-08-10,16:38,0,Funds Under Management July 2009,,00976249,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00976249-2A559724
+PTM,2009-08-20,17:36,1,Preliminary Final Report,,00979395,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00979395-2A561118
+PTM,2009-08-21,09:44,0,Analyst Briefing -2009 Year End Results,,00979582,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00979582-2A561217
+PTM,2009-09-07,16:32,0,Funds Under Management August 2009,,00985960,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00985960-2A563936
+PTM,2009-10-01,12:47,0,Annual Report to shareholders,,00994403,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00994403-2A567141
+PTM,2009-10-01,12:48,0,Notice of Annual General Meeting/Proxy Form,,00994404,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00994404-2A567143
+PTM,2009-10-08,16:29,0,Funds Under Management September 2009,,00996632,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-00996632-2A567995
+PTM,2009-11-06,10:43,1,Chairman`s Address to Shareholders,,01008342,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01008342-2A571896
+PTM,2009-11-06,12:00,0,Results of AGM - Proxy Votes,,01008383,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01008383-2A571908
+PTM,2009-11-06,12:02,0,Results of Meeting,,01008384,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01008384-2A571909
+PTM,2009-12-07,16:13,0,Funds Under Management November 2009,,01020228,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01020228-2A576024
+PTM,2010-01-08,16:54,0,Funds Under Management December 2009,,01028152,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01028152-2A579217
+PTM,2010-02-05,16:30,0,Funds Under Management January 2010,,01035406,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01035406-2A581725
+PTM,2010-02-19,16:35,1,Half Yearly Report and Accounts,,01039268,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01039268-2A583397
+PTM,2010-02-19,16:38,0,Analyst Briefing Half Year 2010 Presentation on 22-02-10,,01039270,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01039270-2A583398
+PTM,2010-03-05,16:19,0,Funds Under Management February 2010,,01044511,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01044511-2A585601
+PTM,2010-03-15,16:22,0,Change of Director`s Interest Notice,,01046916,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01046916-2A586501
+PTM,2010-03-23,16:22,0,Change of Director`s Interest Notice,,01049392,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01049392-2A587449
+PTM,2010-04-01,17:09,0,Change of Director`s Interest Notice,,01052381,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01052381-2A588562
+PTM,2010-04-09,16:03,0,Funds Under Management March 2010,,01053853,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01053853-2A589115
+PTM,2010-05-10,16:31,0,Funds Under Management April 2010,,01062780,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01062780-2A592205
+PTM,2010-05-24,15:02,0,Appendix 3B,,01066262,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01066262-2A593552
+PTM,2010-06-07,16:11,0,Funds Under Management May 2010,,01069959,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01069959-2A595028
+PTM,2010-07-08,16:30,0,Funds Under Management - June 2010,,01077975,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01077975-2A598235
+PTM,2010-07-28,17:02,0,Change of Director`s Interest Notice,,01082805,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01082805-2A599969
+PTM,2010-08-06,16:29,0,Funds Under Management - July 2010,,01086284,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01086284-2A601041
+PTM,2010-08-19,16:32,1,Preliminary Final Report,,01089754,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01089754-2A602491
+PTM,2010-08-20,10:35,0,Analyst Briefing - June 2010 Yearly Results,,01089966,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01089966-2A602590
+PTM,2010-09-07,16:36,0,Funds Under Management - August 2010,,01096038,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01096038-2A605082
+PTM,2010-09-16,13:32,0,Becoming a substantial holder,,01098659,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01098659-2A606112
+PTM,2010-09-28,16:25,0,Notice of Annual General Meeting/Proxy Form,,01102231,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01102231-2A607462
+PTM,2010-09-28,16:25,0,Annual Report to shareholders,,01102232,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01102232-2A607463
+PTM,2010-10-08,16:39,0,Funds Under Management - September 2010,,01106361,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01106361-2A608857
+PTM,2010-11-05,10:33,1,Chairman`s Address to Shareholders,,01117870,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01117870-2A612446
+PTM,2010-11-05,12:16,0,Results of Meeting,,01117920,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01117920-2A612474
+PTM,2010-11-05,12:17,0,Results of AGM - Proxy Votes,,01117921,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01117921-2A612475
+PTM,2010-11-05,12:19,0,Amended Constitution,,01117923,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01117923-2A612476
+PTM,2010-11-05,16:41,0,Funds Under Management - October 2010,,01118043,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01118043-2A612522
+PTM,2010-12-07,16:40,0,Funds Under Management - November 2010,,01130132,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01130132-2A616479
+PTM,2010-12-30,14:55,0,Securities Trading Policy,,01138581,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01138581-2A619642
+PTM,2011-01-10,16:47,0,Funds Under Management - December 2010,,01140649,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01140649-2A620368
+PTM,2011-02-07,16:23,0,Funds Under Management - January 2011,,01148778,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01148778-2A622954
+PTM,2011-02-18,16:10,1,Half Yearly Report and Accounts,,01152513,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01152513-2A624379
+PTM,2011-02-21,10:24,0,Analyst Briefing Half Year 2010 Presentation,,01152840,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01152840-2A624481
+PTM,2011-03-07,16:15,0,Funds Under Management - February 2011,,01159254,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01159254-2A626963
+PTM,2011-03-22,15:53,0,Change in substantial holding,,01164192,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01164192-2A628706
+PTM,2011-03-31,17:12,0,Director Appointment/Resignation,,01167018,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01167018-2A629835
+PTM,2011-03-31,17:12,0,Appendix 3Z,,01167019,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01167019-2A629836
+PTM,2011-03-31,17:15,0,Appendix 3X,,01167020,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01167020-2A629837
+PTM,2011-04-01,16:59,0,Amended Appendix 3X,,01167521,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01167521-2A630051
+PTM,2011-04-07,16:05,0,Funds Under Management - March 2011,,01169294,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01169294-2A630667
+PTM,2011-05-06,17:08,0,Funds Under Management - April 2011,,01178632,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01178632-2A633714
+PTM,2011-06-07,17:02,0,Funds Under Management - May 2011,,01187351,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01187351-2A637049
+PTM,2011-07-08,17:41,0,Funds Under Management - June 2011,,01196369,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01196369-2A640396
+PTM,2011-08-04,10:14,0,Correction of Factual Error in Australian Financial Review,,01204314,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01204314-2A643027
+PTM,2011-08-08,16:43,0,Funds Under Management - July 2011,,01205244,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01205244-2A643410
+PTM,2011-08-18,17:26,1,Preliminary Final Report,,01208559,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01208559-2A644871
+PTM,2011-08-19,09:45,0,Analyst Briefing - June 2011 Yearly Results,,01208725,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01208725-2A644943
+PTM,2011-09-07,17:06,0,Funds Under Management - August 2011,,01216010,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01216010-2A647904
+PTM,2011-09-29,14:56,0,Notice of Annual General Meeting/Proxy Form,,01223200,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01223200-2A650786
+PTM,2011-09-29,15:01,0,Annual Report 2011 to shareholders,,01223205,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01223205-2A650791
+PTM,2011-10-11,16:23,0,Funds Under Management - September 2011,,01227311,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01227311-2A652274
+PTM,2011-11-03,09:41,1,Chairman`s Address to Shareholders,,01237363,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01237363-2A655519
+PTM,2011-11-03,12:58,0,Results of Meeting,,01237496,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01237496-2A655562
+PTM,2011-11-04,16:44,0,Funds Under Management - October 2011,,01238009,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01238009-2A655759
+PTM,2011-11-16,14:34,0,Trading Policy,,01241632,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01241632-2A657067
+PTM,2011-12-07,16:40,1,Funds Under Management - November 2011,,01250842,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01250842-2A660188
+PTM,2012-01-09,16:54,0,Funds Under Management - December 2011,,01258479,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01258479-2A663310
+PTM,2012-01-09,17:01,1,Profit Update,,01258482,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01258482-2A663312
+PTM,2012-02-07,17:02,0,Funds Under Management - January 2012,,01266481,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01266481-2A666084
+PTM,2012-02-16,17:26,1,Half Yearly Report and Accounts,,01269258,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01269258-2A667239
+PTM,2012-02-17,08:58,0,Analyst Briefing Half Year 2011 Presentation,,01269380,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01269380-2A667293
+PTM,2012-03-07,16:48,0,Funds Under Management - February 2012,,01276664,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01276664-2A670490
+PTM,2012-04-10,16:40,0,Funds Under Management - March 2012,,01286299,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01286299-2A674408
+PTM,2012-05-07,14:42,0,Funds Under Management - April 2012,,01295119,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01295119-2A677780
+PTM,2012-06-07,16:42,0,Funds Under Management - May 2012,,01304044,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01304044-2A681699
+PTM,2012-06-28,15:12,0,Change in substantial holding,,01309552,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01309552-2A684191
+PTM,2012-07-09,17:08,0,Funds Under Management - June 2012,,01312712,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01312712-2A685604
+PTM,2012-07-10,14:16,1,Profit Update,,01312944,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01312944-2A685689
+PTM,2012-08-07,16:21,0,Funds Under Management - July 2012,,01321104,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01321104-2A688853
+PTM,2012-08-16,17:34,1,Preliminary Final Report,,01323678,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01323678-2A690116
+PTM,2012-08-17,10:08,0,Analyst Briefing - June 2012 Yearly Results,,01323845,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01323845-2A690209
+PTM,2012-09-07,16:10,0,Funds Under Management - August 2012,,01331408,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01331408-2A693644
+PTM,2012-09-28,11:29,0,Notice of Annual General Meeting/Proxy Form,,01338079,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01338079-2A697341
+PTM,2012-09-28,11:33,0,Annual Report 2012 to shareholders,,01338082,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01338082-2A697343
+PTM,2012-10-08,16:26,0,Funds Under Management - September 2012,,01341231,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01341231-2A698966
+PTM,2012-11-05,09:46,1,Chairman's Address to Shareholders,,01352890,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01352890-2A704696
+PTM,2012-11-05,12:53,0,Results of Meeting,,01352976,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01352976-2A704750
+PTM,2012-11-07,10:19,0,Funds Under Management - October 2012,,01353570,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01353570-2A705104
+PTM,2012-12-06,16:56,0,Funds Under Management - November 2012,,01364996,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01364996-2A711028
+PTM,2013-01-08,16:52,0,Funds Under Management - December 2012,,01372570,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01372570-2A715436
+PTM,2013-02-07,15:41,0,Funds Under Management - January 2013,,01380496,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01380496-2A719408
+PTM,2013-02-21,16:57,1,Half Yearly Report and Accounts,,01384497,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01384497-2A721747
+PTM,2013-02-22,09:22,0,Analyst Briefing Half Year 2012 Presentation,,01384674,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01384674-2A721853
+PTM,2013-03-07,16:28,0,Funds Under Management - February 2013,,01389651,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01389651-2A724926
+PTM,2013-04-08,16:28,0,Funds Under Management - March 2013,,01398151,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01398151-2A729634
+PTM,2013-04-12,13:59,0,Appendix 3Y,,01399531,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01399531-2A730423
+PTM,2013-05-07,16:22,0,Funds Under Management - April 2013,,01407098,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407098-2A734211
+PTM,2013-05-08,17:43,0,Appointment of CIO and new Board members,,01407508,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407508-2A734455
+PTM,2013-05-08,17:45,0,Appendix 3X,,01407510,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407510-2A734456
+PTM,2013-05-08,17:45,0,Appendix 3X,,01407511,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407511-2A734457
+PTM,2013-05-14,12:08,0,Appendix 3B,,01408818,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01408818-2A735252
+PTM,2013-05-16,12:48,0,Appendix 3B,,01409608,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01409608-2A735721
+PTM,2013-05-21,12:31,0,Appendix 3B,,01410721,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01410721-2A736372
+PTM,2013-05-22,14:09,0,Appendix 3B,,01411125,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01411125-2A736583
+PTM,2013-05-22,15:47,0,Appendix 3B,,01411181,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01411181-2A736616
+PTM,2013-06-07,16:05,0,Funds Under Management - May 2013,,01415736,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01415736-2A739276
+PTM,2013-06-24,14:06,0,Appendix 3B,,01419304,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01419304-2A741410
+PTM,2013-07-08,17:54,0,Funds Under Management - June 2013,,01423644,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01423644-2A744041
+PTM,2013-07-12,12:34,0,Ceasing to be a substantial holder,,01424721,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01424721-2A744679
+PTM,2013-08-07,17:09,0,Funds Under Management - July 2013,,01432041,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01432041-2A748516
+PTM,2013-08-15,17:28,1,Preliminary Final Report,,01434142,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01434142-2A749820
+PTM,2013-08-16,10:05,0,Analyst Briefing - June 2013 Yearly Results,,01434316,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01434316-2A749934
+PTM,2013-08-19,10:14,0,Appendix 3B,,01434778,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01434778-2A750201
+PTM,2013-09-09,16:10,0,Funds Under Management - August 2013,,01442170,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01442170-2A754806
+PTM,2013-09-16,12:22,0,Appendix 3B,,01444043,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01444043-2A755875
+PTM,2013-09-27,11:33,0,Annual Report 2013 to shareholders,,01447916,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01447916-2A758095
+PTM,2013-09-27,11:37,0,Notice of Annual General Meeting/Proxy Form,,01447923,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01447923-2A758097
+PTM,2013-10-08,16:25,0,Funds Under Management - September 2013,,01451430,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01451430-2A760018
+PTM,2013-10-22,14:09,0,Appendix 3B,,01455900,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01455900-2A762576
+PTM,2013-10-28,11:44,0,Appendix 3B,,01458239,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01458239-2A763798
+PTM,2013-10-31,09:47,0,Chairman's Address to Shareholders,,01460450,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01460450-2A764798
+PTM,2013-10-31,12:44,0,Results of Meeting,,01460702,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01460702-2A764907
+PTM,2013-11-07,16:44,0,Funds Under Management - October 2013,,01463602,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01463602-2A766472
+PTM,2013-11-11,13:15,0,Appendix 3B,,01464323,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01464323-2A766916
+PTM,2013-12-06,08:42,0,Funds Under Management - November 2013,,01474425,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01474425-2A772426
+PTM,2013-12-20,10:59,0,Appendix 3B,,01479078,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01479078-2A775339
+PTM,2014-01-08,16:41,0,Funds Under Management - December 2013,,01482284,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01482284-2A777340
+PTM,2014-02-07,17:02,0,Funds Under Management -January 2014,,01489753,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01489753-2A781365
+PTM,2014-02-20,16:59,1,Half Yearly Report and Accounts,,01493484,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01493484-2A783628
+PTM,2014-02-21,09:21,0,31 December 2013 Half -Yearly Analyst Briefing,,01493654,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01493654-2A783749
+PTM,2014-02-24,16:14,0,Appendix 3B,,01494477,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01494477-2A784239
+PTM,2014-02-24,16:48,0,Appendix 3B,,01494509,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01494509-2A784264
+PTM,2014-02-26,08:28,0,Appendix 3B,,01495142,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01495142-2A784646
+PTM,2014-02-26,17:07,0,Appendix 3B,,01495631,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01495631-2A784975
+PTM,2014-02-27,16:55,0,Appendix 3B,,01496218,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01496218-2A785365
+PTM,2014-02-28,16:45,0,Change of Director's Interest Notice,,01496937,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01496937-2A785802
+PTM,2014-02-28,17:15,0,Change of Director's Interest Notice,,01496987,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01496987-2A785832
+PTM,2014-03-03,12:01,0,Change of Director's Interest Notice,,01497363,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01497363-2A786016
+PTM,2014-03-07,16:16,0,Funds Under Management - February 2014,,01499017,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01499017-2A787188
+PTM,2014-03-27,09:04,0,Appendix 3B,,01504339,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01504339-2A790172
+PTM,2014-03-27,17:19,0,Appendix 3B,,01504598,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01504598-2A790356
+PTM,2014-03-28,16:52,0,Appendix 3B,,01504954,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01504954-2A790565
+PTM,2014-03-31,17:09,0,Appendix 3B,,01505371,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01505371-2A790793
+PTM,2014-04-04,16:33,0,Change of Director's Interest Notice,,01506969,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01506969-2A791688
+PTM,2014-04-07,11:21,0,Funds Under Management - March 2014,,01507210,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01507210-2A791824
+PTM,2014-04-08,16:43,0,Appendix 3B,,01507665,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01507665-2A792089
+PTM,2014-04-10,14:43,0,Appendix 3B,,01508267,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01508267-2A792434
+PTM,2014-04-17,14:40,0,Change of Director's Interest Notice,,01510240,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01510240-2A793499
+PTM,2014-05-07,16:15,0,Funds Under Management - April 2014,,01516007,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01516007-2A796236
+PTM,2014-05-12,15:25,0,Appendix 3B,,01517035,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01517035-2A796862
+PTM,2014-06-06,16:11,0,Funds Under Management - May 2014,,01523796,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01523796-2A800730
+PTM,2014-07-09,17:43,0,Funds Under Management - June 2014,,01532590,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01532590-2A806117
+PTM,2014-08-07,10:56,0,Funds Under Management - July 2014,,01540678,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01540678-2A810335
+PTM,2014-08-21,17:39,1,Preliminary Final Report,,01544983,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01544983-2A812989
+PTM,2014-08-22,09:56,0,Analyst Briefing - June 2014 Yearly Results,,01545172,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01545172-2A813115
+PTM,2014-09-05,12:01,0,Funds Under Management - August 2014,,01550520,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01550520-2A816479
+PTM,2014-09-18,09:28,0,Appendix 3B,,01553878,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01553878-2A818395
+PTM,2014-09-26,11:15,0,Notice of Annual General Meeting/Proxy Form,,01556491,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01556491-2A819953
+PTM,2014-09-26,11:15,0,2014 Annual Report to shareholders,,01556492,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01556492-2A819952
+PTM,2014-09-30,11:46,0,Appendix 3B,,01557514,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01557514-2A820497
+PTM,2014-10-01,09:01,0,Change of Director's Interest Notice,,01558264,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01558264-2A820798
+PTM,2014-10-08,16:45,0,Funds Under Management - September 2014,,01560486,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01560486-2A821992
+PTM,2014-10-23,08:58,0,Appendix 3B,,01565242,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01565242-2A824540
+PTM,2014-10-23,16:56,0,Appendix 3B,,01565632,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01565632-2A824751
+PTM,2014-10-24,15:33,0,Appendix 3B,,01566223,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01566223-2A825033
+PTM,2014-10-27,15:30,0,Appendix 3B,,01566846,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01566846-2A825295
+PTM,2014-10-29,10:03,0,Change of Director's Interest Notice,,01567829,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01567829-2A825755
+PTM,2014-10-29,15:31,0,Response to ASX query on Appendix 3Y,,01568061,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01568061-2A825877
+PTM,2014-10-30,18:06,0,Appendix 3B,,01568958,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01568958-2A826312
+PTM,2014-10-31,11:06,0,Appendix 3B,,01569387,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01569387-2A826516
+PTM,2014-10-31,17:15,0,Appendix 3B,,01570025,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01570025-2A826777
+PTM,2014-11-03,09:00,0,Change of Director's Interest Notice,,01570413,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01570413-2A826890
+PTM,2014-11-06,09:46,1,Chairman's Address to Shareholders,,01571608,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01571608-2A827670
+PTM,2014-11-06,14:07,0,Results of Meeting,,01571768,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01571768-2A827781
+PTM,2014-11-07,13:13,0,Funds Under Management - October 2014,,01572121,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01572121-2A827992
+PTM,2014-11-10,16:41,0,Appendix 3B,,01572665,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01572665-2A828306
+PTM,2014-11-12,16:33,0,Appendix 3B,,01573505,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01573505-2A828759
+PTM,2014-11-13,17:08,0,Appendix 3B,,01573941,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01573941-2A829042
+PTM,2014-11-17,17:43,0,Resignation of Portfolio Manager,,01574813,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01574813-2A829464
+PTM,2014-11-18,10:36,0,Change of Director's Interest Notice,,01575008,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01575008-2A829558
+PTM,2014-11-28,16:46,0,Appendix 3B,,01580203,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580203-2A832196
+PTM,2014-12-01,10:04,0,Change of Director's Interest Notice,,01580516,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580516-2A832333
+PTM,2014-12-05,15:04,0,Funds Under Management - November 2014,,01582456,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582456-2A833443
+PTM,2014-12-08,16:06,0,Appendix 3B,,01582921,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582921-2A833711
+PTM,2014-12-08,17:03,0,Appendix 3B,,01582947,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582947-2A833736
+PTM,2014-12-15,16:15,0,Change of Director's Interest Notice,,01584909,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01584909-2A834844
+PTM,2014-12-18,15:36,0,Appendix 3B,,01586256,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01586256-2A835569
+PTM,2014-12-19,16:23,0,Appendix 3B,,01586857,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01586857-2A835966
+PTM,2014-12-22,16:48,0,Appendix 3B,,01587406,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01587406-2A836276
+PTM,2014-12-23,16:38,0,Appendix 3B,,01587818,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01587818-2A836477
+PTM,2014-12-24,13:54,0,Change of Director's Interest Notice,,01588208,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588208-2A836709
+PTM,2014-12-24,13:55,0,Change of Director's Interest Notice,,01588209,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588209-2A836710
+PTM,2014-12-24,13:59,0,Appendix 3B,,01588213,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588213-2A836712
+PTM,2014-12-29,16:19,0,Appendix 3B,,01588582,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588582-2A836949
+PTM,2014-12-30,16:26,0,Appendix 3B,,01588772,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588772-2A837077
+PTM,2014-12-31,14:56,0,Appendix 3B,,01588970,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588970-2A837206
+PTM,2015-01-02,14:55,0,Change of Director's Interest Notice,,01589163,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01589163-2A837383
+PTM,2015-01-02,14:58,0,Change of Director's Interest Notice,,01589164,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01589164-2A837384
+PTM,2015-01-08,16:37,0,Funds Under Management - December 2014,,01590187,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01590187-2A838022
+PTM,2015-02-06,16:25,0,Funds Under Management - January 2015,,01597108,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01597108-2A841442
+PTM,2015-02-19,17:46,1,Half Yearly Report and Accounts,,01600666,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01600666-2A843531
+PTM,2015-02-20,09:04,0,31 December 2014 - Half-Yearly Analyst Briefing,,01600803,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01600803-2A843591
+PTM,2015-02-20,16:46,0,Re-issued 31 December 2014 - Half-Yearly Analyst Briefing,,01601047,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01601047-2A843756
+PTM,2015-02-23,16:30,0,Appendix 3B,,01601530,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01601530-2A844036
+PTM,2015-02-24,16:05,0,Appendix 3B,,01602041,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602041-2A844346
+PTM,2015-02-25,16:50,0,Appendix 3B,,01602680,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602680-2A844704
+PTM,2015-02-26,16:49,0,Appendix 3B,,01603311,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01603311-2A845110
+PTM,2015-02-27,16:43,0,Appendix 3B,,01603986,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01603986-2A845534
+PTM,2015-02-27,17:08,0,Change of Director's Interest Notice,,01604034,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01604034-2A845566
+PTM,2015-02-27,17:17,0,Change of Director's Interest Notice,,01604051,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01604051-2A845580
+PTM,2015-03-02,16:01,0,Change of Director's Interest Notice,,01604615,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01604615-2A845878
+PTM,2015-03-06,10:11,0,Funds Under Management - February 2015,,01606064,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01606064-2A846918
+PTM,2015-03-11,10:18,0,Appointment of Non-Executive Director,,01607153,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01607153-2A847539
+PTM,2015-03-11,10:37,0,Initial Director's Interest Notice,,01607164,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01607164-2A847543
+PTM,2015-03-17,16:54,0,Appendix 3B,,01609274,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01609274-2A848653
+PTM,2015-03-18,16:58,0,Appendix 3B,,01609590,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01609590-2A848823
+PTM,2015-03-19,16:52,0,Appendix 3B,,01609907,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01609907-2A849012
+PTM,2015-03-20,16:53,0,Appendix 3B,,01610235,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01610235-2A849187
+PTM,2015-03-23,15:48,0,Change of Director's Interest Notice,,01610591,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01610591-2A849380
+PTM,2015-03-23,16:07,0,Departure of Executive Director,,01610598,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01610598-2A849386
+PTM,2015-03-23,16:53,0,Final Director's Interest Notice,,01610634,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01610634-2A849415
+PTM,2015-04-09,12:23,0,Funds Under Management - March 2015,,01614965,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01614965-2A852115
+PTM,2015-04-13,16:53,0,Appendix 3B,,01615743,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01615743-2A852591
+PTM,2015-04-14,16:56,0,Appendix 3B,,01616062,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01616062-2A852772
+PTM,2015-04-15,16:36,0,Appendix 3B,,01616367,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01616367-2A852933
+PTM,2015-04-16,16:35,0,Appendix 3B,,01616692,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01616692-2A853146
+PTM,2015-04-17,16:41,0,Appendix 3B,,01617014,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01617014-2A853328
+PTM,2015-04-20,15:18,0,Change of Director's Interest Notice,,01617322,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01617322-2A853498
+PTM,2015-04-20,16:41,0,Appendix 3B,,01617371,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01617371-2A853538
+PTM,2015-04-22,10:45,0,Change of Director's Interest Notice,,01617981,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01617981-2A853911
+PTM,2015-04-22,11:21,0,Revised Change of Director's Interest Notice,,01617993,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01617993-2A853919
+PTM,2015-04-23,15:45,0,Change in substantial holding notices,,01618435,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01618435-2A854184
+PTM,2015-04-28,16:34,0,Appendix 3B,,01619643,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01619643-2A854815
+PTM,2015-04-29,11:43,0,Change of Director's Interest Notice,,01620045,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01620045-2A854987
+PTM,2015-05-07,16:45,0,Funds Under Management - April 2015,,01623443,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01623443-2A856673
+PTM,2015-05-13,12:05,0,Platinum Asset Management Ltd Board /management changes,,01624853,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01624853-2A857492
+PTM,2015-05-18,17:01,0,Appendix 3B,,01626155,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01626155-2A858426
+PTM,2015-05-19,16:51,0,Appendix 3B,,01626522,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01626522-2A858635
+PTM,2015-05-21,16:47,0,Appendix 3B,,01627215,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01627215-2A859034
+PTM,2015-05-22,16:12,0,Change in substantial holding,,01627544,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01627544-2A859219
+PTM,2015-05-22,16:23,0,Change in substantial holding,,01627555,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01627555-2A859224
+PTM,2015-05-22,16:47,0,Change of Director's Interest Notice,,01627580,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01627580-2A859240
+PTM,2015-05-25,14:57,0,Revised Director's Interest Notice,,01627923,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01627923-2A859437
+PTM,2015-05-28,14:58,0,Appendix 3B,,01629088,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01629088-2A860087
+PTM,2015-06-05,15:03,0,Funds Under Management - May 2015,,01631329,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01631329-2A861382
+PTM,2015-06-09,11:28,0,Appendix 3B,,01631788,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01631788-2A861612
+PTM,2015-06-10,17:09,1,Intention to launch new listed investment company,,01632283,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01632283-2A861897
+PTM,2015-07-10,13:32,0,Funds Under Management - June 2015,,01640546,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01640546-2A866991
+PTM,2015-07-10,16:51,0,Syndicate brokers for new Asian listed investment company,,01640648,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01640648-2A867047
+PTM,2015-07-27,17:47,0,Platinum Asia Investments Limited Prospectus Lodged,,01644270,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01644270-2A869037
+PTM,2015-08-07,14:56,0,Funds Under Management - July 2015,,01648754,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01648754-2A871276
+PTM,2015-08-11,16:10,0,Initial Director's Interest Notice,,01649532,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01649532-2A871775
+PTM,2015-08-19,17:30,1,PAI minimum equity raising reached,,01652137,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01652137-2A873329
+PTM,2015-08-20,18:14,1,Preliminary Final Report,,01652692,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01652692-2A873669
+PTM,2015-08-20,18:14,0,Dividend/Distribution - PTM,,01652693,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01652693-2A873670
+PTM,2015-08-21,08:59,0,Analyst Briefing - June 2015 Yearly Results,,01652853,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01652853-2A873763
+PTM,2015-08-21,11:43,0,Changes to Platinum Capital Limited (PMC) Board,,01653014,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01653014-2A873869
+PTM,2015-09-01,10:22,0,Update - Dividend/Distribution - PTM,,01657643,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01657643-2A876633
+PTM,2015-09-07,16:53,0,Funds Under Management - August 2015,,01659534,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01659534-2A877862
+PTM,2015-09-14,16:12,0,Platinum Asset Management Limited closes IPO,,01661503,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01661503-2A878938
+PTM,2015-09-22,12:45,0,Annual Report to shareholders,,01664004,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664004-2A880360
+PTM,2015-09-22,12:53,0,Appendix 4G,,01664007,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664007-2A880361
+PTM,2015-09-25,13:47,0,Notice of Annual General Meeting/Proxy Form,,01665451,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01665451-2A881187
+PTM,2015-10-08,16:41,0,Funds Under Management - September 2015,,01670176,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01670176-2A883811
+PTM,2015-11-05,09:55,1,Chairman's Address to Shareholders,,01681893,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01681893-2A889872
+PTM,2015-11-05,14:41,0,Results of Meeting,,01682007,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01682007-2A889962
+PTM,2015-11-06,15:23,0,Funds Under Management - October 2015,,01682412,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01682412-2A890245
+PTM,2015-11-19,15:09,0,Launch of New UCITS Funds,,01686905,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01686905-2A892736
+PTM,2015-12-07,15:50,0,Funds Under Management - November 2015,,01693797,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01693797-2A896322
+PTM,2016-01-08,16:20,0,Funds Under Management - December 2015,,01702148,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01702148-2A901307
+PTM,2016-02-05,17:18,0,Funds Under Management - January 2016,,01709547,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01709547-2A905047
+PTM,2016-02-25,12:51,1,Half Yearly Report and Accounts,,01716007,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01716007-2A908785
+PTM,2016-02-25,13:26,0,Dividend/Distribution - PTM,,01716013,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01716013-2A908792
+PTM,2016-02-26,09:04,0,31 December 2015 - Half Yearly Analyst Briefing,,01716457,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01716457-2A909054
+PTM,2016-03-03,15:32,0,Update - Dividend/Distribution - PTM,,01719109,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01719109-2A910592
+PTM,2016-03-07,16:44,0,Funds Under Management - February 2016,,01720080,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01720080-2A911199
+PTM,2016-04-08,11:22,0,Funds Under Management - March 2016,,01729681,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01729681-2A916673
+PTM,2016-05-05,09:46,0,Corporate Governance Statement,,01738154,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01738154-2A920998
+PTM,2016-05-06,16:18,0,Funds Under Management - April 2016,,01738728,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01738728-2A921325
+PTM,2016-06-07,15:59,0,Funds Under Management - May 2016,,01747054,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01747054-2A954844
+PTM,2016-06-28,12:56,0,Appendix 3B,,01752426,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01752426-2A957819
+PTM,2016-06-28,13:07,0,Change of Director's Interest Notice,,01752431,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01752431-2A957820
+PTM,2016-07-11,18:15,0,Funds Under Management - June 2016,,01756604,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01756604-2A960295
+PTM,2016-07-29,16:47,0,Company Secretary Appointment/Resignation,,01762565,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01762565-2A963246
+PTM,2016-08-05,16:37,0,Funds Under Management - July 2016,,01764818,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01764818-2A964389
+PTM,2016-08-25,14:45,0,Director Renewal,,01771570,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01771570-2A968278
+PTM,2016-08-25,14:51,1,Preliminary Final Report,,01771575,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01771575-2A968280
+PTM,2016-08-25,15:34,0,Dividend/Distribution - PTM,,01771599,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01771599-2A968303
+PTM,2016-08-26,08:31,0,Analyst Briefing - June 2016 Yearly Results,,01771894,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01771894-2A968490
+PTM,2016-09-01,14:15,0,Update - Dividend/Distribution - PTM,,01774999,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01774999-2A970156
+PTM,2016-09-08,09:18,0,Funds Under Management - August 2016,,01776998,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01776998-2A971392
+PTM,2016-09-13,16:39,1,Announcement of buy-back - Appendix 3C,,01778503,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01778503-2A972184
+PTM,2016-09-22,13:36,0,Changes to the Board,,01781386,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781386-2A973748
+PTM,2016-09-22,13:40,0,Final Director's Interest Notice,,01781388,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781388-2A973749
+PTM,2016-09-22,13:43,0,Initial Director's Interest Notice,,01781389,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781389-2A973751
+PTM,2016-09-22,14:09,0,Annual Report to shareholders,,01781399,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781399-2A973759
+PTM,2016-09-22,14:14,0,Appendix 4G and Corporate Governance Statement 2016,,01781400,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781400-2A973761
+PTM,2016-09-27,16:05,0,Notice of General Meeting/Proxy Form,,01782957,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01782957-2A974606
+PTM,2016-10-10,17:15,0,Funds Under Management - September 2016,,01787939,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01787939-2A977315
+PTM,2016-10-17,10:00,0,Company Secretary Appointment/Resignation,,01790099,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01790099-2A978500
+PTM,2016-11-07,17:15,0,Funds Under Management - October 2016,,01799560,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01799560-2A983084
+PTM,2016-11-17,09:44,1,Chairman's Address to Shareholders,,01802960,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01802960-2A984891
+PTM,2016-11-17,13:50,0,2016 AGM Presentation Slides,,01803115,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01803115-2A984960
+PTM,2016-11-17,13:54,0,Results of Meeting,,01803119,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01803119-2A984963
+PTM,2016-12-07,16:44,0,Funds Under Management - November 2016,,01810863,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01810863-2A988748
+PTM,2017-01-09,16:41,0,Funds Under Management - December 2016,,01818678,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01818678-2A993161
+PTM,2017-02-07,18:17,0,Funds Under Management - January 2017,,01826356,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01826356-2A996982
+PTM,2017-02-23,16:17,1,Half Yearly Report and Accounts,,01831797,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01831797-2A1000145
+PTM,2017-02-23,16:23,0,Dividend/Distribution - PTM,,01831805,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01831805-2A1000149
+PTM,2017-02-24,08:44,0,31 December 2016 - Half Yearly Analyst Briefing,,01832085,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01832085-2A1000305
+PTM,2017-03-02,14:14,0,Update - Dividend/Distribution - PTM,,01835319,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01835319-2A1002113
+PTM,2017-03-07,17:18,0,Funds Under Management - February 2017,,01836696,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01836696-2A1003025
+PTM,2017-04-07,17:30,0,Funds Under Management - March 2017,,01846369,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01846369-2A1008366
+PTM,2017-04-19,09:11,0,Manager Transfers Options in PAI,,01848702,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01848702-2A1009702
+PTM,2017-04-28,09:39,1,PTM announces new ETMF's and changes to product fees,,01851551,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01851551-2A1011203
+PTM,2017-05-05,16:53,0,Funds Under Management - April 2017,,01855055,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01855055-2A1012957
+PTM,2017-05-09,14:21,0,Manager Transfers Additional Options in PAI,,01855875,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01855875-2A1013422
+PTM,2017-05-11,08:57,0,Manager intends to sell PAI shares & exercise options,,01856453,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01856453-2A1013737
+PTM,2017-05-12,15:51,1,Manager sells PAI shares & exercises options,,01857005,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01857005-2A1014061
+PTM,2017-06-07,17:03,0,Funds Under Management - May 2017,,01863881,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01863881-2A1017920
+PTM,2017-06-19,10:33,0,Retirement of Non-Executive Director,,01866384,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01866384-2A1019296
+PTM,2017-06-19,10:38,0,Final Director's Interest Notice,,01866386,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01866386-2A1019297
+PTM,2017-06-26,15:31,0,Appendix 3B,,01868543,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01868543-2A1020587
+PTM,2017-07-10,16:31,0,Funds Under Management - June 2017,,01873058,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01873058-2A1023645
+PTM,2017-08-07,17:15,0,Funds Under Management - July 2017,,01881509,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01881509-2A1028021
+PTM,2017-08-23,15:01,0,Launch of Platinum Quoted Managed Funds,,01887047,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01887047-2A1031168
+PTM,2017-08-24,16:18,1,Preliminary Final Report,,01887855,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01887855-2A1031647
+PTM,2017-08-24,16:21,0,Dividend/Distribution - PTM,,01887861,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01887861-2A1031652
+PTM,2017-08-25,08:39,0,Analyst Briefing - June 2017 Yearly Results,,01888114,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01888114-2A1031810
+PTM,2017-08-30,11:50,0,Change of Director's Interest Notice,,01890186,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01890186-2A1032924
+PTM,2017-08-31,17:08,0,Update - Dividend/Distribution - PTM,,01891339,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01891339-2A1033542
+PTM,2017-09-07,16:51,0,Funds Under Management - August 2017,,01893858,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01893858-2A1034956
+PTM,2017-09-12,15:55,1,Announcement of buy-back - Appendix 3C,,01895206,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01895206-2A1035708
+PTM,2017-09-14,17:42,0,Successful Launch of Quoted Managed Funds,,01896259,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01896259-2A1036292
+PTM,2017-09-22,09:05,0,Annual Report to shareholders,,01898794,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898794-2A1037646
+PTM,2017-09-22,09:07,0,Appendix 4G and Corporate Governance Statement 2017,,01898805,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898805-2A1037653
+PTM,2017-09-28,12:41,0,Notice of Annual General Meeting/Proxy Form,,01901159,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01901159-2A1039061
+PTM,2017-10-10,15:29,0,Funds Under Management - September 2017,,01906350,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01906350-2A1042051
+PTM,2017-10-12,16:55,0,Change of Director's Interest Notice,,01907337,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01907337-2A1042598
+PTM,2017-10-16,16:37,1,Appointment of New US Distributor,,01908428,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01908428-2A1043152
+PTM,2017-10-19,14:15,0,Change of Director's Interest Notice,,01909894,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01909894-2A1043948
+PTM,2017-11-07,16:17,0,Funds Under Management - October 2017,,01918811,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01918811-2A1048036
+PTM,2017-11-16,09:59,1,Chairman's Address to Shareholders,,01922089,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01922089-2A1049739
+PTM,2017-11-16,12:13,0,2017 AGM Presentation Slides,,01922211,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01922211-2A1049812
+PTM,2017-11-16,12:50,0,Results of Meeting,,01922235,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01922235-2A1049824
+PTM,2017-12-07,16:21,0,Funds Under Management - November 2017,,01931552,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01931552-2A1054313
+PTM,2017-12-13,16:43,1,Platinum intends to reduce its investment in PAI,,01933583,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01933583-2A1055481
+PTM,2017-12-14,10:12,0,Platinum reduces investment in PAI,,01933860,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01933860-2A1055623
+PTM,2018-01-08,18:03,0,Funds Under Management - December 2017,,01939847,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01939847-2A1059224
+PTM,2018-02-07,17:40,0,Funds Under Management - January 2018,,01948608,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01948608-2A1063543
+PTM,2018-02-22,16:14,1,Andrew Clifford to be appointed CEO from 1 July 2018,,01953961,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953961-2A1066579
+PTM,2018-02-22,16:21,1,Half Yearly Report and Accounts,,01953969,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953969-2A1066583
+PTM,2018-02-22,16:27,0,Dividend/Distribution - PTM,,01953980,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953980-2A1066592
+PTM,2018-02-23,08:45,0,31 December 2017 - Half Yearly Analyst Briefing,,01954208,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01954208-2A1066717
+PTM,2018-02-27,14:53,0,Revised Securities Trading Policy,,01955847,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01955847-2A1067599
+PTM,2018-02-28,11:02,0,Change of Director's Interest Notice,,01956508,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01956508-2A1067958
+PTM,2018-03-02,15:05,0,Update - Dividend/Distribution - PTM,,01958049,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01958049-2A1068854
+PTM,2018-03-07,16:20,0,Funds Under Management - February 2018,,01959494,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01959494-2A1069750
+PTM,2018-03-29,08:29,0,Appointment of new non-executive director,,01966473,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01966473-2A1073730
+PTM,2018-04-03,10:16,0,Initial Director's Interest Notice,,01967419,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01967419-2A1074232
+PTM,2018-04-09,16:45,0,Funds Under Management - March 2018,,01969459,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01969459-2A1075490
+PTM,2018-04-18,16:36,0,Change of Director's Interest Notice,,01972501,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01972501-2A1077007
+PTM,2018-04-18,16:45,0,Appendix 3B,,01972508,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01972508-2A1077012
+PTM,2018-05-07,17:01,0,Funds Under Management - April 2018,,01979327,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01979327-2A1080323
+PTM,2018-06-07,17:10,0,Funds Under Management - May 2018,,01988802,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01988802-2A1085407
+PTM,2018-06-22,16:16,0,Appendix 3B,,01993035,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01993035-2A1087726
+PTM,2018-06-28,14:51,0,CEO - key employment terms and remuneration package,,01994759,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01994759-2A1088802
+PTM,2018-07-09,18:12,0,Funds Under Management - June 2018,,01998137,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01998137-2A1090949
+PTM,2018-07-30,09:43,0,Appointment of Mr Tim Trumper to the Board,,02003491,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02003491-2A1093616
+PTM,2018-08-03,09:14,0,Initial Director's Interest Notice,,02006045,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02006045-2A1094661
+PTM,2018-08-07,16:49,0,Funds Under Management - July 2018,,02007232,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02007232-2A1095416
+PTM,2018-08-23,16:08,1,Preliminary Final Report,,02013224,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02013224-2A1098881
+PTM,2018-08-23,16:19,0,Dividend/Distribution - PTM,,02013232,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02013232-2A1098885
+PTM,2018-08-24,08:44,1,Analyst Briefing - June 2018 Yearly Results,,02013478,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02013478-2A1099027
+PTM,2018-08-31,15:11,0,Update - Dividend/Distribution - PTM,,02017401,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02017401-2A1101174
+PTM,2018-09-10,09:34,0,Funds Under Management - August 2018,,02020507,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02020507-2A1102984
+PTM,2018-09-12,14:26,1,Extension of On-Market share Buy-Back,,02021627,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02021627-2A1103589
+PTM,2018-09-21,11:35,0,Annual Report to shareholders,,02024972,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02024972-2A1105343
+PTM,2018-09-21,11:39,0,Appendix 4G and Corporate Governance Statement 2018,,02024973,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02024973-2A1105348
+PTM,2018-09-28,14:04,0,Notice of Annual General Meeting/Proxy Form,,02028237,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02028237-2A1107090
+PTM,2018-10-08,17:04,0,Funds Under Management - September 2018,,02031905,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02031905-2A1109240
+PTM,2018-11-08,09:30,0,Funds Under Management - October 2018,,02045516,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02045516-2A1116304
+PTM,2018-11-15,09:44,1,Chairman's Address to Shareholders,,02048103,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02048103-2A1117808
+PTM,2018-11-15,13:13,1,2018 AGM Presentation Slides,,02048275,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02048275-2A1117920
+PTM,2018-11-15,13:38,0,Results of Meeting,,02048284,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02048284-2A1117928
+PTM,2018-12-07,17:03,0,Funds Under Management - November 2018,,02057858,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02057858-2A1122842
+PTM,2019-01-08,17:09,0,Funds Under Management - December 2018,,02065490,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02065490-2A1127380
+PTM,2019-01-08,17:29,1,Investment Income and Performance Fee Update,,02065494,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02065494-2A1127384
+PTM,2019-02-07,18:02,0,Funds Under Management - January 2019,,02073591,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02073591-2A1131483
+PTM,2019-02-21,16:26,1,Half Yearly Report and Accounts,,02078238,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02078238-2A1134127
+PTM,2019-02-21,16:31,0,Dividend/Distribution - PTM,,02078239,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02078239-2A1134129
+PTM,2019-02-22,08:56,1,31 December 2018 - Half Yearly Analyst Briefing,,02078494,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02078494-2A1134254
+PTM,2019-03-01,13:58,0,Update - Dividend/Distribution - PTM,,02082401,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02082401-2A1136456
+PTM,2019-03-07,16:17,0,Funds Under Management - February 2019,,02084263,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02084263-2A1137675
+PTM,2019-03-19,18:24,1,Partial sale of shares by Controller,,02088051,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02088051-2A1139799
+PTM,2019-03-20,09:27,0,PTM Cleansing Notice,,02088203,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02088203-2A1139895
+PTM,2019-03-20,09:29,0,K Neilson Cleansing Notice,,02088206,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02088206-2A1139897
+PTM,2019-03-21,18:49,0,Becoming a substantial holder,,02088861,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02088861-2A1140199
+PTM,2019-03-22,10:10,1,Change in substantial holding,,02089033,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02089033-2A1140286
+PTM,2019-03-22,10:11,1,Change in substantial holding,,02089034,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02089034-2A1140287
+PTM,2019-03-22,13:55,0,Appendix 3Y,,02089115,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02089115-2A1140367
+PTM,2019-03-26,18:17,0,Ceasing to be a substantial holder,,02090061,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02090061-2A1140935
+PTM,2019-04-05,17:28,0,Funds Under Management - March 2019,,02093934,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02093934-2A1143300
+PTM,2019-05-07,17:50,1,Funds Under Management - April 2019,,02103601,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02103601-2A1148295
+PTM,2019-06-03,09:22,0,Change of Director's Interest Notice,,02110865,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02110865-2A1152248
+PTM,2019-06-07,16:17,0,Funds Under Management - May 2019,,02112649,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02112649-2A1153392
+PTM,2019-06-21,16:22,0,Appendix 3B,,02116400,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02116400-2A1155442
+PTM,2019-06-27,15:22,0,Change of Director's Interest Notice,,02118095,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02118095-2A1156581
+PTM,2019-06-27,15:23,0,Change of Director's Interest Notice,,02118096,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02118096-2A1156582
+PTM,2019-07-09,18:02,1,Funds Under Management - June 2019,,02121955,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02121955-2A1159158
+PTM,2019-08-07,18:38,1,Funds Under Management - July 2019,,02131494,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02131494-2A1164140
+PTM,2019-08-20,16:28,1,Preliminary Final Report,,02135720,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135720-2A1166593
+PTM,2019-08-20,16:35,0,Dividend/Distribution - PTM,,02135727,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135727-2A1166597
+PTM,2019-08-21,08:33,1,Analyst Briefing - June 2019 Yearly Results,,02135964,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135964-2A1166723
+PTM,2019-08-28,13:18,0,Update - Dividend/Distribution - PTM,,02139670,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02139670-2A1168897
+PTM,2019-09-06,18:50,1,Funds Under Management - August 2019,,02144522,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02144522-2A1171712
+PTM,2019-09-16,11:31,0,Annual Report to shareholders,,02147235,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02147235-2A1173176
+PTM,2019-09-16,11:31,0,Appendix 4G and Corporate Governance Statement 2019,,02147236,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02147236-2A1173179
+PTM,2019-09-17,15:42,1,Extension of On-Market Share Buy-Back,,02147896,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02147896-2A1173573
+PTM,2019-10-04,09:24,0,CEO - changes to variable remuneration terms,,02155636,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02155636-2A1177830
+PTM,2019-10-08,14:28,0,Notice of Annual General Meeting/Proxy Form,,02156630,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02156630-2A1178396
+PTM,2019-10-08,17:28,1,Funds Under Management - September 2019,,02156739,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02156739-2A1178484
+PTM,2019-11-07,17:19,1,Funds Under Management - October 2019,,02170455,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02170455-2A1185320
+PTM,2019-11-20,09:32,1,Chairman's Address to Shareholders,,02174982,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02174982-2A1187710
+PTM,2019-11-20,13:23,1,2019 AGM Presentation Slides,,02175194,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02175194-2A1187819
+PTM,2019-11-20,13:27,0,Results of Meeting,,02175195,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02175195-2A1187820
+PTM,2019-12-06,17:40,1,Funds Under Management - November 2019,,02183110,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02183110-2A1191783
+PTM,2019-12-17,09:54,0,Appendix 3B,,02186321,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02186321-2A1193473
+PTM,2020-01-08,17:28,1,Funds Under Management - December 2019,,02191640,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02191640-2A1197039
+PTM,2020-02-07,18:24,1,Funds Under Management - January 2020,,02200429,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02200429-2A1205306
+PTM,2020-02-21,16:30,1,Half Yearly Report and Accounts,,02205354,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02205354-2A1208057
+PTM,2020-02-21,16:34,0,Dividend/Distribution - PTM,,02205362,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02205362-2A1208067
+PTM,2020-02-24,08:37,1,31 December 2019 - Half Yearly Analyst Briefing,,02205595,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02205595-2A1208181
+PTM,2020-03-03,14:55,0,Update - Dividend/Distribution - PTM,,02210241,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02210241-2A1211015
+PTM,2020-03-05,15:22,0,Update - Dividend/Distribution - PTM,,02211097,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02211097-2A1211566
+PTM,2020-03-06,17:22,0,Funds Under Management - February 2020,,02211619,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02211619-2A1211931
+PTM,2020-04-07,19:06,1,Funds Under Management - March 2020,,02223267,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02223267-2A1219020
+PTM,2020-05-07,19:17,1,Funds Under Management - April 2020,,02233434,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02233434-2A1224562
+PTM,2020-06-05,16:17,1,Funds Under Management - May 2020,,02242241,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02242241-2A1229487
+PTM,2020-06-22,17:30,0,Appendix 3G,,02246805,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02246805-2A1231869
+PTM,2020-06-26,10:08,0,Change of Director's Interest Notice,,02248435,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02248435-2A1232929
+PTM,2020-06-26,10:09,0,Change of Director's Interest Notice,,02248436,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02248436-2A1232930
+PTM,2020-07-10,17:35,1,Funds Under Management - June 2020,,02254030,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02254030-2A1236387
+PTM,2020-08-07,17:41,1,Funds Under Management - July 2020,,02264540,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02264540-2A1241379
+PTM,2020-08-17,09:28,1,K Neilson transitions to Non-Exec role. New Chair appointed.,,02267337,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02267337-2A1242825
+PTM,2020-08-26,16:26,1,Preliminary Final Report,,02272226,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02272226-2A1245458
+PTM,2020-08-26,16:30,0,Dividend/Distribution - PTM,,02272235,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02272235-2A1245469
+PTM,2020-08-26,16:35,0,Appendix 4G and Corporate Governance Statement 2020,,02272238,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02272238-2A1245472
+PTM,2020-08-27,09:01,1,Analyst Briefing - June 2020 Yearly Results,,02272638,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02272638-2A1245648
+PTM,2020-09-03,09:48,0,Initial Director's Interest Notice,,02276814,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02276814-2A1247811
+PTM,2020-09-04,15:16,0,Update - Dividend/Distribution - PTM,,02277502,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02277502-2A1248280
+PTM,2020-09-07,17:29,1,Funds Under Management - August 2020,,02278165,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02278165-2A1248617
+PTM,2020-09-16,17:26,1,Extension of on-market share buy-back,,02281710,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02281710-2A1250329
+PTM,2020-09-21,11:03,0,Annual Report to shareholders,,02283174,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02283174-2A1250996
+PTM,2020-10-08,17:48,1,Funds Under Management - September 2020,,02291708,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02291708-2A1255471
+PTM,2020-10-15,08:40,0,Notice of Annual General Meeting/Proxy Form,,02293993,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02293993-2A1256486
+PTM,2020-11-06,19:10,1,Funds Under Management - October 2020,,02305981,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02305981-2A1262227
+PTM,2020-11-20,09:31,1,Chairman's Address to Shareholders,,02311426,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02311426-2A1264998
+PTM,2020-11-20,11:22,0,Change of Auditor,,02311534,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02311534-2A1265040
+PTM,2020-11-20,11:24,0,AGM Slides,,02311535,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02311535-2A1265042
+PTM,2020-11-20,11:50,0,Results of Meeting,,02311551,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02311551-2A1265055
+PTM,2020-11-24,13:23,0,Final Director's Interest Notice,,02312841,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02312841-2A1265628
+PTM,2020-12-07,16:41,1,Funds Under Management - November 2020,,02319211,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02319211-2A1268715
+PTM,2020-12-29,09:02,0,Resignation of Portfolio Manager,,02326939,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02326939-2A1272554
+PTM,2021-01-08,15:30,1,Funds Under Management - December 2020,,02329313,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02329313-2A1274356
+PTM,2021-02-01,16:22,0,Appointment of Co-CIO and Co-Portfolio Managers,,02336636,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02336636-2A1277841
+PTM,2021-02-05,16:42,1,Funds Under Management - January 2021,,02338483,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02338483-2A1278936
+PTM,2021-02-23,17:07,1,Half Yearly Report and Accounts,,02344994,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02344994-2A1282348
+PTM,2021-02-23,17:10,0,Dividend/Distribution - PTM,,02344998,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02344998-2A1282354
+PTM,2021-02-24,08:23,1,31 December 2020 - Half Yearly Analyst Briefing,,02345238,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02345238-2A1282479
+PTM,2021-03-03,12:15,0,Update - Dividend/Distribution - PTM,,02349422,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02349422-2A1284754
+PTM,2021-03-05,16:28,1,Funds Under Management - February,,02350508,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02350508-2A1285430
+PTM,2021-03-23,11:04,0,Financial Calendar to 31 December 2021,,02356465,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02356465-2A1288619
+PTM,2021-04-09,16:07,1,Funds Under Management - March,,02362173,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02362173-2A1291948
+PTM,2021-05-07,16:14,1,Funds Under Management - April,,02372744,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02372744-2A1297142
+PTM,2021-06-07,17:30,1,Funds Under Management - May,,02382548,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02382548-2A1302461
+PTM,2021-06-16,12:56,0,Change of Director's Interest Notice,,02385116,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02385116-2A1303760
+PTM,2021-06-23,09:48,0,Response to Appendix 3Y Query,,02387163,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02387163-2A1304848
+PTM,2021-06-25,15:48,0,Notification regarding unquoted securities - PTM,,02388212,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02388212-2A1305520
+PTM,2021-06-25,15:55,0,Change of Director's Interest Notice,,02388219,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02388219-2A1305525
+PTM,2021-06-25,15:56,0,Change of Director's Interest Notice,,02388220,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02388220-2A1305526
+PTM,2021-07-12,16:21,1,Funds Under Management - June,,02394487,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02394487-2A1309450
+PTM,2021-07-13,09:54,0,Notification regarding unquoted securities - PTM,,02394743,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02394743-2A1309583
+PTM,2021-07-14,11:01,0,Notification of cessation of securities - PTM,,02395240,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02395240-2A1309804
+PTM,2021-08-06,16:09,1,Funds Under Management - July,,02404555,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02404555-2A1314342
+PTM,2021-08-25,18:44,1,Preliminary Final Report,,02412166,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02412166-2A1318419
+PTM,2021-08-25,18:47,1,Analyst Briefing - June 2021 Yearly Results,,02412168,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02412168-2A1318424
+PTM,2021-08-25,18:47,0,Appendix 4G and Corporate Governance Statement,,02412169,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02412169-2A1318420
+PTM,2021-08-25,18:47,0,Dividend/Distribution - PTM,,02412170,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02412170-2A1318422
+PTM,2021-08-25,18:48,1,Corporate Sustainability Report Statement,,02412171,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02412171-2A1318423
+PTM,2021-09-03,16:09,0,Update - Dividend/Distribution - PTM,,02417634,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02417634-2A1321350
+PTM,2021-09-07,16:08,1,Funds Under Management - August,,02418713,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02418713-2A1322013
+PTM,2021-09-16,16:21,0,Annual Report to shareholders,,02422353,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02422353-2A1323831
+PTM,2021-09-17,15:27,1,Announcement of buy-back,,02422964,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02422964-2A1324165
+PTM,2021-09-17,15:27,0,Notification of buy-back - PTM,,02422965,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02422965-2A1324168
+PTM,2021-10-01,08:46,0,Change in substantial holding,,02429754,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02429754-2A1327696
+PTM,2021-10-06,10:17,0,Change of Director's Interest Notice,,02431894,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02431894-2A1328984
+PTM,2021-10-08,16:08,1,Funds Under Management - September,,02433399,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02433399-2A1329900
+PTM,2021-10-15,09:28,0,Director Appointment/Resignation,,02436135,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436135-2A1331210
+PTM,2021-10-15,09:32,0,Notice of Annual General Meeting/Proxy Form,,02436139,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436139-2A1331214
+PTM,2021-10-15,09:47,0,Ceasing to be a substantial holder,,02436159,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436159-2A1331224
+PTM,2021-10-15,11:57,0,Notification regarding unquoted securities - PTM,,02436280,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436280-2A1331288
+PTM,2021-10-15,12:19,0,Notification regarding unquoted securities - PTM,,02436292,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436292-2A1331295
+PTM,2021-10-15,17:37,0,Becoming a substantial holder,,02436535,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436535-2A1331419
+PTM,2021-10-20,17:58,0,Ceasing to be a substantial holder,,02438499,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02438499-2A1332336
+PTM,2021-10-25,08:10,0,Becoming a substantial holder,,02440119,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02440119-2A1333082
+PTM,2021-11-05,16:14,1,Funds Under Management - October,,02448317,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02448317-2A1336929
+PTM,2021-11-09,08:13,0,Ceasing to be a substantial holder,,02449172,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02449172-2A1337345
+PTM,2021-11-10,08:26,0,Becoming a substantial holder,,02449738,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02449738-2A1337601
+PTM,2021-11-11,18:41,0,Ceasing to be a substantial holder,,02451036,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02451036-2A1338296
+PTM,2021-11-15,11:21,1,2021 Annual General Meeting Withdrawal of Resolution 5,,02452141,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02452141-2A1338844
+PTM,2021-11-17,09:18,1,Chairman's Address to Shareholders,,02453216,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453216-2A1339333
+PTM,2021-11-17,14:54,0,Results of Meeting,,02453513,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453513-2A1339477
+PTM,2021-11-18,09:32,0,Final Director's Interest Notice,,02453912,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453912-2A1339667
+PTM,2021-11-24,11:57,1,Indicative Financial Calendar to 31 December 2022,,02456827,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02456827-2A1341072
+PTM,2021-12-07,16:22,1,Funds Under Management - November,,02463630,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02463630-2A1344373
+PTM,2021-12-16,09:45,0,Director Appointment,,02467604,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02467604-2A1346467
+PTM,2021-12-17,12:06,0,Initial Director's Interest Notice,,02468419,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02468419-2A1346935
+PTM,2022-01-10,16:08,1,Funds Under Management - December,,02474315,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02474315-2A1350617
+PTM,2022-01-13,17:27,0,Notification regarding unquoted securities - PTM,,02475401,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02475401-2A1351193
+PTM,2022-01-13,17:28,0,Notification of cessation of securities - PTM,,02475402,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02475402-2A1351194
+PTM,2022-01-20,18:58,0,Becoming a substantial holder,,02477543,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02477543-2A1352194
+PTM,2022-02-07,16:14,1,Funds Under Management - January,,02484039,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02484039-2A1355263
+PTM,2022-02-17,16:48,0,Appendix 3Y - Brigitte Smith,,02488071,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02488071-2A1357250
+PTM,2022-02-18,09:29,0,Appendix 3Y - Brigitte Smith,,02488294,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02488294-2A1357390
+PTM,2022-02-18,20:26,0,Change in substantial holding,,02488663,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02488663-2A1357593
+PTM,2022-02-23,16:57,1,Half Yearly Report and Accounts,,02490548,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02490548-2A1358614
+PTM,2022-02-23,16:59,0,Dividend/Distribution - PTM,,02490553,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02490553-2A1358619
+PTM,2022-02-23,17:04,1,31 December 2021 - Half Yearly Analyst Briefing,,02490558,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02490558-2A1358623
+PTM,2022-03-01,16:25,0,Appendix 3Y - Brigitte Smith,,02494215,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02494215-2A1360483
+PTM,2022-03-01,16:25,0,Appendix 3Y - Anne Loveridge,,02494216,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02494216-2A1360482
+PTM,2022-03-01,16:25,0,Appendix 3Y - Guy Strapp,,02494218,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02494218-2A1360486
+PTM,2022-03-01,16:27,0,Appendix 3Y - Philip Moffitt,,02494222,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02494222-2A1360489
+PTM,2022-03-03,08:19,0,Ceasing to be a substantial holder,,02494905,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02494905-2A1360846
+PTM,2022-03-04,09:20,0,Update - Dividend/Distribution - PTM,,02495538,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02495538-2A1361158
+PTM,2022-03-07,16:12,1,Funds Under Management - February,,02496383,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02496383-2A1361762
+PTM,2022-03-09,08:20,0,Becoming a substantial holder,,02496961,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02496961-2A1362071
+PTM,2022-04-07,17:10,1,Funds Under Management - March,,02508390,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02508390-2A1367825
+PTM,2022-04-12,17:23,0,Change in substantial holding,,02509935,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02509935-2A1368562
+PTM,2022-05-06,16:20,1,Funds Under Management - April,,02519280,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02519280-2A1372801
+PTM,2022-06-07,17:28,1,Funds Under Management - May,,02529694,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02529694-2A1378250
+PTM,2022-07-08,12:05,0,Notification regarding unquoted securities - PTM,,02540276,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02540276-2A1384465
+PTM,2022-07-08,12:06,0,Notification regarding unquoted securities - PTM,,02540277,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02540277-2A1384466
+PTM,2022-07-08,12:06,0,Notification of cessation of securities - PTM,,02540278,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02540278-2A1384467
+PTM,2022-07-08,12:09,0,Appendix 3Y - Andrew Stannard,,02540279,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02540279-2A1384468
+PTM,2022-07-08,12:09,0,Appendix 3Y - Elizabeth Norman,,02540280,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02540280-2A1384469
+PTM,2022-07-12,16:37,1,Funds Under Management - June,,02541310,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02541310-2A1384951
+PTM,2022-08-05,08:19,0,Ceasing to be a substantial holder,,02550082,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02550082-2A1389122
+PTM,2022-08-05,16:14,1,Funds Under Management - July,,02550472,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02550472-2A1389323
+PTM,2022-08-24,18:04,1,Full-Year Financial Results,,02557705,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557705-2A1393099
+PTM,2022-08-24,18:04,0,Dividend/Distribution - PTM,,02557706,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557706-2A1393100
+PTM,2022-08-24,18:05,0,Corporate Governance Statement and Appendix 4G,,02557707,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557707-2A1393101
+PTM,2022-08-24,18:05,0,Corporate Responsibility and Sustainability Report,,02557708,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557708-2A1393102
+PTM,2022-08-24,18:07,0,Board Transition,,02557711,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557711-2A1393104
+PTM,2022-08-25,14:59,0,Full-Year Financial Results Correction,,02558442,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02558442-2A1393530
+PTM,2022-08-25,17:10,1,2022 Full-Year Financial Results - Analyst Presentation,,02558584,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02558584-2A1393618
+PTM,2022-09-02,14:37,0,Update - Dividend/Distribution - PTM,,02563518,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02563518-2A1396094
+PTM,2022-09-08,11:07,1,Funds Under Management - August,,02565825,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02565825-2A1397413
+PTM,2022-09-16,08:59,0,Notification of buy-back - PTM,,02568882,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02568882-2A1398835
+PTM,2022-09-16,09:01,1,PTM Announces Extension of its On-Market Share Buy-Back,,02568888,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02568888-2A1398839
+PTM,2022-09-20,16:47,0,Becoming a substantial holder,,02570476,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02570476-2A1399680
+PTM,2022-09-26,14:57,0,2022 Annual Report,,02572554,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02572554-2A1400749
+PTM,2022-10-10,17:41,1,Funds Under Management - September 2022,,02580277,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02580277-2A1404958
+PTM,2022-10-14,09:56,0,Notice of Annual General Meeting and Proxy Form,,02582323,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02582323-2A1405982
+PTM,2022-10-19,15:03,0,Notification regarding unquoted securities - PTM,,02584625,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02584625-2A1407137
+PTM,2022-11-07,18:31,1,Funds Under Management - October 2022,,02594982,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02594982-2A1412030
+PTM,2022-11-07,18:51,1,Updated Funds Under Management - October 2022,,02594992,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02594992-2A1412078
+PTM,2022-11-16,08:55,1,2022 AGM Chairman and CEO Address and Presentation Slides,,02598587,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02598587-2A1413918
+PTM,2022-11-16,13:21,0,Results of 2022 Annual General Meeting,,02598848,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02598848-2A1414050
+PTM,2022-11-16,13:21,0,Appendix 3Z - Kerr Neilson,,02598849,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02598849-2A1414051
+PTM,2022-11-23,11:14,0,Appendix 3Y - Andrew Clifford,,02602042,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02602042-2A1415504
+PTM,2022-11-23,11:15,0,Appendix 3Y - Andrew Stannard,,02602044,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02602044-2A1415505
+PTM,2022-11-23,11:16,0,Appendix 3Y - Elizabeth Norman,,02602046,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02602046-2A1415506
+PTM,2022-11-23,11:16,0,Notification regarding unquoted securities - PTM,,02602047,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02602047-2A1415507
+PTM,2022-11-23,11:19,0,2023 Key Dates,,02602054,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02602054-2A1415509
+PTM,2022-12-07,16:53,1,Funds Under Management - November 2022,,02609661,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02609661-2A1419034
+PTM,2023-01-09,14:18,0,Notification regarding unquoted securities - PTM,,02619512,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02619512-2A1424610
+PTM,2023-01-09,14:19,0,Notification of cessation of securities - PTM,,02619513,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02619513-2A1424612
+PTM,2023-01-09,16:30,1,Funds Under Management - December 2022,,02619600,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02619600-2A1424681
+PTM,2023-02-07,16:13,1,Funds Under Management and Performance Fee Update,,02628969,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02628969-2A1429515
+PTM,2023-02-10,12:14,0,Correction to announcement heading used on ASX MAP,,02630109,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02630109-2A1430090
+PTM,2023-02-15,10:44,0,Successful launch of Quoted Managed Hedge Fund today,,02631656,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631656-2A1430755
+PTM,2023-02-22,17:51,1,2023 Half-Year Financial Results,,02634690,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02634690-2A1432459
+PTM,2023-02-22,17:51,0,Dividend/Distribution - PTM,,02634691,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02634691-2A1432460
+PTM,2023-02-22,17:53,1,2023 Half-Year Financial Results Analyst Presentation,,02634693,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02634693-2A1432461
+PTM,2023-02-24,08:45,0,Updated analyst briefing presentation deck - 2023 HY results,,02635710,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02635710-2A1432969
+PTM,2023-02-28,12:16,0,Appendix 3Y - Guy Strapp,,02637857,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02637857-2A1434093
+PTM,2023-03-03,14:59,0,Update - Dividend/Distribution - PTM,,02639710,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02639710-2A1435134
+PTM,2023-03-07,15:53,1,Funds Under Management - February 2023,,02640819,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02640819-2A1435988
+PTM,2023-04-11,16:34,1,Funds Under Management - March 2023,,02653205,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02653205-2A1442954
+PTM,2023-04-18,12:50,0,Notification regarding unquoted securities - PTM,,02655449,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02655449-2A1444097
+PTM,2023-05-05,17:31,1,Funds Under Management - April 2023,,02663196,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02663196-2A1448053
+PTM,2023-06-07,16:28,1,Funds Under Management - May 2023,,02674069,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02674069-2A1453838
+PTM,2023-07-07,10:48,0,Notification regarding unquoted securities - PTM,,02684490,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684490-2A1459989
+PTM,2023-07-07,10:49,0,Notification regarding unquoted securities - PTM,,02684493,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684493-2A1459990
+PTM,2023-07-07,10:49,0,Notification of cessation of securities - PTM,,02684495,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684495-2A1459992
+PTM,2023-07-07,10:54,0,Appendix 3Y - Andrew Clifford,,02684496,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684496-2A1459993
+PTM,2023-07-07,10:58,0,Appendix 3Y - Elizabeth Norman,,02684499,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684499-2A1459995
+PTM,2023-07-07,11:10,0,Appendix 3Y - Andrew Stannard,,02684504,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684504-2A1459999
+PTM,2023-07-11,11:40,0,Response to Appendix 3Y Query,,02685597,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02685597-2A1460626
+PTM,2023-07-11,17:50,1,2023.07.11 Funds Under Management - June 2023 PTM,,02685742,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02685742-2A1460751
+PTM,2023-08-07,16:44,0,Ceasing to be a substantial holder,,02694992,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02694992-2A1465144
+PTM,2023-08-07,17:03,1,Funds Under Management - July 2023,,02694997,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02694997-2A1465147
+PTM,2023-08-23,16:18,1,"A Clifford to step aside as CEO, remains Co-CIO",,02701027,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701027-2A1468318
+PTM,2023-08-23,16:26,1,2023 Full -Year Financial Results,,02701035,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701035-2A1468321
+PTM,2023-08-23,16:29,0,Dividend/Distribution - PTM,,02701038,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701038-2A1468326
+PTM,2023-08-23,16:35,1,2023 Full-Year Financial Results Analyst Presentation,,02701045,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701045-2A1468333
+PTM,2023-08-23,16:38,0,Corporate Governance Statement & Appendix 4G,,02701052,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701052-2A1468339
+PTM,2023-08-23,16:42,0,Corporate Responsibility and Sustainability Report 2023,,02701054,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02701054-2A1468341
+PTM,2023-09-01,16:07,0,Update - Dividend/Distribution - PTM,,02706835,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02706835-2A1471321
+PTM,2023-09-07,17:49,1,Funds Under Management - August 2023,,02709271,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02709271-2A1472766
+PTM,2023-09-15,09:22,0,Update - Notification of buy-back - PTM,,02712131,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02712131-2A1474097
+PTM,2023-09-15,17:00,0,Notification of buy-back - PTM,,02712476,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02712476-2A1474288
+PTM,2023-09-15,17:03,1,PTM Announces Extension of its On-Market Share Buy-Back,,02712481,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02712481-2A1474289
+PTM,2023-09-18,09:11,0,Update - Notification of buy-back - PTM,,02712785,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02712785-2A1474400
+PTM,2023-09-19,08:55,0,Update - Notification of buy-back - PTM,,02713366,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02713366-2A1474643
+PTM,2023-09-20,09:05,0,Update - Notification of buy-back - PTM,,02713867,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02713867-2A1474896
+PTM,2023-09-22,09:12,0,Update - Notification of buy-back - PTM,,02714985,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02714985-2A1475422
+PTM,2023-09-25,08:41,0,Update - Notification of buy-back - PTM,,02715596,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02715596-2A1475705
+PTM,2023-09-26,08:54,0,Update - Notification of buy-back - PTM,,02716113,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02716113-2A1476045
+PTM,2023-09-27,08:44,0,Update - Notification of buy-back - PTM,,02716727,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02716727-2A1476338
+PTM,2023-09-28,08:17,0,Update - Notification of buy-back - PTM,,02717340,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02717340-2A1476579
+PTM,2023-09-29,08:57,0,Update - Notification of buy-back - PTM,,02718402,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02718402-2A1477187
+PTM,2023-10-02,08:25,0,Update - Notification of buy-back - PTM,,02719505,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02719505-2A1477711
+PTM,2023-10-04,08:33,0,Update - Notification of buy-back - PTM,,02720666,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02720666-2A1478478
+PTM,2023-10-04,08:38,1,Update - Notification of buy-back - PTM,,02720673,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02720673-2A1478481
+PTM,2023-10-06,08:48,0,Notification regarding unquoted securities - PTM,,02721837,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02721837-2A1479151
+PTM,2023-10-06,08:54,0,Notification of cessation of securities - PTM,,02721840,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02721840-2A1479153
+PTM,2023-10-09,18:02,1,Funds Under Management - September 2023,,02722935,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02722935-2A1479741
+PTM,2023-10-11,09:18,0,Update - Notification of buy-back - PTM,,02723659,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02723659-2A1480088
+PTM,2023-10-12,08:42,0,Update - Notification of buy-back - PTM,,02724137,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02724137-2A1480327
+PTM,2023-10-13,08:39,0,Update - Notification of buy-back - PTM,,02724732,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02724732-2A1480594
+PTM,2023-10-13,08:43,0,Director Appointment/Resignation,,02724741,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02724741-2A1480598
+PTM,2023-10-13,08:51,0,Notice of Annual General Meeting/Proxy Form,,02724747,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02724747-2A1480603
+PTM,2023-10-13,08:58,0,2023 Annual Report,,02724756,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02724756-2A1480608
+PTM,2023-10-16,08:46,0,Update - Notification of buy-back - PTM,,02725416,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02725416-2A1480891
+PTM,2023-10-17,09:02,0,Update - Notification of buy-back - PTM,,02726046,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02726046-2A1481167
+PTM,2023-10-18,08:40,0,Update - Notification of buy-back - PTM,,02726570,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02726570-2A1481434
+PTM,2023-10-19,08:44,0,Update - Notification of buy-back - PTM,,02727090,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02727090-2A1481631
+PTM,2023-10-20,08:34,0,Update - Notification of buy-back - PTM,,02727656,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02727656-2A1481897
+PTM,2023-10-23,09:13,0,Update - Notification of buy-back - PTM,,02728411,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02728411-2A1482212
+PTM,2023-10-24,08:25,0,Update - Notification of buy-back - PTM,,02729022,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02729022-2A1482474
+PTM,2023-10-25,08:51,0,Update - Notification of buy-back - PTM,,02729642,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02729642-2A1482751
+PTM,2023-10-26,08:21,0,Update - Notification of buy-back - PTM,,02730304,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02730304-2A1483106
+PTM,2023-11-07,17:40,0,Notification of cessation of securities - PTM,,02736911,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02736911-2A1486288
+PTM,2023-11-07,18:09,1,Funds Under Management - October 2023,,02736915,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02736915-2A1486289
+PTM,2023-11-15,09:21,1,2023 PTM AGM Chair's address and slides,,02740073,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740073-2A1487778
+PTM,2023-11-15,13:09,0,Results of 2023 Annual General Meeting,,02740282,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740282-2A1487873
+PTM,2023-11-15,13:13,0,Appendix 3Z - Stephen Menzies,,02740283,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740283-2A1487874
+PTM,2023-11-15,13:15,0,Appendix 3Y - Andrew Clifford,,02740285,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740285-2A1487875
+PTM,2023-11-15,13:17,0,Appendix 3Y - Elizabeth Norman,,02740288,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740288-2A1487878
+PTM,2023-11-15,13:21,0,Appendix 3Y - Andrew Stannard,,02740290,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740290-2A1487879
+PTM,2023-11-15,13:25,0,Notification regarding unquoted securities - PTM,,02740295,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740295-2A1487882
+PTM,2023-12-07,16:57,1,Funds Under Management - November 2023,,02751409,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02751409-2A1493214
+PTM,2023-12-08,11:54,0,2024 Key Dates,,02751809,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02751809-2A1493409
+PTM,2023-12-11,08:30,1,Appointment of CEO and Board Restructure,,02752134,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02752134-2A1493528
+PTM,2024-01-05,15:38,0,Notification regarding unquoted securities - PTM,,02760426,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02760426-2A1498449
+PTM,2024-01-05,15:38,0,Notification of cessation of securities - PTM,,02760427,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02760427-2A1498450
+PTM,2024-01-08,15:51,0,CEO Commencement Date,,02760863,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02760863-2A1498807
+PTM,2024-01-08,17:59,1,Funds Under Management - December 2023,,02760921,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02760921-2A1498840
+PTM,2024-02-01,08:42,0,Update to Board Composition,,02768215,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02768215-2A1502375
+PTM,2024-02-01,08:47,0,Final Director's Interest Notice - Andrew Clifford,,02768222,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02768222-2A1502380
+PTM,2024-02-01,08:49,0,Final Director's Interest Notice - Elizabeth Norman,,02768225,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02768225-2A1502382
+PTM,2024-02-01,08:50,0,Final Director's Interest Notice - Andrew Stannard,,02768232,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02768232-2A1502385
+PTM,2024-02-07,17:52,1,Funds Under Management - January 2024,,02770408,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02770408-2A1503798
+PTM,2024-02-29,16:30,1,2024 Half-Year Financial Results,,02779696,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02779696-2A1508673
+PTM,2024-02-29,16:32,0,Dividend/Distribution - PTM,,02779699,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02779699-2A1508675
+PTM,2024-02-29,16:33,1,PTM announces turnaround is required and underway,,02779702,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02779702-2A1508677
+PTM,2024-02-29,16:36,1,2024 Half Year Financial Results Analyst Briefing,,02779712,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02779712-2A1508682
+PTM,2024-03-07,16:18,1,Funds Under Management - February 2024,,02782438,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02782438-2A1510532
+PTM,2024-03-08,14:42,0,Update - Dividend/Distribution - PTM,,02782860,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02782860-2A1510808
+PTM,2024-03-19,13:19,0,Appointment of Jeff Peters as Managing Director,,02786572,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02786572-2A1512675
+PTM,2024-03-19,13:34,0,Appendix 3X - Initial Director's Interest Notice - J Peters,,02786581,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02786581-2A1512679
+PTM,2024-03-26,18:14,1,PTM turnaround program update,,02789063,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02789063-2A1514020
+PTM,2024-04-08,16:14,1,Funds Under Management - March 2024,,02793219,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02793219-2A1516480
+PTM,2024-05-07,18:33,1,Funds Under Management - April 2024,,02804482,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02804482-2A1522103
+PTM,2024-05-27,13:54,0,Change of Address of Share Registry Provider,,02810952,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02810952-2A1525368
+PTM,2024-06-07,16:50,1,Funds Under Management - May 2024,,02815621,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02815621-2A1528028
+PTM,2024-07-03,09:26,0,Revised AGM Date and Director Nomination Closing Date,,02824056,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824056-2A1533373
+PTM,2024-07-05,10:57,0,Notification of cessation of securities - PTM,,02825159,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825159-2A1534167
+PTM,2024-07-05,10:59,0,Notification regarding unquoted securities - PTM,,02825164,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825164-2A1534171
+PTM,2024-07-10,16:04,1,Funds Under Management - June 2024,,02826704,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02826704-2A1535101
+PTM,2024-07-12,10:04,0,Adjustment to remuneration of CEO and Managing Director,,02827361,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02827361-2A1535489
+PTM,2024-08-07,16:50,1,Funds Under Management - July 2024,,02836457,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02836457-2A1539859
+PTM,2024-08-21,18:19,0,Becoming a substantial holder,,02841390,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02841390-2A1542315
+PTM,2024-08-22,18:12,0,Becoming a substantial holder from MUFG,,02842079,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02842079-2A1542680
+PTM,2024-08-23,17:17,0,Ceasing to be a substantial holder,,02842679,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02842679-2A1542998
+PTM,2024-08-26,17:04,0,Ceasing to be a substantial holder from MUFG,,02843350,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02843350-2A1543350
+PTM,2024-08-28,17:24,1,2024 Full -Year Financial Results,,02844879,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02844879-2A1544172
+PTM,2024-08-28,17:28,0,Dividend/Distribution - PTM,,02844883,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02844883-2A1544175
+PTM,2024-08-28,17:33,0,Corporate Governance Statement and Appendix 4G,,02844888,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02844888-2A1544177
+PTM,2024-08-28,17:34,1,2024 Full-Year Financial Results Analyst Presentation,,02844891,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02844891-2A1544181
+PTM,2024-08-29,08:31,0,Board Renewal,,02845234,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02845234-2A1544314
+PTM,2024-08-29,17:34,0,2024 Sustainability and Stewardship Report,,02845886,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02845886-2A1544662
+PTM,2024-08-29,17:44,0,Becoming a substantial holder,,02845890,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02845890-2A1544663
+PTM,2024-08-30,16:27,0,Ceasing to be a substantial holder,,02846915,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02846915-2A1545179
+PTM,2024-08-30,16:38,0,Becoming a substantial holder from MUFG,,02846938,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02846938-2A1545190
+PTM,2024-09-02,15:57,0,Ceasing to be a substantial holder from MUFG,,02847685,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02847685-2A1545556
+PTM,2024-09-02,17:18,0,Initial Director's Interest Notice - Appendix 3X - R Grimes,,02847765,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02847765-2A1545611
+PTM,2024-09-02,17:18,0,Becoming a substantial holder,,02847767,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02847767-2A1545613
+PTM,2024-09-03,17:52,0,Becoming a substantial holder from MUFG,,02848325,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02848325-2A1545882
+PTM,2024-09-05,18:04,0,Ceasing to be a substantial holder,,02849442,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02849442-2A1546659
+PTM,2024-09-06,14:13,0,Update - Dividend/Distribution - PTM,,02849867,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02849867-2A1546953
+PTM,2024-09-06,17:54,0,Ceasing to be a substantial holder from MUFG,,02850046,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02850046-2A1547159
+PTM,2024-09-09,09:35,1,Funds Under Management - August 2024,,02850317,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02850317-2A1547288
+PTM,2024-09-17,08:51,1,Non-binding indicative proposal from Regal Partners Limited,,02853435,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02853435-2A1548804
+PTM,2024-09-24,15:53,0,Notification regarding unquoted securities - PTM,,02856629,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02856629-2A1550406
+PTM,2024-09-24,16:34,0,Appendix 3Y - Jeff Peters,,02856667,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02856667-2A1550426
+PTM,2024-09-26,08:34,1,Response to NBIO from Regal Partners Limited,,02857545,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02857545-2A1550857
+PTM,2024-10-04,08:43,1,Update on NBIO from Regal Partners Limited,,02862448,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02862448-2A1553474
+PTM,2024-10-09,16:20,1,PTM Funds Under Management and Business Update,,02864454,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02864454-2A1554750
+PTM,2024-10-11,16:25,0,PTM 2024 Notice of Annual General Meeting and Proxy Form,,02865509,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865509-2A1555254
+PTM,2024-10-11,16:26,0,PTM 2024 Annual Report,,02865510,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865510-2A1555243
+PTM,2024-10-14,08:31,0,Notification regarding unquoted securities - PTM,,02865757,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865757-2A1555332
+PTM,2024-10-14,08:31,0,Notification regarding unquoted securities - PTM,,02865758,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865758-2A1555333
+PTM,2024-11-07,16:34,1,Funds Under Management - October 2024,,02878269,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02878269-2A1560927
+PTM,2024-11-12,08:20,1,2024 PTM AGM Chair and CEO address and slides,,02879414,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02879414-2A1561459
+PTM,2024-11-12,12:58,0,Results of 2024 Annual General Meeting,,02879617,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02879617-2A1561572
+PTM,2024-11-14,14:21,0,Initial Director's Interest - Appendix 3X - James Simpson,,02880893,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02880893-2A1562166
+PTM,2024-11-14,14:37,0,Final Director's Interest Notice - Brigitte Smith,,02880907,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02880907-2A1562176
+PTM,2024-12-06,17:00,1,Funds Under Management - November 2024,,02891733,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02891733-2A1567176
+PTM,2024-12-09,08:46,1,"End of Regal discussions, special dividend & turnaround",,02891967,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02891967-2A1567296
+PTM,2024-12-09,11:49,1,Dividend/Distribution - PTM,,02892190,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02892190-2A1567404
+PTM,2024-12-13,15:46,0,Update - Dividend/Distribution - PTM,,02894583,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02894583-2A1568482
+PTM,2025-01-09,12:24,1,Funds Under Management and Performance Fees - December 2024,,02901848,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02901848-2A1572985
+PTM,2025-01-09,12:56,0,Notification of cessation of securities - PTM,,02901861,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02901861-2A1573007
+PTM,2025-02-10,17:12,0,Funds Under Management - January 2025,,02911367,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02911367-2A1577568
+PTM,2025-02-20,09:17,1,Update on first half turnaround costs,,02915200,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02915200-2A1579365
+PTM,2025-02-25,16:27,1,Appendix 4D and Half-Year Financial Report,,02917247,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02917247-2A1580498
+PTM,2025-02-25,16:29,0,Dividend/Distribution - PTM,,02917253,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02917253-2A1580502
+PTM,2025-02-25,16:34,1,PTM - Investment leadership changes and turnaround progress,,02917263,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02917263-2A1580508
+PTM,2025-02-25,16:43,1,2024/2025 Half Year Financial Results Analyst Briefing,,02917272,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02917272-2A1580515
+PTM,2025-03-07,16:16,1,Funds Under Management - February 2025,,02922474,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02922474-2A1583585
+PTM,2025-03-07,16:18,0,Update - Dividend/Distribution - PTM,,02922476,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02922476-2A1583587
+PTM,2025-04-07,16:49,1,Funds Under Management - March 2025,,02933679,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02933679-2A1589854
+PTM,2025-04-07,17:27,0,Notification regarding unquoted securities - PTM,,02933707,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02933707-2A1589872
+PTM,2025-04-09,17:21,0,Becoming a substantial holder,,02934737,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02934737-2A1590492
+PTM,2025-04-10,18:01,0,Becoming a substantial holder from MUFG,,02935304,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02935304-2A1590805
+PTM,2025-04-15,17:55,0,Ceasing to be a substantial holder from MUFG,,02936924,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02936924-2A1591707
+PTM,2025-05-01,09:41,0,Becoming a substantial holder,,02942160,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02942160-2A1593884
+PTM,2025-05-01,10:06,1,PTM potential merger with L1 Capital,,02942188,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02942188-2A1593887
+PTM,2025-05-01,11:38,0,Change in substantial holding,,02942236,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02942236-2A1593919
+PTM,2025-05-01,17:05,0,Becoming a substantial holder,,02942378,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02942378-2A1594039
+PTM,2025-05-02,18:58,0,Becoming a substantial holder from MUFG,,02942900,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02942900-2A1594283
+PTM,2025-05-06,09:15,1,Funds Under Management - 30 April 2025,,02943666,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02943666-2A1594684
+PTM,2025-05-09,16:19,0,Appendix 3Y - James Simpson,,02945298,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02945298-2A1595843
+PTM,2025-05-09,16:27,0,Appendix 3Y - Rachel Grimes,,02945308,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02945308-2A1595845
+PTM,2025-05-21,09:19,0,Notification regarding unquoted securities - PTM,,02948767,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02948767-2A1597592
+PTM,2025-06-06,17:44,1,Funds Under Management - May 2025,,02954745,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02954745-2A1600880
+PTM,2025-06-18,08:57,1,Update on potential merger discussions with L1,,02957773,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02957773-2A1602377
+PTM,2025-06-30,19:22,0,Change in substantial holding,,02962230,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02962230-2A1605179
+PTM,2025-07-01,18:21,0,Change in substantial holding from MUFG,,02962991,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02962991-2A1605724
+PTM,2025-07-07,16:49,1,Funds Under Management - 30 June 2025,,02965104,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02965104-2A1607293
+PTM,2025-07-08,08:22,1,PTM turnaround costs clarification,,02965259,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02965259-2A1607401
+PTM,2025-07-08,09:30,1,PTM Enters into Binding Merger Terms with L1 Capital,,02965359,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02965359-2A1607432
+PTM,2025-07-08,09:31,1,PTM Investor Briefing and Presentation Slides,,02965360,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02965360-2A1607426
+PTM,2025-07-08,09:35,0,Variation to CEO's Remuneration,,02965372,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02965372-2A1607449
+PTM,2025-07-11,12:26,0,Notification regarding unquoted securities - PTM,,02966857,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02966857-2A1608186
+PTM,2025-07-11,12:32,0,Notification of cessation of securities - PTM,,02966859,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02966859-2A1608187
+PTM,2025-07-14,17:43,0,Change in substantial holding,,02967415,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02967415-2A1608427
+PTM,2025-07-15,17:13,0,Change in substantial holding from MUFG,,02967771,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02967771-2A1608648
+PTM,2025-08-01,17:22,0,Change in substantial holding,,02974302,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02974302-2A1611369
+PTM,2025-08-04,16:21,0,Change in substantial holding from MUFG,,02974891,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02974891-2A1611631
+PTM,2025-08-07,17:41,1,Funds Under Management - July 2025,,02976391,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02976391-2A1612630
+PTM,2025-08-21,08:09,0,Despatch of Notice of Meeting and Explanatory Memorandum,,02981211,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02981211-2A1615003
+PTM,2025-08-26,18:24,0,Change in substantial holding,,02984067,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02984067-2A1616582
+PTM,2025-08-27,16:39,0,Change in substantial holding from MUFG,,02984802,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02984802-2A1617007
+PTM,2025-08-27,17:30,1,2025 Full-Year Financial Results,,02984855,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02984855-2A1617034
+PTM,2025-08-27,17:31,0,Appendix 4G and Corporate Governance Statement,,02984859,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02984859-2A1617038
+PTM,2025-08-27,17:32,1,2025 Full-Year Financial Results Analyst Presentation,,02984860,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02984860-2A1617040
+PTM,2025-08-28,11:37,0,2025 Sustainability and Stewardship Report,,02985619,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02985619-2A1617396
+PTM,2025-09-01,13:06,1,Correction to Announcement - Appendix 4E FY2025,,02987671,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02987671-2A1618441
+PTM,2025-09-01,17:11,1,Significant partial client redemption,,02987849,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02987849-2A1618542
+PTM,2025-09-02,17:05,0,Proposed issue of securities - PTM,,02988384,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988384-2A1618836
+PTM,2025-09-03,17:16,0,Notification regarding unquoted securities - PTM,,02988909,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988909-2A1619114
+PTM,2025-09-03,17:20,0,Appendix 3Y - Guy Strapp,,02988918,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988918-2A1619120
+PTM,2025-09-03,17:21,0,Appendix 3Y - Rachel Grimes,,02988919,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988919-2A1619121
+PTM,2025-09-03,17:23,0,Appendix 3Y - James Simpson,,02988920,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988920-2A1619122
+PTM,2025-09-03,17:40,0,Appendix 3Y - Jeff Peters,,02988925,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988925-2A1619123
+PTM,2025-09-03,17:40,0,Appendix 3Y - Jeff Peters,,02988926,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02988926-2A1619124
+PTM,2025-09-04,18:53,0,Change in substantial holding,,02989559,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02989559-2A1619671
+PTM,2025-09-05,16:43,0,Change in substantial holding from MUFG,,02990108,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02990108-2A1620013
+PTM,2025-09-05,18:25,1,Funds Under Management - August 2025,,02990209,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02990209-2A1620116
+PTM,2025-09-16,14:55,0,Notification regarding unquoted securities - PTM,,02994080,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02994080-2A1621895
+PTM,2025-09-16,15:04,0,Appendix 3Y - Jeff Peters,,02994083,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02994083-2A1621897
+PTM,2025-09-19,08:41,0,"Merger Update, Independent Expert Confirmation",,02995448,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02995448-2A1622569
+PTM,2025-09-22,08:37,1,Chair's Address to Shareholders and Presentation Slides,,02996084,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02996084-2A1622826
+PTM,2025-09-22,13:03,0,Results of EGM,,02996386,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02996386-2A1622974
+PTM,2025-09-23,09:02,0,PTM 2025 Annual Report,,02996835,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02996835-2A1623211
+PTM,2025-09-29,16:32,0,Application for quotation of securities - PTM,,03000119,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03000119-2A1624992
+PTM,2025-10-01,08:28,1,Completion of Merger with L1 Capital,,03001555,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001555-2A1625709
+PTM,2025-10-01,08:35,0,Cleansing Notice,,03001622,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001622-2A1625730
+PTM,2025-10-01,08:49,0,Appendix 3Z - Anne Loveridge,,03001651,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001651-2A1625743
+PTM,2025-10-01,08:50,0,Appendix 3Z - Philip Moffitt,,03001654,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001654-2A1625745
+PTM,2025-10-01,08:51,0,Appendix 3Z - James Simpson,,03001655,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001655-2A1625746
+PTM,2025-10-01,08:53,0,Appendix 3X - Jane Stewart,,03001662,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001662-2A1625748
+PTM,2025-10-01,08:56,0,Appendix 3X - Neil Chatfield,,03001669,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001669-2A1625753
+PTM,2025-10-01,11:04,0,Becoming a substantial holder,,03001883,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001883-2A1625886
+PTM,2025-10-01,11:27,0,Change in substantial holding,,03001904,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001904-2A1625904
+PTM,2025-10-01,11:29,0,Change in substantial holding,,03001907,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001907-2A1625906
+PTM,2025-10-01,11:29,0,Ceasing to be a substantial holder,,03001908,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03001908-2A1625907
+PTM,2025-10-01,15:40,0,Notification regarding unquoted securities - PTM,,03002045,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03002045-2A1625969
+PTM,2025-10-01,15:56,0,Appendix 3Y - Jeff Peters,,03002061,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03002061-2A1625976
+PTM,2025-10-02,09:14,0,Ceasing to be a substantial holder,,03002440,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-03002440-2A1626210

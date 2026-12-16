@@ -1,0 +1,844 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+SVW,2010-04-29,17:02,0,ASX Circular - Commencement of Official Quotation,,01059227,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059227-2A591006
+SVW,2010-04-30,10:32,0,Scheme Booklet - Share Scheme Part A,,01059557,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059557-2A591121
+SVW,2010-04-30,10:32,0,Scheme Booklet - TELYS Scheme Part A,,01059558,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059558-2A591122
+SVW,2010-04-30,10:34,0,Scheme Booklet - Part B,,01059559,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059559-2A591124
+SVW,2010-04-30,10:36,1,Admission to Official List,,01059564,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059564-2A591128
+SVW,2010-04-30,10:39,0,Appendix 1A: ASX Listing application and agreement,,01059571,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059571-2A591129
+SVW,2010-04-30,10:40,0,Pre-Quotation Disclosure,,01059572,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059572-2A591130
+SVW,2010-04-30,10:40,0,Constitution,,01059573,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059573-2A591131
+SVW,2010-04-30,10:41,0,Corporate Governance Statement,,01059574,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059574-2A591132
+SVW,2010-04-30,10:41,0,Top 20 securityholders,,01059576,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059576-2A591134
+SVW,2010-04-30,10:41,0,Distribution schedules,,01059580,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059580-2A591135
+SVW,2010-04-30,10:50,0,SEVEN GROUP HOLDINGS TO TRADE ON ASX,,01059595,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059595-2A591138
+SVW,2010-04-30,10:52,0,Key Dates for shareholders and TELYS4 Holders,,01059602,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01059602-2A591139
+SVW,2010-05-03,10:08,0,Seven Group Holdings Limited - TELYS4 Dividend,,01060653,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01060653-2A591380
+SVW,2010-05-06,17:50,0,Initial Director`s Interest Notice,,01062017,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01062017-2A591921
+SVW,2010-05-13,17:23,0,SGH Confirms Merger Implementation,,01063814,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01063814-2A592622
+SVW,2010-05-17,16:54,0,Becoming a substantial holder,,01064543,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01064543-2A592918
+SVW,2010-05-17,17:12,0,Becoming a substantial holder,,01064549,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01064549-2A592920
+SVW,2010-05-17,17:30,0,Becoming a substantial holder,,01064559,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01064559-2A592925
+SVW,2010-05-17,17:43,0,Becoming a substantial holder,,01064564,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01064564-2A592927
+SVW,2010-05-27,17:19,0,Updated Pre-Quotation Disclosure,,01067452,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01067452-2A594054
+SVW,2010-05-27,17:24,0,Appendix 3Y - Change of Director`s Interest,,01067458,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01067458-2A594057
+SVW,2010-05-31,18:05,0,Appendix 3Y - Change of Director`s Interest,,01068274,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01068274-2A594371
+SVW,2010-05-31,18:28,0,New TELYS4 Dividend Rate Announcement,,01068288,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01068288-2A594380
+SVW,2010-06-01,13:30,0,Seven Appoints New Directors,,01068540,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01068540-2A594458
+SVW,2010-06-01,13:32,0,Appendix 3X - Initial Director`s Interest Notices,,01068543,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01068543-2A594459
+SVW,2010-06-07,17:21,0,Change of Director`s Interest Notice,,01069983,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01069983-2A595046
+SVW,2010-06-23,09:15,1,Statement on Agricultural Bank of China,,01073571,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01073571-2A596491
+SVW,2010-06-23,14:11,1,Agricultural Bank of China Cornerstone Investment,,01073715,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01073715-2A596541
+SVW,2010-06-30,17:32,0,Change of Director`s Interest Notice,,01075644,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01075644-2A597310
+SVW,2010-08-25,09:03,1,Preliminary Final Report and Media Release,,01091183,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01091183-2A603118
+SVW,2010-08-25,09:11,0,Presentation of Results,,01091189,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01091189-2A603121
+SVW,2010-09-02,17:03,0,Change of Director`s Interest Notice,,01094865,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01094865-2A604612
+SVW,2010-09-10,12:38,0,Annual General Meeting - 2010,,01097030,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01097030-2A605482
+SVW,2010-09-22,18:05,0,Group CEO Employment Terms,,01100520,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01100520-2A606790
+SVW,2010-09-24,17:36,0,2010 Annual Report,,01101413,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01101413-2A607137
+SVW,2010-10-08,17:28,0,Notice of Annual General Meeting/Proxy Form,,01106388,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01106388-2A608873
+SVW,2010-10-22,17:42,0,Auditor appointment nomination sent to shareholders,,01111384,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01111384-2A610527
+SVW,2010-11-04,17:12,0,TELYS4 Dividend Announcement,,01117669,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01117669-2A612389
+SVW,2010-11-09,09:13,1,Executive Chairman and Group CEO Addresses to AGM,,01118617,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01118617-2A612727
+SVW,2010-11-09,11:45,0,Results of Annual General Meeting,,01118714,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01118714-2A612758
+SVW,2010-11-15,18:27,0,Change of Director`s Interest Notice,,01120935,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01120935-2A613624
+SVW,2010-11-30,16:27,0,New TELYS4 Dividend Rate Announcement,,01127530,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01127530-2A615658
+SVW,2010-12-22,12:34,0,Share Trading Policies,,01135832,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01135832-2A618603
+SVW,2011-02-21,09:05,1,Half Year Report and Accounts - Appendix 4D,,01152737,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01152737-2A624450
+SVW,2011-02-21,09:16,1,Sale of Seven Media Group to WAN,,01152753_PS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01152753_PS-2A624458
+SVW,2011-03-03,11:38,1,WAN: Supplementary Prospectus,,01158101,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01158101-2A626459
+SVW,2011-03-18,11:39,0,Change of Director`s Interest Notice,,01163182,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01163182-2A628351
+SVW,2011-04-11,16:17,0,Statement on sale of Seven Media Group to WAN,,01170149,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01170149-2A630974
+SVW,2011-04-15,18:01,0,Correction to Appendix 3Y,,01171905,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01171905-2A631608
+SVW,2011-04-21,17:07,0,Appendix 3B,,01173874,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01173874-2A632249
+SVW,2011-04-21,17:08,0,Change of Director`s Interest Notice,,01173877,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01173877-2A632250
+SVW,2011-05-05,16:47,0,TELYS4 Dividend Announcement,,01178151,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01178151-2A633508
+SVW,2011-05-11,12:41,1,SGH Confirms Development Plans for PEC Precinct,,01179731,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01179731-2A634084
+SVW,2011-05-13,14:37,0,Appendix 3B,,01180593,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01180593-2A634454
+SVW,2011-05-13,14:41,0,Change of Director`s Interest Notice,,01180595,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01180595-2A634455
+SVW,2011-05-20,11:58,0,SGH - SWM DRP Hedge Statement,,01182449,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01182449-2A635236
+SVW,2011-05-31,16:19,0,New TELYS4 Dividend Rate Announced,,01185332,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01185332-2A636299
+SVW,2011-07-06,11:58,1,Caterpillar Inc. and WesTrac Sign Agreement with Fortescue,,01195515_PS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01195515_PS-2A640038
+SVW,2011-08-25,09:16,1,Preliminary Final Report and Media Release,,01210633,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01210633-2A645745
+SVW,2011-08-25,09:21,0,Presentation of Results,,01210647,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01210647-2A645760
+SVW,2011-08-26,18:11,0,Change of Director`s Interest Notice,,01211633,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01211633-2A646197
+SVW,2011-08-31,16:40,0,Update on WesTrac forecast EBITDA arrangements,,01213500,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01213500-2A646918
+SVW,2011-08-31,17:51,0,Correction - Update on WesTrac forecast EBITDA arrangements,,01213611,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01213611-2A646951
+SVW,2011-09-06,17:23,0,Annual General Meeting - 2011,,01215602,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01215602-2A647758
+SVW,2011-09-23,18:53,0,Annual Report 2011,,01221298,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01221298-2A650063
+SVW,2011-09-29,17:50,0,Change of Director`s Interest Notice,,01223369,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01223369-2A650857
+SVW,2011-09-30,15:21,0,Change of Director`s Interest Notice,,01224022,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01224022-2A651054
+SVW,2011-09-30,15:57,0,Change of Director`s Interest Notice,,01224062,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01224062-2A651070
+SVW,2011-10-07,17:02,0,Notice of Annual General Meeting and Proxy Form,,01226483,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01226483-2A651984
+SVW,2011-10-11,17:39,0,Change of Director`s Interest Notice,,01227361,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01227361-2A652300
+SVW,2011-10-11,17:39,0,Change of Director`s Interest Notice,,01227362,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01227362-2A652301
+SVW,2011-10-11,17:40,0,Change of Director`s Interest Notice,,01227364,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01227364-2A652303
+SVW,2011-11-04,09:24,0,Change of Director`s Interest Notice,,01237780,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01237780-2A655673
+SVW,2011-11-04,16:16,0,TELYS4 Dividend Details,,01237994,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01237994-2A655751
+SVW,2011-11-09,10:06,1,Annual General Meeting Addresses,,01239049,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01239049-2A656111
+SVW,2011-11-09,11:50,0,Annual General Meeting - Voting Results,,01239104,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01239104-2A656136
+SVW,2011-11-21,17:37,1,National Hire Group Limited - Variation of Offer,,01243384,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01243384-2A657638
+SVW,2011-11-30,17:29,0,TELYS4 Dividend Details,,01248203,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01248203-2A659159
+SVW,2012-02-20,09:39,1,Seven Group Agrees to Sell vividwireless to Optus,,01269897,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01269897-2A667523
+SVW,2012-02-29,09:16,1,Half Yearly Report and Accounts,,01273747,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01273747-2A669119
+SVW,2012-02-29,09:29,0,Presentation to Analysts,,01273763,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01273763-2A669126
+SVW,2012-03-02,14:18,0,Appendix 3B,,01275270,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01275270-2A669815
+SVW,2012-03-16,16:43,0,Appendix 3B,,01279851,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01279851-2A671698
+SVW,2012-04-04,14:56,0,SGH Investor Presentation,,01285361,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01285361-2A673995
+SVW,2012-04-12,09:48,1,"WesTrac to Aquire Bucyrus in WA, ACT and NSW",,01286876,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01286876-2A674670
+SVW,2012-05-03,15:07,0,SGH Investor Presentation,,01294341,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01294341-2A677417
+SVW,2012-05-04,15:46,0,TELYS4 Dividend Announcement,,01294744,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01294744-2A677600
+SVW,2012-05-16,15:40,0,SGH Investor Presentation,,01297913,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01297913-2A678962
+SVW,2012-05-22,15:58,0,SGH Statement on Bucyrus,,01299477,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01299477-2A679647
+SVW,2012-05-28,17:24,0,Change of Director`s Interest Notice,,01301071,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01301071-2A680329
+SVW,2012-05-31,16:45,0,New TELYS4 Dividend Rate Announced,,01302244,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01302244-2A680844
+SVW,2012-06-18,17:03,0,Change of Directors Interest Notice,,01306402,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01306402-2A682715
+SVW,2012-06-19,11:30,1,Seven Group completes sale of vividwireless,,01306638,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01306638-2A682825
+SVW,2012-06-20,11:23,0,Statement from Seven Group Holdings Limited,,01306999,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01306999-2A682986
+SVW,2012-06-26,12:53,0,Mr David Leckie - Executive Director,,01308640,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01308640-2A683759
+SVW,2012-08-28,08:47,1,Preliminary Final Report,,01326962,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01326962-2A691645
+SVW,2012-08-28,08:47,0,Results Announcement,,01326963,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01326963-2A691646
+SVW,2012-08-28,08:48,0,Results Presentation,,01326964,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01326964-2A691647
+SVW,2012-08-28,08:48,0,SGH Appoints Chief Operating Officer,,01326965,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01326965-2A691648
+SVW,2012-09-05,10:06,0,Change of Director's Interest Notice,,01330427,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01330427-2A693196
+SVW,2012-09-21,16:49,0,2012 SGH Annual Report,,01335747,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01335747-2A696130
+SVW,2012-09-24,09:46,1,Seven Group Holdings confirms sale of Engin,,01336021,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01336021-2A696268
+SVW,2012-10-05,16:46,0,Notice of Annual General Meeting and Proxy Form,,01340845,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01340845-2A698779
+SVW,2012-10-11,09:55,1,SGH Statement - CMH Scheme of Arrangement,,01342280_PS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01342280_PS-2A699526
+SVW,2012-11-06,16:04,0,Seven Group Holdings Limited - TELYS4 Dividend,,01353380,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01353380-2A704989
+SVW,2012-11-15,10:27,1,Executive Chairman's & Group CEO's AGM Address,,01356277,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01356277-2A706602
+SVW,2012-11-15,10:30,1,SGH & Carlyle to undertake ownership review of Coates Hire,,01356280,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01356280-2A706605
+SVW,2012-11-15,13:02,0,Results of Meeting,,01356374,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01356374-2A706664
+SVW,2012-12-07,17:58,0,TELYS4 Dividend Details,,01365468,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01365468-2A711312
+SVW,2012-12-24,13:09,0,Change of Director's Interest Notice,,01370595,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01370595-2A714078
+SVW,2013-02-26,08:49,1,Half Year Financial Report and Media Release,,01385740,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01385740-2A722523
+SVW,2013-02-26,08:50,0,Presentation of Results to Analysts,,01385741,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01385741-2A722526
+SVW,2013-02-26,16:23,1,Updated SGH Interim Dividend Timetable,,01386061,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01386061-2A722711
+SVW,2013-03-06,16:52,0,Ceasing to be a substantial holder,,01389314,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01389314-2A724710
+SVW,2013-03-15,16:03,0,Appendix 3B,,01392220,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01392220-2A726267
+SVW,2013-03-22,18:03,0,Change of Director's Interest Notice,,01394357,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01394357-2A727451
+SVW,2013-04-04,18:08,0,Change of Director's Interest Notice,,01397344,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01397344-2A729123
+SVW,2013-05-07,16:10,0,Dividend Details,,01407091,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407091-2A734207
+SVW,2013-05-08,16:38,0,Becoming a substantial holder,,01407465,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01407465-2A734424
+SVW,2013-05-30,09:59,1,Don Voelte AO to become MD and CEO of SGH,,01413382,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01413382-2A737921
+SVW,2013-05-31,16:52,0,Dividend Details,,01414009,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01414009-2A738255
+SVW,2013-06-20,16:53,0,Conclusion of Strategic Review of Ownership in Coates Hire,,01418606,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01418606-2A740982
+SVW,2013-06-28,13:05,1,Seven Group Holdings - WesTrac Restructure,,01420869,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01420869-2A742411
+SVW,2013-06-28,15:28,0,Resignation of Mr Peter Gammell as a Director,,01420960,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01420960-2A742471
+SVW,2013-06-28,15:29,0,Final Director's Interest Notice,,01420963,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01420963-2A742474
+SVW,2013-06-28,18:30,0,Cessation as Alternate Director Mr Robin Waters,,01421122,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01421122-2A742557
+SVW,2013-06-28,18:37,0,Final Director's Interest Notice,,01421127,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01421127-2A742558
+SVW,2013-07-01,12:17,0,SGH MD & CEO Appointment and Employment Terms,,01421451,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01421451-2A742738
+SVW,2013-07-03,16:57,0,Initial Director's Interest Notice,,01422568,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01422568-2A743404
+SVW,2013-08-23,13:20,0,Retirement and Resignation of Director,,01436786,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01436786-2A751460
+SVW,2013-08-26,12:06,0,Appointment of Chief Financial Officer,,01437236,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01437236-2A751713
+SVW,2013-08-27,09:00,1,Preliminary Final Report,,01437555,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01437555-2A751897
+SVW,2013-08-27,09:02,0,Year End Results Announcement,,01437556,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01437556-2A751900
+SVW,2013-08-27,09:05,0,Presentation of Results for the Year Ended 30 June 2013,,01437558,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01437558-2A751902
+SVW,2013-08-27,09:58,1,Year End Presenters Notes,,01437627,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01437627-2A751936
+SVW,2013-08-29,17:43,0,Final Director's Interest Notice,,01438998,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01438998-2A752789
+SVW,2013-08-29,18:46,0,Change of Director's Interest Notice,,01439042,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01439042-2A752813
+SVW,2013-09-13,15:55,0,2013 SGH Annual Report,,01443703,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01443703-2A755672
+SVW,2013-09-30,16:28,0,Notice of General Meeting/Proxy Form,,01448867,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01448867-2A758530
+SVW,2013-10-16,12:07,0,MD & CEO Presentation,,01453748,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01453748-2A761427
+SVW,2013-11-06,16:23,0,TELYS4 Dividend Details Announcement,,01463160,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01463160-2A766159
+SVW,2013-11-12,13:55,1,Seven Group Holdings - WesTrac Restructure,,01464739,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01464739-2A767135
+SVW,2013-11-19,09:52,0,Executive Chairman's and CEO & MD's AGM addresses,,01467008,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01467008-2A768451
+SVW,2013-11-19,12:18,0,Results of Annual General Meeting,,01467113,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01467113-2A768521
+SVW,2013-11-25,16:23,0,SGH appoints WesTrac WA Chief Executive,,01469448,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01469448-2A769851
+SVW,2013-11-27,16:03,0,Appendix 3Y,,01470670,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01470670-2A770500
+SVW,2013-12-02,16:04,0,New TELYS4 Dividend Rate Announcement,,01472864,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01472864-2A771496
+SVW,2013-12-02,16:30,0,Change of Director's Interest Notice,,01472893,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01472893-2A771516
+SVW,2013-12-09,09:41,0,Change of Director's Interest Notice,,01474878,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01474878-2A772709
+SVW,2013-12-10,09:04,1,WesTrac to Acquire North-Eastern China EMP Business from CAT,,01475294,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01475294-2A772956
+SVW,2013-12-11,09:32,1,SGH Announces Buy-Back and Appendix 3C,,01475738,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01475738-2A773213
+SVW,2013-12-16,16:58,0,Ceasing to be a substantial holder,,01477237,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01477237-2A774208
+SVW,2014-02-27,08:44,1,Half Year Financial Report and Media Release,,01495809,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01495809-2A785068
+SVW,2014-02-27,08:47,0,Presentation of Results to Analysts,,01495815,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01495815-2A785071
+SVW,2014-02-27,11:44,0,Half Yearly Results Presenters' Notes,,01496024,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01496024-2A785244
+SVW,2014-03-06,09:13,0,Daily share buy-back notice - Appendix 3E,,01498341,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01498341-2A786643
+SVW,2014-03-07,09:05,0,Daily share buy-back notice - Appendix 3E,,01498774,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01498774-2A786937
+SVW,2014-03-12,09:07,0,Daily share buy-back notice - Appendix 3E,,01499909,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01499909-2A787706
+SVW,2014-03-12,16:45,0,Change of Director's Interest Notice - Appendix 3Y,,01500145,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01500145-2A787848
+SVW,2014-03-14,09:07,0,Daily share buy-back notice - Appendix 3E,,01500758,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01500758-2A788168
+SVW,2014-03-17,09:10,0,Daily share buy-back notice - Appendix 3E,,01501449,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01501449-2A788480
+SVW,2014-03-17,15:58,0,Change of Director's Interest Notice - Appendix 3Y,,01501623,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01501623-2A788587
+SVW,2014-03-18,09:04,0,Daily share buy-back notice - Appendix 3E,,01501782,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01501782-2A788688
+SVW,2014-03-24,15:53,0,ASIC Advice re. Ordinary Share Cancellation,,01503482,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01503482-2A789635
+SVW,2014-04-01,09:09,0,Daily share buy-back notice - Appendix 3E,,01505577,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01505577-2A790868
+SVW,2014-04-02,09:02,0,Daily share buy-back notice - Appendix 3E,,01505985,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01505985-2A791063
+SVW,2014-04-03,09:07,0,Daily share buy-back notice - Appendix 3E,,01506405,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01506405-2A791347
+SVW,2014-04-04,09:04,0,Daily share buy-back notice - Appendix 3E,,01506766,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01506766-2A791576
+SVW,2014-04-04,16:18,0,Change of Director's Interest Notice - Appendix 3Y,,01506954,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01506954-2A791675
+SVW,2014-04-04,16:18,0,Change of Director's Interest Notice - Appendix 3Y,,01506957,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01506957-2A791678
+SVW,2014-04-07,09:02,0,Daily share buy-back notice - Appendix 3E,,01507119,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01507119-2A791763
+SVW,2014-04-08,09:03,0,Daily share buy-back notice - Appendix 3E,,01507466,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01507466-2A791960
+SVW,2014-04-09,08:57,0,Daily share buy-back notice - Appendix 3E,,01507795,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01507795-2A792150
+SVW,2014-04-10,09:06,0,Daily share buy-back notice - Appendix 3E,,01508097,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01508097-2A792344
+SVW,2014-04-11,17:34,1,NXS: Satisfaction of CP to Proposed Scheme of Arrangement,,01508745_PS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01508745_PS-2A792713
+SVW,2014-04-14,09:02,0,Daily share buy-back notice - Appendix 3E,,01508836,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01508836-2A792754
+SVW,2014-04-14,15:57,0,ASIC Advice re. Ordinary Share Cancellation,,01509036,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01509036-2A792859
+SVW,2014-04-15,09:01,0,Daily share buy-back notice - Appendix 3E,,01509186,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01509186-2A792946
+SVW,2014-04-15,09:07,0,Investor Presentation - Scheme Offer for Nexus Energy Ltd,,01509191,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01509191-2A792948
+SVW,2014-04-17,09:11,0,Daily share buy-back notice - Appendix 3E,,01510031,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01510031-2A793412
+SVW,2014-04-17,15:58,0,Change of Director's Interest Notice,,01510290,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01510290-2A793513
+SVW,2014-04-22,09:05,0,Daily share buy-back notice - Appendix 3E,,01510495,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01510495-2A793626
+SVW,2014-04-23,09:03,0,Daily share buy-back notice - Appendix 3E,,01510887,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01510887-2A793824
+SVW,2014-04-24,09:10,0,Daily share buy-back notice - Appendix 3E,,01511263,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01511263-2A794054
+SVW,2014-05-01,15:58,0,Change of Director's Interest Notice,,01514420,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01514420-2A795320
+SVW,2014-05-06,15:43,0,TELYS4 Dividend Details,,01515519,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01515519-2A795938
+SVW,2014-05-08,13:57,0,Seven Group Holdings Limited Presentation,,01516337,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01516337-2A796468
+SVW,2014-05-13,15:49,0,ASIC Advice re. Ordinary Share Cancellation,,01517358,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01517358-2A797050
+SVW,2014-05-21,09:00,0,Daily share buy-back notice - Appendix 3E,,01519228,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01519228-2A798051
+SVW,2014-05-22,09:05,0,Daily share buy-back notice - Appendix 3E,,01519584,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01519584-2A798276
+SVW,2014-05-23,09:02,0,Daily share buy-back notice - Appendix 3E,,01519957,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01519957-2A798481
+SVW,2014-05-26,09:00,0,Daily share buy-back notice - Appendix 3E,,01520335,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01520335-2A798667
+SVW,2014-05-27,08:57,0,Daily share buy-back notice - Appendix 3E,,01520640,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01520640-2A798846
+SVW,2014-05-28,09:03,0,Daily share buy-back notice - Appendix 3E,,01521026,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01521026-2A799083
+SVW,2014-06-02,10:23,0,NXS: Crux Asset Drilling Cost and Timing Update,,01522348_NPS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01522348_NPS-2A799823
+SVW,2014-06-02,15:59,0,New TELYS4 Dividend Rate Announcement,,01522449,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01522449-2A799889
+SVW,2014-06-05,08:53,0,Daily share buy-back notice - Appendix 3E,,01523257,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01523257-2A800377
+SVW,2014-06-06,09:01,0,Daily share buy-back notice - Appendix 3E,,01523590,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01523590-2A800596
+SVW,2014-06-06,14:23,0,NXS: Conditional SGH Waivers in connection with Crux update,,01523738_NPS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01523738_NPS-2A800687
+SVW,2014-06-06,15:54,0,Change of Director's Interest Notice,,01523783,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01523783-2A800720
+SVW,2014-06-10,09:05,0,Daily share buy-back notice - Appendix 3E,,01524038,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01524038-2A800836
+SVW,2014-06-11,09:08,0,Daily share buy-back notice - Appendix 3E,,01524390,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01524390-2A801061
+SVW,2014-06-12,09:06,0,Daily share buy-back notice - Appendix 3E,,01524766,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01524766-2A801305
+SVW,2014-06-13,09:45,0,SGHL acknowledges Nexus Energy shareholder vote,,01525150,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01525150-2A801517
+SVW,2014-06-16,09:06,0,Daily share buy-back notice - Appendix 3E,,01525475,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01525475-2A801702
+SVW,2014-06-17,09:01,0,Daily share buy-back notice - Appendix 3E,,01525849,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01525849-2A801935
+SVW,2014-06-18,09:08,0,Daily share buy-back notice - Appendix 3E,,01526195,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01526195-2A802114
+SVW,2014-06-19,09:08,0,Daily share buy-back notice - Appendix 3E,,01526551,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01526551-2A802339
+SVW,2014-06-19,15:43,0,ASIC Advice re. Ordinary Share Cancellation,,01526745,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01526745-2A802448
+SVW,2014-06-20,09:03,0,Daily share buy-back notice - Appendix 3E,,01526910,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01526910-2A802551
+SVW,2014-06-25,14:22,1,NXS: McGrathNicol Media Release,,01528300,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01528300-2A803426
+SVW,2014-06-25,15:41,0,ASIC advice re. ordinary shares cancellation,,01528347,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01528347-2A803463
+SVW,2014-08-22,16:07,0,David Leckie - Consultancy Agreement & Director Resignation,,01545351,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01545351-2A813216
+SVW,2014-08-22,17:02,0,Director Appointment/Resignation,,01545388,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01545388-2A813245
+SVW,2014-08-27,10:10,0,2014 Annual Report,,01546859,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01546859-2A814175
+SVW,2014-08-27,10:11,1,Appendix 4E & Year End Results Announcement,,01546866,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01546866-2A814174
+SVW,2014-08-27,12:12,0,Presentation of Results,,01546949,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01546949-2A814231
+SVW,2014-08-27,14:13,0,Year End Presenters' Notes,,01547025,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01547025-2A814279
+SVW,2014-09-05,16:49,0,Change of Director's Interest Notice,,01550672,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01550672-2A816572
+SVW,2014-09-10,15:56,0,Change of Director's Interest Notice,,01551805,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01551805-2A817238
+SVW,2014-09-12,13:01,0,Director Appointment - Mr Warwick Smith AM,,01552471,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01552471-2A817631
+SVW,2014-09-17,15:48,0,Initial Director's Interest Notice,,01553715,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01553715-2A818270
+SVW,2014-09-30,09:17,0,Daily share buy-back notice - Appendix 3E,,01557376,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01557376-2A820427
+SVW,2014-10-01,09:02,0,Daily share buy-back notice - Appendix 3E,,01558265,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01558265-2A820799
+SVW,2014-10-02,09:11,0,Daily share buy-back notice - Appendix 3E,,01558752,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01558752-2A821071
+SVW,2014-10-02,15:58,0,Change of Director's Interest Notice,,01558969,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01558969-2A821220
+SVW,2014-10-03,09:08,0,Daily share buy-back notice - Appendix 3E,,01559157,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01559157-2A821342
+SVW,2014-10-06,08:28,0,Daily share buy-back notice - Appendix 3E,,01559531,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01559531-2A821533
+SVW,2014-10-08,09:17,0,Daily share buy-back notice - Appendix 3E,,01560207,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01560207-2A821846
+SVW,2014-10-09,09:14,0,Daily share buy-back notice - Appendix 3E,,01560627,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01560627-2A822074
+SVW,2014-10-10,09:16,0,Daily share buy-back notice - Appendix 3E,,01561001,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01561001-2A822316
+SVW,2014-10-13,09:17,0,Daily share buy-back notice - Appendix 3E,,01561443,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01561443-2A822543
+SVW,2014-10-14,09:10,0,Daily share buy-back notice - Appendix 3E,,01561837,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01561837-2A822769
+SVW,2014-10-14,12:07,0,Change in substantial holding,,01561972,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01561972-2A822846
+SVW,2014-10-14,16:12,0,Notice of Change of Interests of Substantial Holder,,01562087,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01562087-2A822905
+SVW,2014-10-15,09:17,0,Daily share buy-back notice - Appendix 3E,,01562286,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01562286-2A823020
+SVW,2014-10-16,09:33,0,Daily share buy-back notice - Appendix 3E,,01562758,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01562758-2A823264
+SVW,2014-10-16,14:58,0,ASIC advice re. ordinary share cancellation,,01562954,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01562954-2A823393
+SVW,2014-10-16,16:07,0,Notice of Annual General Meeting/Proxy Form,,01562988,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01562988-2A823415
+SVW,2014-10-17,09:06,0,Daily share buy-back notice - Appendix 3E,,01563232,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01563232-2A823531
+SVW,2014-10-20,09:11,0,Daily share buy-back notice - Appendix 3E,,01563791,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01563791-2A823787
+SVW,2014-10-21,09:10,0,Daily share buy-back notice - Appendix 3E,,01564259,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01564259-2A824028
+SVW,2014-10-22,09:10,0,Daily share buy-back notice - Appendix 3E,,01564732,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01564732-2A824285
+SVW,2014-10-23,09:16,0,Daily share buy-back notice - Appendix 3E,,01565263,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01565263-2A824552
+SVW,2014-10-24,09:06,0,Daily share buy-back notice - Appendix 3E,,01565841,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01565841-2A824831
+SVW,2014-10-27,09:02,0,Daily share buy-back notice - Appendix 3E,,01566536,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01566536-2A825162
+SVW,2014-10-28,09:06,0,Daily share buy-back notice - Appendix 3E,,01567106,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01567106-2A825414
+SVW,2014-10-29,09:03,0,Daily share buy-back notice - Appendix 3E,,01567746,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01567746-2A825711
+SVW,2014-10-30,09:13,0,Daily share buy-back notice - Appendix 3E,,01568407,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01568407-2A826040
+SVW,2014-10-31,09:04,0,Daily share buy-back notice - Appendix 3E,,01569181,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01569181-2A826399
+SVW,2014-11-03,09:06,0,Daily share buy-back notice - Appendix 3E,,01570425,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01570425-2A826897
+SVW,2014-11-07,15:45,0,TELYS4 Dividend,,01572191,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01572191-2A828036
+SVW,2014-11-10,15:43,0,ASIC advice re. ordinary share cancellation,,01572637,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01572637-2A828288
+SVW,2014-11-19,10:29,1,Annual General Meeting Addresses,,01575457,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01575457-2A829796
+SVW,2014-11-19,14:36,0,Results of Annual General Meeting,,01575586,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01575586-2A829879
+SVW,2014-11-19,15:30,0,Final Director's Interest Notice,,01575622,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01575622-2A829896
+SVW,2014-11-19,15:31,0,Final Director's Interest Notice,,01575623,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01575623-2A829897
+SVW,2014-11-21,08:51,0,Daily share buy-back notice - Appendix 3E,,01576463,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01576463-2A830353
+SVW,2014-11-21,15:56,0,Change of Director's Interest Notice,,01576882,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01576882-2A830557
+SVW,2014-11-21,15:58,0,Change of Director's Interest Notice,,01576883,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01576883-2A830558
+SVW,2014-11-21,16:00,0,Change of Director's Interest Notice,,01576888,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01576888-2A830559
+SVW,2014-11-24,09:02,0,Daily share buy-back notice - Appendix 3E,,01577094,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01577094-2A830664
+SVW,2014-11-25,09:17,0,Daily share buy-back notice - Appendix 3E,,01577589,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01577589-2A830923
+SVW,2014-11-26,08:29,0,Daily share buy-back notice - Appendix 3E,,01578165,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01578165-2A831226
+SVW,2014-11-26,15:40,0,Change of Director's Interest Notice,,01578591,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01578591-2A831428
+SVW,2014-11-27,09:04,0,Daily share buy-back notice - Appendix 3E,,01578857,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01578857-2A831568
+SVW,2014-11-28,09:03,0,Daily share buy-back notice - Appendix 3E,,01579599,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01579599-2A831921
+SVW,2014-12-01,08:44,0,Daily share buy-back notice - Appendix 3E,,01580420,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580420-2A832268
+SVW,2014-12-01,15:31,0,Change of Director's Interest Notice,,01580693,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580693-2A832414
+SVW,2014-12-01,15:31,0,Change of Director's Interest Notice,,01580694,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580694-2A832415
+SVW,2014-12-01,15:34,0,Appendix 3B,,01580697,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580697-2A832417
+SVW,2014-12-01,15:44,0,New TELYS4 Dividend Rate Announcement,,01580705,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580705-2A832421
+SVW,2014-12-02,09:11,0,Daily share buy-back notice - Appendix 3E,,01580935,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01580935-2A832550
+SVW,2014-12-03,08:54,0,Daily share buy-back notice - Appendix 3E,,01581407,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01581407-2A832823
+SVW,2014-12-04,08:42,0,Daily share buy-back notice - Appendix 3E,,01581836,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01581836-2A833071
+SVW,2014-12-04,15:33,0,Change of Director's Interest Notice,,01582051,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582051-2A833222
+SVW,2014-12-05,08:31,0,Daily share buy-back notice - Appendix 3E,,01582200,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582200-2A833303
+SVW,2014-12-08,09:07,0,Daily share buy-back notice - Appendix 3E,,01582698,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01582698-2A833594
+SVW,2014-12-09,09:02,0,Daily share buy-back notice - Appendix 3E,,01583089,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01583089-2A833797
+SVW,2014-12-10,08:29,0,Daily share buy-back notice - Appendix 3E,,01583424,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01583424-2A834000
+SVW,2014-12-10,08:30,0,Final share buy-back notice - Appendix 3F,,01583425,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01583425-2A834001
+SVW,2014-12-10,16:08,0,Change in substantial holding,,01583694,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01583694-2A834174
+SVW,2014-12-10,17:22,0,Notice of Change of Interests of Substantial Holder,,01583727,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01583727-2A834199
+SVW,2014-12-15,15:46,0,ASIC advice re. ordinary share cancellation,,01584883,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01584883-2A834826
+SVW,2014-12-24,15:30,0,Court approval granted,,01588324,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588324-2A836774
+SVW,2014-12-31,12:39,0,Completion of Nexus Energy Deed of Company Arrangement,,01588931,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01588931-2A837186
+SVW,2015-02-02,18:19,0,SGHL confirms Beach Energy Limited shareholding,,01595860,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01595860-2A840731
+SVW,2015-02-25,08:54,1,Half Year Financial Report and Media Release,,01602318,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602318-2A844490
+SVW,2015-02-25,09:47,1,Announcement of buy-back - Appendix 3C,,01602400,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602400-2A844528
+SVW,2015-02-25,10:02,0,Presentation of HY Results to Analysts,,01602427,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602427-2A844561
+SVW,2015-02-25,11:19,0,Half Yearly Presenters' Notes,,01602488,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01602488-2A844589
+SVW,2015-03-23,09:11,0,Daily share buy-back notice - Appendix 3E,,01610375,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01610375-2A849257
+SVW,2015-04-10,15:36,0,ASIC advice re. ordinary share cancellation,,01615329,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01615329-2A852341
+SVW,2015-04-13,08:49,1,SGH announces Ryan Stokes as incoming CEO,,01615476,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01615476-2A852415
+SVW,2015-05-08,14:31,0,TELYS4 Dividend,,01623759,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01623759-2A856855
+SVW,2015-05-18,17:07,0,Change of registry address,,01626167,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01626167-2A858438
+SVW,2015-05-27,12:10,0,Director Appointment - Mr David McEvoy,,01628608,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01628608-2A859816
+SVW,2015-05-28,09:55,0,Initial Director's Interest Notice,,01628950,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01628950-2A860016
+SVW,2015-06-01,15:57,0,New TELYS4 Dividend Rate Announcement,,01629916,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01629916-2A860546
+SVW,2015-06-22,14:33,0,MD & CEO Commencement and Key Terms,,01634904,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01634904-2A863492
+SVW,2015-06-29,16:39,0,Mr Don Voelte AO - Director Retirement,,01637068,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01637068-2A864899
+SVW,2015-06-29,16:42,0,Final Director's Interest Notice,,01637069,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01637069-2A864900
+SVW,2015-08-21,09:27,1,Seven Group Holdings Limited - Dividend Reports,,01652919,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01652919-2A873797
+SVW,2015-08-26,08:41,1,Appendix 4E & Year End Results Announcement,,01654559,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01654559-2A874812
+SVW,2015-08-26,08:54,0,Seven Group Holdings Annual Report 2015,,01654586,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01654586-2A874828
+SVW,2015-08-26,08:55,0,Appendix 4G,,01654587,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01654587-2A874836
+SVW,2015-08-26,09:50,0,Presentation of Results,,01654693,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01654693-2A874902
+SVW,2015-08-26,12:04,0,Year End Presenters' Notes,,01654829,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01654829-2A874978
+SVW,2015-08-27,10:44,1,Kings Square Perth - Next Stage Development Approval,,01655490,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01655490-2A875422
+SVW,2015-08-28,10:31,0,Daily share buy-back notice - Appendix 3E,,01656056,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01656056-2A875783
+SVW,2015-08-31,09:17,0,Daily share buy-back notice - Appendix 3E,,01656708,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01656708-2A876101
+SVW,2015-09-01,09:16,0,Daily share buy-back notice - Appendix 3E,,01657543,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01657543-2A876563
+SVW,2015-09-01,09:27,0,Dividend/Distribution - SVW,,01657562,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01657562-2A876571
+SVW,2015-09-01,10:30,0,Change of Director's Interest Notice,,01657647,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01657647-2A876637
+SVW,2015-09-01,15:29,0,Change of Director's Interest Notice,,01657824,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01657824-2A876771
+SVW,2015-09-02,09:14,0,Daily share buy-back notice - Appendix 3E,,01658052,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01658052-2A876892
+SVW,2015-09-02,10:25,0,Change of Director's Interest Notice,,01658142,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01658142-2A876973
+SVW,2015-09-02,14:15,0,Change of Director's Interest Notice,,01658257,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01658257-2A877023
+SVW,2015-09-03,09:04,0,Daily share buy-back notice - Appendix 3E,,01658509,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01658509-2A877217
+SVW,2015-09-04,09:04,0,Daily share buy-back notice - Appendix 3E,,01658916,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01658916-2A877475
+SVW,2015-09-07,09:00,0,Daily share buy-back notice - Appendix 3E,,01659295,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01659295-2A877681
+SVW,2015-09-07,16:56,0,Change of Director's Interest Notice,,01659538,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01659538-2A877864
+SVW,2015-09-08,08:56,0,Daily share buy-back notice - Appendix 3E,,01659695,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01659695-2A877953
+SVW,2015-09-08,12:12,0,Change of Director's Interest Notice,,01659827,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01659827-2A878020
+SVW,2015-09-09,08:58,0,Daily share buy-back notice - Appendix 3E,,01660097,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01660097-2A878180
+SVW,2015-09-11,08:56,0,Daily share buy-back notice - Appendix 3E,,01660833,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01660833-2A878591
+SVW,2015-09-14,08:28,0,Daily share buy-back notice - Appendix 3E,,01661215,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01661215-2A878784
+SVW,2015-09-15,08:21,0,Daily share buy-back notice - Appendix 3E,,01661637,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01661637-2A879030
+SVW,2015-09-16,09:19,0,Daily share buy-back notice - Appendix 3E,,01662125,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01662125-2A879317
+SVW,2015-09-18,16:01,0,Seven Group Holdings' 2015 AGM Date,,01663192,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01663192-2A879937
+SVW,2015-09-22,08:57,0,Daily share buy-back notice - Appendix 3E,,01663837,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01663837-2A880296
+SVW,2015-09-23,09:09,0,Daily share buy-back notice - Appendix 3E,,01664305,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664305-2A880511
+SVW,2015-09-23,15:09,0,ASIC advice re. ordinary share cancellation,,01664528,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664528-2A880646
+SVW,2015-09-23,17:01,0,Change in substantial holding,,01664582,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664582-2A880682
+SVW,2015-09-23,17:08,0,Change in substantial holding,,01664591,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664591-2A880685
+SVW,2015-09-24,09:07,0,Daily share buy-back notice - Appendix 3E,,01664772,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01664772-2A880828
+SVW,2015-09-25,09:14,0,Daily share buy-back notice - Appendix 3E,,01665226,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01665226-2A881064
+SVW,2015-09-28,09:15,0,Daily share buy-back notice - Appendix 3E,,01665819,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01665819-2A881376
+SVW,2015-09-29,08:58,0,Daily share buy-back notice - Appendix 3E,,01666221,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01666221-2A881641
+SVW,2015-09-29,16:27,0,Change of Director's Interest Notice,,01666481,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01666481-2A881792
+SVW,2015-09-30,09:11,0,Daily share buy-back notice - Appendix 3E,,01666875,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01666875-2A881974
+SVW,2015-10-01,09:05,0,Daily share buy-back notice - Appendix 3E,,01668066,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01668066-2A882482
+SVW,2015-10-01,17:13,0,Change of Director's Interest Notice,,01668404,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01668404-2A882704
+SVW,2015-10-02,09:06,0,Daily share buy-back notice - Appendix 3E,,01668545,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01668545-2A882781
+SVW,2015-10-06,08:53,0,Daily share buy-back notice - Appendix 3E,,01669104,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01669104-2A883103
+SVW,2015-10-08,09:00,0,Daily share buy-back notice - Appendix 3E,,01669915,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01669915-2A883650
+SVW,2015-10-13,08:55,0,Daily share buy-back notice - Appendix 3E,,01671289,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01671289-2A884480
+SVW,2015-10-14,09:10,0,Daily share buy-back notice - Appendix 3E,,01671761,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01671761-2A884763
+SVW,2015-10-14,15:26,0,Notice of Annual General Meeting/Proxy Form,,01672002,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01672002-2A884879
+SVW,2015-10-15,09:11,0,Daily share buy-back notice - Appendix 3E,,01672237,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01672237-2A884998
+SVW,2015-10-15,16:14,0,ASIC advice re. ordinary share cancellation,,01672502,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01672502-2A885172
+SVW,2015-10-16,09:15,0,Daily share buy-back notice - Appendix 3E,,01672715,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01672715-2A885266
+SVW,2015-10-16,15:12,0,Change in substantial holding,,01673054,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01673054-2A885478
+SVW,2015-10-16,15:22,0,Change in substantial holding,,01673062,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01673062-2A885479
+SVW,2015-10-19,09:08,0,Daily share buy-back notice - Appendix 3E,,01673298,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01673298-2A885590
+SVW,2015-10-20,09:09,0,Daily share buy-back notice - Appendix 3E,,01673843,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01673843-2A885878
+SVW,2015-10-21,09:13,0,Daily share buy-back notice - Appendix 3E,,01674306,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01674306-2A886119
+SVW,2015-10-22,09:21,0,Daily share buy-back notice - Appendix 3E,,01674792,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01674792-2A886370
+SVW,2015-10-23,09:26,0,Daily share buy-back notice - Appendix 3E,,01675382,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01675382-2A886725
+SVW,2015-10-26,09:10,0,Daily share buy-back notice - Appendix 3E,,01676148,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01676148-2A887109
+SVW,2015-10-27,09:29,0,Daily share buy-back notice - Appendix 3E,,01676826,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01676826-2A887439
+SVW,2015-10-28,09:19,0,Daily share buy-back notice - Appendix 3E,,01677516,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01677516-2A887769
+SVW,2015-10-29,08:54,0,Daily share buy-back notice - Appendix 3E,,01678219,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01678219-2A888123
+SVW,2015-10-30,09:12,0,Daily share buy-back notice - Appendix 3E,,01679099,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01679099-2A888509
+SVW,2015-11-02,08:57,0,Daily share buy-back notice - Appendix 3E,,01680552,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01680552-2A889049
+SVW,2015-11-03,09:05,0,Daily share buy-back notice - Appendix 3E,,01681078,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01681078-2A889360
+SVW,2015-11-04,09:18,0,Daily share buy-back notice - Appendix 3E,,01681422,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01681422-2A889614
+SVW,2015-11-05,09:03,0,Daily share buy-back notice - Appendix 3E,,01681835,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01681835-2A889835
+SVW,2015-11-06,09:19,0,Daily share buy-back notice - Appendix 3E,,01682213,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01682213-2A890104
+SVW,2015-11-06,12:34,0,Dividend/Distribution - SVWPA,,01682340,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01682340-2A890203
+SVW,2015-11-09,09:09,0,Daily share buy-back notice - Appendix 3E,,01682633,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01682633-2A890393
+SVW,2015-11-10,08:58,0,Daily share buy-back notice - Appendix 3E,,01683034,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01683034-2A890609
+SVW,2015-11-11,09:22,0,Daily share buy-back notice - Appendix 3E,,01683579,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01683579-2A890904
+SVW,2015-11-11,10:03,0,BPT: In Principle Waiver of ASX Listing Rule 10.1,,01683619_NPS,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01683619_NPS-2A890933
+SVW,2015-11-11,17:11,0,ASIC advice re. ordinary share cancellation,,01683839,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01683839-2A891051
+SVW,2015-11-12,09:24,0,Daily share buy-back notice - Appendix 3E,,01683996,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01683996-2A891131
+SVW,2015-11-13,09:21,0,Daily share buy-back notice - Appendix 3E,,01684504,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01684504-2A891428
+SVW,2015-11-16,08:39,0,Daily share buy-back notice - Appendix 3E,,01685018,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01685018-2A891708
+SVW,2015-11-17,09:07,0,Daily share buy-back notice - Appendix 3E,,01685573,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01685573-2A892029
+SVW,2015-11-18,09:09,0,Daily share buy-back notice - Appendix 3E,,01686069,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01686069-2A892313
+SVW,2015-11-18,10:25,0,Annual General Meeting Addresses and Presentation,,01686170,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01686170-2A892360
+SVW,2015-11-18,13:35,0,Annual General Meeting Results,,01686301,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01686301-2A892431
+SVW,2015-11-19,09:13,0,Daily share buy-back notice - Appendix 3E,,01686593,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01686593-2A892568
+SVW,2015-11-20,09:14,0,Daily share buy-back notice - Appendix 3E,,01687152,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01687152-2A892874
+SVW,2015-11-23,09:15,0,Daily share buy-back notice - Appendix 3E,,01687727,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01687727-2A893147
+SVW,2015-11-24,09:19,0,Director Appointment - Ms Annabelle Chaplain,,01688208,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01688208-2A893398
+SVW,2015-11-24,13:41,0,Initial Director's Interest Notice,,01688457,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01688457-2A893529
+SVW,2015-11-25,09:03,0,Daily share buy-back notice - Appendix 3E,,01688778,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01688778-2A893704
+SVW,2015-11-26,09:14,0,Daily share buy-back notice - Appendix 3E,,01689465,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01689465-2A894075
+SVW,2015-11-27,09:01,0,Daily share buy-back notice - Appendix 3E,,01690152,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01690152-2A894425
+SVW,2015-11-30,08:55,0,Daily share buy-back notice - Appendix 3E,,01690879,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01690879-2A894782
+SVW,2015-11-30,15:41,0,New TELYS4 Dividend Rate Announced,,01691365,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01691365-2A895004
+SVW,2015-12-03,09:20,0,Daily share buy-back notice - Appendix 3E,,01692722,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01692722-2A895720
+SVW,2015-12-04,08:29,0,Daily share buy-back notice - Appendix 3E,,01693070,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01693070-2A895910
+SVW,2015-12-07,08:44,0,Daily share buy-back notice - Appendix 3E,,01693551,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01693551-2A896175
+SVW,2015-12-07,15:27,0,Change in substantial holding,,01693786,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01693786-2A896317
+SVW,2015-12-07,15:43,0,Change in substantial holding,,01693794,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01693794-2A896320
+SVW,2015-12-09,09:16,0,Daily share buy-back notice - Appendix 3E,,01694421,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01694421-2A896690
+SVW,2015-12-10,09:13,0,Daily share buy-back notice - Appendix 3E,,01694825,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01694825-2A896904
+SVW,2015-12-10,10:39,0,ASIC advice re. ordinary share cancellation,,01694909,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01694909-2A896951
+SVW,2015-12-11,09:00,0,Daily share buy-back notice - Appendix 3E,,01695219,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01695219-2A897104
+SVW,2015-12-14,09:17,0,Daily share buy-back notice - Appendix 3E,,01695712,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01695712-2A897380
+SVW,2015-12-15,09:13,0,Daily share buy-back notice - Appendix 3E,,01696202,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01696202-2A897633
+SVW,2015-12-16,09:08,0,Daily share buy-back notice - Appendix 3E,,01696645,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01696645-2A897853
+SVW,2015-12-17,08:28,0,Daily share buy-back notice - Appendix 3E,,01697111,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01697111-2A898124
+SVW,2015-12-18,08:25,0,Daily share buy-back notice - Appendix 3E,,01697601,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01697601-2A898378
+SVW,2015-12-21,08:26,0,Daily share buy-back notice - Appendix 3E,,01698149,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01698149-2A898691
+SVW,2015-12-22,08:26,0,Daily share buy-back notice - Appendix 3E,,01698636,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01698636-2A898997
+SVW,2015-12-23,08:25,0,Daily share buy-back notice - Appendix 3E,,01699105,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01699105-2A899280
+SVW,2015-12-24,08:26,0,Daily share buy-back notice - Appendix 3E,,01699634,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01699634-2A899558
+SVW,2015-12-31,08:28,0,Daily share buy-back notice - Appendix 3E,,01700583,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01700583-2A900187
+SVW,2016-01-04,08:27,0,Daily share buy-back notice - Appendix 3E,,01700841,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01700841-2A900366
+SVW,2016-01-08,12:28,0,ASIC advice re. ordinary share cancellation,,01702058,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01702058-2A901240
+SVW,2016-02-23,09:21,1,Half-Yearly Reports and Accounts,,01714468,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714468-2A907873
+SVW,2016-02-23,09:24,0,Dividend/Distribution - SVW,,01714476,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714476-2A907877
+SVW,2016-02-23,09:27,0,Half-Year Media Release,,01714483,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714483-2A907880
+SVW,2016-02-23,09:36,0,Presentation of Interim Results,,01714499,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714499-2A907897
+SVW,2016-02-23,10:01,1,Announcement of buy-back - Appendix 3C,,01714533,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714533-2A907913
+SVW,2016-02-23,12:00,0,Half-Yearly Presenters' Notes,,01714617,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01714617-2A907966
+SVW,2016-03-07,15:45,0,Change of Director's Interest Notice,,01720049,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01720049-2A911167
+SVW,2016-03-11,10:23,0,Final share buy-back notice - Appendix 3F,,01721549,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01721549-2A912171
+SVW,2016-03-16,17:03,0,Change of Director's Interest Notice,,01723325,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01723325-2A913030
+SVW,2016-03-24,09:21,0,Daily share buy-back notice - Appendix 3E,,01725541,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01725541-2A914280
+SVW,2016-04-20,14:54,0,ASIC advice re. ordinary share cancellation,,01732765,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01732765-2A918389
+SVW,2016-04-27,09:08,0,Daily share buy-back notice - Appendix 3E,,01734314,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01734314-2A919139
+SVW,2016-05-05,15:35,0,Seven Group Holdings Investor Presentation,,01738322,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01738322-2A921087
+SVW,2016-05-06,10:11,0,Dividend/Distribution - SVWPA,,01738563,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01738563-2A921223
+SVW,2016-05-11,11:43,0,ASIC advice re. ordinary share cancellation,,01739845,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01739845-2A921926
+SVW,2016-05-31,15:38,0,New TELYS4 Dividend Rate Announced,,01745294,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01745294-2A953772
+SVW,2016-07-20,15:26,0,Mr Ryan Stokes appointed to BPT Board,,01758925,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01758925-2A961535
+SVW,2016-08-03,08:27,1,Appendix 4E,,01763827,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763827-2A963799
+SVW,2016-08-03,08:28,0,Year End Results Announcement,,01763829,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763829-2A963800
+SVW,2016-08-03,08:29,0,Presentation of Year End Results,,01763833,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763833-2A963804
+SVW,2016-08-03,08:30,0,Seven Group Holdings 2016 Annual Report,,01763837,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763837-2A963803
+SVW,2016-08-03,08:33,1,Announcement of buy-back - Appendix 3C,,01763840,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763840-2A963807
+SVW,2016-08-03,08:42,0,Dividend/Distribution - SVW,,01763848,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763848-2A963815
+SVW,2016-08-03,08:47,0,Appendix 4G,,01763849,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763849-2A963817
+SVW,2016-08-03,11:29,0,Year End Presenters' Notes,,01763984,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01763984-2A963891
+SVW,2016-08-08,17:02,0,Change of Director's Interest Notice,,01765203,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01765203-2A964618
+SVW,2016-08-09,16:46,0,Change of Director's Interest Notice,,01765618,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01765618-2A964874
+SVW,2016-08-17,16:43,0,Change of Director's Interest Notice,,01768099,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01768099-2A966274
+SVW,2016-09-23,15:05,0,SVW 2016 Annual General Meeting Date,,01781991,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01781991-2A974076
+SVW,2016-10-14,15:23,0,Notice of Annual General Meeting / Proxy Form,,01789714,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01789714-2A978316
+SVW,2016-11-07,15:43,0,Dividend/Distribution - SVWPA,,01799481,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01799481-2A983034
+SVW,2016-11-17,10:37,1,Annual General Meeting Addresses and Presentation,,01802996,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01802996-2A984906
+SVW,2016-11-17,13:05,0,Final Director's Interest Notice,,01803093,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01803093-2A984947
+SVW,2016-11-17,14:49,0,Annual General Meeting Results,,01803146,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01803146-2A984981
+SVW,2016-11-22,15:52,0,Change in Substantial Holding for BCI,,01804699,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01804699-2A985742
+SVW,2016-11-30,15:57,0,New TELYS4 Dividend Rate Announced,,01808456,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01808456-2A987493
+SVW,2016-12-06,14:41,0,Change of Director's Interest Notice,,01810399,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01810399-2A988482
+SVW,2017-02-21,09:04,1,Half-Yearly Reports and Accounts,,01830162,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830162-2A999178
+SVW,2017-02-21,09:05,1,Half-Year Media Release,,01830163,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830163-2A999179
+SVW,2017-02-21,09:10,0,Presentation of Interim Results,,01830170,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830170-2A999192
+SVW,2017-02-21,09:15,1,Announcement of buy-back - Appendix 3C,,01830183,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830183-2A999196
+SVW,2017-02-21,09:21,0,Dividend/Distribution - SVW,,01830193,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830193-2A999203
+SVW,2017-02-21,11:31,0,Half - Yearly Presenters' Notes,,01830315,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01830315-2A999274
+SVW,2017-03-13,10:47,0,Final share buy-back notice - Appendix 3F,,01838104,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01838104-2A1003871
+SVW,2017-05-01,10:17,0,Change of Director's Interest Notice,,01853040,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01853040-2A1011732
+SVW,2017-05-10,10:37,1,Dividend/Distribution - SVWPA,,01856149,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01856149-2A1013563
+SVW,2017-05-31,15:24,0,New TELYS4 Dividend Rate Announced,,01861941,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01861941-2A1016713
+SVW,2017-07-04,15:27,0,Change of Director's Interest Notice,,01871486,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01871486-2A1022527
+SVW,2017-08-17,08:47,0,Final share buy-back notice - Appendix 3F,,01884619,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01884619-2A1029767
+SVW,2017-08-22,08:15,1,Appendix 4E & Year End Results Announcement,,01886023,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886023-2A1030560
+SVW,2017-08-22,08:15,0,Seven Group Holdings 2017 Annual Report,,01886025,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886025-2A1030562
+SVW,2017-08-22,08:16,0,Presentation of Year End Results,,01886027,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886027-2A1030565
+SVW,2017-08-22,08:16,0,Dividend/Distribution - SVW,,01886029,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886029-2A1030567
+SVW,2017-08-22,08:16,1,Seven Group Holdings sells WesTrac China,,01886030,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886030-2A1030568
+SVW,2017-08-22,08:28,0,Appendix 4G,,01886088,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886088-2A1030595
+SVW,2017-08-22,13:19,1,Year End Results Presenters' Notes,,01886323,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01886323-2A1030719
+SVW,2017-08-25,13:21,0,Appendix 3B,,01888324,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01888324-2A1031914
+SVW,2017-08-29,12:39,0,Change of Director's Interest Notice,,01889582,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01889582-2A1032628
+SVW,2017-09-04,14:06,0,Change of Director's Interest Notice,,01892416,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01892416-2A1034102
+SVW,2017-09-07,11:33,0,Change of Director's Interest Notice,,01893688,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01893688-2A1034859
+SVW,2017-09-20,08:00,1,Seven Group Holdings Announces Acquisition of Coates Hire,,01897695,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01897695-2A1037092
+SVW,2017-09-20,08:00,0,Coates Hire Acquisition Presentation,,01897696,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01897696-2A1037093
+SVW,2017-09-20,16:12,0,SVW 2017 Annual General Meeting Date,,01898074,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898074-2A1037244
+SVW,2017-09-20,19:47,1,Trading Halt,,01898198,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898198-2A1037295
+SVW,2017-09-20,19:49,1,Seven Group Holdings Announces Equity Raising,,01898199,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898199-2A1037296
+SVW,2017-09-21,16:44,1,SVW Completes 375m Placement,,01898603,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01898603-2A1037529
+SVW,2017-09-25,10:52,0,Appendix 3B,,01899469,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01899469-2A1038010
+SVW,2017-09-27,08:38,0,Notice under Section 708A (5) (e) of Corporations Act,,01900295,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01900295-2A1038529
+SVW,2017-09-29,11:58,0,Change in substantial holding,,01902110,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01902110-2A1039655
+SVW,2017-09-29,15:31,0,Change in substantial holding,,01902369,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01902369-2A1039783
+SVW,2017-10-03,15:42,1,Share Placement Plan Offer Booklet,,01903754,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01903754-2A1040411
+SVW,2017-10-04,16:33,0,Change of Director's Interest Notice,,01904362,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01904362-2A1040830
+SVW,2017-10-13,15:35,0,Notice of Meeting and Proxy Form,,01907775,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01907775-2A1042828
+SVW,2017-10-23,16:23,1,Seven Group Holdings Completes Share Purchase Plan,,01911183,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01911183-2A1044569
+SVW,2017-10-24,08:59,0,Appendix 3B,,01911456,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01911456-2A1044695
+SVW,2017-10-27,12:29,0,Change of Director's Interest Notice,,01913686,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01913686-2A1045760
+SVW,2017-10-27,12:31,0,Change of Director's Interest Notice,,01913688,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01913688-2A1045761
+SVW,2017-10-27,12:32,0,Change of Director's Interest Notice,,01913692,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01913692-2A1045763
+SVW,2017-10-27,12:33,0,Change of Director's Interest Notice,,01913693,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01913693-2A1045764
+SVW,2017-10-27,13:11,0,Change of Director's Interest Notice,,01913741,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01913741-2A1045783
+SVW,2017-11-08,12:06,0,Dividend/Distribution - SVWPA,,01919160,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01919160-2A1048273
+SVW,2017-11-16,10:31,1,Annual General Meeting Addresses and Presentation,,01922133,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01922133-2A1049766
+SVW,2017-11-16,13:14,0,Results of Annual General Meeting,,01922258,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01922258-2A1049837
+SVW,2017-11-30,14:31,0,New TELYS4 Dividend Rate Announced,,01928713,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01928713-2A1052858
+SVW,2018-02-16,15:19,0,Change of Director's Interest Notice,,01951521,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01951521-2A1065197
+SVW,2018-02-21,07:30,1,Half-Yearly Reports and Accounts,,01952703,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01952703-2A1065860
+SVW,2018-02-21,07:30,1,Half-Year Results Media Release,,01952704,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01952704-2A1065862
+SVW,2018-02-21,07:33,0,Presentation of Interim Results,,01952709,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01952709-2A1065864
+SVW,2018-02-21,07:35,0,Dividend/Distribution - SVW,,01952719,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01952719-2A1065867
+SVW,2018-02-21,13:44,0,Half-Year Results Presenters' Notes,,01953198,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953198-2A1066115
+SVW,2018-02-21,18:55,1,Seven Group Holdings Announces $350m Convertible Bond,,01953371,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953371-2A1066229
+SVW,2018-02-22,08:04,1,Seven Group Holdings Completes $350m Convertible Bond Issue,,01953426,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01953426-2A1066275
+SVW,2018-03-01,10:30,0,Change of Director's Interest Notice,,01957431,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01957431-2A1068450
+SVW,2018-03-01,10:46,0,Cleansing Notice & Offering Circular,,01957441,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01957441-2A1068453
+SVW,2018-03-06,08:33,1,SVW Announces settlement of A$350 M Convertible Bond,,01958703,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01958703-2A1069240
+SVW,2018-03-06,08:34,0,Appendix 3B,,01958704,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01958704-2A1069242
+SVW,2018-03-12,08:37,0,Final share buy-back notice - Appendix 3F,,01960598,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01960598-2A1070573
+SVW,2018-05-03,15:03,1,Seven Group Holdings Investor Presentation,,01978426,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01978426-2A1079760
+SVW,2018-05-09,11:55,0,Dividend/Distribution - SVWPA,,01979967,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01979967-2A1080687
+SVW,2018-05-14,11:55,1,SGH Upgrades FY18 Guidance,,01981182,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01981182-2A1081336
+SVW,2018-05-31,15:39,0,New TELYS4 Dividend Rate Announced,,01986761,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-01986761-2A1084216
+SVW,2018-08-22,07:30,1,Appendix 4E & Year End Results Announcement,,02011934,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011934-2A1098134
+SVW,2018-08-22,07:30,0,Seven Group Holdings 2018 Annual Report,,02011936,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011936-2A1098136
+SVW,2018-08-22,07:31,1,Presentation of Year End Results,,02011937,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011937-2A1098137
+SVW,2018-08-22,07:31,1,TELYS4 Conversion Proposal Announcement,,02011938,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011938-2A1098144
+SVW,2018-08-22,07:31,1,Notice of Meeting of TELYS4 Holders & Explanatory Memorandum,,02011939,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011939-2A1098145
+SVW,2018-08-22,07:32,0,Dividend/Distribution - SVW,,02011941,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011941-2A1098146
+SVW,2018-08-22,07:32,0,Appendix 3C - Announcement of Buy-Back,,02011944,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011944-2A1098149
+SVW,2018-08-22,07:33,0,Appendix 4G,,02011946,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02011946-2A1098151
+SVW,2018-08-22,11:49,0,Year End Results Presenters' Notes,,02012367,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02012367-2A1098366
+SVW,2018-08-24,14:58,0,Dispatch of Notice of Meeting and EM to TELYS4 Holders,,02013765,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02013765-2A1099162
+SVW,2018-09-06,12:19,0,Change of Director's Interest Notice,,02019682,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02019682-2A1102445
+SVW,2018-09-13,11:45,0,Change of Director's Interest Notice,,02022081,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02022081-2A1103833
+SVW,2018-09-21,09:16,0,TELYS4 Conversion Proposal - Directors' Intention,,02024836,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02024836-2A1105264
+SVW,2018-09-24,09:41,1,SVWPA - Trading Halt of Class of Securities,,02025463,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025463-2A1105549
+SVW,2018-09-24,15:59,0,Addresses to Meeting of TELYS4 Holders,,02025638,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025638-2A1105646
+SVW,2018-09-24,17:05,0,Conversion of TELYS4 into Ordinary Shares Approved,,02025686,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025686-2A1105687
+SVW,2018-09-24,17:23,0,Results of Meeting of TELYS4 Holders,,02025698,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025698-2A1105680
+SVW,2018-09-24,17:44,0,Seven Group Holdings 2018 Annual General Meeting Date,,02025706,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025706-2A1105703
+SVW,2018-09-24,19:04,1,SVWPA - Suspension of Class from Official Quotation,,02025738,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025738-2A1105700
+SVW,2018-09-25,10:06,1,Securities Suspended in Error,,02025952,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025952-2A1105854
+SVW,2018-09-25,10:15,1,Resumption of Trading,,02025957,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025957-2A1105855
+SVW,2018-09-25,11:38,1,SVWPA - Suspension of Class from Official Quotation,,02025987,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02025987-2A1105870
+SVW,2018-09-26,11:41,0,Appendix 3B,,02026503,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02026503-2A1106135
+SVW,2018-09-28,09:08,1,SVWPA - Reinstatement of Class to Official Quotation,,02027818,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02027818-2A1106841
+SVW,2018-09-28,16:09,0,Change in substantial holding,,02028446,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02028446-2A1107190
+SVW,2018-09-28,16:23,0,Change in substantial holding,,02028497,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02028497-2A1107218
+SVW,2018-09-28,17:00,0,Final share buy-back notice - Appendix 3F,,02028590,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02028590-2A1107280
+SVW,2018-09-28,19:05,1,SVWPA - Suspension of Class from Official Quotation,,02028850,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02028850-2A1107290
+SVW,2018-10-02,11:05,0,Change of Director's Interest Notice,,02029683,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02029683-2A1107756
+SVW,2018-10-03,10:37,0,Appendix 3B,,02030186,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02030186-2A1108085
+SVW,2018-10-04,12:20,0,Change of Director's Interest Notice,,02030743,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02030743-2A1108468
+SVW,2018-10-17,15:46,0,Notice of Annual General Meeting and Proxy Form,,02035469,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02035469-2A1111180
+SVW,2018-11-12,09:26,0,Investor Presentation,,02046497,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02046497-2A1116901
+SVW,2018-11-21,10:26,1,Annual General Meeting Addresses and Presentation,,02050374,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02050374-2A1118999
+SVW,2018-11-21,12:25,0,Results of Annual General Meeting,,02050470,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02050470-2A1119047
+SVW,2018-11-26,13:11,0,Change of Director's Interest Notice,,02052198,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02052198-2A1119911
+SVW,2018-11-27,10:45,0,Change of Director's Interest Notice,,02052685,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02052685-2A1120153
+SVW,2018-11-30,16:44,0,Change of Registered Office and Principal Place of Business,,02055220,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02055220-2A1121278
+SVW,2018-12-14,16:13,0,Change of Director's Interest Notice,,02060135,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02060135-2A1124041
+SVW,2018-12-14,16:30,0,Change of Director's Interest Notice,,02060152,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02060152-2A1124052
+SVW,2019-02-18,15:53,0,Seven Group Holdings Appoints Ms Kate Farrar as a Director,,02076459,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02076459-2A1133104
+SVW,2019-02-20,07:30,1,Half-Yearly Reports and Accounts,,02077092,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02077092-2A1133489
+SVW,2019-02-20,07:30,1,Half-Year Results Media Release,,02077094,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02077094-2A1133490
+SVW,2019-02-20,07:30,1,Presentation of Interim Results,,02077096,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02077096-2A1133491
+SVW,2019-02-20,07:31,0,Dividend/Distribution - SVW,,02077099,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02077099-2A1133492
+SVW,2019-02-20,12:41,0,Half-Year Results Presenters' Notes,,02077512,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02077512-2A1133718
+SVW,2019-02-22,15:11,0,Initial Director's Interest Notice,,02078780,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02078780-2A1134407
+SVW,2019-02-28,16:26,0,Change of Director's Interest Notice,,02081679,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02081679-2A1136081
+SVW,2019-03-22,16:50,0,Change of Director's Interest Notice,,02089211,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02089211-2A1140436
+SVW,2019-04-29,16:29,1,Seven Group Holdings Limited upgrades FY19 guidance,,02099732,https://asx.api.markitdigital.com/asx-research/1.0/file/2995-02099732-2A1146338
+SVW,2019-08-21,07:30,1,Appendix 4E & Year End Results Announcement,,02135817,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135817-2A1166678
+SVW,2019-08-21,07:30,0,Seven Group Holdings 2019 Annual Report,,02135821,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135821-2A1166680
+SVW,2019-08-21,07:31,1,Presentation of Year End Results,,02135824,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135824-2A1166683
+SVW,2019-08-21,07:54,0,Dividend/Distribution - SVW,,02135832,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135832-2A1166695
+SVW,2019-08-21,08:19,0,Seven Group Holdings Director Retirement,,02135933,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135933-2A1166712
+SVW,2019-08-21,08:24,0,Appendix 4G,,02135949,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02135949-2A1166716
+SVW,2019-08-21,12:52,1,Year End Presenters' Notes,,02136237,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02136237-2A1166897
+SVW,2019-09-20,16:21,0,Seven Group Holdings 2019 Annual General Meeting Date,,02149378,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02149378-2A1174397
+SVW,2019-10-15,10:32,0,2019 Notice of Annual General Meeting and Proxy Form,,02159232,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02159232-2A1179797
+SVW,2019-11-20,09:53,1,Annual General Meeting Addresses,,02175009,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02175009-2A1187719
+SVW,2019-11-20,09:55,1,Annual General Meeting Presentation,,02175011,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02175011-2A1187721
+SVW,2019-11-20,12:58,0,Results of Annual General Meeting,,02175176,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02175176-2A1187812
+SVW,2019-11-25,17:16,0,Final Director's Interest Notice,,02177180,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02177180-2A1188813
+SVW,2019-12-16,16:41,0,Change of Director's Interest Notice,,02186060,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02186060-2A1193340
+SVW,2020-01-31,16:35,0,Change of Director's Interest Notice,,02198019,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02198019-2A1200291
+SVW,2020-02-19,07:30,1,Appendix 4D & Half Year Financial Report,,02203667,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02203667-2A1207116
+SVW,2020-02-19,07:30,1,Interim Results Announcement,,02203669,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02203669-2A1207117
+SVW,2020-02-19,07:30,1,Presentation of Half Year Results,,02203670,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02203670-2A1207118
+SVW,2020-02-19,07:58,0,Dividend/Distribution - SVW,,02203674,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02203674-2A1207126
+SVW,2020-02-19,12:17,0,Half-Year End Results Presenters Notes,,02204040,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02204040-2A1207306
+SVW,2020-02-28,16:32,0,Change of Director's Interest Notice,,02208970,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02208970-2A1210156
+SVW,2020-04-08,08:17,1,COVID-19 Update and Withdrawal of FY20 Guidance,,02223310,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02223310-2A1219057
+SVW,2020-06-12,08:56,1,Seven Group Holdings Investor Presentation,,02243914,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02243914-2A1230409
+SVW,2020-07-03,16:04,0,Change of Director's Interest Notice,,02251544,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02251544-2A1234966
+SVW,2020-08-26,07:30,1,Appendix 4E & FY20 Full Year Results Release,,02271546,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02271546-2A1245089
+SVW,2020-08-26,07:30,0,Seven Group Holdings 2020 Annual Report,,02271547,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02271547-2A1245090
+SVW,2020-08-26,07:30,1,Presentation of Year End Results,,02271550,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02271550-2A1245092
+SVW,2020-08-26,07:31,0,Dividend/Distribution - SVW,,02271552,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02271552-2A1245095
+SVW,2020-08-26,08:10,0,Appendix 4G,,02271640,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02271640-2A1245131
+SVW,2020-08-26,11:53,0,Year End Presenters' Notes,,02272076,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02272076-2A1245371
+SVW,2020-09-23,15:51,0,Change of Director's Interest Notice,,02284365,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02284365-2A1251603
+SVW,2020-10-02,15:53,0,Change of Director's Interest Notice,,02289410,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02289410-2A1254262
+SVW,2020-10-14,15:22,0,2020 Notice of Annual General Meeting and Proxy Form,,02293751,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02293751-2A1256389
+SVW,2020-11-18,09:47,1,2020 SGH Annual General Meeting Addresses and Trading Update,,02310172,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02310172-2A1264419
+SVW,2020-11-18,12:14,0,Results of Annual General Meeting,,02310300,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02310300-2A1264487
+SVW,2020-12-04,15:12,0,Appendix 3G,,02318514,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02318514-2A1268304
+SVW,2020-12-04,15:13,0,Change of Director's Interest Notice,,02318515,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02318515-2A1268305
+SVW,2020-12-18,15:39,0,Appendix 3G and Changes in Executive LTI Opportunity,,02324456,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02324456-2A1271264
+SVW,2021-02-18,07:30,1,Appendix 4D & Half Year Financial Report,,02342657,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02342657-2A1281077
+SVW,2021-02-18,07:30,1,Interim Results Announcement,,02342658,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02342658-2A1281079
+SVW,2021-02-18,07:30,1,Presentation of Half Year Results,,02342659,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02342659-2A1281081
+SVW,2021-02-18,07:52,0,Dividend/Distribution - SVW,,02342670,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02342670-2A1281098
+SVW,2021-02-18,12:32,0,Half-Year End Result Presenters Notes,,02343092,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02343092-2A1281274
+SVW,2021-04-19,08:32,1,Trading Halt,,02364553,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02364553-2A1293154
+SVW,2021-04-19,09:00,1,Seven Group Announces $500m Underwritten Equity Raising,,02364618,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02364618-2A1293166
+SVW,2021-04-19,09:00,1,Seven Group $500m Equity Raising Presentation,,02364619,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02364619-2A1293167
+SVW,2021-04-19,10:02,0,Appendix 3B Proposed issue of securities,,02364725,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02364725-2A1293236
+SVW,2021-04-20,08:41,1,Seven Group Completes $500m Equity Raising,,02365027,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02365027-2A1293391
+SVW,2021-04-22,08:26,0,Appendix 2A,,02365877,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02365877-2A1293833
+SVW,2021-04-23,08:20,0,Update to Appendix 2A,,02366248,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02366248-2A1294007
+SVW,2021-04-23,08:31,0,Cleansing Notice,,02366312,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02366312-2A1294042
+SVW,2021-04-26,08:30,0,Seven Group Holdings Share Purchase Plan,,02366845,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02366845-2A1294265
+SVW,2021-04-27,16:03,0,Change in substantial holding,,02367569,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02367569-2A1294660
+SVW,2021-04-27,16:27,0,Change in substantial holding,,02367583,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02367583-2A1294668
+SVW,2021-05-10,19:17,1,Seven Group Holdings off-market takeover offer for Boral Ltd,,02373310,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02373310-2A1297476
+SVW,2021-05-10,19:23,1,Bidder's Statement,,02373314,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02373314-2A1297480
+SVW,2021-05-10,19:29,0,Seven Group Holdings extension of SPP Closing Date,,02373322,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02373322-2A1297484
+SVW,2021-05-18,16:27,0,Update to Appendix 3B,,02375811,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02375811-2A1298736
+SVW,2021-05-20,08:46,0,Seven Group Holdings Completes Share Purchase Plan,,02376398,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02376398-2A1299014
+SVW,2021-05-24,08:23,0,Appendix 2A,,02377196,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02377196-2A1299404
+SVW,2021-05-26,16:45,0,Change of Director's Interest Notice,,02378531,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02378531-2A1300076
+SVW,2021-05-26,16:47,0,Change of Director's Interest Notice,,02378533,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02378533-2A1300078
+SVW,2021-05-26,16:50,0,Change of Director's Interest Notice,,02378538,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02378538-2A1300082
+SVW,2021-05-26,16:54,0,Change of Director's Interest Notice,,02378548,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02378548-2A1300089
+SVW,2021-05-28,16:36,0,Change of Director's Interest Notice,,02379512,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02379512-2A1300590
+SVW,2021-07-02,16:20,0,Notification of cessation of securities - SVW,,02391498,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02391498-2A1307797
+SVW,2021-07-02,16:41,0,Change of Director's Interest Notice,,02391526,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02391526-2A1307810
+SVW,2021-07-06,16:52,0,Notification regarding unquoted securities - SVW,,02392649,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02392649-2A1308556
+SVW,2021-07-15,09:36,0,Update on Boral takeover offer,,02395727,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02395727-2A1310071
+SVW,2021-08-25,07:30,1,Appendix 4E,,02411331,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411331-2A1317905
+SVW,2021-08-25,07:30,1,FY21 Full Year Results Release,,02411334,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411334-2A1317907
+SVW,2021-08-25,07:30,1,FY21 Full Year Results Investor Presentation,,02411337,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411337-2A1317910
+SVW,2021-08-25,07:31,0,Seven Group Chairman Succession at AGM,,02411339,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411339-2A1317917
+SVW,2021-08-25,07:31,0,Seven Group Holdings 2021 Annual Report,,02411341,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411341-2A1317918
+SVW,2021-08-25,07:50,0,Dividend/Distribution - SVW,,02411358,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411358-2A1317939
+SVW,2021-08-25,08:38,0,Appendix 4G and Corporate Governance Statement,,02411574,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411574-2A1318028
+SVW,2021-08-25,09:05,0,Updated Share Trading Policy,,02411689,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411689-2A1318098
+SVW,2021-08-25,12:13,0,FY21 Full Year Results Presenters' Notes,,02411919,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02411919-2A1318255
+SVW,2021-08-26,17:18,0,Change of Director's Interest Notice,,02413024,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02413024-2A1318941
+SVW,2021-09-01,16:41,0,Notification of cessation of securities - SVW,,02416554,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02416554-2A1320712
+SVW,2021-09-01,16:49,0,Notification regarding unquoted securities - SVW,,02416563,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02416563-2A1320717
+SVW,2021-09-30,19:20,0,2021 Sustainability Report,,02429524,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02429524-2A1327554
+SVW,2021-10-01,09:38,0,MD & CEO Remuneration Change,,02429881,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02429881-2A1327750
+SVW,2021-10-14,16:29,0,2021 Notice of Meeting and Proxy Form,,02435809,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02435809-2A1331058
+SVW,2021-10-14,16:47,0,Notification of cessation of securities - SVW,,02435839,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02435839-2A1331086
+SVW,2021-10-15,16:49,0,Notification regarding unquoted securities - SVW,,02436487,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02436487-2A1331401
+SVW,2021-11-17,10:27,1,AGM Addresses and Trading Update,,02453320,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453320-2A1339382
+SVW,2021-11-17,14:10,0,Results of Annual General Meeting,,02453476,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453476-2A1339453
+SVW,2021-11-17,17:52,0,Final Director's Interest Notice,,02453637,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02453637-2A1339550
+SVW,2021-12-03,16:27,0,Change of Director's Interest Notice,,02462288,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02462288-2A1343644
+SVW,2021-12-06,17:42,0,Notification regarding unquoted securities - SVW,,02463070,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02463070-2A1344106
+SVW,2021-12-20,17:15,0,Change of Director's Interest Notice,,02469298,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02469298-2A1347396
+SVW,2022-01-17,16:40,0,Notification of cessation of securities - SVW,,02476282,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02476282-2A1351643
+SVW,2022-02-07,08:24,0,Seven Group appoints Rachel Argaman as a Director,,02483651,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02483651-2A1355070
+SVW,2022-02-09,11:36,0,Initial Director's Interest Notice,,02484920,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02484920-2A1355760
+SVW,2022-02-22,07:30,1,Appendix 4D & Half Year Financial Report,,02489300,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02489300-2A1357965
+SVW,2022-02-22,07:30,1,Interim Results Announcement,,02489301,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02489301-2A1357966
+SVW,2022-02-22,07:30,1,Presentation of Half Year Results,,02489303,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02489303-2A1357968
+SVW,2022-02-22,08:08,0,Dividend/Distribution - SVW,,02489326,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02489326-2A1357990
+SVW,2022-02-22,15:46,0,Half Year Results Presenters Notes,,02489782,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02489782-2A1358191
+SVW,2022-03-18,18:05,0,Change of Director's Interest Notice,,02500875,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02500875-2A1363934
+SVW,2022-05-03,13:55,0,Seven Group Holdings Investor Presentation,,02517666,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02517666-2A1371876
+SVW,2022-06-07,17:10,0,Becoming a substantial holder,,02529683,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02529683-2A1378247
+SVW,2022-06-20,08:54,0,Investor Presentation,,02533041,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02533041-2A1379894
+SVW,2022-06-28,17:19,0,Change of Director's Interest Notice,,02536074,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02536074-2A1381599
+SVW,2022-07-01,16:49,0,Notification of cessation of securities - SVW,,02537821,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02537821-2A1382781
+SVW,2022-07-01,16:55,0,Notification regarding unquoted securities - SVW,,02537829,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02537829-2A1382786
+SVW,2022-07-12,17:07,0,Notification regarding unquoted securities - SVW,,02541361,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02541361-2A1384995
+SVW,2022-07-12,17:16,0,Change of Director's Interest Notice,,02541365,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02541365-2A1384996
+SVW,2022-08-24,07:31,1,Appendix 4E,,02556964,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02556964-2A1392714
+SVW,2022-08-24,07:32,1,FY22 Full Year Results Release,,02556968,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02556968-2A1392715
+SVW,2022-08-24,07:32,1,FY22 Results Investor Presentation,,02556970,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02556970-2A1392718
+SVW,2022-08-24,07:34,0,Seven Group Holdings 2022 Annual Report,,02556982,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02556982-2A1392719
+SVW,2022-08-24,07:44,0,Dividend/Distribution - SVW,,02556989,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02556989-2A1392727
+SVW,2022-08-24,08:40,0,Appendix 4G and Corporate Governance Statement,,02557156,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557156-2A1392814
+SVW,2022-08-24,12:57,0,FY22 Full Year Results Presenters' Notes,,02557516,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02557516-2A1393006
+SVW,2022-08-26,16:25,0,Notification of cessation of securities - SVW,,02559281,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02559281-2A1393983
+SVW,2022-09-30,17:59,0,2022 Sustainability Report,,02576187,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02576187-2A1402733
+SVW,2022-10-06,17:47,1,A$250 million exchangeable notes offer,,02578906,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02578906-2A1404231
+SVW,2022-10-07,09:08,1,Pricing of A$250 million exchangeable notes offer,,02579121,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02579121-2A1404308
+SVW,2022-10-14,16:25,0,Notice of Meeting and Proxy Form,,02582655,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02582655-2A1406173
+SVW,2022-10-17,16:30,0,Notification of cessation of securities - SVW,,02583395,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02583395-2A1406534
+SVW,2022-10-17,16:48,0,Notification regarding unquoted securities - SVW,,02583410,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02583410-2A1406547
+SVW,2022-11-17,09:37,1,AGM Addresses and FY23 Guidance Update,,02599339,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02599339-2A1414268
+SVW,2022-11-17,12:42,0,Results of Annual General Meeting,,02599514,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02599514-2A1414351
+SVW,2022-11-21,18:51,0,Change of Director's Interest Notice,,02600988,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02600988-2A1415029
+SVW,2022-11-29,17:00,0,Change of Director's Interest Notice,,02605491,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02605491-2A1416992
+SVW,2022-12-02,16:49,0,Change of Director's Interest Notice,,02607832,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02607832-2A1418100
+SVW,2022-12-08,16:52,0,Notification regarding unquoted securities - SVW,,02610251,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02610251-2A1419315
+SVW,2022-12-09,18:00,0,Notification of cessation of securities - SVW,,02610943,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02610943-2A1419665
+SVW,2023-01-03,19:33,0,Exercise of Put Option for Convertible Notes due 2025,,02618298,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02618298-2A1423579
+SVW,2023-01-03,19:35,0,Notification of cessation of securities - SVW,,02618299,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02618299-2A1423580
+SVW,2023-02-15,07:30,1,Appendix 4D & Half Year Financial Report,,02631373,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631373-2A1430677
+SVW,2023-02-15,07:30,1,Interim Results Announcement,,02631374,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631374-2A1430679
+SVW,2023-02-15,07:31,1,Presentation of Half Year Results,,02631375,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631375-2A1430681
+SVW,2023-02-15,07:58,0,Dividend/Distribution - SVW,,02631389,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631389-2A1430694
+SVW,2023-02-15,13:02,0,Half Year Results Presenters Notes,,02631713,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02631713-2A1430782
+SVW,2023-02-16,16:58,0,Change of Director's Interest Notice,,02632375,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02632375-2A1431188
+SVW,2023-04-06,16:57,0,Notification of cessation of securities - SVW,,02652627,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02652627-2A1442643
+SVW,2023-04-06,17:07,0,Notification regarding unquoted securities - SVW,,02652638,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02652638-2A1442647
+SVW,2023-05-04,09:01,0,Seven Group Holdings Investor Presentation,,02662298,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02662298-2A1447443
+SVW,2023-05-18,11:20,0,Seven Group Holdings Investor Presentation,,02667352,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02667352-2A1450070
+SVW,2023-07-07,16:08,0,Notification of cessation of securities - SVW,,02684660,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684660-2A1460084
+SVW,2023-07-07,16:20,0,Notification regarding unquoted securities - SVW,,02684677,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684677-2A1460096
+SVW,2023-07-07,16:26,0,Change of Director's Interest Notice,,02684682,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02684682-2A1460102
+SVW,2023-08-16,14:25,0,Application for quotation of securities - SVW,,02698064,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698064-2A1466681
+SVW,2023-08-17,07:30,1,Appendix 4E,,02698213,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698213-2A1466781
+SVW,2023-08-17,07:30,1,FY23 Full Year Results Release,,02698218,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698218-2A1466783
+SVW,2023-08-17,07:31,1,FY23 Results Investor Presentation,,02698220,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698220-2A1466785
+SVW,2023-08-17,07:31,0,Seven Group Holdings 2023 Annual Report,,02698222,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698222-2A1466787
+SVW,2023-08-17,07:38,0,Dividend/Distribution - SVW,,02698226,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698226-2A1466792
+SVW,2023-08-17,07:49,0,Appendix 4G and Corporate Governance Statement,,02698230,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698230-2A1466793
+SVW,2023-08-17,15:32,0,FY23 Full Year Results Presenters' Notes,,02698679,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02698679-2A1467004
+SVW,2023-08-18,17:26,0,Change of Director's Interest Notice,,02699232,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02699232-2A1467329
+SVW,2023-08-25,16:44,0,Notification of cessation of securities - SVW,,02702653,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02702653-2A1469231
+SVW,2023-08-25,16:48,0,Notification regarding unquoted securities - SVW,,02702658,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02702658-2A1469234
+SVW,2023-08-30,08:34,0,Seven Group Sells 1% of Boral via Aftermarket Block Trade,,02704574,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02704574-2A1470189
+SVW,2023-08-30,09:51,0,Notification under section 708A(5)(e) of the Corps Act,,02704775,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02704775-2A1470278
+SVW,2023-09-12,11:42,0,Application for quotation of securities - SVW,,02710683,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02710683-2A1473436
+SVW,2023-10-11,15:58,0,Application for quotation of securities - SVW,,02723912,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02723912-2A1480224
+SVW,2023-10-13,16:01,0,Notice of Annual General Meeting and Proxy Form,,02725090,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02725090-2A1480771
+SVW,2023-11-03,16:36,0,Notification regarding unquoted securities - SVW,,02735928,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02735928-2A1485630
+SVW,2023-11-13,08:37,0,UBS Conference Reference Material,,02738776,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02738776-2A1487151
+SVW,2023-11-16,09:22,1,Seven Group AGM Addresses and FY24 Guidance Update,,02740717,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740717-2A1488094
+SVW,2023-11-16,14:31,0,Results of Annual General Meeting,,02740975,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02740975-2A1488223
+SVW,2023-12-01,16:23,0,Notification regarding unquoted securities - SVW,,02748929,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02748929-2A1491753
+SVW,2023-12-01,17:00,0,Change of Director's Interest Notice,,02748971,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02748971-2A1491773
+SVW,2024-01-25,13:32,0,Half Year Results Announcement Date,,02765660,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02765660-2A1501310
+SVW,2024-02-14,07:32,1,Appendix 4D and Half Year Financial Report,,02772160,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02772160-2A1504637
+SVW,2024-02-14,07:32,1,Interim Results Announcement,,02772161,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02772161-2A1504639
+SVW,2024-02-14,07:32,1,Presentation of Half Year Results,,02772162,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02772162-2A1504640
+SVW,2024-02-14,07:47,0,Dividend/Distribution - SVW,,02772170,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02772170-2A1504651
+SVW,2024-02-14,19:17,0,Half Year Results Presenters Notes and Q & A,,02772652,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02772652-2A1504945
+SVW,2024-02-19,08:17,1,Seven Group Offer for Boral Announcement,,02773750,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02773750-2A1505514
+SVW,2024-02-19,08:17,1,Seven Group Offer for Boral Bidders Statement,,02773753,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02773753-2A1505511
+SVW,2024-02-19,08:18,1,Seven Group Offer for Boral Investor Presentation,,02773754,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02773754-2A1505516
+SVW,2024-02-19,08:31,0,Proposed issue of securities - SVW,,02773768,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02773768-2A1505541
+SVW,2024-03-04,08:00,1,First Supplementary Bidders Statement,,02780535,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780535-2A1509182
+SVW,2024-03-04,08:00,1,Replacement Bidders Statement,,02780536,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780536-2A1509183
+SVW,2024-03-04,09:16,0,Commencement of Dispatch of Replacement Bidders Statement,,02780668,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780668-2A1509242
+SVW,2024-03-04,09:38,1,Offer Declared Unconditional and Improved Payment Terms,,02780725,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780725-2A1509267
+SVW,2024-03-04,09:39,1,Second Supplementary Bidders Statement,,02780726,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780726-2A1509268
+SVW,2024-03-04,09:41,0,Establishment of Acceptance Facility for Boral takeover bid,,02780728,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02780728-2A1509273
+SVW,2024-03-06,17:31,0,Completion of Dispatch of Bidders Statement,,02782011,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02782011-2A1510305
+SVW,2024-03-11,11:28,0,Application for quotation of securities - SVW,,02783294,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02783294-2A1511012
+SVW,2024-03-12,15:11,0,Application for quotation of securities - SVW,,02783862,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02783862-2A1511298
+SVW,2024-03-14,09:49,0,Application for quotation of securities - SVW,,02784782,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02784782-2A1511798
+SVW,2024-03-15,16:23,0,Change of Director's Interest Notice,,02785651,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02785651-2A1512261
+SVW,2024-03-19,11:12,0,Application for quotation of securities - SVW,,02786529,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02786529-2A1512660
+SVW,2024-03-20,09:42,0,Acceptance Facility Notice,,02786921,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02786921-2A1512855
+SVW,2024-03-21,09:05,0,Application for quotation of securities - SVW,,02787325,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02787325-2A1513063
+SVW,2024-03-22,10:53,0,Application for quotation of securities - SVW,,02787867,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02787867-2A1513378
+SVW,2024-03-26,07:30,1,Third Supplementary Bidders Statement,,02788639,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02788639-2A1513799
+SVW,2024-03-26,19:31,0,Correction to Third Supplementary Bidders Statement,,02789092,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02789092-2A1514046
+SVW,2024-03-27,11:07,0,Application for quotation of securities - SVW,,02789367,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02789367-2A1514180
+SVW,2024-03-28,09:05,0,Notice of Status of Defeating Conditions,,02789760,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02789760-2A1514420
+SVW,2024-04-02,09:28,0,Acceptance Facility Notice,,02790729,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02790729-2A1514864
+SVW,2024-04-03,09:18,0,Acceptance Facility Notice and Substantial Holder Notice,,02791327,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02791327-2A1515269
+SVW,2024-04-03,10:58,0,Application for quotation of securities - SVW,,02791435,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02791435-2A1515353
+SVW,2024-04-04,16:58,1,Notice of Extension of Offer Period,,02792129,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02792129-2A1515815
+SVW,2024-04-05,08:45,0,Acceptance Facility Notice and Substantial Holder Notice,,02792309,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02792309-2A1515896
+SVW,2024-04-05,17:43,0,Notification regarding unquoted securities - SVW,,02792719,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02792719-2A1516246
+SVW,2024-04-08,11:16,0,Application for quotation of securities - SVW,,02793103,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02793103-2A1516428
+SVW,2024-04-09,18:32,0,Change in substantial holding,,02793795,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02793795-2A1516820
+SVW,2024-04-10,18:39,0,Change in substantial holding,,02794253,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02794253-2A1517051
+SVW,2024-04-11,10:26,0,Application for quotation of securities - SVW,,02794469,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02794469-2A1517153
+SVW,2024-04-12,09:33,1,4th Supplementary Bidders Statement and Variation Notice,,02794831,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02794831-2A1517345
+SVW,2024-04-15,09:04,0,Acceptance Facility Notice,,02795347,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02795347-2A1517588
+SVW,2024-04-16,09:13,0,Acceptance Facility Notice and Substantial Holder Notice,,02795874,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02795874-2A1517834
+SVW,2024-04-16,10:16,0,Application for quotation of securities - SVW,,02795949,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02795949-2A1517876
+SVW,2024-04-19,10:40,0,Application for quotation of securities - SVW,,02797293,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02797293-2A1518510
+SVW,2024-04-19,16:13,0,Notification regarding unquoted securities - SVW,,02797423,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02797423-2A1518572
+SVW,2024-04-22,10:21,0,Application for quotation of securities - SVW,,02797838,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02797838-2A1518743
+SVW,2024-04-24,10:18,0,Application for quotation of securities - SVW,,02798888,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02798888-2A1519248
+SVW,2024-04-26,14:05,0,Change in substantial holding,,02799600,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02799600-2A1519599
+SVW,2024-04-29,11:57,0,Change in substantial holding in SVW,,02800282,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02800282-2A1519857
+SVW,2024-04-30,09:58,0,Application for quotation of securities - SVW,,02801081,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02801081-2A1520166
+SVW,2024-05-02,10:22,0,Application for quotation of securities - SVW,,02802635,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02802635-2A1520836
+SVW,2024-05-06,13:28,0,Exchangeable Notes Price Adjustment,,02803777,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02803777-2A1521485
+SVW,2024-05-07,09:15,0,Application for quotation of securities - SVW,,02804152,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02804152-2A1521875
+SVW,2024-05-09,07:30,0,Macquarie Conference Reference Material,,02804998,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02804998-2A1522421
+SVW,2024-05-10,09:29,0,Application for quotation of securities - SVW,,02805615,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02805615-2A1522716
+SVW,2024-05-10,18:10,0,Change of Director's Interest Notice,,02805862,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02805862-2A1522834
+SVW,2024-05-14,09:24,0,Ceasing to be a substantial holder,,02806537,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02806537-2A1523174
+SVW,2024-05-15,09:01,0,Application for quotation of securities - SVW,,02806929,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02806929-2A1523387
+SVW,2024-05-15,09:44,1,Notice of Extension of Offer Period,,02807003,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02807003-2A1523416
+SVW,2024-05-15,16:31,0,Becoming a substantial holder,,02807183,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02807183-2A1523507
+SVW,2024-05-16,12:17,0,Change in substantial holding,,02807547,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02807547-2A1523702
+SVW,2024-05-16,16:46,0,Ceasing to be a substantial holder,,02807652,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02807652-2A1523753
+SVW,2024-05-17,16:55,0,Change in substantial holding in SVW,,02808075,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02808075-2A1523931
+SVW,2024-05-20,10:15,0,Application for quotation of securities - SVW,,02808408,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02808408-2A1524091
+SVW,2024-05-21,08:21,0,Investor Presentation,,02808730,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02808730-2A1524260
+SVW,2024-05-23,09:58,0,Application for quotation of securities - SVW,,02809827,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02809827-2A1524765
+SVW,2024-05-28,10:29,0,Application for quotation of securities - SVW,,02811336,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02811336-2A1525556
+SVW,2024-05-29,11:43,0,Change in substantial holding,,02811832,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02811832-2A1525769
+SVW,2024-05-29,17:44,0,Change in substantial holding in SVW,,02811993,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02811993-2A1525861
+SVW,2024-05-30,13:57,0,Boral Compulsory Acquisition Notice,,02812363,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02812363-2A1526035
+SVW,2024-05-31,10:14,0,Application for quotation of securities - SVW,,02812811,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02812811-2A1526288
+SVW,2024-05-31,14:59,0,Notice of Extension of Offer Period,,02812978,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02812978-2A1526366
+SVW,2024-06-05,10:29,0,Application for quotation of securities - SVW,,02814408,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02814408-2A1527149
+SVW,2024-06-11,08:26,0,Application for quotation of securities - SVW,,02815852,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02815852-2A1528246
+SVW,2024-06-12,14:02,0,Exchange and Purchase of Exchangeable Notes,,02816609,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02816609-2A1528653
+SVW,2024-06-14,10:10,0,Application for quotation of securities - SVW,,02817362,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02817362-2A1529059
+SVW,2024-06-19,08:27,0,Application for quotation of securities - SVW,,02818742,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02818742-2A1529792
+SVW,2024-06-24,09:44,0,Application for quotation of securities - SVW,,02820248,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02820248-2A1530591
+SVW,2024-06-27,10:11,0,Application for quotation of securities - SVW,,02821698,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02821698-2A1531614
+SVW,2024-07-01,10:16,0,Application for quotation of securities - SVW,,02822965,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02822965-2A1532612
+SVW,2024-07-03,10:16,0,Application for quotation of securities - SVW,,02824120,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824120-2A1533414
+SVW,2024-07-04,07:30,0,Completion of Boral Compulsory Acquisition,,02824416,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824416-2A1533602
+SVW,2024-07-04,16:38,0,Change in substantial holding,,02824839,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824839-2A1533919
+SVW,2024-07-04,17:33,0,Confirmation of Compulsory Acquisition of Boral Shares,,02824885,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824885-2A1533953
+SVW,2024-07-04,17:53,0,Change in substantial holding in SVW,,02824901,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02824901-2A1533981
+SVW,2024-07-05,16:36,0,Notification regarding unquoted securities - SVW,,02825341,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825341-2A1534319
+SVW,2024-07-05,16:56,0,Change of Director's Interest Notice,,02825360,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825360-2A1534334
+SVW,2024-07-05,17:10,0,Notification regarding unquoted securities - SVW,,02825370,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825370-2A1534342
+SVW,2024-07-08,16:24,0,Distribution schedule and 20 largest shareholders,,02825939,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02825939-2A1534716
+SVW,2024-07-11,09:07,1,Seven Group Declares 30cps FY24 Final Dividend,,02826894,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02826894-2A1535213
+SVW,2024-07-11,09:22,0,Dividend/Distribution - SVW,,02826919,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02826919-2A1535226
+SVW,2024-07-29,08:42,0,FY24 Full Year Results Announcement Date,,02832156,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02832156-2A1537683
+SVW,2024-08-12,17:05,0,Becoming a substantial holder,,02837746,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02837746-2A1540486
+SVW,2024-08-14,07:35,1,Appendix 4E,,02838285,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838285-2A1540768
+SVW,2024-08-14,07:35,1,FY24 Full Year Results Release,,02838286,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838286-2A1540769
+SVW,2024-08-14,07:35,1,FY24 Results Investor Presentation,,02838287,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838287-2A1540770
+SVW,2024-08-14,07:35,0,Seven Group Holdings 2024 Annual Report,,02838288,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838288-2A1540772
+SVW,2024-08-14,08:14,0,Appendix 4G and Corporate Governance Statement,,02838307,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838307-2A1540797
+SVW,2024-08-15,07:45,0,FY24 Full Year Results Presenters' Notes,,02838769,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02838769-2A1540979
+SVW,2024-08-16,15:11,0,Notification regarding unquoted securities - SVW,,02839535,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02839535-2A1541380
+SVW,2024-09-26,16:12,0,Mark Johnson appointed to Board and Director Retirement,,02857975,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02857975-2A1551070
+SVW,2024-09-26,18:13,0,Initial Director's Interest Notice,,02858134,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02858134-2A1551190
+SVW,2024-10-11,08:57,0,Notice of Annual General Meeting and Proxy Form,,02865167,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865167-2A1555101
+SVW,2024-10-11,09:07,0,Seven Group Holdings to Update Company Name and ASX Ticker,,02865181,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02865181-2A1555104
+SVW,2024-10-17,18:20,0,Notification regarding unquoted securities - SVW,,02868038,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02868038-2A1556406
+SVW,2024-10-17,18:25,0,Notification regarding unquoted securities - SVW,,02868043,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02868043-2A1556409
+SVW,2024-11-11,07:30,0,UBS Conference Reference Material,,02878841,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02878841-2A1561197
+SVW,2024-11-14,08:34,0,Annual General Meeting Addresses and Presentation,,02880520,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02880520-2A1561965
+SVW,2024-11-14,12:27,0,Results of Annual General Meeting,,02880833,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02880833-2A1562137
+SVW,2024-11-15,08:22,0,"Change of Company Name, Ticker Code and Updated Constitution",,02881128,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02881128-2A1562268
+SVW,2024-11-15,16:27,0,Final Director's Interest Notice,,02881482,https://asx.api.markitdigital.com/asx-research/1.0/file/2924-02881482-2A1562429

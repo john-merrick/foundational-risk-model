@@ -1,0 +1,11 @@
+ticker,code,date,event_type,headline,ids_id,method
+BGA,BGA,2017-06-23,capital_raise,Institutional Placement and Share Purchase Plan,01867869,rule
+BGA,BGA,2017-06-26,capital_raise,Completion of Institutional Placement,01868498,rule
+BGA,BGA,2017-07-03,capital_raise,Commencement of SPP,01870883,rule
+BGA,BGA,2017-08-08,capital_raise,Completion of Share Purchase Plan Offer,01881732,rule
+BGA,BGA,2018-09-11,capital_raise,BGA to raise up to $250m via Institutional Placement and SPP,02021296,rule
+BGA,BGA,2018-09-18,capital_raise,Commencement of Share Purchase Plan,02023685,rule
+BGA,BGA,2018-10-26,capital_raise,Completion of Share Purchase Plan Offer,02039154,rule
+BGA,BGA,2020-11-27,capital_raise,Placement and Institutional Entitlement Offer completed,02314763,rule
+BGA,BGA,2020-12-02,capital_raise,Retail Entitlement Offer Opens,02317224,rule
+BGA,BGA,2020-12-17,capital_raise,Successful completion of Retail Entitlement Offer,02323506,rule

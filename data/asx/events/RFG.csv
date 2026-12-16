@@ -1,0 +1,31 @@
+ticker,code,date,event_type,headline,ids_id,method
+RFG,RFG,2007-10-19,capital_raise,RFG Announces $44.4 Million Capital Raising,00771922,rule
+RFG,RFG,2007-10-24,capital_raise,RFG Announces Debt Reduction - Placement,00773519,rule
+RFG,RFG,2009-10-05,capital_raise,RFG Announces DRP Shortfall Placement,00995288,rule
+RFG,RFG,2010-03-26,capital_raise,RFG Announces DRP Shortfall Share Placement,01050399,rule
+RFG,RFG,2010-09-01,refinancing,RFG Completes Refinance and To Relocate National HQ,01094373,rule
+RFG,RFG,2012-10-04,suspension,Suspension from Official Quotation,01340165,rule
+RFG,RFG,2012-10-04,capital_raise,RFG Announces $38m Placement & Share Purchase Plan,01340325,rule
+RFG,RFG,2012-10-05,capital_raise,RFG Announces Successful Completion of Capital Raising,01340858,rule
+RFG,RFG,2012-10-24,capital_raise,Share Purchase Plan,01346839,rule
+RFG,RFG,2012-11-15,capital_raise,Update Regarding Share Purchase Plan,01356446,rule
+RFG,RFG,2013-10-31,capital_raise,RFG Announces Successful Capital Raising & SPP,01460466,rule
+RFG,RFG,2013-11-21,capital_raise,Share Purchase Plan,01467991,rule
+RFG,RFG,2013-12-16,capital_raise,Update Regarding Share Purchase Plan,01477084,rule
+RFG,RFG,2014-10-27,capital_raise,RFG Announces Successful Completion of Placement,01566646,rule
+RFG,RFG,2014-11-11,capital_raise,Share Purchase Plan Update,01573036,rule
+RFG,RFG,2014-11-26,capital_raise,Share Purchase Plan,01578367,rule
+RFG,RFG,2014-12-24,capital_raise,Update Regarding Share Purchase Plan,01588129,rule
+RFG,RFG,2015-04-02,capital_raise,RFG Announces DRP Shortfall Placement,01613831,rule
+RFG,RFG,2016-09-29,capital_raise,Completion of Placement,01783688,rule
+RFG,RFG,2017-10-12,capital_raise,Completion of DRP Shortfall Placement,01907097,rule
+RFG,RFG,2018-03-01,suspension,Suspension from Official Quotation,01957413,rule
+RFG,RFG,2019-10-11,capital_raise,Capital Raising Launch and Guidance,02157968,rule
+RFG,RFG,2019-10-15,capital_raise,Upsized Underwritten Placement,02159217,rule
+RFG,RFG,2019-10-18,capital_raise,Share Purchase Plan,02160606,rule
+RFG,RFG,2019-11-26,capital_raise,Share Purchase Plan Update,02177449,rule
+RFG,RFG,2022-06-02,refinancing,Extension of Debt Facilities,02527815,rule
+RFG,RFG,2023-03-03,capital_raise,$47.4m Debt & Equity Capital Raising Launched,02639578,rule
+RFG,RFG,2023-03-09,capital_raise,Share Purchase Plan Offer Document Despatched,02641616,rule
+RFG,RFG,2023-04-13,capital_raise,Share Purchase Plan Results,02654040,rule
+RFG,RFG,2026-02-03,refinancing,Debt Refinancing & Earnings Guidance,03056105,rule

@@ -1,0 +1,21 @@
+ticker,code,date,event_type,headline,ids_id,method
+IGO,IGO,2010-11-04,capital_raise,Equity Capital Raising,01117324,rule
+IGO,IGO,2010-11-08,capital_raise,Completion of Institutional Equity Raising,01118231,rule
+IGO,IGO,2010-12-01,capital_raise,Retail Entitlement Offer - Shortfall Notice,01128277,rule
+IGO,IGO,2010-12-06,capital_raise,Retail Entitlement Offer - Successful Completion,01129489,rule
+IGO,IGO,2011-12-14,capital_raise,Institutional Placement and Share Purchase Plan,01252651,rule
+IGO,IGO,2011-12-20,capital_raise,Share Purchase Plan Offer Booklet,01254461,rule
+IGO,IGO,2012-01-25,capital_raise,Reminder of Closing Date of Share Purchase Plan,01262329,rule
+IGO,IGO,2012-02-08,capital_raise,Notice under S. 708A(5)(e) re SPP Shares,01266781,rule
+IGO,IGO,2016-07-27,capital_raise,Institutional Placement and Share Purchase Plan,01760695,rule
+IGO,IGO,2016-07-28,capital_raise,Successful Completion of $250 Million Placement,01761193,rule
+IGO,IGO,2016-08-05,capital_raise,Share Purchase Plan - Offer Booklet,01764779,rule
+IGO,IGO,2016-08-08,capital_raise,Share Purchase Plan - Offer and Application Forms,01765270,rule
+IGO,IGO,2016-08-16,capital_raise,Share Purchase Plan Closing Date Reminder,01767490,rule
+IGO,IGO,2016-08-26,capital_raise,Completion of Share Purchase Plan,01772096,rule
+IGO,IGO,2018-05-18,capital_raise,ORN:IGO become Substantial Shareholder through $5M Placement,01982788,rule
+IGO,IGO,2019-12-05,capital_raise,IGO not to participate in Panoramic Entitlement Offer,02182554,rule
+IGO,IGO,2020-12-11,capital_raise,Successful completion of Entitlement Offer & Placement,02321020,rule
+IGO,IGO,2020-12-15,capital_raise,Retail Entitlement Offer Booklet,02322534,rule
+IGO,IGO,2021-01-19,capital_raise,Successful Completion of Retail Entitlement Offer,02331855,rule
+IGO,IGO,2024-06-13,refinancing,Refinancing of Talison Debt Facility,02817784,rule

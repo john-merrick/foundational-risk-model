@@ -1,0 +1,12 @@
+ticker,code,date,event_type,headline,ids_id,method
+REH,REH,2018-05-07,capital_raise,ASX Announcement - Acquisition of Morsco and Capital Raising,01979045,rule
+REH,REH,2018-05-09,capital_raise,Completion of Placement and Institutional Entitlement Offer,01979790,rule
+REH,REH,2018-05-14,capital_raise,Dispatch of Retail Entitlement Offer Booklet,01981347,rule
+REH,REH,2018-05-28,capital_raise,Completion of Retail Entitlement Offer,01985432,rule
+REH,REH,2020-04-07,capital_raise,Completion of Institutional Offer & Placement,02222869,rule
+REH,REH,2020-04-15,capital_raise,REH - SPP Offer Booklet announcement,02225023,rule
+REH,REH,2020-04-17,capital_raise,Appendix 2A - Placement & Institutional Entitlement Offer,02225782,rule
+REH,REH,2020-04-29,capital_raise,Completion of Retail Entitlement Offer and SPP,02229507,rule
+REH,REH,2020-05-01,capital_raise,Appendix 2A - Retail Entitlement Offer,02231231,rule
+REH,REH,2020-05-04,capital_raise,Appendix 2A - SPP,02231769,rule
+REH,REH,2021-12-15,refinancing,Successful completion of debt refinancing,02466975,rule

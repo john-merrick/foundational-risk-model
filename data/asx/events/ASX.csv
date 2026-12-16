@@ -1,0 +1,6 @@
+ticker,code,date,event_type,headline,ids_id,method
+ASX,ASX,2013-06-11,capital_raise,$553 Million Entitlement Offer Announcement,01415835,rule
+ASX,ASX,2013-06-12,capital_raise,Entitlement Offer - Letter to Shareholders,01416303,rule
+ASX,ASX,2013-06-13,capital_raise,ASX Circular - Pro-Rata Acc. Renounceable Entitlement Offer,01416870,rule
+ASX,ASX,2013-07-10,capital_raise,ASX successfully completes Retail Entitlement Offer,01424267,rule
+ASX,ASX,2016-09-27,capital_raise,ASX Participation in IRESS Limited Share Placement,01782754,rule

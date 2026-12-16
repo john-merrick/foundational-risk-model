@@ -1,0 +1,12 @@
+ticker,code,date,event_type,headline,ids_id,method
+IFL,IFL,2007-06-27,capital_raise,$40 million Capital Raising,00733593,rule
+IFL,IFL,2008-12-23,capital_raise,Bendigo and Adelaide Bank SPP and Placement,00915854,rule
+IFL,IFL,2017-10-18,capital_raise,Completion of placement,01909166,rule
+IFL,IFL,2017-10-24,capital_raise,Issue of placement shares,01911778,rule
+IFL,IFL,2017-10-25,capital_raise,Share Purchase Plan,01912077,rule
+IFL,IFL,2017-11-21,capital_raise,Completion of Share Purchase Plan,01923594,rule
+IFL,IFL,2020-09-02,capital_raise,Successful Completion of Institutional Offer,02276320,rule
+IFL,IFL,2020-09-07,capital_raise,IOOF Share Purchase Plan opens,02277785,rule
+IFL,IFL,2020-09-21,capital_raise,Completion of Retail Entitlement Offer and Share Purchase Pl,02283121,rule
+IFL,IFL,2026-04-17,suspension,Suspension from Quotation,03083917,rule
+IFL,IFL,2026-04-29,delisting,Removal from Official List,03087486,rule

@@ -1,0 +1,18 @@
+ticker,code,date,event_type,headline,ids_id,method
+GNS,GNS,2007-06-13,capital_raise,Share Placement,00729244,rule
+GNS,GNS,2007-06-22,capital_raise,S708A Notice - Placement,00732185,rule
+GNS,GNS,2008-08-27,suspension,Suspension from Official Quotation,00873502,rule
+GNS,GNS,2008-08-29,capital_raise,Capital Raising Announcement,00874887,rule
+GNS,GNS,2008-09-04,capital_raise,Gunns Entitlement Offer Prospectus,00877278,rule
+GNS,GNS,2008-09-11,capital_raise,Gunns Entitlement Offer Shareholder and FORESTS Letters,00879283,rule
+GNS,GNS,2008-10-03,capital_raise,Retail Entitlement Offer completes,00887254,rule
+GNS,GNS,2009-09-01,capital_raise,ASX Circular - Entitlement Offer,00984293,rule
+GNS,GNS,2009-09-02,capital_raise,Completion of Institutional Offer,00984397,rule
+GNS,GNS,2009-09-30,capital_raise,Completion of Retail Entitlement Offer,00993619,rule
+GNS,GNS,2011-08-08,suspension,Suspension from Official Quotation,01205027,rule
+GNS,GNS,2012-02-08,capital_raise,Proposed Capital Raising,01266585,rule
+GNS,GNS,2012-03-13,suspension,Suspension from Official Quotation,01278096,rule
+GNS,GNS,2012-09-25,administration,Appointment of Voluntary Administrator,01336503,rule
+GNS,GNS,2012-10-03,administration,Appointment of Receivers and Managers,01339711,rule
+GNS,GNS,2012-10-05,administration,Notice of First Creditors Meeting,01340753,judge
+GNS,GNS,2012-10-25,administration,Extension of Time for Convening of Second Creditor Meeting,01347585,judge

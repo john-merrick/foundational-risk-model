@@ -1,0 +1,9 @@
+ticker,code,date,event_type,headline,ids_id,method
+AMP,AMP,2008-11-05,capital_raise,53_08 - AMP to raise $400m in institutional placement,00899900,rule
+AMP,AMP,2008-12-11,capital_raise,62_08 - AMP announces SPP pricing and total capital raised,00912723,rule
+AMP,AMP,2018-12-06,suspension,Suspension from Official Quotation - AMPHA,02057386,rule
+AMP,AMP,2019-08-08,capital_raise,AMP announces A$650 million capital raising,02131532,rule
+AMP,AMP,2019-08-09,capital_raise,AMP successfully completes A$650 million capital raising,02131973,rule
+AMP,AMP,2019-08-16,capital_raise,AMP Share Purchase Plan opens,02134183,rule
+AMP,AMP,2019-09-10,capital_raise,AMP announces successful completion of Share Purchase Plan,02145252,rule
+AMP,AMP,2021-12-21,delisting,AMP announces delisting from the NZX Main Board,02469425,rule

@@ -1,0 +1,23 @@
+ticker,code,date,event_type,headline,ids_id,method
+AIA,AIA,2008-03-11,refinancing,Auckland Airport completes $550 million debt refinancing,00821730,rule
+AIA,AIA,2009-08-10,capital_raise,Auckland Airport private bond placement,00975962,rule
+AIA,AIA,2009-12-22,refinancing,Auckland Airport completes debt refinancing,01025160,rule
+AIA,AIA,2010-01-29,capital_raise,Auckland Airport successful institutional offer,01032474,rule
+AIA,AIA,2010-02-01,capital_raise,ASX Circular - Accelerated Renounceable Entitlement Offer,01033990,rule
+AIA,AIA,2010-11-08,capital_raise,Auckland Airport considers private placement,01118363,rule
+AIA,AIA,2011-07-15,refinancing,North Queensland Airports refinanced,01197835,rule
+AIA,AIA,2011-11-02,refinancing,Auckland Airport completes refinancing,01237008,rule
+AIA,AIA,2012-11-21,capital_raise,Issue of shares pursuant to Employee Share Purchase Plan,01358321,rule
+AIA,AIA,2013-12-20,refinancing,AIA North Queensland Airports refinance,01478844,rule
+AIA,AIA,2016-04-07,refinancing,AIA refinances maturing bank facilities and est new one,01729105,rule
+AIA,AIA,2019-11-21,capital_raise,Issue of new shares for Employee Share Purchase Plan,02175836,rule
+AIA,AIA,2020-04-07,capital_raise,Placement Completion Announcement,02223094,rule
+AIA,AIA,2020-04-09,capital_raise,AIA announces opening of NZ$200 million Share Purchase Plan,02223768,rule
+AIA,AIA,2020-04-30,capital_raise,AIA NZ$200m Share Purchase Plan Oversubscribed,02229894,rule
+AIA,AIA,2020-05-08,capital_raise,NZX D&O Disclosure Notices - SPP,02233584,rule
+AIA,AIA,2020-06-17,covenant,"USPP covenant waivers agreed, S&P affirms credit rating",02245423,rule
+AIA,AIA,2020-12-02,capital_raise,Issue of new Shares for Employee Share Purchase Plan,02317354,rule
+AIA,AIA,2024-09-17,capital_raise,AIA - $1.2 billion Placement Fully Subscribed,02854466,rule
+AIA,AIA,2024-09-20,capital_raise,AIA - Capital Change Notice for Placement,02856108,rule
+AIA,AIA,2026-03-04,capital_raise,AIA - NZX D&O Notice - Directors SPP,03068078,rule
+AIA,AIA,2026-09-14,capital_raise,AIA - D&O Notices (SPP September 2026),03139161,rule

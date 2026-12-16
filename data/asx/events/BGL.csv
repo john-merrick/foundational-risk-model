@@ -1,0 +1,34 @@
+ticker,code,date,event_type,headline,ids_id,method
+BGL,DRG,2010-11-23,capital_raise,BigAir announces $2m Placement,01123992,rule
+BGL,DRG,2011-01-28,delisting,Timetable for delisting of Clever (CVA),01145551,rule
+BGL,BGL,2018-10-26,capital_raise,$15M Placement to Institutional Investors,02039381,rule
+BGL,BGL,2019-02-22,capital_raise,$20M Placement to Institutional Investors,02078607,rule
+BGL,BGL,2019-07-24,capital_raise,Fully Underwritten A$18.5M Placement,02125785,rule
+BGL,BGL,2019-07-26,capital_raise,Completion of A$18.5M Placement,02126560,rule
+BGL,BGL,2020-03-25,capital_raise,Bellevue Receives Firm Commitments for A$26.5m Placement,02218176,rule
+BGL,BGL,2020-07-09,capital_raise,Bellevue launches fully underwritten $100m placement,02253440,rule
+BGL,BGL,2020-07-20,capital_raise,Share Purchase Plan Offer Booklet,02256561,rule
+BGL,BGL,2020-08-04,capital_raise,Bellevue Share Purchase Plan closes this Friday,02262735,rule
+BGL,BGL,2020-08-12,capital_raise,Completion of Share Purchase Plan,02265754,rule
+BGL,BGL,2021-03-02,suspension,Suspension from Official Quotation,02349204,rule
+BGL,BGL,2021-09-13,capital_raise,Share Purchase Plan Offer Booklet,02420448,rule
+BGL,BGL,2021-09-30,capital_raise,Extension to SPP closing date,02428635,rule
+BGL,BGL,2021-10-18,capital_raise,Extension to SPP closing date,02437366,rule
+BGL,BGL,2021-10-28,capital_raise,Extension to SPP closing date,02443089,rule
+BGL,BGL,2021-11-09,capital_raise,Final SPP Closing Reminder,02449171,rule
+BGL,BGL,2021-11-17,capital_raise,Share purchase plan closes heavily oversubscribed,02453262,rule
+BGL,BGL,2022-09-29,going_concern,"Going concern material uncertainty, FY2022 report p.105",02574064,report_text
+BGL,BGL,2022-12-06,capital_raise,Progress update and capital raising announcement,02608827,rule
+BGL,BGL,2022-12-07,capital_raise,Successful completion of A$60M placement,02609388,rule
+BGL,BGL,2022-12-14,capital_raise,Share Purchase Plan Offer Booklet,02612194,rule
+BGL,BGL,2023-01-20,capital_raise,Share Purchase Plan closes heavily oversubscribed,02622698,rule
+BGL,BGL,2023-09-21,going_concern,"Going concern material uncertainty, FY2023 report p.120",02714537,report_text
+BGL,BGL,2024-07-25,capital_raise,5 Year Growth Plan and Equity Raising Technical Document,02832104,rule
+BGL,BGL,2024-07-26,capital_raise,Successful completion of A$150M placement,02832528,rule
+BGL,BGL,2024-08-01,capital_raise,Share Purchase Plan Offer Booklet,02835231,rule
+BGL,BGL,2024-08-28,capital_raise,Completion of share purchase plan,02845137,rule
+BGL,BGL,2025-03-27,suspension,Suspension from Quotation,02931118,rule
+BGL,BGL,2025-04-04,suspension,Continuation of Suspension from Quotation,02934378,rule
+BGL,BGL,2025-04-14,capital_raise,Updated guidance and equity raising,02937721,rule
+BGL,BGL,2025-04-15,capital_raise,Successful completion of A$156.5M institutional placement,02938242,rule
+BGL,BGL,2026-11-17,refinancing,"Hedge Free, Refinanced & Fast-Tracking Exploration",03166329,rule

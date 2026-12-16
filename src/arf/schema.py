@@ -72,6 +72,7 @@ FIELDS: tuple[Field, ...] = (
     Field("total_liabilities", "balance", "Total liabilities.", "pos"),
     Field("total_equity", "balance", "Total equity.", "signed"),
     Field("equity_attributable", "balance", "Equity attributable to owners/members of the parent.", "signed"),
+    Field("retained_earnings", "balance", "Retained earnings / (accumulated losses), signed.", "signed"),
     Field("loans_advances", "balance", "Net loans and advances to customers.", "pos", groups=("bank",)),
     Field("deposits", "balance", "Deposits and other borrowings from customers.", "pos", groups=("bank",)),
     Field("shares_on_issue", "other", "Ordinary shares/units on issue at period end, millions.", "pos",

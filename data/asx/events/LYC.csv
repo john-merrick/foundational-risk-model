@@ -1,0 +1,43 @@
+ticker,code,date,event_type,headline,ids_id,method
+LYC,LYC,2007-08-06,suspension,Suspension from Official Quotation,00745967,rule
+LYC,LYC,2007-08-07,capital_raise,$60M Share Placement Completes Funding Package,00746269,rule
+LYC,LYC,2008-04-18,capital_raise,$94.5 MILLION SHARE PLACEMENT COMPLETED,00833565,rule
+LYC,LYC,2009-02-02,suspension,Suspension from Official Quotation,00924214,rule
+LYC,LYC,2009-09-25,suspension,Suspension from Official Quotation,00991603,rule
+LYC,LYC,2009-09-29,capital_raise,Equity Raising,00992980,rule
+LYC,LYC,2009-09-30,capital_raise,ASX Circular - Accelerated Pro-Rata Entitlement Offer,00993278,rule
+LYC,LYC,2009-10-01,capital_raise,Results - Institutional Component of Capital Raising,00994193,rule
+LYC,LYC,2009-10-28,capital_raise,Results - Retail Component of Capital Raising,01004344,rule
+LYC,LYC,2009-11-03,capital_raise,Retail Allotment - Capital Raising,01007140,rule
+LYC,LYC,2009-11-11,capital_raise,App 3B- Final Portion of Equity Raising Announced on 29/9/09,01009575,rule
+LYC,LYC,2011-03-30,capital_raise,"Sojitz Facilities, Placement and Share Purchase Plan",01166507,rule
+LYC,LYC,2011-03-31,capital_raise,Successful Completion of Institutional Placement,01166663,rule
+LYC,LYC,2011-04-06,capital_raise,Share Purchase Plan Documents,01168890,rule
+LYC,LYC,2011-05-02,capital_raise,Successful completion of A$20 million Share Purchase Plan,01176646,rule
+LYC,LYC,2012-11-09,capital_raise,Institutional Placement and SPP,01354456,rule
+LYC,LYC,2012-11-12,capital_raise,Successful Completion of Institutional Placement Bookbuild,01354786,rule
+LYC,LYC,2012-11-20,capital_raise,Share Purchase Plan - Offer Documents,01357848,rule
+LYC,LYC,2012-12-10,capital_raise,Completion of Share Purchase Plan,01365565,rule
+LYC,LYC,2012-12-12,capital_raise,Pricing Period Under Share Purchase Plan,01366551,rule
+LYC,LYC,2012-12-18,capital_raise,Final Results - Share Purchase Plan,01368268,rule
+LYC,LYC,2014-05-02,suspension,Suspension from Official Quotation,01514609,rule
+LYC,LYC,2014-05-06,capital_raise,Equity Raising and Proposed Financing Transaction,01515312,rule
+LYC,LYC,2014-05-09,capital_raise,Share Purchase Plan - Cleansing Statement,01516525,rule
+LYC,LYC,2014-05-28,capital_raise,Issue Price - Share Purchase Plan,01521025,rule
+LYC,LYC,2014-05-30,capital_raise,Final Results - SPP and Placement,01521791,rule
+LYC,LYC,2014-09-26,suspension,Suspension from Official Quotation,01556375,rule
+LYC,LYC,2014-09-30,capital_raise,Entitlement Offer - Letters to Shareholders,01557741,rule
+LYC,LYC,2014-10-01,capital_raise,Shareholder Entitlement Offer - BRR Webcast,01558453,rule
+LYC,LYC,2014-10-02,capital_raise,Completion of Institutional Placement,01558741,rule
+LYC,LYC,2014-10-08,capital_raise,Shareholder Entitlement Offer - BRR Webcast,01560292,rule
+LYC,LYC,2014-10-23,capital_raise,Lynas Announces Close of Entitlement Offer,01565245,rule
+LYC,LYC,2014-10-27,capital_raise,Lynas Raises A$71 Million from Entitlement Offer,01566560,rule
+LYC,LYC,2014-10-28,going_concern,"Going concern material uncertainty, FY2014 report p.40",01567103,report_text
+LYC,LYC,2016-10-26,going_concern,"Going concern material uncertainty, FY2016 report p.44",01794319,report_text
+LYC,LYC,2020-08-17,capital_raise,Fully Underwritten Equity Raising - Approximately A$425M,02267251,rule
+LYC,LYC,2020-08-19,capital_raise,Successful Completion of Placement and Institutional Offer,02268466,rule
+LYC,LYC,2020-09-10,capital_raise,Lynas Successfully Completes Retail Entitlement Offer,02279299,rule
+LYC,LYC,2025-08-28,capital_raise,Fully Underwritten A$750 million Equity Raising,02987078,rule
+LYC,LYC,2025-08-29,capital_raise,Lynas Successfully Completes A$750 Million Placement,02988032,rule
+LYC,LYC,2025-09-05,capital_raise,Lynas Share Purchase Plan Opens,02991415,rule
+LYC,LYC,2025-09-24,capital_raise,Lynas Completes Share Purchase Plan,02999152,rule

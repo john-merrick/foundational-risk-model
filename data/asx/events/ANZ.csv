@@ -1,0 +1,30 @@
+ticker,code,date,event_type,headline,ids_id,method
+ANZ,ANZ,2007-06-01,capital_raise,Tier One Hybrid Capital Raising,00726544,rule
+ANZ,ANZ,2007-06-08,capital_raise,ANZ Hybrid Capital Raising,00728323,rule
+ANZ,ANZ,2007-07-13,delisting,Filing of Form 15F with SEC and NYSE Delisting,00738914,rule
+ANZ,ANZ,2008-03-11,refinancing,AIA:Auckland Airport completes $550 million debt refinancing,00821730,rule
+ANZ,ANZ,2008-06-04,capital_raise,PGA:Underwritten Rights Issue and Extension to Debt Faciliti,00848055,rule
+ANZ,ANZ,2008-09-05,suspension,Suspension from Official Quotation - ANZPA at close 5/09/08,00877479,rule
+ANZ,ANZ,2009-04-27,capital_raise,FRR:Recapitalisation Update 27th April 2009,00947235,rule
+ANZ,ANZ,2009-05-27,capital_raise,ANZ announces AUD2.5bn fully underwritten share placement,00956077,rule
+ANZ,ANZ,2009-05-28,capital_raise,Equity placement - ASX Listing Rule 3.10.3 announcement,00956456,rule
+ANZ,ANZ,2009-06-10,capital_raise,ANZ Share Purchase Plan details,00959510,rule
+ANZ,ANZ,2009-06-23,capital_raise,Hassle Free Share Sales approach to ANZ Shareholders re SPP,00962677,rule
+ANZ,ANZ,2009-07-09,capital_raise,ANZ Media Release ANZ completes Share Purchase Plan,00967697,rule
+ANZ,ANZ,2012-07-05,capital_raise,ANZ not to participate in BoT capital raising,01312009,rule
+ANZ,ANZ,2015-08-06,capital_raise,ANZ announces Institutional Placement and SPP to raise $3b,01648236,rule
+ANZ,ANZ,2015-08-07,capital_raise,ANZ completes $2.5b Institutional Placement,01648520,rule
+ANZ,ANZ,2015-08-17,capital_raise,ANZ launches Share Purchase Plan Offer,01651002,rule
+ANZ,ANZ,2015-09-10,capital_raise,ANZ completes $720m Share Purchase Plan Offer,01660708,rule
+ANZ,ANZ,2016-11-28,suspension,CPS2 - Suspension from Official Quotation,01806799,rule
+ANZ,ANZ,2017-06-08,suspension,ANZHA - Suspension from Official Quotation,01864105,rule
+ANZ,ANZ,2018-06-01,capital_raise,CDPP action re 2015 Institutional Equity Placement,01986906,rule
+ANZ,ANZ,2018-09-14,capital_raise,ASIC civil action re 2015 Institutional Equity Placement,02022644,rule
+ANZ,ANZ,2021-08-20,suspension,ANZPD suspension from official quotation,02409851,rule
+ANZ,ANZ,2022-03-15,suspension,ANZPE Suspension from official quotation,02499102,rule
+ANZ,ANZ,2022-07-18,capital_raise,Acquisition and Equity Raising Investor Pack,02542675,rule
+ANZ,ANZ,2022-07-21,capital_raise,ANZ completes Institutional Entitlement Offer,02543906,rule
+ANZ,ANZ,2022-08-18,capital_raise,ANZ completes Retail Entitlement Offer,02555071,rule
+ANZ,ANZ,2023-10-13,capital_raise,ANZ acknowledges court decision on 2015 Placement,02725512,rule
+ANZ,ANZ,2023-12-14,capital_raise,ANZ appeals Court decision on 2015 Placement,02754651,rule
+ANZ,ANZ,2024-10-02,capital_raise,ANZ acknowledges appeal decision on 2015 Placement,02862445,rule

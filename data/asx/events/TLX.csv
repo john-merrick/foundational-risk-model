@@ -1,0 +1,11 @@
+ticker,code,date,event_type,headline,ids_id,method
+TLX,TLX,2019-07-17,capital_raise,Telix announces completion of $40.0 million Placement,02123865,rule
+TLX,TLX,2019-07-29,capital_raise,Telix Share Purchase Plan Booklet,02126965,rule
+TLX,TLX,2019-08-19,capital_raise,Telix Pharmaceuticals announces results of successful SPP,02135052,rule
+TLX,TLX,2019-08-23,capital_raise,App 3B for issue of shares under SPP - correction at Q8,02137522,rule
+TLX,TLX,2019-11-15,capital_raise,"Change in substantial, dilution of voting due to Placement",02173207,rule
+TLX,TLX,2022-01-24,capital_raise,Telix completes $175M placement and launches $25M SPP,02478132,rule
+TLX,TLX,2022-01-31,capital_raise,Despatch of SPP Booklet to Eligible Shareholders,02480549,rule
+TLX,TLX,2022-02-09,capital_raise,Share Purchase Plan extended to Friday 25 February 2022,02484708,rule
+TLX,TLX,2022-03-02,capital_raise,Cancellation of Share Purchase Plan,02494467,rule
+TLX,TLX,2026-04-14,refinancing,Telix Refinances Convertible Bonds,03082510,rule

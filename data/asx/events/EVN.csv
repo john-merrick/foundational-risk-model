@@ -1,0 +1,25 @@
+ticker,code,date,event_type,headline,ids_id,method
+EVN,EVN,2011-11-09,capital_raise,Entitlement Offer Launch,01239004,rule
+EVN,EVN,2011-11-14,capital_raise,Successful Completion of Institutional Entitlement Offer,01240465,rule
+EVN,EVN,2011-11-16,capital_raise,Retail Entitlement Offer Booklet,01241330,rule
+EVN,EVN,2011-12-05,capital_raise,Completion of Retail Entitlement Offer,01249905,rule
+EVN,EVN,2011-12-13,capital_raise,Issue and Allotment Under retail Entitlement Offer,01252189,rule
+EVN,EVN,2014-12-15,refinancing,Corporate Loan Facility Refinance and Gold Hedging,01584643,rule
+EVN,EVN,2015-05-28,capital_raise,ASX Notice Accelerated Renounceable Rights Issue,01629004,rule
+EVN,EVN,2015-06-01,capital_raise,Retail Entitlement Offer Booklet,01629712,rule
+EVN,EVN,2015-06-18,capital_raise,Retail Entitlement Offer Update,01634261,rule
+EVN,EVN,2015-06-19,capital_raise,Successful Completion of Retail Entitlement Offer,01634391,rule
+EVN,EVN,2016-08-26,capital_raise,ASX Notice Acclerated Renounceable Rights Issue,01772259,rule
+EVN,EVN,2016-08-29,capital_raise,Completion of Institutional Entitlement Offer,01772511,rule
+EVN,EVN,2016-08-30,capital_raise,Retail Entitlement Offer Booklet,01773119,rule
+EVN,EVN,2016-09-15,capital_raise,Retail Entitlement Offer Update,01779255,rule
+EVN,EVN,2016-09-19,capital_raise,Successful Completion of Retail Entitlement Offer,01780178,rule
+EVN,EVN,2019-04-11,capital_raise,"Share Purchase Plan & Joint Venture Raises $283,500",02095271,rule
+EVN,EVN,2021-07-23,capital_raise,Placement Completion,02398374,rule
+EVN,EVN,2021-07-29,capital_raise,Share Purchase Plan,02400483,rule
+EVN,EVN,2021-08-13,capital_raise,Successful Pricing of US$550M Debt via US Private Placement,02406601,rule
+EVN,EVN,2021-08-26,capital_raise,Share Purchase Plan Completion,02412338,rule
+EVN,EVN,2023-12-06,capital_raise,Completion of A$525 million Institutional Placement,02750938,rule
+EVN,EVN,2023-12-13,capital_raise,Notification of Share Purchase Plan Opening,02753707,rule
+EVN,EVN,2024-01-11,capital_raise,Extension of Share Purchase Plan,02762218,rule
+EVN,EVN,2024-02-06,capital_raise,Share Purchase Plan Completion,02770154,rule

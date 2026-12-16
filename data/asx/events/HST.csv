@@ -1,0 +1,25 @@
+ticker,code,date,event_type,headline,ids_id,method
+HST,HST,2008-03-03,capital_raise,Successful completion of Institutional entitlement offer,00818899,rule
+HST,HST,2008-03-05,capital_raise,Despatch of Entitlement Offer Prospectus,00820044,rule
+HST,HST,2008-03-12,capital_raise,Results of Institutional Entitlement Offer,00822228,rule
+HST,HST,2008-03-25,capital_raise,Completion of Retail Entitlement Offer,00825858,rule
+HST,HST,2009-05-19,capital_raise,Institutional Placement and Entitlement Offer,00954072,rule
+HST,HST,2009-05-21,capital_raise,Hastie Group Successfully Completes Institutional Offer,00954821,rule
+HST,HST,2009-06-02,capital_raise,Share Allotment Institutional Offer and Placement,00957579,rule
+HST,HST,2009-06-17,capital_raise,Hastie Group completes $77 million capital raising,00961091,rule
+HST,HST,2010-07-01,refinancing,Refinance of term debt facilities until 2013,01075707,rule
+HST,HST,2011-02-18,suspension,Suspension from Official Quotation,01152230,rule
+HST,HST,2011-06-08,capital_raise,Progress update on potential recapitalisation,01187419,rule
+HST,HST,2011-06-14,capital_raise,Hastie Group recapitalisation and debt facility restructure,01188844,rule
+HST,HST,2011-06-17,capital_raise,Completion of Institutional Entitlement Offer and Placement,01189943,rule
+HST,HST,2011-06-23,capital_raise,Entitlement Offer - Letter to ineligible retail shareholders,01191491,rule
+HST,HST,2011-07-12,capital_raise,Successful Completion of Retail Entitlement Offer,01197019,rule
+HST,HST,2011-07-13,capital_raise,Successful Completion of Retail Entitlement Offer Bookbuild,01197145,rule
+HST,HST,2011-07-25,capital_raise,Recapitalisation complete withnew syndicated debt facilities,01199925,rule
+HST,HST,2011-08-08,capital_raise,Offer to participate in Share Purchase Plan,01204917,rule
+HST,HST,2011-08-11,capital_raise,Hastie Group Share Purchase Plan,01206181,rule
+HST,HST,2011-09-12,capital_raise,Completion of Share Purchase Plan,01216924,rule
+HST,HST,2012-04-17,suspension,Suspension from Official Quotation,01288015,rule
+HST,HST,2012-05-28,administration,Appointment of Voluntary Administrators,01300778,rule
+HST,HST,2012-08-07,administration,Appointment of Voluntary Administrators to UK entities,01321097,rule
+HST,HST,2013-02-05,administration,Notice of appointment of liquidators,01379867,rule

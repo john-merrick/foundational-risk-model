@@ -1,0 +1,30 @@
+ticker,code,date,event_type,headline,ids_id,method
+QUB,QUB,2010-07-07,capital_raise,Rights Issue Closes,01077595,rule
+QUB,QUB,2010-07-14,capital_raise,Allotment of Ordinary Units under Rights Issue,01079091,rule
+QUB,QUB,2011-02-24,capital_raise,Placement to Strategic Investor,01154932,rule
+QUB,QUB,2011-03-10,capital_raise,Completion of Unconditional Placement to Carlyle,01160299,rule
+QUB,QUB,2011-04-06,capital_raise,Unitholders Approve Placement to Carlyle,01168704,rule
+QUB,QUB,2011-04-12,capital_raise,Completion of Subsequent Placement to Carlyle,01170441,rule
+QUB,QUB,2011-12-12,capital_raise,Qube Completes Placement to Support Growth,01251877,rule
+QUB,QUB,2011-12-16,capital_raise,Completion of Placement and Business Update,01253591,rule
+QUB,QUB,2014-03-27,capital_raise,"New Joint Venture, Acquisitions and Capital Raising",01504385,rule
+QUB,QUB,2014-04-04,capital_raise,Share Purchase Plan Booklet,01506822,rule
+QUB,QUB,2014-05-09,capital_raise,Share Purchase Plan - Applications,01516604,rule
+QUB,QUB,2016-03-15,capital_raise,Entitlement Offer and Placement,01722591,rule
+QUB,QUB,2016-03-17,capital_raise,Institutional Entitlement Offer Completed,01723469,rule
+QUB,QUB,2016-03-21,capital_raise,Entitlement Offer,01724536,rule
+QUB,QUB,2016-03-29,capital_raise,Qube Issues New Shares under Institutional Entitlement Offer,01725992,rule
+QUB,QUB,2016-04-06,capital_raise,Qube Successfully Completes Retail Entitlement Offer,01728826,rule
+QUB,QUB,2017-05-31,capital_raise,Equity Raising Investor Presentation,01861758,rule
+QUB,QUB,2017-06-01,capital_raise,ASX Notice - Accelerated Non-Renounceable Entitlement Offer,01862468,rule
+QUB,QUB,2017-06-02,capital_raise,Institutional Entitlement Offer and Placement Completed,01862595,rule
+QUB,QUB,2017-06-07,capital_raise,Entitlement Offer Despatch,01863835,rule
+QUB,QUB,2017-06-23,capital_raise,Qube successfully completes Retail Entitlement Offer,01867965,rule
+QUB,QUB,2020-04-30,capital_raise,Equity Raising,02230056,rule
+QUB,QUB,2020-05-01,capital_raise,Completion of Institutional Entitlement Offer,02231170,rule
+QUB,QUB,2020-05-01,suspension,Suspension from Official Quotation,02231287,rule
+QUB,QUB,2020-05-07,capital_raise,Retail Entitlement Offer Booklet and Ineligible Letter,02233063,rule
+QUB,QUB,2020-05-26,capital_raise,Completion of Retail Entitlement Offer,02238445,rule
+QUB,QUB,2023-09-25,suspension,Suspension from Quotation of QUBHA Notes,02716268,rule
+QUB,QUB,2026-07-08,suspension,Suspension from Quotation,03113338,rule
+QUB,QUB,2026-08-17,delisting,Removal from Official List,03125821,rule

@@ -1,0 +1,24 @@
+ticker,code,date,event_type,headline,ids_id,method
+MQG,MQG,2009-05-01,capital_raise,Macquarie prices successful A$540m capital raising,00949813,rule
+MQG,MQG,2009-05-04,capital_raise,Macquarie Share Purchase Plan,00949909,rule
+MQG,MQG,2009-05-11,capital_raise,Share Purchase Plan,00951944,rule
+MQG,MQG,2009-06-02,capital_raise,MGL SPP completion,00957649,rule
+MQG,MQG,2009-06-05,capital_raise,ALLOTMENT OF SHARES UNDER THE MACQUARIE SPP,00958927,rule
+MQG,MQG,2015-03-04,capital_raise,Macquarie Group Acquisition and Capital Raising Presentation,01605226,rule
+MQG,MQG,2015-03-05,capital_raise,Macquarie Group successfully completes $A500m placement,01605585,rule
+MQG,MQG,2015-03-10,capital_raise,Macquarie Group Share Purchase Plan Document,01606671,rule
+MQG,MQG,2015-03-27,capital_raise,Macquarie Group SPP Applications,01611885,rule
+MQG,MQG,2015-10-09,capital_raise,Macquarie successfully completes $A400m capital raising,01670365,rule
+MQG,MQG,2015-11-02,capital_raise,Macquarie Group Share Purchase Plan,01680627,rule
+MQG,MQG,2015-11-20,capital_raise,Macquarie Group SPP Applications,01687185,rule
+MQG,MQG,2018-05-28,suspension,MQGPA - Suspension from Official Quotation at close 28/05/18,01985262,rule
+MQG,MQG,2019-08-28,capital_raise,Macquarie announces capital raising and outlook update,02139367,rule
+MQG,MQG,2019-08-29,capital_raise,Macquarie completes $A1.0 billion institutional placement,02140109,rule
+MQG,MQG,2019-09-04,capital_raise,Macquarie Group Share Purchase Plan,02143096,rule
+MQG,MQG,2019-09-26,capital_raise,Macquarie Group Share Purchase Plan,02151382,rule
+MQG,MQG,2021-03-05,suspension,MQGPB - Suspension from Official Quotation,02350611,rule
+MQG,MQG,2021-10-29,capital_raise,MQG 1H22 results and capital raising Media Release,02443655,rule
+MQG,MQG,2021-11-01,capital_raise,Successful completion of $A1.5b Institutional Placement,02445487,rule
+MQG,MQG,2021-11-08,capital_raise,Macquarie Group Limited Share Purchase Plan,02448622,rule
+MQG,MQG,2021-11-30,capital_raise,Macquarie Group Share Purchase Plan,02459638,rule
+MQG,MQG,2024-12-05,suspension,MQGPC - Suspension from Quotation,02892014,rule

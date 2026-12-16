@@ -1,0 +1,21 @@
+ticker,code,date,event_type,headline,ids_id,method
+BWP,BWP,2009-05-07,capital_raise,ASX Circular: Non-Renounceable Accelerated Entitlement Offer,00951308,rule
+BWP,BWP,2009-05-08,capital_raise,Strong Institutional Support for Equity Raising,00951677,rule
+BWP,BWP,2009-05-13,capital_raise,Retail Entitlement Offer Documents,00952664,rule
+BWP,BWP,2009-05-28,capital_raise,Equity Raising Initial Allotment,00956679,rule
+BWP,BWP,2009-06-16,capital_raise,Successful Completion of Retail Entitlement Offer,00960924,rule
+BWP,BWP,2011-02-17,capital_raise,Portfolio Acquisition and Entitlement Offer,01151723,rule
+BWP,BWP,2011-02-18,capital_raise,Completion of institutional component of equity raising,01152624,rule
+BWP,BWP,2011-02-21,capital_raise,ASX Circular - Accelerated Non Renounceable Pro Rata Offer,01152749,rule
+BWP,BWP,2011-02-24,capital_raise,Retail Entitlement Offer Documents,01155169,rule
+BWP,BWP,2011-03-07,capital_raise,Equity Raising Initial Allotment,01159066,rule
+BWP,BWP,2011-03-31,refinancing,Refinancing of existing debt facility,01167081,rule
+BWP,BWP,2011-07-07,refinancing,Refinancing of existing debt facility,01195877,rule
+BWP,BWP,2013-07-24,refinancing,Debt Refinancing and Standard & Poor's Credit Rating,01427442,rule
+BWP,BWP,2013-08-08,capital_raise,"Acquisitions, Upgrades & Entitlement Offer",01432131,rule
+BWP,BWP,2013-08-16,capital_raise,Retail Entitlement Offer Booklet & Letter to Ineligible Uhrs,01434299,rule
+BWP,BWP,2013-08-26,capital_raise,BWP completes equity raising initial allotment,01437246,rule
+BWP,BWP,2026-05-06,capital_raise,Capital Deployment and Equity Raising,03091013,rule
+BWP,BWP,2026-05-07,capital_raise,Successful Completion of Institutional Entitlement Offer,03091521,rule
+BWP,BWP,2026-05-12,capital_raise,Retail Entitlement Offer Opens,03092873,rule
+BWP,BWP,2026-05-27,capital_raise,Successful Completion of Retail Entitlement Offer,03097918,rule

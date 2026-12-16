@@ -1,0 +1,16 @@
+file,url,accessed,sha256,bytes
+bea_NipaDataQ_A191RX.csv,https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt (rows with %SeriesCode = A191RX),2026-12-16,946176280471d5504e138ff00317b1bfb60acea5cba1736b481150dd0e863931,8464
+bls_1998_2007.json,"https://api.bls.gov/publicAPI/v1/timeseries/data/ POST {""seriesid"": [""LNS14000000"", ""CUSR0000SA0""], ""startyear"": ""1998"", ""endyear"": ""2007""}",2026-12-16,2b85d982674c1aa4a5fefa6397d5c6b6ca6ab3f53195f134ed9e90de730cd58d,20672
+bls_2008_2017.json,"https://api.bls.gov/publicAPI/v1/timeseries/data/ POST {""seriesid"": [""LNS14000000"", ""CUSR0000SA0""], ""startyear"": ""2008"", ""endyear"": ""2017""}",2026-12-16,74b2969b989f8804e962052647c1e0a46ec83a8471d5689aa712871bbf47937f,20841
+bls_2018_2026.json,"https://api.bls.gov/publicAPI/v1/timeseries/data/ POST {""seriesid"": [""LNS14000000"", ""CUSR0000SA0""], ""startyear"": ""2018"", ""endyear"": ""2026""}",2026-12-16,49b35dc35e089340740fc779926b6bb02c8bbdce316b37276fee206f788ab480,18942
+fed_g17_major.csv,https://www.federalreserve.gov/datadownload/Output.aspx?rel=G17&series=403cc340ea3a19566b30770b9e4793ab&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,2026-12-16,7b9a90e93a8c30a68f279bae89a075ba1a9ad8aaaf342381af653c3498e9341b,78947
+fed_h15_monthly.csv,https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=d7e27b7b09a3a7feae95b9c61781fcd8&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package,2026-12-16,b9ae32b2ffe1ead34520e781c3dfc48d96b4e548d58de8b98b2a1967a057dc4e,115637
+rba_f02dhist.xls,https://www.rba.gov.au/statistics/tables/xls-hist/f02dhist.xls,2026-12-16,5cf24d18a93545b8873df925efa385cd7901eec591eb084d0ba19448de845e66,598016
+rba_f1.1.csv,https://www.rba.gov.au/statistics/tables/csv/f1.1-data.csv,2026-12-16,7f74307ec73c5ec670a98203df374c94dfb7c0fc86482bb05ee74be925427e39,43972
+rba_f11.csv,https://www.rba.gov.au/statistics/tables/csv/f11-data.csv,2026-12-16,0f8e349dbce45ddd30d0a82e9e0da925f30cdf1830286b4e284599e50ea3c860,34400
+rba_f11hist-1969-2009.xls,https://www.rba.gov.au/statistics/tables/xls-hist/f11hist-1969-2009.xls,2026-12-16,96d3219a9249a3949dcf02dc7e8044045a2437fa8e36121d4e3f8ccf6042cda6,190464
+rba_f2.csv,https://www.rba.gov.au/statistics/tables/csv/f2-data.csv,2026-12-16,d9cd2c340f432b100026fc0d7ae92962e56d021e519ba9c2bdb27ce5d8b80731,203085
+rba_g1.csv,https://www.rba.gov.au/statistics/tables/csv/g1-data.csv,2026-12-16,777ce0f23e8c2d176a39f033b157df5c24553cc6c63498e1adbb78c59bbf6d96,39998
+rba_h1.csv,https://www.rba.gov.au/statistics/tables/csv/h1-data.csv,2026-12-16,9f36f68e4b4a896cd48d3e645a2e33e7cc67a6817b1e49507a03b98f26147ebe,29434
+rba_h5.csv,https://www.rba.gov.au/statistics/tables/csv/h5-data.csv,2026-12-16,0f347104e1756fe742cd93aece2665fd9f45b05f66e2a14c9d421a17434a35ed,73284
+rba_i2.csv,https://www.rba.gov.au/statistics/tables/csv/i2-data.csv,2026-12-16,f519d9f78b7b98588c194186cdc1ddd415054cd25fa1be0059ff7223e2862794,57665

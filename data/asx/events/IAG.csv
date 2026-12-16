@@ -1,0 +1,16 @@
+ticker,code,date,event_type,headline,ids_id,method
+IAG,IAG,2007-01-31,capital_raise,Scaleback of Share Purchase Plan offers,00688736,rule
+IAG,IAG,2007-05-10,capital_raise,IAGPA Reset Preference Share Resale Placement,00719989,rule
+IAG,IAG,2008-05-30,suspension,Suspension from Official Quotation: 4.51% Reset Pref. Shares,00846824,rule
+IAG,IAG,2009-02-18,capital_raise,Update on expected Half Year results / Capital Raising,00928252,rule
+IAG,IAG,2009-02-26,capital_raise,IAG Share Purchase Plan,00931010,rule
+IAG,IAG,2009-04-06,capital_raise,Share Purchase Plan Results and Sterling Debt Repurchase,00942185,rule
+IAG,IAG,2012-05-24,suspension,Suspension from Official Quotation - IAGPA,01300094,rule
+IAG,IAG,2013-12-17,capital_raise,IAG raises $1.2Bn through Institutional Placement,01477376,rule
+IAG,IAG,2014-01-02,capital_raise,Share Purchase Plan,01481235,rule
+IAG,IAG,2014-01-30,capital_raise,IAG Share Purchase Plan raises $236 million,01486442,rule
+IAG,IAG,2017-04-07,suspension,Suspension from Official Quotation - IAGPC,01846073,rule
+IAG,IAG,2020-11-20,capital_raise,IAG responds to BI test case and announces capital raising,02311439,rule
+IAG,IAG,2020-11-23,capital_raise,IAG successfully completes $650m institutional placement,02311955,rule
+IAG,IAG,2020-11-30,capital_raise,IAG Opens Share Purchase Plan,02315600,rule
+IAG,IAG,2020-12-23,capital_raise,Completion of Share Purchase Plan and Increase Amount Raised,02325959,rule

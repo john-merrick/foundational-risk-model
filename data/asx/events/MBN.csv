@@ -1,0 +1,29 @@
+ticker,code,date,event_type,headline,ids_id,method
+MBN,MBN,2007-06-01,capital_raise,Completes Private Placement,00726274,rule
+MBN,MBN,2009-03-16,capital_raise,Successful Completion of Concurrent Private Placement,00937008,rule
+MBN,MBN,2009-05-01,suspension,Suspension from Official Quotation,00949547,rule
+MBN,MBN,2009-05-13,capital_raise,Placement of 5 Million Shares to Institutional Investors,00952517,rule
+MBN,MBN,2009-07-29,capital_raise,Mirabela Finalises Equity Raising,00972403,rule
+MBN,MBN,2009-08-11,capital_raise,Mirabela Equity Raising Update,00976549,rule
+MBN,MBN,2009-12-15,capital_raise,Placement and Share Purchase Plan,01022860,rule
+MBN,MBN,2010-01-11,capital_raise,Mirabela Completes Private Placement,01028256,rule
+MBN,MBN,2010-01-21,capital_raise,Mirabela Share Purchase Plan Raises A$10.275 Million,01030654,rule
+MBN,MBN,2010-09-08,capital_raise,Mirabela Launches Equity Capital Raising,01096184,rule
+MBN,MBN,2010-09-09,capital_raise,Mirabela Prices US$165 million Equity Raising,01096534,rule
+MBN,MBN,2010-09-30,capital_raise,MBN Share Purchase Plan Offer,01103176,rule
+MBN,MBN,2010-10-27,capital_raise,Mirabela Completes Equity Capital Raising and s708A Notice,01113130,rule
+MBN,MBN,2012-05-15,capital_raise,Mirabela Launches Equity Capital Raising,01297288,rule
+MBN,MBN,2012-05-28,capital_raise,Issue of Shares Under Institutional Entitlement Offer,01300981,rule
+MBN,MBN,2012-06-05,capital_raise,Completion of Retail Entitlement Offer,01303269,rule
+MBN,MBN,2012-06-08,capital_raise,Placement of Retail Shortfall,01304355,rule
+MBN,MBN,2012-06-12,capital_raise,Allotment of Shares under Retail Entitlement Offer,01304777,rule
+MBN,MBN,2013-10-09,suspension,Suspension from Official Quotation,01451677,rule
+MBN,MBN,2014-02-25,administration,MBN Appointment of Administrator and Restructuring Update,01495018,rule
+MBN,MBN,2014-02-26,administration,Appointment of Administrators,01495410,rule
+MBN,MBN,2014-12-19,suspension,Suspension from Official Quotation,01586560,rule
+MBN,MBN,2015-08-27,suspension,Suspension from Official Quotation,01655439,rule
+MBN,MBN,2015-09-24,administration,MBN Appointment of Voluntary Administrators,01665009,rule
+MBN,MBN,2015-10-29,administration,Appointment of Receivers and Managers,01678150,rule
+MBN,MBN,2015-12-23,administration,Extension of convening period for creditors' meeting,01699375,judge
+MBN,MBN,2016-08-23,suspension,Suspension from Official Quotation - Annual Listing Fees,01770025,rule
+MBN,MBN,2016-08-30,delisting,Removal from Official List - Annual Listing Fees,01773346,rule

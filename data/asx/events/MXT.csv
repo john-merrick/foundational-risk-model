@@ -1,0 +1,27 @@
+ticker,code,date,event_type,headline,ids_id,method
+MXT,MXT,2018-02-26,capital_raise,Capital Raising Product Disclosure Statement,01955000,rule
+MXT,MXT,2018-02-27,capital_raise,Capital Raising Letter to Unitholders,01955623,rule
+MXT,MXT,2018-03-05,capital_raise,Capital Raising - Despatch of PDS,01958389,rule
+MXT,MXT,2019-04-16,capital_raise,Capital Raising Announcement,02096865,rule
+MXT,MXT,2019-04-26,capital_raise,Capital Raising Product Disclosure Statement,02098989,rule
+MXT,MXT,2019-05-01,capital_raise,Amendment To Non-Renounceable Entitlement Offer Timetable,02101470,rule
+MXT,MXT,2019-05-08,capital_raise,Entitlement Offer - Letter to Ineligible Unitholders,02103834,rule
+MXT,MXT,2019-05-29,capital_raise,MXT - Placement of Units,02109835,rule
+MXT,MXT,2019-06-04,capital_raise,Placement of Units,02111367,rule
+MXT,MXT,2019-06-13,capital_raise,Additional Placement,02113843,rule
+MXT,MXT,2020-01-24,capital_raise,Entitlement Offer Announcement,02195390,rule
+MXT,MXT,2020-02-07,capital_raise,Placement of Units,02200412,rule
+MXT,MXT,2020-02-24,capital_raise,Update on Non-Renounceable Entitlement Offer,02206024,rule
+MXT,MXT,2021-04-22,capital_raise,Institutional Placement,02366018,rule
+MXT,MXT,2021-04-26,capital_raise,Completion of Institutional Placement,02366930,rule
+MXT,MXT,2021-05-03,capital_raise,Institutional Placement - Appendix 2A,02370619,rule
+MXT,MXT,2022-05-30,capital_raise,Institutional Placement and Investor Presentation,02526302,rule
+MXT,MXT,2022-06-01,capital_raise,Completion of Institutional Placement,02527446,rule
+MXT,MXT,2023-11-29,capital_raise,Placement and Unit Purchase plan with Investor Presentation,02747430,rule
+MXT,MXT,2023-12-01,capital_raise,Completion of Institutional Placement,02748978,rule
+MXT,MXT,2024-02-01,capital_raise,Completion of Wholesale Placement,02768744,rule
+MXT,MXT,2024-03-28,capital_raise,Completion of Wholesale Placement,02790263,rule
+MXT,MXT,2025-05-29,capital_raise,Wholesale Placement and Investor Presentation,02953085,rule
+MXT,MXT,2025-05-30,capital_raise,Wholesale Placement Completion,02953567,rule
+MXT,MXT,2026-09-28,suspension,Suspension from Quotation,03144630,rule
+MXT,MXT,2026-10-01,suspension,Continuation of Suspension from Quotation,03147188,rule

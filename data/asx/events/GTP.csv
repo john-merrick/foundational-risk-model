@@ -1,0 +1,9 @@
+ticker,code,date,event_type,headline,ids_id,method
+GTP,GTP,2009-05-11,suspension,Suspension from Official Quotation,00951704,rule
+GTP,GTP,2009-05-18,administration,Administrators Appointed,00953695,rule
+GTP,GTP,2009-05-19,administration,Appointment of Receivers and Managers,00954344,rule
+GTP,GTP,2009-05-20,administration,Revised Appointment of Receivers and Managers,00954660,rule
+GTP,GTP,2009-05-25,administration,Webcast Facility - Creditors` Meeting,00955677,judge
+GTP,GTP,2009-12-02,administration,Appointment of Liquidators,01018503,rule
+GTP,GTP,2010-08-24,suspension,Suspension from Quotation - Annual Listing Fees- Non-Payment,01090837,rule
+GTP,GTP,2010-08-30,delisting,Removal from Official List,01093205,rule

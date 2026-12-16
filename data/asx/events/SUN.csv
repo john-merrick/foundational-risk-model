@@ -1,0 +1,12 @@
+ticker,code,date,event_type,headline,ids_id,method
+SUN,SUN,2007-04-13,capital_raise,Entitlement Offer - Retail Offer & Second Bookbuild,00710966,rule
+SUN,SUN,2007-04-17,capital_raise,Allocation of Entitlement Offer Shares,00712187,rule
+SUN,SUN,2009-02-05,capital_raise,Capital Raising Presentation,00924895,rule
+SUN,SUN,2009-02-06,capital_raise,Capital Raising Update,00925475,rule
+SUN,SUN,2009-02-13,capital_raise,Suncorp Retail Entitlement Offer,00926987,rule
+SUN,SUN,2009-03-18,capital_raise,Retail Entitlement Offer,00937818,rule
+SUN,SUN,2009-03-23,capital_raise,Suncorp Retail Entitlement Offer,00938699,rule
+SUN,SUN,2010-12-23,suspension,"Suspension from Official Quotation - SUNPA, SUNPB, SUNHB",01136946,rule
+SUN,SUN,2010-12-24,capital_raise,SUN Promina (NZ) Employee Share Purchase Plan Trust Deed,01137173,rule
+SUN,SUN,2017-12-11,suspension,Suspension from Official Quotation - SUNPC,01932547,rule
+SUN,SUN,2020-05-29,suspension,Suspension from Official Quotation - SUNPE,02240084,rule

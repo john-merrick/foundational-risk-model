@@ -1,0 +1,20 @@
+ticker,code,date,event_type,headline,ids_id,method
+ZIP,Z1P,2019-03-14,capital_raise,Successful Completion of Oversubscribed $42.8 Mn Placement,02086254,rule
+ZIP,Z1P,2019-03-21,capital_raise,Share Purchase Plan,02088628,rule
+ZIP,Z1P,2019-04-15,capital_raise,Completion of Oversubscribed Share Purchase Plan,02096373,rule
+ZIP,Z1P,2019-11-29,capital_raise,Capital Raising Overview,02179674,rule
+ZIP,Z1P,2019-12-02,capital_raise,Successful Completion of Oversubscribed Placement,02180742,rule
+ZIP,Z1P,2019-12-06,capital_raise,Share Purchase Plan,02182772,rule
+ZIP,Z1P,2019-12-27,capital_raise,Completion of Share Purchase Plan,02189339,rule
+ZIP,Z1P,2020-12-17,capital_raise,Zip Completes $120m Oversubscribed Institutional Placement,02323447,rule
+ZIP,Z1P,2020-12-23,capital_raise,Share Purchase Plan,02325883,rule
+ZIP,Z1P,2021-01-04,capital_raise,Share Purchase Plan Opens,02327743,rule
+ZIP,Z1P,2021-01-18,capital_raise,Completion of Share Purchase Plan,02331262,rule
+ZIP,Z1P,2022-03-01,capital_raise,ZIP Completes A$148.7M Institutional Placement,02494009,rule
+ZIP,Z1P,2022-03-11,capital_raise,Share Purchase Plan,02497921,rule
+ZIP,ZIP,2023-06-09,capital_raise,Zip Completes Equity Placement for Liability Management,02674716,rule
+ZIP,ZIP,2023-09-28,going_concern,"Going concern material uncertainty, FY2023 report p.172",02718104,report_text
+ZIP,ZIP,2024-07-17,capital_raise,Placement,02829380,rule
+ZIP,ZIP,2024-07-18,capital_raise,ZIP Completes A$217M Equity Placement at 2.8% Discount,02829865,rule
+ZIP,ZIP,2024-07-25,capital_raise,ZIP Share Purchase Plan,02832097,rule
+ZIP,ZIP,2024-08-19,capital_raise,Completion of Zip Share Purchase Plan,02840719,rule

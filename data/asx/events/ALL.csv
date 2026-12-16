@@ -1,0 +1,16 @@
+ticker,code,date,event_type,headline,ids_id,method
+ALL,ALL,2008-02-14,refinancing,Aristocrat Refinances Debt Facilities,00812081,rule
+ALL,ALL,2009-04-21,capital_raise,Capital Raising,00945489,rule
+ALL,ALL,2009-04-22,capital_raise,Capital Raising Update,00945875,rule
+ALL,ALL,2009-04-28,capital_raise,Notice under s708A - Institutional Placement,00947377,rule
+ALL,ALL,2009-05-08,capital_raise,Share Purchase Plan,00951675,rule
+ALL,ALL,2009-05-19,capital_raise,Share Purchase Plan Update,00954260,rule
+ALL,ALL,2009-06-03,capital_raise,SPP and Ainsworth Placement - Final Pricing and Allocations,00958186,rule
+ALL,ALL,2009-06-04,capital_raise,Notice under s708A - Ainsworth Placement,00958458,rule
+ALL,ALL,2014-07-07,capital_raise,Placement and Share Purchase Plan,01531709,rule
+ALL,ALL,2014-07-08,capital_raise,Successful Completion of Placement,01532087,rule
+ALL,ALL,2014-08-01,capital_raise,Share Purchase Plan 2014,01539226,rule
+ALL,ALL,2014-08-20,capital_raise,SPP Issue Price,01544311,rule
+ALL,ALL,2021-10-18,capital_raise,Recommended offer for Playtech & launch of Entitlement Offer,02436616,rule
+ALL,ALL,2021-10-21,capital_raise,Successful completion of Institutional Entitlement Offer,02438671,rule
+ALL,ALL,2021-11-11,capital_raise,Successful completion of Retail Entitlement Offer,02450955,rule

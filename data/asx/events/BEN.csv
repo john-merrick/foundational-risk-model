@@ -1,0 +1,35 @@
+ticker,code,date,event_type,headline,ids_id,method
+BEN,BEN,2008-03-18,capital_raise,"DRP, BSS and SPP Price",00824344,rule
+BEN,BEN,2008-03-31,capital_raise,Bendigo Bank Share Purchase Plan,00827464,rule
+BEN,BEN,2008-04-23,capital_raise,Bendigo and Adelaide Bank raises over $85m in SPP,00834944,rule
+BEN,BEN,2008-11-25,capital_raise,Bendigo and Adelaide Bank Share Purchase Plan,00906718,rule
+BEN,BEN,2008-12-03,capital_raise,Bendigo and Adelaide Bank Presentation - Share Purchase Plan,00910473,rule
+BEN,BEN,2008-12-22,capital_raise,Bendigo and Adelaide Bank Confirms SPP Issue Price,00915512,rule
+BEN,BEN,2008-12-23,capital_raise,Bendigo and Adelaide Bank SPP and Placement,00915854,rule
+BEN,BEN,2009-08-10,capital_raise,Bendigo and Adelaide Bank Capital Raising Presentation,00975994,rule
+BEN,BEN,2009-08-12,capital_raise,Media Release Exceptional support for BEN equity raising,00976727,rule
+BEN,BEN,2009-08-13,capital_raise,ASX Circular: Non-renounceable Offer,00977038,rule
+BEN,BEN,2009-09-14,capital_raise,BEN announces results of successful equity raising,00987713,rule
+BEN,BEN,2011-12-16,capital_raise,BEN investor presentation for placement and acquisition,01253469,rule
+BEN,BEN,2011-12-19,capital_raise,BEN successfully completes $150m placement,01254048,rule
+BEN,BEN,2012-02-20,capital_raise,BEN Share Purchase Plan Application Form,01270100,rule
+BEN,BEN,2012-03-19,capital_raise,BEN confirms SPP issue price,01280100,rule
+BEN,BEN,2012-10-26,suspension,BENPA - Suspension from Official Quotation,01348611,rule
+BEN,BEN,2014-02-28,suspension,Suspension from Official Quotation - BENHA,01496767,rule
+BEN,BEN,2014-05-05,capital_raise,BEN acquires Rural Finance and announces capital raising,01514955,rule
+BEN,BEN,2014-05-06,capital_raise,BEN completes $230m institutional placement,01515319,rule
+BEN,BEN,2014-05-12,capital_raise,BEN update on capital raising,01517085,rule
+BEN,BEN,2014-05-16,capital_raise,BEN share purchase plan offer,01518387,rule
+BEN,BEN,2014-06-05,capital_raise,BEN share purchase plan issue price,01523449,rule
+BEN,BEN,2014-10-02,suspension,BENPC - Suspension from Official Quotation,01558807,rule
+BEN,BEN,2016-10-07,capital_raise,Share Purchase Plan Offer,01787427,rule
+BEN,BEN,2016-10-24,capital_raise,BEN share purchase plan update,01793061,rule
+BEN,BEN,2017-11-24,suspension,Suspension from Official Quotation - BENPD (Close of Trade),01925673,rule
+BEN,BEN,2020-02-17,capital_raise,BEN launches capital raising,02202758,rule
+BEN,BEN,2020-02-18,capital_raise,BEN successfully completes $250m institutional placement,02203274,rule
+BEN,BEN,2020-02-24,capital_raise,BEN Share Purchase Plan opens,02205565,rule
+BEN,BEN,2020-03-16,capital_raise,Update in relation to Share Purchase Plan,02214749,rule
+BEN,BEN,2020-03-18,capital_raise,BEN Completes Share Purchase Plan,02215848,rule
+BEN,BEN,2020-11-13,suspension,BENPE - Suspension from Official Quotation,02308809,rule
+BEN,BEN,2021-05-28,suspension,BENPF - Suspension from Official Quotation,02379622,rule
+BEN,BEN,2021-11-11,suspension,BENHB - Suspension from Official Quotation,02451049,rule

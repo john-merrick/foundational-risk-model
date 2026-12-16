@@ -1,0 +1,21 @@
+ticker,code,date,event_type,headline,ids_id,method
+CTD,CTD,2012-02-27,capital_raise,Placement,01272601,rule
+CTD,CTD,2013-03-06,capital_raise,CTM completes a $10million placement for future expansion,01389048,rule
+CTD,CTD,2013-11-20,capital_raise,Underwritten Rights Issue to Raise $53.3m for Asian Acq,01467415,rule
+CTD,CTD,2013-12-02,capital_raise,Entitlement offer - Despatch of Information booklet and form,01472798,rule
+CTD,CTD,2014-01-21,capital_raise,Entitlement offer closed 16 January 2014,01484641,rule
+CTD,CTD,2014-12-02,capital_raise,Rights Issue to Raise $45.5m for Europe and USA Acquisitions,01581239,rule
+CTD,CTD,2014-12-24,capital_raise,Entitlement offer closed 22 December 2014,01588172,rule
+CTD,CTD,2016-12-14,capital_raise,Rights issue for acquisitions and updated guidance,01812677,rule
+CTD,CTD,2017-01-20,capital_raise,Completion of Entitlement Offer,01821281,rule
+CTD,CTD,2020-05-07,covenant,Covenant Waiver and Market Update,02233204,rule
+CTD,CTD,2020-09-29,capital_raise,Acquisition of Transport & Travel and Entitlement Offer,02286563,rule
+CTD,CTD,2020-09-30,capital_raise,Completion of Institutional Entitlement Offer,02287195,rule
+CTD,CTD,2020-10-20,capital_raise,Completion of Retail Entitlement Offer,02295981,rule
+CTD,CTD,2021-12-15,capital_raise,Acquisition of Helloworld Corporate & Equity Raising,02466999,rule
+CTD,CTD,2021-12-17,capital_raise,Successful completion of A$75mil Institutional Placement,02468209,rule
+CTD,CTD,2021-12-23,capital_raise,Opening of Share Purchase Plan,02470815,rule
+CTD,CTD,2022-01-25,capital_raise,Corporate Travel Management Completes Share Purchase Plan,02478864,rule
+CTD,CTD,2025-08-26,suspension,Suspension from Quotation,02985331,rule
+CTD,CTD,2025-09-01,suspension,Continuation of Suspension from Quotation,02989243,rule
+CTD,CTD,2026-08-27,suspension,Continuation of Suspension from Quotation,03131538,rule

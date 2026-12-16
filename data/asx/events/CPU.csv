@@ -1,0 +1,5 @@
+ticker,code,date,event_type,headline,ids_id,method
+CPU,CPU,2021-03-24,capital_raise,Investor presentation - acquisition and capital raising,02356740,rule
+CPU,CPU,2021-03-29,capital_raise,CPU completes institutional component of Entitlement Offer,02358160,rule
+CPU,CPU,2021-03-31,capital_raise,Retail Entitlement Offer and Retail Offer Booklet,02359107,rule
+CPU,CPU,2021-04-22,capital_raise,CPU completes Retail Entitlement Offer,02366169,rule

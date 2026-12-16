@@ -1,0 +1,24 @@
+ticker,code,date,event_type,headline,ids_id,method
+CBA,CBA,2008-03-11,refinancing,AIA:Auckland Airport completes $550 million debt refinancing,00821730,rule
+CBA,CBA,2008-10-09,capital_raise,CBA Media Release - Placement Completion,00888802,rule
+CBA,CBA,2008-12-16,capital_raise,Commonwealth Bank Capital Raising,00914011,rule
+CBA,CBA,2008-12-17,capital_raise,Commonwealth Bank Statement - Capital Raising,00914302,rule
+CBA,CBA,2008-12-18,capital_raise,CBA Media Release - Capital Raising,00914558,rule
+CBA,CBA,2009-02-11,capital_raise,CBA Share Purchase Plan,00926193,rule
+CBA,CBA,2009-02-16,capital_raise,CBA Share Purchase Plan,00927311,rule
+CBA,CBA,2009-03-19,capital_raise,Media Release Share Purchase Plan,00937864,rule
+CBA,CBA,2009-10-13,suspension,Suspension from Official Quotation - CBAPA,00997837,rule
+CBA,CBA,2012-10-23,suspension,CBA PERLS IV Suspension from official quotation cob 23/10/12,01346357,rule
+CBA,CBA,2014-10-21,suspension,CBA PERLS V Suspension from Official Quotation cob 21/10/14,01564359,rule
+CBA,CBA,2015-02-10,capital_raise,TAH Series Entitlement Offer,01597859,rule
+CBA,CBA,2015-05-13,capital_raise,NAB Warrant Entitlement Offer,01624790,rule
+CBA,CBA,2015-08-14,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01650699,rule
+CBA,CBA,2015-08-17,capital_raise,Institutional Entitlement Offer Completion,01650946,rule
+CBA,CBA,2015-08-17,delisting,CBA Instalment Warrants Delisting Aug 2015,01650984,rule
+CBA,CBA,2015-08-24,capital_raise,CBA completes despatch of retail entitlement offer booklet,01653708,rule
+CBA,CBA,2015-09-11,capital_raise,CBA successfully completes Retail Entitlement Offer,01660773,rule
+CBA,CBA,2015-09-14,capital_raise,Entitlement Offer Retail Bookbuild,01661261,rule
+CBA,CBA,2015-12-11,suspension,Suspension from Official Quotation - CBAHA,01695256,rule
+CBA,CBA,2015-12-24,delisting,Removal from Official List - CBAHA CommBank Retail Bonds,01699824,rule
+CBA,CBA,2018-12-05,suspension,Suspension from Official Quotation - CBAPC,02056964,rule
+CBA,CBA,2020-02-20,suspension,Suspension from Official Quotation - CBAHY,02204872,rule

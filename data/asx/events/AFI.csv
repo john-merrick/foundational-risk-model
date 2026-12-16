@@ -1,0 +1,14 @@
+ticker,code,date,event_type,headline,ids_id,method
+AFI,AFI,2007-06-21,capital_raise,Letter to Treasury re: Taxation of Rights Issue,00731923,rule
+AFI,AFI,2010-04-21,capital_raise,Share Purchase Plan,01056747,rule
+AFI,AFI,2010-05-03,capital_raise,Letter to Shareholders - Share Purchase Plan,01060777,rule
+AFI,AFI,2010-05-27,capital_raise,Share Purchase Plan Price,01067191,rule
+AFI,AFI,2010-06-03,capital_raise,Share Purchase Plan - NZX Listing Date,01069187,rule
+AFI,AFI,2014-07-21,capital_raise,Share Purchase Plan,01534882,rule
+AFI,AFI,2014-08-28,capital_raise,Letter to Shareholders - Share Purchase Plan,01547518,rule
+AFI,AFI,2014-09-26,capital_raise,Share Purchase Plan Price,01556350,rule
+AFI,AFI,2015-10-07,capital_raise,Share Purchase Plan,01669563,rule
+AFI,AFI,2015-10-16,capital_raise,Letter to shareholders - SPP,01672989,rule
+AFI,AFI,2015-11-17,capital_raise,Share Purchase Plan Price,01685720,rule
+AFI,AFI,2015-11-25,capital_raise,Share Purchase Plan - ASX Code,01688965,rule
+AFI,AFI,2017-02-16,suspension,Suspension from Official Quotation,01829126,rule

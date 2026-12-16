@@ -1,0 +1,30 @@
+ticker,code,date,event_type,headline,ids_id,method
+TEN,TEN,2009-02-17,capital_raise,Market Update and announcement of Capital Raising,00927814,rule
+TEN,TEN,2009-02-18,capital_raise,Ten not to proceed with capital raising,00928496,rule
+TEN,TEN,2009-08-04,capital_raise,TNHL Placement Announcement,00974673,rule
+TEN,TEN,2009-08-05,capital_raise,TNHL Completes Capital Raising,00974961,rule
+TEN,TEN,2012-06-06,capital_raise,TEN Capital Raising Announcement,01303488,rule
+TEN,TEN,2012-06-08,capital_raise,TEN Successfully Completes Institutional Entitlement Offer,01304455,rule
+TEN,TEN,2012-06-12,capital_raise,ASX Circular: Accelerated Renounceable Pro Rata Ent. Offer,01304628,rule
+TEN,TEN,2012-06-15,capital_raise,Retail Entitlement Offer,01305778,rule
+TEN,TEN,2012-12-06,capital_raise,ASX Cirular - Accelerated Entitlement Offer,01364798,rule
+TEN,TEN,2012-12-07,capital_raise,TEN successfully completes institutional entitlement offer,01365504,rule
+TEN,TEN,2013-01-04,capital_raise,Retail Entitlement Offer Booklet,01371961,rule
+TEN,TEN,2013-01-23,capital_raise,TEN Successfully Completes Retail Entitlement Offer,01375648,rule
+TEN,TEN,2013-01-29,capital_raise,TEN successfully completes Entitlement Offer,01376613,rule
+TEN,TEN,2014-02-26,refinancing,TEN completes new loan refinancing,01495639,rule
+TEN,TEN,2015-06-15,capital_raise,TNHL announces strategic arrangements and capital raising,01633116,rule
+TEN,TEN,2015-10-26,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01676320,rule
+TEN,TEN,2015-10-28,capital_raise,TEN Successfully Completes Institutional Entitlement Offer,01677962,rule
+TEN,TEN,2015-11-03,capital_raise,TEN Retail Entitlement Offer Booklet,01681100,rule
+TEN,TEN,2015-11-17,capital_raise,TEN successfully completes Retail Entitlement Offer,01685881,rule
+TEN,TEN,2017-06-14,administration,TEN Group Enters Voluntary Administration,01865369,rule
+TEN,TEN,2017-06-14,suspension,Suspension from Official Quotation,01865370,rule
+TEN,TEN,2017-06-15,administration,Appointment of Voluntary Administrators,01865683,rule
+TEN,TEN,2017-07-03,administration,Appointment of Receivers and Managers,01870724,rule
+TEN,TEN,2017-08-28,capital_raise,SALE AND RECAPITALISATION OF TEN,01888854,rule
+TEN,TEN,2017-09-04,capital_raise,Sale and Recapitalisation of Ten ASX Code TEN,01892311,rule
+TEN,TEN,2017-09-08,capital_raise,Sale and Recapitalisation of Ten ASX Code TEN,01894024,rule
+TEN,TEN,2017-09-19,administration,TEN - OUTCOME OF SECOND CREDITORS' MEETING,01897683,judge
+TEN,TEN,2017-11-15,delisting,Request for Removal from the Official List,01921662,rule
+TEN,TEN,2017-11-24,delisting,Removal from Official List at close 24/11/2017,01925546,rule

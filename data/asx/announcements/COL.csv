@@ -1,0 +1,415 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+COL,2018-11-20,11:42,0,ASX Notice - Admission and Commencement of Quotation,2,02049859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02049859
+COL,2018-11-21,08:45,0,Admission to Offiicial List,1,02050207,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050207
+COL,2018-11-21,08:49,0,Pre-Quotation Disclosure,2,02050212,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050212
+COL,2018-11-21,08:50,0,Indicative Distribution Schedule,1,02050216,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050216
+COL,2018-11-21,08:51,0,Indicative Top 20 Holders,2,02050217,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050217
+COL,2018-11-21,08:56,0,Appendix 1A and Information Form & Checklist,19,02050221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050221
+COL,2018-11-21,08:57,0,Constitution,53,02050226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050226
+COL,2018-11-21,09:06,0,Information Memorandum including Scheme Booklet,263,02050238,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050238
+COL,2018-11-21,09:08,0,Securities Dealing Policy,10,02050242,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050242
+COL,2018-11-21,19:53,0,Notice of initial substantial holder from WES,7,02050745,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050745
+COL,2018-11-23,16:52,0,Initial Director's Interest Notice - J Graham,2,02051806,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051806
+COL,2018-11-23,16:54,0,Initial Director's Interest Notice - S Cain,2,02051808,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051808
+COL,2018-11-23,16:56,0,Initial Director's Interest Notice - D Cheesewright,2,02051812,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051812
+COL,2018-11-23,16:58,0,Initial Director's Interest Notice - J Chow,2,02051816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051816
+COL,2018-11-23,16:59,0,Initial Director's Interest Notice - A Cleland,2,02051818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051818
+COL,2018-11-23,17:01,0,Initial Director's Interest Notice - R Freudenstein,2,02051819,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051819
+COL,2018-11-23,17:03,0,Initial Director's Interest Notice - W Stops,2,02051821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051821
+COL,2018-11-23,17:05,0,Initial Director's Interest Notice - Z Todorcevski,2,02051825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051825
+COL,2018-11-28,08:54,1,WES: Demerger Scheme Implemented,1,02053139,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02053139
+COL,2018-11-28,09:02,0,Demerger Scheme Implemented,1,02053150,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02053150
+COL,2018-11-28,09:04,0,Notice of change of interests of substantial holder from WES,8,02053151,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02053151
+COL,2018-11-28,12:53,0,Change of Director's Interest Notice (Zlatko Todorcevski),3,02053434,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02053434
+COL,2018-11-29,17:21,0,Coles Credit Rating Confirmed,1,02054433,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02054433
+COL,2018-11-30,16:12,0,Letter to Shareholders,3,02055163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055163
+COL,2018-11-30,16:17,0,Change of Director's Interest Notice - R Freudenstein,2,02055170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055170
+COL,2018-12-03,18:19,0,Change of Director's Interest Notice,3,02055922,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055922
+COL,2018-12-04,16:29,0,Change of Director's Interest Notice - J Graham,3,02056450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02056450
+COL,2018-12-05,17:38,0,20 Largest Shareholders and Distribution of Shareholders,4,02056938,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02056938
+COL,2018-12-05,17:42,0,Change of Director's Interest Notice - Z Todorcevski,3,02056939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02056939
+COL,2018-12-06,15:49,0,Corrected Statement - 20 Largest Shareholders,4,02057268,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02057268
+COL,2018-12-21,17:01,0,Change of Director's Interest Notice - S Cain,3,02062826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062826
+COL,2019-01-23,09:05,0,Advance Notice - 2019 Interim Results,1,02068456,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068456
+COL,2019-01-24,08:52,1,Update on Coles Supply Chain Modernisation,2,02068734,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068734
+COL,2019-01-24,08:52,0,BKW: First Lease Pre-Commitment Secured For Oakdale West,1,02068735,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068735
+COL,2019-02-06,08:38,0,VEA:Viva Energy and Coles extend and strengthen the Alliance,5,02072960,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072960
+COL,2019-02-06,08:39,1,New Alliance Partnership and Convenience Trading Update,4,02072962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072962
+COL,2019-02-06,10:15,0,VVR: Viva Energy and Coles Express,1,02073060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02073060
+COL,2019-02-19,08:04,1,Half Yearly Report and Accounts,52,02076611,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076611
+COL,2019-02-19,08:09,1,2019 Half Year Results Announcement,18,02076615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076615
+COL,2019-02-19,08:10,1,2019 Half Year Results Briefing Presentation,34,02076616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076616
+COL,2019-03-05,08:27,1,Queensland Liquor Joint Venture,3,02083090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083090
+COL,2019-03-12,18:13,0,Change of Director's Interest Notice - S Cain,4,02085558,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02085558
+COL,2019-03-14,17:21,0,Change of Director's Interest Notice - W Stops,3,02086521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086521
+COL,2019-03-14,17:24,0,Change of Director's Interest Notice - J Graham,3,02086525,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086525
+COL,2019-03-19,10:03,0,Change of Director's Interest Notice - J Chow,2,02087856,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087856
+COL,2019-03-26,08:39,0,Coles Enters Partnership with Ocado,4,02089746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089746
+COL,2019-03-26,08:40,0,Coles Ocado Partnership Presentation,9,02089747,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089747
+COL,2019-04-29,08:31,1,2019 Third Quarter Sales Results,5,02099299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02099299
+COL,2019-06-04,08:36,0,Advance Notice - Investor Day,1,02111185,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02111185
+COL,2019-06-14,08:20,1,S&P DJI Announces June 2019 Quarterly Rebalance,3,02114095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114095
+COL,2019-06-18,07:50,1,Coles Unveils Refreshed Strategy,4,02114956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114956
+COL,2019-06-18,07:50,1,Coles Unveils Refreshed Strategy - Investor Day 2019,66,02114957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114957
+COL,2019-07-16,09:08,0,Advance Notice - 2019 Full Year Results,1,02123504,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123504
+COL,2019-08-22,08:40,1,Preliminary Final Report,18,02136657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02136657
+COL,2019-08-22,08:45,0,Dividend/Distribution - COL,5,02136679,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02136679
+COL,2019-08-22,08:46,1,FY19 Results Release,14,02136685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02136685
+COL,2019-08-22,08:48,1,FY19 Results Presentation,32,02136692,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02136692
+COL,2019-08-30,17:46,0,Change of Director's Interest Notice - W Stops,3,02141744,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02141744
+COL,2019-09-03,15:31,0,Update - Dividend/Distribution - COL,5,02142920,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02142920
+COL,2019-09-04,15:36,0,Change of Director's Interest Notice - D Cheesewright,3,02143432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02143432
+COL,2019-09-10,17:45,0,Change of Director's Interest Notice - A Cleland,3,02145514,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02145514
+COL,2019-09-11,17:34,0,Resolutions under section 249N of the Corporations Act,2,02145979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02145979
+COL,2019-09-12,12:23,0,Change of Director's Interest Notice - W Stops,3,02146232,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146232
+COL,2019-09-20,09:44,0,Coles Annual Report 2019,113,02149119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149119
+COL,2019-09-20,09:46,0,Coles Corporate Governance Statement 2019,20,02149124,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149124
+COL,2019-09-20,09:47,0,Coles Appendix 4G,11,02149129,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149129
+COL,2019-09-20,09:53,0,Coles Sustainability Report 2019,77,02149141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149141
+COL,2019-09-20,09:54,0,Coles to implement Dividend Reinvestment Plan,25,02149143,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149143
+COL,2019-09-23,09:03,0,Coles Notice of Meeting 2019,37,02149590,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149590
+COL,2019-09-23,09:08,0,Coles Voting Form - 2019 Annual General Meeting,3,02149604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02149604
+COL,2019-10-29,08:38,1,2020 First Quarter Sales Results,6,02165227,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02165227
+COL,2019-10-30,18:11,1,Coles Enters Australian Debt Capital Markets,1,02166616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02166616
+COL,2019-11-13,13:04,0,Chairman's AGM address to shareholders,4,02172379,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172379
+COL,2019-11-13,13:11,0,MD & CEO AGM address to shareholders,5,02172384,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172384
+COL,2019-11-13,18:26,0,Results of Meeting,2,02172557,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172557
+COL,2019-11-29,17:45,0,Appendix 3B,9,02180361,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180361
+COL,2019-11-29,17:51,0,Change of Director's Interest Notice - S Cain,4,02180370,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180370
+COL,2019-12-02,08:17,0,Becoming a substantial holder,6,02180538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180538
+COL,2020-01-02,08:23,0,Becoming a substantial holder,33,02190095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02190095
+COL,2020-01-08,08:58,0,Ceasing to be a substantial holder,7,02191403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02191403
+COL,2020-02-03,08:54,0,Advance Notice - 2020 Half Year Results,1,02198479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02198479
+COL,2020-02-06,08:28,1,1H20 Trading Update,3,02199740,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199740
+COL,2020-02-18,08:25,1,Half Yearly Report and Accounts,32,02203175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203175
+COL,2020-02-18,08:27,0,Dividend/Distribution - COL,6,02203180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203180
+COL,2020-02-18,08:28,1,2020 Half Year Results Release,12,02203182,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203182
+COL,2020-02-18,08:29,1,2020 Half Year Results Presentation,33,02203184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203184
+COL,2020-02-18,17:06,1,WES: Wesfarmers agress to sell 4.9 per cent of Coles Group,1,02203578,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203578
+COL,2020-02-19,08:14,1,WES: Wesfarmers sells 4.9 per cent of Coles Group,1,02203701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203701
+COL,2020-02-21,08:19,0,Becoming a substantial holder,32,02204951,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02204951
+COL,2020-02-21,19:23,0,Notice of change of interests of substantial holder from WES,21,02205444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205444
+COL,2020-02-25,08:20,0,Ceasing to be a substantial holder,7,02206136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02206136
+COL,2020-03-03,18:48,0,Change of Director's Interest Notice - J Graham,4,02210381,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210381
+COL,2020-03-05,10:21,0,Update - Dividend/Distribution - COL,6,02210974,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210974
+COL,2020-03-12,08:24,0,Becoming a substantial holder,40,02213233,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02213233
+COL,2020-03-20,11:03,0,Update - Dividend/Distribution - COL,6,02216576,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02216576
+COL,2020-03-27,15:36,0,Revised Securities Dealing Policy,10,02219340,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02219340
+COL,2020-03-30,18:33,1,WES: Wesfarmers agrees to sell 5.2 per cent of Coles Group,1,02219967,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02219967
+COL,2020-03-31,08:20,1,WES: Wesfarmers sells 5.2 per cent of Coles Group,1,02220022,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220022
+COL,2020-03-31,10:05,0,Sale by Wesfarmers of 5.2 per cent of Coles Group,2,02220236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220236
+COL,2020-04-02,14:24,0,Notice of ceasing to be a substantial holder from WES,19,02221602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221602
+COL,2020-04-06,08:20,0,Change in substantial holding,32,02222268,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02222268
+COL,2020-04-29,08:35,1,2020 Third Quarter Sales Results,8,02229302,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02229302
+COL,2020-05-15,19:21,0,Class Action in relation to Managers in Supermarkets,1,02235930,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235930
+COL,2020-05-22,16:04,0,Appendix 3G,13,02237814,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02237814
+COL,2020-07-07,09:34,0,Advance Notice - 2020 Full Year Results and Virtual AGM,2,02252366,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252366
+COL,2020-08-18,08:33,1,Preliminary Final Report,128,02267784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267784
+COL,2020-08-18,08:34,0,Dividend/Distribution - COL,6,02267785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267785
+COL,2020-08-18,08:37,1,FY20 Results Release,17,02267793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267793
+COL,2020-08-18,08:39,1,FY20 Results Presentation,36,02267800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267800
+COL,2020-08-20,16:52,0,Coles Re-enters the Australian Debt Capital Markets,2,02269492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02269492
+COL,2020-09-02,10:54,0,Update - Dividend/Distribution - COL,6,02276368,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276368
+COL,2020-09-02,17:54,0,Change of Director's Interest Notice - W Stops,4,02276581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276581
+COL,2020-09-04,08:04,1,S&P DJI Announces September 2020 Quarterly Rebalance,5,02277133,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02277133
+COL,2020-09-11,09:56,0,Update - Dividend/Distribution - COL,6,02279877,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279877
+COL,2020-09-18,08:46,0,Non-Executive Director Retirement and Appointment,2,02282342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02282342
+COL,2020-09-24,09:50,0,Coles Notice of Meeting 2020,37,02284745,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284745
+COL,2020-09-24,09:51,0,Coles Voting Form - 2020 Annual General Meeting,3,02284747,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284747
+COL,2020-09-24,09:54,0,Letter to Shareholders,3,02284751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284751
+COL,2020-09-24,10:05,0,Coles Annual Report 2020,165,02284766,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284766
+COL,2020-09-24,10:05,0,Coles Corporate Governance Statement 2020,27,02284767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284767
+COL,2020-09-24,10:05,0,Coles Appendix 4G,10,02284768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284768
+COL,2020-09-24,10:47,0,Coles Sustainability Report 2020,83,02284801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284801
+COL,2020-10-01,18:44,0,Final Director's Interest Notice - Z Todorcevski,3,02288888,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02288888
+COL,2020-10-01,18:46,0,Initial Director's Interest Notice - P O'Malley,3,02288891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02288891
+COL,2020-10-12,08:12,0,Change in substantial holding,17,02292264,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02292264
+COL,2020-10-28,08:28,1,2021 First Quarter Sales Results,10,02300137,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02300137
+COL,2020-11-05,10:09,0,Chairman's AGM address to shareholders,4,02305102,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305102
+COL,2020-11-05,10:16,0,MD & CEO AGM address to shareholders,5,02305105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305105
+COL,2020-11-05,14:12,0,Results of Meeting,2,02305234,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305234
+COL,2020-11-26,13:52,0,Change of Director's Interest Notice - S Cain,5,02314261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02314261
+COL,2020-11-26,14:02,0,Appendix 3G,13,02314272,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02314272
+COL,2021-01-20,15:40,0,Advance Notice - 2021 Half Year Results,2,02332166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02332166
+COL,2021-02-17,08:16,1,Half Yearly Report and Accounts,28,02342169,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342169
+COL,2021-02-17,08:20,0,Dividend/Distribution - COL,6,02342179,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342179
+COL,2021-02-17,08:25,1,2021 Half Year Results Release,15,02342193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342193
+COL,2021-02-17,08:30,1,2021 Half Year Results Presentation,40,02342199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342199
+COL,2021-03-04,12:36,0,Update - Dividend/Distribution - COL,6,02349866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02349866
+COL,2021-03-16,10:17,0,Update - Dividend/Distribution - COL,6,02354043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354043
+COL,2021-03-19,08:37,0,Coles Group Sets Emissions Targets,2,02355384,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02355384
+COL,2021-04-28,08:41,1,2021 Third Quarter Sales Results,7,02367799,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367799
+COL,2021-05-31,17:28,0,Update - Coles Group 2021 Strategy Day,1,02380141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02380141
+COL,2021-06-17,08:22,1,2021 Investor Strategy Day Presentation,80,02385297,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02385297
+COL,2021-08-03,10:14,0,Advance Notice - 2021 Full Year Results,1,02403091,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02403091
+COL,2021-08-18,08:49,1,Preliminary Final Report,119,02408239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408239
+COL,2021-08-18,08:52,0,Dividend/Distribution - COL,6,02408246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408246
+COL,2021-08-18,08:55,1,FY21 Results Release,16,02408256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408256
+COL,2021-08-18,08:56,1,FY21 Results Presentation,34,02408257,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408257
+COL,2021-08-25,08:47,0,Coles Refinances $1.3 billion of Committed Facilities,2,02411613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411613
+COL,2021-09-01,10:10,0,Update - Dividend/Distribution - COL,6,02416281,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02416281
+COL,2021-09-01,10:19,0,Change of Director's Interest Notice - S Cain,5,02416289,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02416289
+COL,2021-09-10,09:28,0,Update - Dividend/Distribution - COL,6,02420011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02420011
+COL,2021-09-17,08:25,0,Coles Notice of Meeting 2021,33,02422593,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422593
+COL,2021-09-17,08:26,0,Coles Voting Form - 2021 Annual General Meeting,3,02422597,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422597
+COL,2021-09-17,08:35,0,Letter to Shareholders,3,02422607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422607
+COL,2021-09-17,08:42,0,Coles Annual Report 2021,135,02422617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422617
+COL,2021-09-17,08:42,0,Coles Corporate Governance Statement 2021,25,02422619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422619
+COL,2021-09-17,08:44,0,Coles Appendix 4G,14,02422620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422620
+COL,2021-09-17,08:51,0,Coles Sustainability Report 2021,89,02422626,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02422626
+COL,2021-10-28,08:28,1,2022 First Quarter Sales Results,10,02442753,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02442753
+COL,2021-11-10,10:07,0,Chairman's AGM Address to Shareholders,4,02449956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449956
+COL,2021-11-10,10:10,0,MD & CEO AGM Address to Shareholders,6,02449960,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449960
+COL,2021-11-10,14:56,0,Results of Meeting,2,02450141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02450141
+COL,2021-11-11,08:31,0,Ceasing to be a substantial holder,1,02450403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02450403
+COL,2021-11-12,08:27,0,Ceasing to be a substantial holder,16,02451140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451140
+COL,2021-11-25,08:37,0,Coles Executive Leadership Team Transition,3,02457309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02457309
+COL,2021-12-02,12:49,1,Proceedings commenced by Fair Work Ombudsman,2,02461549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461549
+COL,2021-12-20,15:39,0,Application for quotation of securities - COL,7,02469221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469221
+COL,2021-12-21,09:57,0,Notification regarding unquoted securities - COL,7,02469618,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469618
+COL,2021-12-21,10:22,0,Change of Director's Interest Notice - S Cain,5,02469643,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469643
+COL,2022-02-02,10:41,0,Advance Notice - 2022 Half Year Results,1,02482527,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02482527
+COL,2022-02-22,08:25,1,Half Yearly Report and Accounts,26,02489419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02489419
+COL,2022-02-22,08:47,1,2022 Half Year Results Release,16,02489469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02489469
+COL,2022-02-22,08:50,1,2022 Half Year Results Presentation,32,02489474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02489474
+COL,2022-02-22,08:56,0,Dividend/Distribution - COL,6,02489486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02489486
+COL,2022-03-09,14:05,0,Update - Dividend/Distribution - COL,6,02497274,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02497274
+COL,2022-03-22,10:24,0,Update - Dividend/Distribution - COL,6,02501537,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02501537
+COL,2022-04-04,16:07,0,Application for quotation of securities - COL,6,02506585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02506585
+COL,2022-04-28,08:29,1,2022 Third Quarter Sales Results,10,02514421,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02514421
+COL,2022-05-10,10:19,0,Becoming a substantial holder,149,02520092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02520092
+COL,2022-05-19,09:30,0,Notification of cessation of securities - COL,4,02523027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02523027
+COL,2022-06-06,18:49,0,Ceasing to be a substantial holder,12,02529145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02529145
+COL,2022-06-14,08:21,0,Becoming a substantial holder,166,02531101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02531101
+COL,2022-06-16,09:07,0,Ceasing to be a substantial holder,6,02532224,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02532224
+COL,2022-06-24,08:15,0,Becoming a substantial holder,98,02534725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02534725
+COL,2022-07-27,13:42,0,Application for quotation of securities - COL,7,02545986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02545986
+COL,2022-07-27,14:08,0,Advance Notice - 2022 Full Year Results,1,02546006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02546006
+COL,2022-08-11,08:21,0,Becoming a substantial holder,8,02551954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02551954
+COL,2022-08-22,08:15,0,WOA: Dirty Clean Food to be sold in Coles Local,2,02555782,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02555782
+COL,2022-08-24,08:29,1,Preliminary Final Report,126,02557121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557121
+COL,2022-08-24,08:30,0,Dividend/Distribution - COL,6,02557122,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557122
+COL,2022-08-24,08:38,1,FY22 Results Release,19,02557147,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557147
+COL,2022-08-24,08:38,1,FY22 Results Presentation,37,02557149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557149
+COL,2022-08-24,13:15,0,2022 Full Year Results Presentation - Correction,37,02557520,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557520
+COL,2022-09-06,10:04,0,Application for quotation of securities - COL,7,02564565,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02564565
+COL,2022-09-07,16:37,0,Notification regarding unquoted securities - COL,6,02565415,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565415
+COL,2022-09-07,17:01,0,Change of Director's Interest Notice - S Cain,6,02565445,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565445
+COL,2022-09-08,12:28,0,Update - Dividend/Distribution - COL,6,02565865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565865
+COL,2022-09-12,08:43,0,Non-Executive Director Appointments,2,02566707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02566707
+COL,2022-09-19,09:04,0,Update - Dividend/Distribution - COL,6,02569531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569531
+COL,2022-09-21,08:41,1,Coles to sell its Fuel & Convenience business to Viva Energy,3,02570691,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570691
+COL,2022-09-21,08:41,1,VEA: Viva Energy to acquire Coles Express,20,02570693,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570693
+COL,2022-09-21,09:04,0,Coles Notice of Meeting 2022,37,02570774,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570774
+COL,2022-09-21,09:07,0,Coles Voting Form - 2022 Annual General Meeting,3,02570783,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570783
+COL,2022-09-21,09:08,0,Letter to Shareholders,3,02570785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570785
+COL,2022-09-21,10:11,0,Coles Annual Report 2022,143,02570891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570891
+COL,2022-09-21,10:13,0,Coles Corporate Governance Statement 2022,23,02570892,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570892
+COL,2022-09-21,10:14,0,Coles Appendix 4G,14,02570895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570895
+COL,2022-09-21,10:20,0,Coles Sustainability Report 2022,69,02570899,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570899
+COL,2022-09-30,11:47,0,Change of Director's Interest Notice - R Freudenstein,3,02575321,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02575321
+COL,2022-09-30,12:00,0,Change of Director's Interest Notice - W Stops,3,02575344,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02575344
+COL,2022-10-04,14:27,0,Application for quotation of securities - COL,6,02577462,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02577462
+COL,2022-10-06,17:03,0,Initial Director's Interest Notice - T Bowen,3,02578866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02578866
+COL,2022-10-06,17:12,0,Initial Director's Interest Notice - S Price,3,02578883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02578883
+COL,2022-10-06,17:26,0,Change of Director's Interest Notice - S Cain,5,02578896,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02578896
+COL,2022-10-26,08:38,1,2023 First Quarter Sales Results,9,02587983,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02587983
+COL,2022-10-28,12:37,0,Notification of cessation of securities - COL,4,02590141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02590141
+COL,2022-11-09,09:57,0,Chairman's Address to Shareholders,4,02595848,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02595848
+COL,2022-11-09,10:05,0,MD & CEO AGM Address to Shareholders,5,02595859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02595859
+COL,2022-11-09,14:04,0,Results of Meeting,2,02595991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02595991
+COL,2022-12-05,12:23,0,Notification regarding unquoted securities - COL,7,02608279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02608279
+COL,2022-12-05,12:47,0,Change of Director's Interest Notice - S Cain,5,02608291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02608291
+COL,2023-01-24,14:41,0,Advance Notice - 2023 Half Year Results,1,02623673,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02623673
+COL,2023-02-14,16:07,0,Notification of cessation of securities - COL,4,02631286,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02631286
+COL,2023-02-21,08:22,1,Leah Weckert to become Coles Group Limited CEO,4,02633593,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633593
+COL,2023-02-21,08:28,1,Half Yearly Report and Accounts,30,02633604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633604
+COL,2023-02-21,08:34,0,Dividend/Distribution - COL,6,02633615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633615
+COL,2023-02-21,08:43,1,2023 Half Year Results Release,19,02633637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633637
+COL,2023-02-21,08:47,1,2023 Half Year Results Presentation,36,02633646,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633646
+COL,2023-03-08,09:47,0,Update - Dividend/Distribution - COL,6,02641187,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02641187
+COL,2023-03-21,09:35,0,Update - Dividend/Distribution - COL,6,02645991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645991
+COL,2023-04-03,08:34,0,Acquisition of Milk Processing Facilities,3,02650444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02650444
+COL,2023-04-11,16:10,0,Notification of cessation of securities - COL,4,02653183,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02653183
+COL,2023-04-28,08:38,1,2023 Third Quarter Sales Results,10,02659289,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02659289
+COL,2023-05-01,10:55,0,Completion of sale of Coles Express to Viva Energy Group,2,02660916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02660916
+COL,2023-05-03,17:28,0,Final Director's Interest Notice - S Cain,3,02662144,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02662144
+COL,2023-05-03,17:36,0,Initial Director's Interest Notice - L Weckert,3,02662149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02662149
+COL,2023-05-11,09:06,0,Automation Site Tour and Presentations,38,02664891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02664891
+COL,2023-05-16,14:45,0,Change of Director's Interest Notice - P O'Malley,4,02666603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02666603
+COL,2023-06-02,08:41,0,Update on Fair Work Ombudsman Proceedings,2,02672450,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02672450
+COL,2023-06-15,16:28,0,Director Retirement,2,02676583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02676583
+COL,2023-06-15,16:34,0,Final Director's Interest Notice - D Cheesewright,3,02676591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02676591
+COL,2023-06-19,13:14,0,Revised Securities Dealing Policy,11,02677462,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02677462
+COL,2023-07-20,09:53,0,AXX: Coles' proposed acquisition of two Saputo milk plants,2,02688655,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688655
+COL,2023-07-20,10:05,0,Proposed Acquisition of Milk Processing Facilities,2,02688673,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688673
+COL,2023-07-25,11:50,0,Advance Notice - 2023 Full Year Results,1,02689929,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02689929
+COL,2023-08-18,08:34,1,Ocado CFC Project Update,2,02699102,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02699102
+COL,2023-08-22,08:33,1,Preliminary Final Report,131,02700207,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700207
+COL,2023-08-22,08:41,0,Dividend/Distribution - COL,6,02700242,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700242
+COL,2023-08-22,08:48,1,FY23 Results Release,23,02700257,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700257
+COL,2023-08-22,08:48,1,FY23 Results Presentation,37,02700259,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700259
+COL,2023-08-31,10:00,0,Change of Director's Interest Notice - S Price,3,02705943,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705943
+COL,2023-09-04,17:09,0,Notification regarding unquoted securities - COL,6,02707757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02707757
+COL,2023-09-05,18:38,0,Change of Director's Interest Notice - L Weckert,5,02708345,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02708345
+COL,2023-09-06,16:56,0,Notification of cessation of securities - COL,4,02708951,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02708951
+COL,2023-09-07,12:19,0,Update - Dividend/Distribution - COL,6,02709340,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02709340
+COL,2023-09-14,08:21,0,Coles Board,2,02711793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711793
+COL,2023-09-14,08:25,0,Coles Notice of Meeting 2023,33,02711801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711801
+COL,2023-09-14,08:26,0,Coles Voting Form - 2023 Annual General Meeting,3,02711803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711803
+COL,2023-09-14,08:29,0,Letter to Shareholders,3,02711805,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711805
+COL,2023-09-14,08:40,0,Coles Annual Report 2023,139,02711823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711823
+COL,2023-09-14,08:43,0,Coles Corporate Governance Statement 2023,23,02711826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711826
+COL,2023-09-14,08:45,0,Coles Appendix 4G,15,02711830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711830
+COL,2023-09-14,08:51,0,Coles Sustainability Report 2023,61,02711841,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711841
+COL,2023-09-15,18:59,0,Update - Dividend/Distribution - COL,6,02712868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02712868
+COL,2023-10-26,08:25,1,2024 First Quarter Sales Results,8,02730678,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02730678
+COL,2023-10-26,08:29,0,Non-Executive Director Appointment,2,02730694,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02730694
+COL,2023-11-01,15:38,0,Final Director's Interest Notice - P O'Malley,3,02735096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02735096
+COL,2023-11-03,09:53,0,Chair's Address to Shareholders,5,02736062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02736062
+COL,2023-11-03,09:55,0,MD & CEO Address to Shareholders,4,02736068,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02736068
+COL,2023-11-03,13:58,0,Results of Meeting,2,02736214,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02736214
+COL,2023-11-23,11:39,0,Notification of cessation of securities - COL,4,02744619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02744619
+COL,2023-12-01,09:40,0,AXX:Coles' acquisition of two Saputo milk plants not opposed,2,02749044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02749044
+COL,2023-12-01,09:47,0,Proposed Acquisition of Milk Processing Facilities,2,02749059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02749059
+COL,2023-12-01,12:41,0,Notification regarding unquoted securities - COL,7,02749211,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02749211
+COL,2023-12-01,12:54,0,Change of Director's Interest Notice - L Weckert,5,02749220,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02749220
+COL,2023-12-04,15:16,0,Initial Director's Interest Notice - A Penn,3,02750006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02750006
+COL,2024-01-04,20:20,0,Change in substantial holding,83,02760633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02760633
+COL,2024-01-15,11:26,0,Notification of cessation of securities - COL,4,02763012,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02763012
+COL,2024-01-24,15:55,0,Advance Notice - 2024 Half Year Results,1,02765750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02765750
+COL,2024-02-08,14:06,0,Notification regarding unquoted securities - COL,6,02771206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02771206
+COL,2024-02-22,15:43,0,Notification of cessation of securities - COL,4,02776448,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776448
+COL,2024-02-27,08:40,1,Half Yearly Report and Accounts,29,02778072,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778072
+COL,2024-02-27,08:41,0,Dividend/Distribution - COL,5,02778075,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778075
+COL,2024-02-27,08:54,1,2024 Half Year Results Release,17,02778127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778127
+COL,2024-02-27,08:55,1,2024 Half Year Results Presentation,33,02778133,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02778133
+COL,2024-03-12,11:02,0,Update - Dividend/Distribution - COL,6,02784263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02784263
+COL,2024-03-20,13:35,0,Update - Dividend/Distribution - COL,6,02787544,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787544
+COL,2024-04-03,11:03,0,Application for quotation of securities - COL,6,02791969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791969
+COL,2024-04-30,08:37,1,2024 Third Quarter Sales Results,8,02801293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02801293
+COL,2024-07-17,09:12,0,Non-Executive Director Appointment,2,02829401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02829401
+COL,2024-07-22,17:04,0,Advance Notice - 2024 Full Year Results,1,02830944,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02830944
+COL,2024-08-27,08:26,1,Appendix 4E and 2024 Annual Report,148,02844488,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844488
+COL,2024-08-27,08:27,0,Dividend/Distribution - COL,5,02844490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844490
+COL,2024-08-27,08:36,1,FY24 Results Release,18,02844526,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844526
+COL,2024-08-27,08:38,1,FY24 Results Presentation,37,02844531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844531
+COL,2024-08-27,08:41,0,Coles Corporate Governance Statement 2024,23,02844549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844549
+COL,2024-08-27,08:45,0,Coles Appendix 4G,15,02844560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844560
+COL,2024-08-27,08:48,0,Coles Sustainability Report 2024,69,02844571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844571
+COL,2024-08-30,14:39,0,Notification regarding unquoted securities - COL,6,02847640,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02847640
+COL,2024-08-30,14:51,0,Change of Director's Interest Notice - L Weckert,5,02847660,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02847660
+COL,2024-09-04,12:02,0,Initial Director's Interest Notice - P Allen,3,02849556,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849556
+COL,2024-09-04,12:09,0,Notification of cessation of securities - COL,4,02849559,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849559
+COL,2024-09-09,10:25,0,Update - Dividend/Distribution - COL,6,02851332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02851332
+COL,2024-09-10,11:55,0,Resolutions under section 249N of the Corporations Act,2,02851893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02851893
+COL,2024-09-18,11:41,0,Update - Dividend/Distribution - COL,6,02854877,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02854877
+COL,2024-09-19,09:44,0,Coles Notice of Meeting 2024,21,02855547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855547
+COL,2024-09-19,09:48,0,Coles Voting Form - 2024 Annual General Meeting,3,02855550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855550
+COL,2024-09-19,09:51,0,Letter to Shareholders,3,02855552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855552
+COL,2024-09-23,09:10,1,AXX: WOW and COL in court over alleged misleading claims,5,02856767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856767
+COL,2024-09-23,10:08,0,Coles Response to ACCC Proceedings,3,02856873,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856873
+COL,2024-09-30,10:03,0,Application for quotation of securities - COL,6,02860440,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02860440
+COL,2024-10-31,08:32,1,2025 First Quarter Sales Results,9,02875797,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02875797
+COL,2024-10-31,08:35,0,Update on Coles Supply Chain Modernisation,3,02875807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02875807
+COL,2024-11-12,09:12,0,Chair's Address to Shareholders,5,02880642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880642
+COL,2024-11-12,09:14,0,MD & CEO Address to shareholders,4,02880650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880650
+COL,2024-11-12,14:52,0,Results of Meeting,2,02880811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880811
+COL,2024-11-14,08:48,0,Coles Group 2024 Investor Day,90,02881695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02881695
+COL,2024-11-15,08:45,0,Coles Acknowledges Class Action Proceedings,2,02882312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02882312
+COL,2024-12-05,10:45,0,Change of Director's Interest Notice - L Weckert,5,02892080,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892080
+COL,2024-12-05,10:59,0,Notification regarding unquoted securities - COL,6,02892092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892092
+COL,2024-12-19,08:11,0,Change in substantial holding,115,02897879,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02897879
+COL,2024-12-24,08:18,0,Change in substantial holding,36,02899873,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02899873
+COL,2025-01-30,09:06,0,Advance Notice - 2025 Half Year Results,1,02908465,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02908465
+COL,2025-02-27,08:21,1,Half Yearly Report and Accounts,28,02919763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919763
+COL,2025-02-27,08:24,0,Dividend/Distribution - COL,5,02919771,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919771
+COL,2025-02-27,08:28,1,2025 Half Year Results Release,17,02919782,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919782
+COL,2025-02-27,08:34,1,2025 Half Year Results Presentation,29,02919803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919803
+COL,2025-02-27,08:39,0,Coles Chair Succession,3,02919811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919811
+COL,2025-03-12,12:12,0,Update - Dividend/Distribution - COL,6,02925304,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02925304
+COL,2025-03-21,09:57,0,Update - Dividend/Distribution - COL,6,02928904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928904
+COL,2025-03-28,12:45,0,Change of Director's Interest Notice - J Chow,3,02931382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02931382
+COL,2025-03-28,12:47,0,Application for quotation of securities - COL,6,02931383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02931383
+COL,2025-04-30,08:42,1,2025 Third Quarter Sales Results,7,02942556,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02942556
+COL,2025-05-01,15:02,0,Final Director's Interest Notice,4,02943928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02943928
+COL,2025-07-02,11:01,0,Resolutions under section 249N of the Corporations Act,2,02965019,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02965019
+COL,2025-07-10,10:58,0,Notification of cessation of securities - COL,4,02968160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968160
+COL,2025-07-22,11:43,0,Advance Notice - 2025 Full Year Results,1,02971462,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02971462
+COL,2025-08-22,15:19,0,Notification of cessation of securities - COL,4,02984101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02984101
+COL,2025-08-26,08:36,1,Appendix 4E and 2025 Annual Report,144,02985233,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985233
+COL,2025-08-26,08:36,0,Dividend/Distribution - COL,5,02985236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985236
+COL,2025-08-26,08:39,1,FY25 Results Release,18,02985249,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985249
+COL,2025-08-26,08:44,1,FY25 Results Presentation,28,02985262,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985262
+COL,2025-08-26,08:55,0,Coles Corporate Governance Statement 2025,23,02985307,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985307
+COL,2025-08-26,08:56,0,Coles Appendix 4G,15,02985309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985309
+COL,2025-08-26,09:10,0,Coles Sustainability Report 2025,76,02985371,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02985371
+COL,2025-09-01,17:02,0,Notification regarding unquoted securities - COL,6,02989655,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02989655
+COL,2025-09-04,09:31,0,Change of Director's Interest Notice - L Weckert,6,02991007,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991007
+COL,2025-09-04,09:39,0,Notification of cessation of securities - COL,4,02991022,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991022
+COL,2025-09-04,09:55,0,Change of Director's Interest Notice - R Freudenstein,4,02991053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991053
+COL,2025-09-05,10:31,0,Federal Court Decision - Award Covered Salaried Team Members,2,02991633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991633
+COL,2025-09-08,09:33,1,Federal Court of Australia Decision - Update,3,02992291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02992291
+COL,2025-09-10,12:26,0,Update - Dividend/Distribution - COL,6,02993547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02993547
+COL,2025-09-17,09:48,0,Director Retirement,2,02996269,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02996269
+COL,2025-09-17,10:00,0,Coles Notice of Meeting 2025,21,02996298,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02996298
+COL,2025-09-17,10:02,0,Coles Voting Form - 2025 Annual General Meeting,3,02996303,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02996303
+COL,2025-09-17,10:03,0,Letter to Shareholders,3,02996306,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02996306
+COL,2025-09-17,10:38,0,Update - Dividend/Distribution - COL,6,02996332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02996332
+COL,2025-09-19,13:27,0,Change of Director's Interest Notice - L Weckert,5,02997484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997484
+COL,2025-09-19,13:33,0,Notification of cessation of securities - COL,4,02997486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997486
+COL,2025-09-24,10:50,0,Application for quotation of securities - COL,6,02999416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02999416
+COL,2025-10-02,13:33,0,Requisitioned Resolution Withdrawn,2,03004489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03004489
+COL,2025-10-17,09:54,0,Final Director's Interest Notice - T Bowen,3,03011459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011459
+COL,2025-10-30,08:28,1,2026 First Quarter Sales Results,7,03017996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03017996
+COL,2025-11-11,08:44,0,Chair's Address to Shareholders,5,03023589,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03023589
+COL,2025-11-11,08:45,0,MD & CEO Address to shareholders,4,03023591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03023591
+COL,2025-11-11,12:59,0,Results of Meeting,2,03023846,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03023846
+COL,2025-11-12,16:05,0,Notification of cessation of securities - COL,4,03024543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03024543
+COL,2025-12-09,16:38,0,Change of Director's Interest Notice - L Weckert,5,03039055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03039055
+COL,2025-12-09,16:42,0,Notification regarding unquoted securities - COL,6,03039059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03039059
+COL,2026-01-29,09:22,0,Acknowledgement of Class Action Filing,2,03053868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03053868
+COL,2026-01-30,09:04,0,Advance Notice - 2026 Half Year Results,1,03054564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054564
+COL,2026-02-27,08:30,1,Half Yearly Report and Accounts,28,03066127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066127
+COL,2026-02-27,08:35,0,Dividend/Distribution - COL,5,03066137,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066137
+COL,2026-02-27,08:39,1,2026 Half Year Results Release,17,03066149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066149
+COL,2026-02-27,08:48,1,2026 Half Year Results Presentation,30,03066168,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066168
+COL,2026-03-16,11:42,0,Update - Dividend/Distribution - COL,6,03072498,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072498
+COL,2026-03-24,10:38,0,Update - Dividend/Distribution - COL,6,03075275,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075275
+COL,2026-03-31,14:33,0,Application for quotation of securities - COL,6,03077925,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03077925
+COL,2026-04-16,08:17,0,Change in substantial holding,36,03083095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083095
+COL,2026-05-01,08:27,1,2026 Third Quarter Sales Results,6,03089195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03089195
+COL,2026-05-14,11:09,0,Federal Court of Australia Decision - ACCC Proceedings,2,03093917,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093917
+COL,2026-07-01,08:41,1,AXX: ACCC opposes Coles' acquisition of Kalgoorlie site,2,03109985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109985
+COL,2026-07-01,10:27,1,Response to Media Speculation,2,03110184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110184
+COL,2026-07-17,08:29,1,Coles ceases discussions in relation to Greencross,2,03115772,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03115772
+COL,2026-07-20,16:41,0,Advance Notice - 2026 Full Year Results,1,03116435,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116435
+COL,2026-08-25,08:49,1,Appendix 4E & 2026 Annual Report,188,03129459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129459
+COL,2026-08-25,08:50,0,Dividend/Distribution - COL,5,03129460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129460
+COL,2026-08-25,08:50,1,2026 Full Year Results Release,17,03129462,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129462
+COL,2026-08-25,08:51,1,2026 Full Year Results Presentation,35,03129466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129466
+COL,2026-08-25,08:52,0,2026 Corporate Governance Statement,23,03129471,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129471
+COL,2026-08-25,08:56,0,Appendix 4G,15,03129491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129491
+COL,2026-08-25,09:02,0,2026 Sustainability Supplement,54,03129518,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129518
+COL,2026-09-01,17:38,0,Notification regarding unquoted securities - COL,6,03134371,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134371
+COL,2026-09-03,18:07,0,Change of Director's Interest Notice - L Weckert,5,03135572,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135572
+COL,2026-09-03,18:09,0,Notification of cessation of securities - COL,4,03135575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135575
+COL,2026-09-09,11:31,0,Update - Dividend/Distribution - COL,6,03137630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03137630
+COL,2026-09-15,10:57,0,Coles Notice of Meeting 2026,21,03139663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139663
+COL,2026-09-15,10:58,0,Coles Voting Form - 2026 Annual General Meeting,3,03139664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139664
+COL,2026-09-15,11:00,0,Letter to Shareholders,3,03139665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139665
+COL,2026-09-16,10:45,0,Update - Dividend/Distribution - COL,6,03140082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140082
+COL,2026-09-21,15:08,0,Change of Director's Interest Notice - L Weckert,5,03141735,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141735
+COL,2026-09-24,14:54,0,Application for quotation of securities - COL,6,03143408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03143408
+COL,2026-09-29,14:23,0,Change of Director's Interest Notice - J Chow,3,03145337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145337
+COL,2026-10-09,11:52,0,Notification of cessation of securities - COL,4,03150600,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150600
+COL,2026-10-30,08:32,1,2027 First Quarter Sales Results,6,03159755,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159755
+COL,2026-11-06,09:06,0,Chair's Address to Shareholders,5,03162828,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162828
+COL,2026-11-06,09:10,0,MD & CEO Address to Shareholders,6,03162840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162840
+COL,2026-11-06,12:22,0,Results of Meeting,2,03163002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163002
+COL,2026-11-09,15:51,0,Final Director's Interest Notice - W Stops,3,03163688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163688
+COL,2026-11-16,08:26,0,Coles Investigating Cyber Security Incident,2,03165825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165825
+COL,2026-11-26,08:39,0,Coles Group 2026 Investor Strategy Day,105,03170919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170919
+COL,2026-12-01,19:02,0,Change in substantial holding,508,03173681,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173681
+COL,2026-12-14,17:05,0,Change of Director's Interest Notice - L Weckert,5,03178573,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178573
+COL,2026-12-14,17:10,0,Notification regarding unquoted securities - COL,6,03178577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178577

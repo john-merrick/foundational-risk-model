@@ -1,0 +1,34 @@
+ticker,code,date,event_type,headline,ids_id,method
+CLW,CLW,2017-12-04,capital_raise,"Acquisition, Valuations and Entitlement Offer - Announcement",01929758,rule
+CLW,CLW,2017-12-05,capital_raise,Completion of Institutional Entitlement Offer,01930257,rule
+CLW,CLW,2017-12-08,capital_raise,Entitlement Offer - Retail Offer Booklet,01931738,rule
+CLW,CLW,2017-12-21,capital_raise,Operational Update and Completion of Entitlement Offer,01936237,rule
+CLW,CLW,2018-08-24,delisting,Franklin Street Property Trust - Removal from Official List,02013870,rule
+CLW,CLW,2018-10-17,capital_raise,Announcement - Acquisition and Equity Raising,02035273,rule
+CLW,CLW,2018-10-18,capital_raise,Successful Completion of Institutional Placement,02035763,rule
+CLW,CLW,2018-11-16,capital_raise,Successful Completion of SPP,02048677,rule
+CLW,CLW,2018-12-05,capital_raise,Acquisition and Equity Raising,02056691,rule
+CLW,CLW,2018-12-06,capital_raise,Successful completion of institutional entitlement offer,02057099,rule
+CLW,CLW,2018-12-11,capital_raise,Entitlement Offer - Retail Offer Booklet,02058472,rule
+CLW,CLW,2018-12-24,capital_raise,CLW Successfully Completes Entitlement Offer,02062941,rule
+CLW,CLW,2019-06-05,capital_raise,Portfolio Acquisition and Equity Raising,02111649,rule
+CLW,CLW,2019-06-06,capital_raise,Successful Completion of Placement,02112124,rule
+CLW,CLW,2019-08-16,capital_raise,Announcement - Acquisitions and Equity Raising,02134332,rule
+CLW,CLW,2019-08-19,capital_raise,Completion of Placement and Institutional Entitlement Offer,02134760,rule
+CLW,CLW,2019-08-22,capital_raise,Retail Entitlement Offer Booklet,02136697,rule
+CLW,CLW,2019-09-05,capital_raise,Successful Completion of Entitlement Offer,02143676,rule
+CLW,CLW,2019-11-04,capital_raise,Acquisitions and Equity Raising,02168769,rule
+CLW,CLW,2019-11-05,capital_raise,Completion of placement and institutional entitlement offer,02169256,rule
+CLW,CLW,2019-11-08,capital_raise,Retail Entitlement Offer Booklet,02170578,rule
+CLW,CLW,2019-11-22,capital_raise,Successful Completion of Entitlement Offer,02176110,rule
+CLW,CLW,2019-12-12,capital_raise,"Acquisitions, Equity Raising, Valuations and Guidance",02184700,rule
+CLW,CLW,2019-12-13,capital_raise,Successful completion of placement and entitlement offer,02185313,rule
+CLW,CLW,2019-12-17,capital_raise,Retail Entitlement Offer Booklet,02186225,rule
+CLW,CLW,2020-01-13,capital_raise,Successful completion of entitlement offer,02192255,rule
+CLW,CLW,2020-09-10,capital_raise,bp Portfolio Acquisition and Equity Raising,02279330,rule
+CLW,CLW,2020-09-11,capital_raise,Successful completion of placement,02279762,rule
+CLW,CLW,2020-12-09,capital_raise,Acquisitions and Equity Raising - Investor Presentation,02320040,rule
+CLW,CLW,2020-12-10,capital_raise,Successful completion of $250m placement,02320568,rule
+CLW,CLW,2021-05-18,capital_raise,Acquisitions and Equity Raising,02375611,rule
+CLW,CLW,2021-05-19,capital_raise,Successful completion of institutional entitlement offer,02376075,rule
+CLW,CLW,2021-06-04,capital_raise,Successful completion of Entitlement Offer,02381782,rule

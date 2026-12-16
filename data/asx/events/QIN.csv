@@ -1,0 +1,28 @@
+ticker,code,date,event_type,headline,ids_id,method
+QIN,QIN,2017-05-17,suspension,Suspension from Official Quotation,01857999,rule
+QIN,QIN,2017-08-31,covenant,Forbearance Agreement with Noteholders,01891504,judge
+QIN,QIN,2017-09-07,covenant,Updated forbearance agreement with Noteholders,01893572,judge
+QIN,QIN,2017-09-18,covenant,Updated forbearance agreement with Noteholders,01896943,judge
+QIN,QIN,2017-09-22,covenant,Updated forbearance agreement with Noteholders,01898991,judge
+QIN,QIN,2017-09-29,covenant,Updated forbearance agreement with Noteholders,01902196,judge
+QIN,QIN,2017-10-13,covenant,Updated forbearance agreement with Noteholders,01907715,judge
+QIN,QIN,2017-10-20,covenant,Updated forbearance agreement with Noteholders,01910574,judge
+QIN,QIN,2017-11-10,covenant,Updated forbearance agreement with Noteholders,01920146,judge
+QIN,QIN,2017-11-17,covenant,Updated forbearance agreement with Noteholders,01922816,judge
+QIN,QIN,2017-11-27,covenant,Updated forbearance agreement with Noteholders,01926255,judge
+QIN,QIN,2017-12-01,covenant,Amended Forbearance Agreement with Noteholders,01929380,judge
+QIN,QIN,2017-12-04,covenant,Updated forbearance agreement with Noteholders,01929965,judge
+QIN,QIN,2017-12-11,covenant,Updated forbearance agreement with Noteholders,01932482,judge
+QIN,QIN,2017-12-18,covenant,Updated forbearance agreement with Noteholders,01935089,judge
+QIN,QIN,2017-12-27,covenant,Updated forbearance agreement with Noteholders,01937551,judge
+QIN,QIN,2018-01-08,covenant,Updated forbearance agreement with Noteholders,01939613,judge
+QIN,QIN,2018-01-15,covenant,Updated forbearance agreement with Noteholders,01941154,judge
+QIN,QIN,2018-01-22,administration,Appointment of administrators,01942703,rule
+QIN,QIN,2018-01-23,administration,Receivers and Managers Appointed,01943263,rule
+QIN,QIN,2018-06-01,administration,Administrators' Report to Creditors,01987019,judge
+QIN,QIN,2018-06-08,capital_raise,Creditors vote for Quintis recapitalisation proposal,01989196,rule
+QIN,QIN,2018-08-22,suspension,Suspension from Official Quotation - Annual Listing Fees,02012341,rule
+QIN,QIN,2018-10-03,administration,Creditors Scheme Meeting Results,02030368,rule
+QIN,QIN,2018-10-05,administration,Court approval of Creditors Scheme,02031143,rule
+QIN,QIN,2019-08-22,suspension,Suspension from Official Quotation - Annual Listing Fee,02136886,rule
+QIN,QIN,2019-08-29,delisting,Removal from Official List - Annual Listing Fees,02140273,rule

@@ -1,0 +1,40 @@
+ticker,code,date,event_type,headline,ids_id,method
+DYL,DYL,2007-06-12,capital_raise,Non Renounceable Entitlement Issue Prospectus,00728984,rule
+DYL,DYL,2007-06-27,capital_raise,Non-Renounceable Issue-Disclosure Document Despatched,00733701,rule
+DYL,DYL,2007-06-29,suspension,Suspension from Official Quotation,00734347,rule
+DYL,DYL,2007-07-25,capital_raise,Non-Renounceable Issue Closed,00741809,rule
+DYL,DYL,2012-06-14,suspension,Suspension from Official Quotation,01305371,rule
+DYL,DYL,2012-06-19,capital_raise,$10.5m Capital Raising,01306602,rule
+DYL,DYL,2012-08-29,going_concern,"Going concern material uncertainty, FY2012 report p.76",01327934,report_text
+DYL,DYL,2012-10-05,capital_raise,Placement to Specialist UK Fund $6.5 million,01340536,rule
+DYL,DYL,2013-09-24,going_concern,"Going concern material uncertainty, FY2013 report p.75",01446315,report_text
+DYL,DYL,2013-09-25,capital_raise,Share Purchase Plan,01447041,rule
+DYL,DYL,2013-10-24,capital_raise,Share Purchase Plan Closed,01456932,rule
+DYL,DYL,2014-06-04,capital_raise,Non Renounceable Entitlement Issue to raise $3.3 million,01522948,rule
+DYL,DYL,2014-08-25,capital_raise,Commitments received for $3 million Placement,01545655,rule
+DYL,DYL,2014-08-28,capital_raise,s708A Notice - Placement Shares,01547716,rule
+DYL,DYL,2016-05-31,capital_raise,Share Purchase Plan,01745139,rule
+DYL,DYL,2016-06-16,capital_raise,Share Purchase Plan Extended,01749296,rule
+DYL,DYL,2016-07-06,capital_raise,Share Purchase Plan Closed,01755228,rule
+DYL,DYL,2016-10-28,capital_raise,Sprott Placement Completed,01795623,rule
+DYL,DYL,2017-05-05,capital_raise,Entitlement Offer to raise up to A$15M,01855092,rule
+DYL,DYL,2017-05-09,capital_raise,Entitlement Offer Notice Letter Despatched,01855848,rule
+DYL,DYL,2017-06-02,capital_raise,$15M Entitlement Offer Closes - Shortfall Fully Subscribed,01862737,rule
+DYL,DYL,2019-06-04,capital_raise,Placement and Share Purchase Plan to fund Growth Strategy,02111296,rule
+DYL,DYL,2019-06-07,capital_raise,Share Purchase Plan Offer Document Despatch,02112509,rule
+DYL,DYL,2019-06-11,capital_raise,$9M Placement Successfully Completed,02113037,rule
+DYL,DYL,2019-06-25,capital_raise,"Share Purchase Plan to close Friday, 28 June 2019",02117235,rule
+DYL,DYL,2019-07-03,capital_raise,SPP Closes Bringing Total Funds Raised to $11.2 Million,02119933,rule
+DYL,DYL,2020-08-13,capital_raise,Performance Rights Issue and Vesting and Correction to 3Y,02266414,rule
+DYL,DYL,2021-02-18,capital_raise,Successful Placement of $40.8M to Fund Future Growth,02342967,rule
+DYL,DYL,2021-02-24,capital_raise,A$40.8M Placement Successfully Completed,02345667,rule
+DYL,DYL,2021-02-25,capital_raise,Share Purchase Plan Opens,02346604,rule
+DYL,DYL,2021-03-23,capital_raise,Share Purchase Plan Heavily Oversubscribed,02356513,rule
+DYL,DYL,2021-03-29,capital_raise,Appendix 2A - SPP Allotment,02358345,rule
+DYL,DYL,2022-03-29,suspension,Suspension from Official Quotation,02504139,rule
+DYL,DYL,2024-03-11,capital_raise,Successful $220m Placement to Move Tumas Towards Production,02783730,rule
+DYL,DYL,2024-03-15,capital_raise,A$140.5M Tranche 1 Placement Successfully Completed,02785937,rule
+DYL,DYL,2024-03-18,capital_raise,Share Purchase Plan Opens,02786399,rule
+DYL,DYL,2024-04-11,capital_raise,Share Purchase Plan Closes Oversubscribed,02794829,rule
+DYL,DYL,2024-04-15,capital_raise,Share Purchase Plan Results,02795910,rule
+DYL,DYL,2024-05-02,capital_raise,A$79.5m Tranche 2 Placement Successfully Completed,02803177,rule

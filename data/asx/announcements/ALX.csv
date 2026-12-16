@@ -1,0 +1,769 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+ALX,2018-05-28,09:18,0,Change of ASX Listing Code,1,01985180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01985180
+ALX,2018-06-01,08:49,1,MIBL Facility refinancing and DG Facility repayment,1,01986974,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01986974
+ALX,2018-06-08,15:51,0,Becoming a substantial holder,6,01989121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01989121
+ALX,2018-06-21,18:35,0,Becoming a substantial holder from MQG,71,01992665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992665
+ALX,2018-06-21,19:13,0,Ceasing to be a substantial holder,8,01992675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992675
+ALX,2018-07-02,16:20,0,Change in substantial holding,8,01995983,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01995983
+ALX,2018-07-02,18:14,1,Performance Fee Calculation - 12 Months Ended 30 June 2018,1,01996085,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996085
+ALX,2018-07-02,18:21,0,Appendix 3B,12,01996089,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996089
+ALX,2018-07-02,18:23,0,Cleansing Statement - Continuous Disclosure,1,01996090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996090
+ALX,2018-07-04,15:44,0,Change in substantial holding from MFG,6,01996829,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996829
+ALX,2018-07-04,16:19,0,Change in substantial holding,8,01996852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996852
+ALX,2018-07-04,17:53,0,Change in substantial holding from MQG,27,01996916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996916
+ALX,2018-07-05,08:27,0,Becoming a substantial holder,9,01996982,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01996982
+ALX,2018-07-09,17:11,0,Announcement of Nadine Lennie as CFO Elect,2,01998094,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01998094
+ALX,2018-07-10,16:46,0,Investor Presentation July 2018,68,01998426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01998426
+ALX,2018-07-17,17:57,0,Change in substantial holding from MQG,24,02000268,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02000268
+ALX,2018-07-18,13:50,0,Ceasing to be a substantial holder from MQG,20,02000512,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02000512
+ALX,2018-07-24,08:59,1,Toll Revenue and Traffic Statistics - 2nd Quarter 2018,5,02001718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02001718
+ALX,2018-08-02,08:51,0,Notice of 2018 Half Year Results Presentation,1,02005700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02005700
+ALX,2018-08-15,08:52,1,Warnow Tunnel Acquisition,1,02009539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02009539
+ALX,2018-08-30,08:41,1,Appendix 4D,2,02016138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016138
+ALX,2018-08-30,08:42,1,Half Year Results Announcement to 30 June 2018,3,02016141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016141
+ALX,2018-08-30,08:42,1,Half Year Results Presentation to 30 June 2018,39,02016142,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016142
+ALX,2018-08-30,08:46,0,Interim Financial Report to 30 June 2018,35,02016151,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016151
+ALX,2018-08-30,08:48,0,Management Information Report to 30 June 2018,24,02016152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016152
+ALX,2018-08-30,08:51,0,Director Retirement,1,02016159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016159
+ALX,2018-09-18,08:52,1,Dividend/Distribution - ALX,4,02023419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02023419
+ALX,2018-09-18,08:56,0,Second-Half 2018 Distribution,1,02023425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02023425
+ALX,2018-09-19,08:54,0,Director Appointment,1,02023796,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02023796
+ALX,2018-09-21,08:21,0,Becoming a substantial holder,19,02024685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02024685
+ALX,2018-09-21,09:09,1,Completion of Warnow Tunnel Acquisition,1,02024826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02024826
+ALX,2018-09-26,08:20,0,Change in substantial holding,4,02026259,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02026259
+ALX,2018-10-02,09:10,0,Appendix 3Z,2,02029579,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02029579
+ALX,2018-10-02,09:10,0,Appendix 3X,2,02029582,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02029582
+ALX,2018-10-05,17:01,0,Appendix 3Y,2,02031408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02031408
+ALX,2018-10-23,08:49,1,3Q18 Toll Revenue & Traffic Statistics and APRR/AREA Update,6,02037504,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02037504
+ALX,2018-10-23,08:51,0,Change of Chief Financial Officer,1,02037507,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02037507
+ALX,2018-10-23,08:51,0,Director Appointment and Retirement,2,02037509,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02037509
+ALX,2018-11-01,08:45,0,Appendix 3X,2,02043186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02043186
+ALX,2018-11-05,16:28,0,Becoming a substantial holder from MQG,54,02044432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02044432
+ALX,2018-11-09,08:56,0,APRR and AREA Update,1,02045959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02045959
+ALX,2018-11-15,09:06,0,APRR Bond Issue,1,02048040,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02048040
+ALX,2018-11-16,11:07,0,Becoming a substantial holder from MFG,6,02048716,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02048716
+ALX,2018-11-30,17:19,0,Appendix 3Z,2,02055268,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055268
+ALX,2018-12-05,08:59,1,Dulles Greenway Update,2,02056642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02056642
+ALX,2018-12-17,08:21,0,Becoming a substantial holder,5,02060282,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02060282
+ALX,2019-01-11,09:09,0,APRR Bond Issue,1,02066034,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02066034
+ALX,2019-01-22,08:48,0,Dulles Greenway Update,3,02068119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068119
+ALX,2019-01-30,09:04,1,Toll Revenue and Traffic Statistics - 4th Quarter 2018,5,02069940,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02069940
+ALX,2019-02-04,08:59,1,APRR and AREA Toll Increases,1,02072199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072199
+ALX,2019-02-05,09:00,0,Notice of 2018 Full Year Results Presentation,1,02072586,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072586
+ALX,2019-02-18,15:10,0,Change in substantial holding from MQG,47,02076437,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076437
+ALX,2019-02-28,08:36,1,Appendix 4E,2,02081066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081066
+ALX,2019-02-28,08:38,1,Full Year Results Announcement to 31 December 2018,3,02081070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081070
+ALX,2019-02-28,08:41,1,Full Year Results Presentation to 31 December 2018,44,02081077,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081077
+ALX,2019-02-28,08:47,0,Financial Reports to 31 December 2018,84,02081095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081095
+ALX,2019-02-28,08:49,1,Management Information Report to 31 December 2018,27,02081100,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081100
+ALX,2019-03-05,09:03,0,Appendix 3Y,2,02083131,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083131
+ALX,2019-03-05,09:05,0,Appendix 3Y,2,02083134,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083134
+ALX,2019-03-08,09:09,0,Appendix 3Y,2,02084419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02084419
+ALX,2019-03-15,08:54,0,2019 Notice of Meeting,27,02086685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086685
+ALX,2019-03-15,09:10,0,2018 Annual Report,117,02086704,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086704
+ALX,2019-03-15,09:11,0,Appendix 4G and 2018 Corporate Governance Statement,30,02086707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02086707
+ALX,2019-03-19,09:14,1,Dividend/Distribution - ALX,4,02087788,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087788
+ALX,2019-03-19,09:18,0,First-Half 2019 Distribution,1,02087794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087794
+ALX,2019-03-25,08:59,1,ALX Announces Date for Internalised Management,3,02089351,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089351
+ALX,2019-04-02,19:38,0,Change of Director's Interest Notice,2,02092644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02092644
+ALX,2019-04-03,15:58,0,Initial Director's Interest Notice,2,02092944,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02092944
+ALX,2019-04-03,16:49,0,Final Director's Interest Notice,2,02092978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02092978
+ALX,2019-04-10,08:22,0,Change in substantial holding,7,02094883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02094883
+ALX,2019-04-17,09:06,0,2019 AGM Presentation Slides,21,02097101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097101
+ALX,2019-04-17,09:08,0,2019 AGM Addresses,14,02097105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097105
+ALX,2019-04-17,13:10,0,ALX 2019 AGM Results,2,02097293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097293
+ALX,2019-04-17,13:12,0,Amended ATLAX Constitution,79,02097295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097295
+ALX,2019-04-17,13:18,0,Amended ATLIX Bye-Laws,89,02097299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097299
+ALX,2019-04-24,08:31,1,Toll Revenue and Traffic Statistics - 1st Quarter 2019,4,02098394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02098394
+ALX,2019-05-02,08:42,0,Investor Presentation - Macquarie Australia Conference,12,02101903,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02101903
+ALX,2019-05-06,17:10,0,Change in substantial holding from MQG,72,02103154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02103154
+ALX,2019-05-30,18:08,0,Ceasing to be a substantial holder,3,02110219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110219
+ALX,2019-06-14,08:44,0,Eiffage and APRR consortium selected as preferred bidder for,1,02114161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114161
+ALX,2019-06-26,17:28,0,Change in substantial holding from MFG,6,02117726,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02117726
+ALX,2019-07-09,17:16,0,Ceasing to be a substantial holder,2,02121948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02121948
+ALX,2019-07-15,11:27,0,Ceasing to be a substantial holder from MQG,109,02123248,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123248
+ALX,2019-07-24,08:33,1,Toll Revenue and Traffic Statistics - 2nd Quarter 2019,4,02125675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02125675
+ALX,2019-07-31,12:04,0,Notice of 2019 Half Year Results Presentation,1,02128519,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02128519
+ALX,2019-08-01,08:16,0,ASX Notice - Foreign Ownership Restrictions,4,02129213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02129213
+ALX,2019-08-09,18:01,0,Becoming a substantial holder,3,02132367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132367
+ALX,2019-08-16,16:32,0,Appendix 3B - Short Term Incentive Plan,8,02134545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02134545
+ALX,2019-08-16,16:34,0,Appendix 3Y - Graeme Bevans,3,02134546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02134546
+ALX,2019-08-26,08:03,0,Ceasing to be a substantial holder,55,02137816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02137816
+ALX,2019-08-28,17:30,0,Change in substantial holding,10,02139859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02139859
+ALX,2019-08-29,08:11,1,"Appendix 4D, Directors' Report and Interim Financial Report",46,02140025,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140025
+ALX,2019-08-29,08:11,1,Half Year Results Announcement to 30 June 2019,3,02140028,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140028
+ALX,2019-08-29,08:11,1,Half Year Results Investor Presentation to 30 June 2019,45,02140030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140030
+ALX,2019-08-29,08:12,1,Investor Reference Pack to 30 June 2019,24,02140032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140032
+ALX,2019-08-29,17:19,0,Updated Securities Trading Policy,6,02140632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140632
+ALX,2019-09-06,16:10,0,Appendix 3Y - Nora Scheinkestel,3,02144432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144432
+ALX,2019-09-06,16:12,0,Appendix 3Y - Derek Stapley,2,02144433,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02144433
+ALX,2019-09-16,08:28,0,Appointment of Fiona Beck as Non Executive Director,2,02146996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146996
+ALX,2019-09-16,08:28,0,Appendix 3X - Fiona Beck,2,02146998,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146998
+ALX,2019-09-20,08:27,1,Dividend/Distribution - ALX,4,02148976,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02148976
+ALX,2019-09-20,08:27,0,Distribution for the half year ended 30 June 2019,1,02148979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02148979
+ALX,2019-09-25,16:28,0,Appendix 3Y - Fiona Beck,2,02150986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02150986
+ALX,2019-09-27,16:59,0,Change in substantial holding,8,02152454,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02152454
+ALX,2019-09-30,08:27,1,Approval for Works to alleviate congestion - Dulles Greenway,2,02152806,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02152806
+ALX,2019-10-23,08:18,1,Toll Revenue and Traffic Statistics - 3rd Quarter 2019,4,02162385,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02162385
+ALX,2019-10-24,16:52,0,Change in substantial holding,9,02163447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02163447
+ALX,2019-11-21,08:12,1,Trading Halt,2,02175428,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175428
+ALX,2019-11-21,08:30,1,APRR Acquisition and Capital Raising,7,02175473,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175473
+ALX,2019-11-21,08:40,1,Investor Presentation - APRR Acquisition and Capital Raising,55,02175488,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175488
+ALX,2019-11-21,08:41,0,Appendix 3B,12,02175489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175489
+ALX,2019-11-21,08:55,0,Entitlement Offer Cleansing Notice,3,02175503,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175503
+ALX,2019-11-25,08:41,1,Atlas Arteria successfully completes institutional offer,4,02176738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02176738
+ALX,2019-11-28,10:10,0,ALX Notification to Ineligible Retail Holders,6,02178920,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02178920
+ALX,2019-11-28,10:12,1,Despatch of Retail Entitlement Booklet,66,02178923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02178923
+ALX,2019-12-02,08:56,0,Appendix 3B,12,02180618,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180618
+ALX,2019-12-02,12:38,0,Appendix 3Y - David Bartholomew,2,02180822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180822
+ALX,2019-12-02,12:39,0,Appendix 3Y - Debbie Goodin,2,02180823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02180823
+ALX,2019-12-03,09:02,0,Placement Cleansing Notice,2,02181201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02181201
+ALX,2019-12-10,15:34,0,Appendix 3Y - Jeffrey Conyers,2,02183981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02183981
+ALX,2019-12-12,09:02,0,Atlas Arteria successfully completes Retail Offer,2,02184699,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02184699
+ALX,2019-12-13,11:58,0,Appendix 3B,11,02185421,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185421
+ALX,2019-12-17,16:55,0,Change in substantial holding from MFG,5,02186545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02186545
+ALX,2019-12-19,16:29,0,Change in substantial holding,8,02187515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02187515
+ALX,2019-12-20,16:55,0,Appendix 3Y - Fiona Beck,2,02188189,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188189
+ALX,2019-12-20,16:56,0,Appendix 3Y - Graeme Bevans,2,02188190,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188190
+ALX,2019-12-20,16:58,0,Appendix 3Y - Jean-Georges Malcor,3,02188194,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188194
+ALX,2019-12-20,16:59,0,Appendix 3Y - David Bartholomew,2,02188196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188196
+ALX,2019-12-20,16:59,0,Appendix 3Y - Debbie Goodin,2,02188197,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188197
+ALX,2019-12-20,17:00,0,Appendix 3Y - Nora Scheinkestel,3,02188199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188199
+ALX,2019-12-23,08:28,0,Dulles Greenway files Application for Future Toll Prices,1,02188382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188382
+ALX,2019-12-23,17:29,0,Appendix 3Y - Derek Stapley,2,02188811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188811
+ALX,2019-12-23,17:32,0,Appendix 3Y - James Keyes,2,02188812,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188812
+ALX,2019-12-24,08:51,0,Dulles Greenway Future Toll Price Application Documentation,1,02188946,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188946
+ALX,2019-12-30,11:59,0,Update regarding French Tax Rate Changes,2,02189668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02189668
+ALX,2020-01-13,08:33,1,APRR successfully prices 500 million of Eurobonds,2,02192193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02192193
+ALX,2020-01-15,17:15,0,Ceasing to be a substantial holder,2,02193123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02193123
+ALX,2020-01-29,08:23,1,Toll Revenue and Traffic Statistics - 4th Quarter 2019,4,02196043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02196043
+ALX,2020-01-31,17:02,0,Change in substantial holding from MFG,4,02198078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02198078
+ALX,2020-02-06,09:53,0,Notice of 2019 Full Year Results Presentation,2,02199831,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199831
+ALX,2020-02-06,18:55,0,Correction to Q4 Toll Revenue and Traffic Statistics Release,1,02200015,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200015
+ALX,2020-02-17,08:29,1,Regulatory approvals received to allow APRR transaction,1,02202712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02202712
+ALX,2020-02-21,08:17,1,Eiffarie and APRR Debt Refinanced,2,02204937,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02204937
+ALX,2020-02-26,10:41,0,Change of ATLIX Secretary,1,02207084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02207084
+ALX,2020-02-27,08:49,1,"FY2019, Appendix 4E, Directors Report and Financial Report",90,02207568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02207568
+ALX,2020-02-27,08:51,1,FY2019 Full Year Results Announcement,4,02207571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02207571
+ALX,2020-02-27,08:55,1,FY2019 Full Year Results Presentation,49,02207585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02207585
+ALX,2020-02-27,08:56,1,FY2019 Investor Reference Pack,21,02207589,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02207589
+ALX,2020-03-03,08:30,1,Completion of APRR Transaction,2,02209950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02209950
+ALX,2020-03-12,17:21,0,Annual General Meeting,1,02213607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02213607
+ALX,2020-03-13,11:16,0,Appendix 3Y - Jeffrey Conyers,2,02213978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02213978
+ALX,2020-03-13,13:13,0,Appendix 3Y - Jeffrey Conyers,2,02214038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214038
+ALX,2020-03-13,13:13,0,Appendix 3Y - Fiona Beck,2,02214039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214039
+ALX,2020-03-13,16:31,0,Becoming a substantial holder from PDL,11,02214231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214231
+ALX,2020-03-16,08:49,0,Appendix 3Y - Graeme Bevans,2,02214602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214602
+ALX,2020-03-16,08:53,0,Appendix 3Y - Debbie Goodin,2,02214620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214620
+ALX,2020-03-16,16:13,0,Change in substantial holding,8,02214953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214953
+ALX,2020-03-19,16:48,0,Ceasing to be a substantial holder from MFG,4,02216277,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02216277
+ALX,2020-03-20,12:52,0,Appendix 3Y - James Keyes,2,02216631,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02216631
+ALX,2020-03-20,12:57,0,Appendix 3Y - Jean-Georges Malcor,2,02216637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02216637
+ALX,2020-03-23,08:23,1,Market update regarding COVID-19 and distribution guidance,4,02216912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02216912
+ALX,2020-03-25,08:40,1,APRR strong liquidity position and traffic update,2,02218023,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02218023
+ALX,2020-04-02,08:41,0,Change in substantial holding,15,02221309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221309
+ALX,2020-04-02,09:37,1,APRR successfully prices 500 million of Eurobonds,2,02221423,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221423
+ALX,2020-04-02,10:47,1,Correction to Eurobond Issuance Release,1,02221484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221484
+ALX,2020-04-16,15:38,0,2019 Annual Report,121,02225527,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02225527
+ALX,2020-04-16,15:39,0,2019 Corporate Governance Statement and Appendix 4G,25,02225530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02225530
+ALX,2020-04-16,15:47,0,2020 Notice of Meeting,26,02225534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02225534
+ALX,2020-04-21,18:32,0,Appendix 2A,15,02227011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227011
+ALX,2020-04-21,18:42,0,Appendix 3G,12,02227012,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227012
+ALX,2020-04-21,18:42,0,Appendix 3Y - Graeme Bevans,3,02227013,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227013
+ALX,2020-04-22,08:23,1,"Toll Revenue, Traffic Statistics & Liquidity Update Q1 2020",5,02227070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227070
+ALX,2020-05-05,09:37,0,Reminder regarding voting at Atlas Arteria's upcoming AGM,2,02232272,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02232272
+ALX,2020-05-06,16:26,0,Change in substantial holding from PDL,12,02232893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02232893
+ALX,2020-05-19,08:51,0,Atlas Arteria International Limited - Board Changes,2,02236426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236426
+ALX,2020-05-19,09:33,0,2020 AGM Addresses,4,02236491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236491
+ALX,2020-05-19,13:39,0,2020 AGM Results,2,02236617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02236617
+ALX,2020-05-21,17:27,0,Appendix 3Z - James Keyes,2,02237469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02237469
+ALX,2020-05-21,17:30,0,Appendix 3X - Caroline Foulger,2,02237472,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02237472
+ALX,2020-05-28,08:46,1,Trading Halt,2,02239175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239175
+ALX,2020-05-28,09:04,1,Restructuring the Balance Sheet For Flexibility and Growth,7,02239200,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239200
+ALX,2020-05-28,09:05,1,Equity Raising - Investor Presentation,50,02239202,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239202
+ALX,2020-05-28,09:47,0,Proposed issue of Securities - ALX,9,02239271,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239271
+ALX,2020-05-29,08:47,1,Successful Completion of Atlas Arteria A$420m Placement,3,02239635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239635
+ALX,2020-06-02,08:51,0,Appendix 2A,14,02240683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240683
+ALX,2020-06-03,09:19,0,Placement Cleansing Notice,2,02241151,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241151
+ALX,2020-06-04,16:25,0,Amended ATLIX Bye-Laws,88,02241785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241785
+ALX,2020-06-05,08:21,0,Becoming a substantial holder,22,02241916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241916
+ALX,2020-06-05,09:19,0,Atlas Arteria Security Purchase Plan Opens,21,02242012,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02242012
+ALX,2020-06-16,11:29,0,Appendix 3Y - Caroline Foulger,2,02245024,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02245024
+ALX,2020-06-22,15:01,0,Appendix 3Y - Derek Stapley,2,02246725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02246725
+ALX,2020-06-29,09:42,1,Atlas Arteria Completes Security Purchase Plan,2,02248951,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02248951
+ALX,2020-07-02,09:28,0,Appendix 2A,14,02250818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250818
+ALX,2020-07-02,12:52,0,Appendix 3Y - Graeme Bevans,3,02250947,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250947
+ALX,2020-07-03,08:40,0,Atlas Arteria Security Sale Facility,14,02251222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02251222
+ALX,2020-07-07,14:52,0,Change in substantial holding,8,02252607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252607
+ALX,2020-07-09,11:36,0,Appendix 3Y - Nora Scheinkestel,3,02253457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253457
+ALX,2020-07-09,11:37,0,Appendix 3Y - Debbie Goodin,2,02253459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253459
+ALX,2020-07-09,11:38,0,Appendix 3Y - David Bartholomew,2,02253460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253460
+ALX,2020-07-09,11:39,0,Appendix 3Y - Fiona Beck,2,02253461,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253461
+ALX,2020-07-09,11:40,0,Appendix 3Y - Jeffrey Conyers,2,02253464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253464
+ALX,2020-07-22,08:41,1,"Toll Revenue, and Traffic Statistics Update for Q2 2020",4,02257257,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02257257
+ALX,2020-07-31,10:36,0,Notice of H1 2020 Results Presentation,2,02261291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02261291
+ALX,2020-08-18,16:13,0,Change in substantial holding,8,02268119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268119
+ALX,2020-08-27,08:26,1,"Appendix 4D, Directors' Report and Interim Financial Report",34,02272531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02272531
+ALX,2020-08-27,08:29,1,Half Year Results Announcement to 30 June 2020,5,02272542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02272542
+ALX,2020-08-27,08:30,1,Half Year Results Investor Presentation to 30 June 2020,48,02272545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02272545
+ALX,2020-08-27,08:31,0,Investor Reference Pack to 30 June 2020,20,02272546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02272546
+ALX,2020-09-02,09:58,0,Security Sale Facility Completion,2,02276327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276327
+ALX,2020-09-08,09:03,1,APRR successfully prices 500 million of Eurobonds,2,02278326,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02278326
+ALX,2020-09-09,18:46,0,Appendix 3Y - Jean-Georges Malcor,2,02279170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279170
+ALX,2020-09-18,13:03,0,Change in substantial holding,8,02282599,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02282599
+ALX,2020-09-21,08:41,1,Dividend/Distribution - ALX,5,02282990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02282990
+ALX,2020-09-21,08:48,1,Distribution for half year ended 30 June 2020,2,02283009,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02283009
+ALX,2020-10-15,19:20,0,Update on SCC Rate Case,2,02294434,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294434
+ALX,2020-10-21,09:39,1,Q3 2020 Revenue and Traffic Update,4,02296568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02296568
+ALX,2020-10-29,08:50,0,Atlas Arteria International Limited - Board Changes,2,02300959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02300959
+ALX,2020-11-02,08:13,0,Atlas Arteria - Chairman Succession,2,02303332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02303332
+ALX,2020-11-05,17:47,0,Appendix 3Z - Nora Scheinkestel,2,02305369,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305369
+ALX,2020-11-20,08:16,1,Business Update,2,02311340,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02311340
+ALX,2020-12-01,18:24,0,Appendix 3Z - Derek Stapley,2,02316938,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02316938
+ALX,2020-12-01,18:25,0,Appendix 3X - Andrew Cook,2,02316940,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02316940
+ALX,2021-01-27,08:27,1,Q4 2020 Revenue and Traffic Update,4,02333603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02333603
+ALX,2021-02-01,08:10,0,Notice of FY2020 Results Presentation,2,02336221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02336221
+ALX,2021-02-24,08:47,0,Dulles Greenway Update,3,02345343,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345343
+ALX,2021-02-24,14:28,0,Annual General Meeting and Director Nominations,1,02345730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345730
+ALX,2021-02-25,08:24,1,FY2020 Appendix 4E and Annual Report,129,02346135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346135
+ALX,2021-02-25,08:25,1,FY2020 Full Year Results Announcement,7,02346138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346138
+ALX,2021-02-25,08:26,1,FY2020 Full Year Results Presentation,53,02346141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346141
+ALX,2021-02-25,08:27,1,FY2020 Investor Reference Pack,22,02346145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346145
+ALX,2021-02-25,08:28,0,2020 Corporate Governance Statement and Appendix 4G,26,02346150,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346150
+ALX,2021-02-25,08:31,0,2020 Annual Report,125,02346159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346159
+ALX,2021-02-25,08:31,0,Atlas Arteria Limited - Director Appointment,2,02346163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346163
+ALX,2021-02-25,08:33,1,Warnow Tunnel Debt Restructure,3,02346170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346170
+ALX,2021-03-02,17:00,0,Appendix 3Y - Debbie Goodin,2,02349120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02349120
+ALX,2021-03-04,17:50,0,Appendix 3X - Ariane Barker,2,02350027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02350027
+ALX,2021-03-05,17:43,0,Change of Director's Interest Notice - Andrew Cook,2,02350561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02350561
+ALX,2021-03-05,17:43,0,Change of Director's Interest Notice - Ariane Barker,2,02350562,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02350562
+ALX,2021-03-05,17:43,0,Change of Director's Interest Notice - Caroline Foulger,2,02350563,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02350563
+ALX,2021-03-05,17:44,0,Change of Director's Interest Notice - Fiona Beck,2,02350565,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02350565
+ALX,2021-03-12,12:22,0,Change in substantial holding,8,02352919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352919
+ALX,2021-03-19,08:55,0,Completion of Warnow Tunnel Capital Restructure,1,02355396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02355396
+ALX,2021-03-23,15:07,0,2021 Notices of Meeting,26,02356559,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02356559
+ALX,2021-03-25,08:44,1,Dividend/Distribution - ALX,5,02357192,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357192
+ALX,2021-03-25,08:45,1,Final 2020 Distribution,2,02357195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357195
+ALX,2021-03-30,18:16,0,Appendix 3Y - Graeme Bevans,3,02358984,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02358984
+ALX,2021-04-08,16:27,0,Ceasing to be a substantial holder from PDL,29,02361735,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02361735
+ALX,2021-04-14,09:15,0,2021 AGM Information,1,02363333,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02363333
+ALX,2021-04-21,08:34,1,Q1 2021 Revenue and Traffic Update,5,02365431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02365431
+ALX,2021-04-27,09:54,1,Outcome for SCC Rate Case for Dulles Greenway,2,02367426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367426
+ALX,2021-04-27,09:55,1,2021 AGM Speeches and Presentation,18,02367428,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367428
+ALX,2021-04-27,16:47,0,2021 AGM Results,5,02367601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367601
+ALX,2021-05-04,18:36,0,Appendix 3G,12,02371322,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371322
+ALX,2021-05-04,18:37,0,Appendix 3Y - Graeme Bevans,3,02371323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371323
+ALX,2021-05-06,08:24,0,2021 Presentation to Macquarie Australia Conference,14,02371883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371883
+ALX,2021-05-27,12:15,0,Becoming a substantial holder,3,02378923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02378923
+ALX,2021-05-31,16:31,0,Becoming a substantial holder,10,02380084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02380084
+ALX,2021-06-01,08:17,0,Ceasing to be a substantial holder,45,02380217,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02380217
+ALX,2021-06-11,16:19,0,Notice of initial substantial holder from MFG,5,02384112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02384112
+ALX,2021-07-21,08:21,1,Q2 2021 Traffic and Revenue Update,5,02397315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397315
+ALX,2021-07-27,15:21,0,Ceasing to be a substantial holder from MFG,4,02399635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02399635
+ALX,2021-07-30,08:25,0,Notice of H1 2021 Results,1,02401224,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02401224
+ALX,2021-08-26,08:29,1,Appendix 4D and Interim Financial Report,36,02412339,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412339
+ALX,2021-08-26,08:30,1,Half Year Results Announcement to 30 June 2021,6,02412342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412342
+ALX,2021-08-26,08:42,1,Half Year Results Investor Presentation to 30 June 2021,46,02412404,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412404
+ALX,2021-08-26,08:43,1,Investor Reference Pack to 30 June 2021,21,02412407,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412407
+ALX,2021-08-26,09:57,0,Appointment of Joint Company Secretary,1,02412655,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412655
+ALX,2021-09-02,17:07,0,Ceasing to be a substantial holder,2,02417154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417154
+ALX,2021-09-07,19:04,0,Ceasing to be a substantial holder,6,02418830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02418830
+ALX,2021-09-09,17:24,0,Becoming a substantial holder,9,02419824,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02419824
+ALX,2021-09-20,14:40,0,Change of Director's Interest Notice - Andrew Cook,2,02423554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02423554
+ALX,2021-09-21,08:48,1,Dividend/Distribution - ALX,5,02423858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02423858
+ALX,2021-09-21,08:52,1,Distribution for half year ended 30 June 2021,2,02423863,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02423863
+ALX,2021-09-28,08:17,0,Becoming a substantial holder,29,02426781,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02426781
+ALX,2021-10-04,08:15,0,Becoming a substantial holder,9,02430487,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02430487
+ALX,2021-10-05,17:50,0,Ceasing to be a substantial holder,6,02431592,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02431592
+ALX,2021-10-05,19:20,0,Ceasing to be a substantial holder,14,02431668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02431668
+ALX,2021-10-18,17:20,0,Becoming a substantial holder,29,02437241,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02437241
+ALX,2021-10-20,08:22,1,Q3 2021 Traffic and Revenue Update,5,02438017,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438017
+ALX,2021-10-20,17:45,0,Ceasing to be a substantial holder,14,02438485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438485
+ALX,2021-10-27,08:44,0,Notice of Investor Day,1,02441884,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02441884
+ALX,2021-10-28,10:20,0,Becoming a substantial holder,6,02443080,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02443080
+ALX,2021-11-09,08:24,1,APRR successfully prices EUR500 million of Eurobonds,2,02449210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449210
+ALX,2021-11-12,08:22,0,Becoming a substantial holder,28,02451112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451112
+ALX,2021-11-17,08:26,0,Atlas Arteria 2021 Investor Day,53,02453125,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02453125
+ALX,2021-11-17,12:35,0,Atlas Arteria 2021 Investor Day Play Back,1,02453402,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02453402
+ALX,2021-11-23,15:35,0,Change of Registered Office,1,02456220,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02456220
+ALX,2021-11-29,08:27,0,Change in substantial holding,16,02458803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02458803
+ALX,2021-12-01,19:06,0,Becoming a substantial holder,11,02461161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461161
+ALX,2021-12-02,08:22,0,Ceasing to be a substantial holder,18,02461236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461236
+ALX,2021-12-02,19:30,0,Becoming a substantial holder from MUFG,296,02461816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461816
+ALX,2021-12-06,08:21,0,Becoming a substantial holder,7,02462513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02462513
+ALX,2021-12-13,18:42,0,Ceasing to be a substantial holder,4,02466127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02466127
+ALX,2021-12-14,15:59,0,Ceasing to be a substantial holder from MUFG,43,02466585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02466585
+ALX,2021-12-14,17:28,0,Becoming a substantial holder,11,02466684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02466684
+ALX,2021-12-15,10:41,0,Updated Securities Trading Policy,5,02467041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02467041
+ALX,2021-12-15,17:25,0,Becoming a substantial holder from MUFG,112,02467279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02467279
+ALX,2021-12-20,19:04,0,Ceasing to be a substantial holder,4,02469389,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469389
+ALX,2021-12-21,17:09,0,Ceasing to be a substantial holder from MUFG,9,02469921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469921
+ALX,2022-01-17,10:19,0,Chief Financial Officer Succession,1,02476084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02476084
+ALX,2022-01-17,18:17,0,Becoming a substantial holder,16,02476344,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02476344
+ALX,2022-01-18,17:30,0,Becoming a substantial holder from MUFG,154,02476697,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02476697
+ALX,2022-01-19,19:07,0,Ceasing to be a substantial holder,4,02477096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02477096
+ALX,2022-01-20,17:44,0,Ceasing to be a substantial holder from MUFG,6,02477520,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02477520
+ALX,2022-01-24,20:18,0,Becoming a substantial holder,16,02478484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478484
+ALX,2022-01-25,16:42,0,Becoming a substantial holder from MUFG,154,02478919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478919
+ALX,2022-01-27,08:27,1,Q4 2021 Traffic and Revenue Update,6,02479116,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02479116
+ALX,2022-01-31,08:42,0,APRR and AREA Toll Increases,1,02480591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480591
+ALX,2022-02-01,08:25,0,Notice of FY 2021 Results Presentation,1,02481783,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02481783
+ALX,2022-02-04,16:40,0,Ceasing to be a substantial holder,5,02483494,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483494
+ALX,2022-02-07,16:11,0,Ceasing to be a substantial holder from MUFG,45,02484034,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484034
+ALX,2022-02-14,18:01,0,Becoming a substantial holder,17,02486479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02486479
+ALX,2022-02-15,17:52,0,Becoming a substantial holder from MUFG,115,02487004,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02487004
+ALX,2022-02-18,16:22,0,Change in substantial holding,10,02488542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02488542
+ALX,2022-02-22,18:49,0,Ceasing to be a substantial holder,4,02489900,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02489900
+ALX,2022-02-24,08:30,1,Appendix 4E and 2021 Annual Report,117,02490847,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490847
+ALX,2022-02-24,08:31,1,2021 Full Year Results Announcement,6,02490853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490853
+ALX,2022-02-24,08:33,1,2021 Full Year Results Presentation,48,02490860,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490860
+ALX,2022-02-24,08:33,1,2021 Full Year Investor Reference Pack,21,02490862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490862
+ALX,2022-02-24,08:52,0,2021 Annual Report,113,02490926,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490926
+ALX,2022-02-24,08:54,0,2021 Corporate Governance Statement and Appendix 4G,31,02490935,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490935
+ALX,2022-02-24,15:10,0,Ceasing to be a substantial holder from MUFG,44,02491403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02491403
+ALX,2022-03-01,15:45,0,Change of Director's Interest Notice - Ariane Barker,2,02494176,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02494176
+ALX,2022-03-01,15:50,0,Change of Director's Interest Notice - Graeme Bevans,2,02494179,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02494179
+ALX,2022-03-03,16:43,0,Notification of cessation of securities - ALX,4,02495312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02495312
+ALX,2022-03-04,15:20,0,Annual General Meeting and Director Nominations,1,02495779,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02495779
+ALX,2022-03-04,15:31,0,Change of Director's Interest Notice - Andrew Cook,2,02495792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02495792
+ALX,2022-03-07,17:33,0,Becoming a substantial holder,16,02496441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02496441
+ALX,2022-03-08,16:18,0,Change of Director's Interest Notice - Caroline Foulger.,2,02496830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02496830
+ALX,2022-03-08,17:21,0,Becoming a substantial holder from MUFG,120,02496887,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02496887
+ALX,2022-03-11,17:37,0,Change of Director's Interest Notice - Fiona Beck,2,02498337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02498337
+ALX,2022-03-16,18:10,0,Ceasing to be a substantial holder,5,02500023,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500023
+ALX,2022-03-17,08:19,0,Dividend/Distribution - ALX,5,02500140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500140
+ALX,2022-03-17,08:23,0,Final 2021 Distribution,2,02500159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500159
+ALX,2022-03-17,15:05,0,Ceasing to be a substantial holder from MUFG,47,02500391,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500391
+ALX,2022-03-17,17:44,0,Becoming a substantial holder,15,02500455,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500455
+ALX,2022-03-18,18:29,0,Becoming a substantial holder from MUFG,128,02500891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500891
+ALX,2022-04-05,09:18,0,2022 Notices of Meeting,24,02506844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02506844
+ALX,2022-04-05,09:21,0,2021 Sustainability Report,38,02506858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02506858
+ALX,2022-04-07,08:21,0,Change in substantial holding,35,02507891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02507891
+ALX,2022-04-07,13:46,0,Notification of cessation of securities - ALX,4,02508236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508236
+ALX,2022-04-08,08:35,0,Chief Financial Officer Appointment,2,02508534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508534
+ALX,2022-04-08,18:48,0,Becoming a substantial holder from MQG,98,02508969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508969
+ALX,2022-04-08,18:49,0,Ceasing to be a substantial holder from MQG,25,02508970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508970
+ALX,2022-04-11,17:49,0,Becoming a substantial holder from MQG,26,02509478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02509478
+ALX,2022-04-12,15:55,0,Notification regarding unquoted securities - ALX,7,02509885,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02509885
+ALX,2022-04-20,08:21,1,Q1 2022 Revenue and Traffic Update,5,02511587,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02511587
+ALX,2022-04-21,08:34,0,Changes to the 2022 Long Term Incentive Plan,2,02512082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02512082
+ALX,2022-04-26,16:05,0,Ceasing to be a substantial holder from MQG,29,02513545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02513545
+ALX,2022-05-04,19:22,0,Change in substantial holding,28,02518332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02518332
+ALX,2022-05-10,09:48,0,2022 AGM Speeches,6,02520055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02520055
+ALX,2022-05-10,12:50,0,2022 AGM Results,2,02520171,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02520171
+ALX,2022-05-24,08:30,1,APRR prices EUR500 million of Eurobonds,2,02524247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524247
+ALX,2022-05-24,09:45,0,Change of Director's Interest Notice - Fiona Beck,2,02524352,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524352
+ALX,2022-05-26,15:17,0,Change of Director's Interest Notice - Graeme Bevans,2,02525429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02525429
+ALX,2022-05-26,15:59,0,Notification regarding unquoted securities - ALX,7,02525452,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02525452
+ALX,2022-06-08,08:33,1,Acquisition of securityholding by IFM,1,02529819,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02529819
+ALX,2022-06-08,09:14,0,Becoming a substantial holder - IFM,216,02529885,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02529885
+ALX,2022-06-10,08:28,1,Update in relation to IFM,1,02530630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02530630
+ALX,2022-07-14,16:12,0,Notification regarding unquoted securities - ALX,6,02542152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02542152
+ALX,2022-07-18,14:03,0,Notification of cessation of securities - ALX,4,02542947,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02542947
+ALX,2022-07-20,08:22,1,Q2 2022 Revenue and Traffic Update,5,02543530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02543530
+ALX,2022-07-25,08:31,1,Update in relation to IFM,2,02544784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02544784
+ALX,2022-07-28,09:47,1,IFM Media Release regarding Atlas Arteria,2,02546492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02546492
+ALX,2022-08-01,08:30,0,Notice of H1 2022 Results,1,02548285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02548285
+ALX,2022-08-04,09:26,0,Change in substantial holding - IFM,111,02549751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02549751
+ALX,2022-08-08,17:18,0,Ceasing to be a substantial holder,24,02551033,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02551033
+ALX,2022-08-12,17:03,0,Change in substantial holding - IFM,11,02552807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552807
+ALX,2022-08-31,08:22,1,Appendix 4D and Interim Financial Report,31,02561432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561432
+ALX,2022-08-31,08:24,1,Half Year Results Announcement to 30 June 2022,5,02561439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561439
+ALX,2022-08-31,08:25,1,Half Year Results Investor Presentation to 30 June 2022,48,02561442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561442
+ALX,2022-08-31,08:31,1,Investor Reference Pack to 30 June 2022,21,02561464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561464
+ALX,2022-09-12,09:22,1,Response to Media Speculation,1,02566773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02566773
+ALX,2022-09-13,08:49,1,Trading Halt,2,02567236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567236
+ALX,2022-09-13,09:01,1,Acquisition of Majority Interest in Chicago Skyway,1,02567253,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567253
+ALX,2022-09-13,10:03,1,Notification of dividend / distribution,27,02567376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567376
+ALX,2022-09-13,10:15,1,Distribution for half year ended 30 June 2022,2,02567394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567394
+ALX,2022-09-14,11:22,1,Acquisition of Interest in Chicago Skyway Announcement,10,02567950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567950
+ALX,2022-09-14,11:25,1,Acquisition of Interest in Chicago Skyway Presentation,88,02567953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567953
+ALX,2022-09-14,11:36,0,Cleansing Notice,2,02567963,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567963
+ALX,2022-09-14,11:46,0,Proposed issue of securities - ALX,7,02567974,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567974
+ALX,2022-09-15,10:57,0,Correction to Appendix 3B,57,02568485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02568485
+ALX,2022-09-16,09:11,1,Completion of Institutional Component of Entitlement Offer,4,02568914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02568914
+ALX,2022-09-20,16:31,0,Change in substantial holding,8,02570457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570457
+ALX,2022-09-21,08:51,1,Retail Entitlement Offer - Retail Offer Booklet,85,02570733,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570733
+ALX,2022-09-21,08:56,0,Letter to Ineligible Securityholders,8,02570751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570751
+ALX,2022-09-21,17:09,0,Becoming a substantial holder,22,02571213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571213
+ALX,2022-09-21,18:57,0,Change in substantial holding,17,02571308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571308
+ALX,2022-09-23,08:12,0,Ceasing to be a substantial holder,35,02571440,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571440
+ALX,2022-09-26,10:49,0,Appendix 2A,19,02572441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02572441
+ALX,2022-09-26,13:24,0,Change in substantial holding from MUFG,1077,02572524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02572524
+ALX,2022-09-29,08:05,0,Becoming a substantial holder,17,02574083,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02574083
+ALX,2022-10-03,14:56,0,Update on IFM's Securityholding in ALX,2,02576883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02576883
+ALX,2022-10-05,08:43,0,Change in substantial holding - IFM,158,02577856,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02577856
+ALX,2022-10-06,16:47,0,Change in substantial holding,7,02578839,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02578839
+ALX,2022-10-11,08:20,1,Completion of Retail Component of Entitlement Offer,3,02580397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580397
+ALX,2022-10-13,09:40,0,Appendix 2A,20,02581668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02581668
+ALX,2022-10-14,08:59,0,Change of Director's Interest Notice - Debbie Goodin,2,02582219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582219
+ALX,2022-10-14,09:07,0,Change of Director's Interest Notice - Graeme Bevans,3,02582235,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582235
+ALX,2022-10-14,09:10,0,Change of Director's Interest Notice - David Bartholomew,2,02582238,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582238
+ALX,2022-10-14,09:14,0,Change of Director's Interest Notice - Jean-Georges Malcor,2,02582245,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582245
+ALX,2022-10-14,09:18,0,Change of Director's Interest Notice - Ariane Barker,2,02582256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582256
+ALX,2022-10-14,09:21,0,Change of Director's Interest Notice - Jeffrey Conyers,2,02582260,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582260
+ALX,2022-10-14,09:24,0,Change of Director's Interest Notice - Caroline Foulger,2,02582263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582263
+ALX,2022-10-14,09:26,0,Change of Director's Interest Notice - Fiona Beck,2,02582270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582270
+ALX,2022-10-14,09:29,0,Change of Director's Interest Notice - Andrew Cook,2,02582276,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582276
+ALX,2022-10-14,15:41,0,Notification of cessation of securities - ALX,4,02582613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582613
+ALX,2022-10-20,08:16,1,Q3 2022 Revenue and Traffic Update,5,02584866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584866
+ALX,2022-10-20,19:06,0,Change in substantial holding,8,02585407,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02585407
+ALX,2022-10-21,18:57,0,Change in substantial holding from MUFG,127,02586243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02586243
+ALX,2022-11-02,19:26,0,Change in substantial holding,18,02593222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02593222
+ALX,2022-11-04,08:42,0,Fitch Ratings Update,2,02593914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02593914
+ALX,2022-11-07,08:23,0,Commencement of tolling on the A79 in France,2,02594476,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594476
+ALX,2022-11-14,08:40,0,Presentation to UBS Australasia Conference,21,02597419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02597419
+ALX,2022-11-17,12:28,0,Moody's Ratings Update,2,02599508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02599508
+ALX,2022-11-17,15:42,0,Notification regarding unquoted securities - ALX,7,02599626,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02599626
+ALX,2022-11-28,08:43,1,Chicago Skyway Acquisition Regulatory Approvals Received,2,02604120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02604120
+ALX,2022-12-02,08:45,0,Completion of Acquisition of Interest in Chicago Skyway,2,02607438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02607438
+ALX,2022-12-05,12:47,0,APRR and AREA Toll Increases,2,02608292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02608292
+ALX,2022-12-09,12:24,0,Ceasing to be a substantial holder,18,02610664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02610664
+ALX,2022-12-20,10:14,0,Atlas Arteria Board Changes,3,02614736,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614736
+ALX,2022-12-20,18:04,0,Change in substantial holding,8,02615047,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02615047
+ALX,2022-12-22,08:15,0,Change in substantial holding from MUFG,224,02615690,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02615690
+ALX,2023-01-04,15:00,0,Appendix 3Z - Ariane Barker,2,02618512,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618512
+ALX,2023-01-04,15:06,0,Appendix 3X - John Wigglesworth,2,02618514,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618514
+ALX,2023-01-25,08:36,1,Q4 2022 Revenue and Traffic Update,7,02623869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02623869
+ALX,2023-02-01,08:58,0,Investment Plan Approved by French State,4,02626831,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02626831
+ALX,2023-02-01,09:07,0,Notice of 2022 Results Presentation,2,02626847,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02626847
+ALX,2023-02-02,09:21,0,APRR and AREA Toll Increases,2,02627325,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02627325
+ALX,2023-02-23,08:30,1,Appendix 4E and 2022 Annual Report,129,02634939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634939
+ALX,2023-02-23,08:32,1,2022 Full Year Results Announcement,6,02634943,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634943
+ALX,2023-02-23,08:32,1,2022 Full Year Results Presentation,67,02634946,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634946
+ALX,2023-02-23,08:34,1,2022 Full Year Investor Reference Pack,26,02634953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634953
+ALX,2023-02-23,08:43,0,2022 Annual Report,126,02634985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634985
+ALX,2023-02-23,08:46,0,2022 Corporate Governance Statement and Appendix 4G,33,02634997,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634997
+ALX,2023-03-01,16:28,0,Notification of cessation of securities - ALX,4,02638761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02638761
+ALX,2023-03-01,16:36,0,Change of Director's Interest Notice - Graeme Bevans,3,02638767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02638767
+ALX,2023-03-01,16:41,0,Appendix 3Z - Jeffrey Conyers,2,02638776,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02638776
+ALX,2023-03-23,09:36,1,Dividend/Distribution - ALX,5,02646904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02646904
+ALX,2023-03-23,09:42,0,Final 2022 Distribution,2,02646916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02646916
+ALX,2023-03-28,14:47,0,Annual General Meeting and Director Nominations,2,02648482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02648482
+ALX,2023-03-31,15:15,0,Notification regarding unquoted securities - ALX,7,02650020,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02650020
+ALX,2023-04-05,09:17,0,2022 Sustainability Report,50,02651672,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651672
+ALX,2023-04-13,15:38,0,Notification regarding unquoted securities - ALX,6,02654030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654030
+ALX,2023-04-18,16:11,0,Notification of cessation of securities - ALX,4,02655576,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02655576
+ALX,2023-04-19,08:39,1,Q1 2023 Revenue and Traffic Update,7,02655779,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02655779
+ALX,2023-04-24,19:26,0,Change in substantial holding,17,02657543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02657543
+ALX,2023-04-26,09:35,0,2023 Notices of Meeting,25,02657854,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02657854
+ALX,2023-05-02,08:25,0,Presentation to 2023 Macquarie Australia Conference,15,02661291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02661291
+ALX,2023-05-05,18:05,0,Change in substantial holding - IFM,354,02663219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02663219
+ALX,2023-05-12,08:36,0,APRR prices EUR700 million of Eurobonds,2,02665295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02665295
+ALX,2023-05-30,09:54,0,2023 AGM Speeches,8,02670963,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02670963
+ALX,2023-05-30,13:09,0,2023 AGM Results,3,02671051,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02671051
+ALX,2023-05-30,13:14,0,Atlas Arteria International Limited - Board Change,2,02671056,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02671056
+ALX,2023-06-06,14:57,0,Appendix 3X - Ken Daley,2,02673626,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02673626
+ALX,2023-06-13,17:03,0,Change of Director's Interest Notice - Graeme Bevans,3,02675635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02675635
+ALX,2023-06-13,17:11,0,Notification regarding unquoted securities - ALX,7,02675636,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02675636
+ALX,2023-07-03,16:24,0,Appendix 3Z - Caroline Foulger,2,02682643,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02682643
+ALX,2023-07-11,15:36,0,Notification of cessation of securities - ALX,4,02685820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02685820
+ALX,2023-07-12,09:04,0,Dulles Greenway files Application for Future Toll Prices,2,02686020,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02686020
+ALX,2023-07-21,09:02,1,Q2 2023 Revenue and Traffic Update,7,02688927,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688927
+ALX,2023-08-01,09:14,0,Notice of H1 2023 Results Presentation,2,02693027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02693027
+ALX,2023-08-31,08:28,1,Appendix 4D and Interim Financial Report,33,02705666,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705666
+ALX,2023-08-31,08:31,1,Half Year Results Announcement to 30 June 2023,6,02705676,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705676
+ALX,2023-08-31,08:34,1,Half Year Results Investor Presentation to 30 June 2023,62,02705685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705685
+ALX,2023-08-31,08:35,1,Investor Reference Pack to 30 June 2023,26,02705686,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705686
+ALX,2023-08-31,08:51,0,Atlas Arteria International Limited - Board Change,2,02705719,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02705719
+ALX,2023-09-01,15:36,0,Appendix 3X - Kiernan Bell,2,02707041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02707041
+ALX,2023-09-04,08:09,0,Ceasing to be a substantial holder,35,02707254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02707254
+ALX,2023-09-13,16:12,0,Change of Director's Interest Notice - Andrew Cook,2,02711594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711594
+ALX,2023-09-15,08:20,0,Becoming a substantial holder,14,02712271,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02712271
+ALX,2023-09-18,08:11,0,Ceasing to be a substantial holder,7,02712895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02712895
+ALX,2023-09-20,08:49,1,Dividend/Distribution - ALX,5,02714114,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02714114
+ALX,2023-09-20,08:57,0,Announcement of H1 2023 Distribution,2,02714128,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02714128
+ALX,2023-09-28,09:02,1,French transportation tax draft legislation,2,02717753,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02717753
+ALX,2023-10-02,12:46,0,Change of Director's Interest Notice - Debbie Goodin,2,02720036,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02720036
+ALX,2023-10-03,14:47,0,Change of Director's Interest Notice - Graeme Bevans,3,02720664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02720664
+ALX,2023-10-03,14:52,0,Change of Director's Interest Notice - Fiona Beck,2,02720671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02720671
+ALX,2023-10-09,15:38,0,Notification regarding unquoted securities - ALX,6,02723191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723191
+ALX,2023-10-11,16:04,0,Notification of cessation of securities - ALX,4,02724246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02724246
+ALX,2023-10-12,09:56,0,Chicago Skyway refinancing update,2,02724596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02724596
+ALX,2023-10-16,09:21,0,Atlas Arteria Limited - Board Appointment,2,02725813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02725813
+ALX,2023-10-16,16:07,0,Appendix 3X - Laura Hendricks,2,02726097,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726097
+ALX,2023-10-20,08:25,1,Q3 2023 Revenue and Traffic Update,7,02727979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02727979
+ALX,2023-10-20,08:26,0,Completion of Chicago Skyway refinancing,2,02727987,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02727987
+ALX,2023-11-09,08:24,0,Change in substantial holding - IFM,20,02737948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02737948
+ALX,2023-12-21,08:20,0,Ceasing to be a substantial holder,26,02757154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02757154
+ALX,2023-12-27,08:30,1,Update on French Finance Law for 2024,2,02758641,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758641
+ALX,2023-12-27,08:32,0,Eiffage and MAF2 simplify French holding structure,2,02758642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02758642
+ALX,2024-01-02,08:34,0,Enactment of long distance transport infrastructure tax,2,02759635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02759635
+ALX,2024-01-08,08:20,0,Becoming a substantial holder,13,02761022,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02761022
+ALX,2024-01-10,16:36,0,Notification of cessation of securities - ALX,4,02762070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02762070
+ALX,2024-01-11,18:15,0,Change in substantial holding,15,02762452,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02762452
+ALX,2024-01-30,08:25,1,Q4 2023 Revenue and Traffic Update,7,02766997,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02766997
+ALX,2024-01-31,08:25,0,Ceasing to be a substantial holder,5,02767708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02767708
+ALX,2024-02-01,08:32,0,APRR and AREA Toll Increases,2,02768709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02768709
+ALX,2024-02-01,08:38,0,Notice of 2023 Results Presentation,2,02768718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02768718
+ALX,2024-02-06,08:44,0,Eiffage/APRR appointed for exclusive negotiations for A412,2,02770153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770153
+ALX,2024-02-29,08:23,1,Appendix 4E and 2023 Annual Report,149,02779541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779541
+ALX,2024-02-29,08:24,1,2023 Full Year Results Announcement,6,02779546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779546
+ALX,2024-02-29,08:25,1,2023 Full Year Results Presentation,59,02779548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779548
+ALX,2024-02-29,08:27,1,2023 Full Year Investor Reference Pack,26,02779554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779554
+ALX,2024-02-29,08:31,0,2023 Annual Report,146,02779577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779577
+ALX,2024-02-29,08:33,0,2023 Corporate Governance Statement and Appendix 4G,34,02779580,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02779580
+ALX,2024-03-08,10:31,0,Change of Director's Interest Notice - Andrew Cook,2,02783255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02783255
+ALX,2024-03-08,10:34,0,Change of Director's Interest Notice - Ken Daley,2,02783256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02783256
+ALX,2024-03-13,15:04,0,Annual General Meeting and Director Nominations,2,02784928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02784928
+ALX,2024-03-21,09:27,1,Retirement of CEO and Managing Director,2,02787874,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787874
+ALX,2024-03-21,09:37,1,Dividend/Distribution - ALX,5,02787898,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787898
+ALX,2024-03-21,09:44,0,Announcement of H2 2023 Distribution,2,02787919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787919
+ALX,2024-03-26,15:32,0,Change of Director's Interest Notice - Debbie Goodin,2,02789516,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789516
+ALX,2024-03-26,15:44,0,Notification regarding unquoted securities - ALX,6,02789524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789524
+ALX,2024-03-26,16:06,0,Change of Director's Interest Notice - Graeme Bevans,4,02789528,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789528
+ALX,2024-03-28,16:00,0,Change of ATLIX Secretary,2,02790700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02790700
+ALX,2024-04-02,15:41,0,Notification of cessation of securities - ALX,4,02791525,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791525
+ALX,2024-04-04,09:58,0,2023 Sustainability Report,64,02792427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02792427
+ALX,2024-04-08,09:09,0,Notices of 2024 Annual General Meeting,24,02793509,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793509
+ALX,2024-04-12,08:27,0,Appointment of Group Executive North America,2,02795305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795305
+ALX,2024-04-12,08:39,0,Chicago Skyway Prices US$205m of USPP Notes,2,02795310,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795310
+ALX,2024-04-19,08:26,0,Becoming a substantial holder,15,02797695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797695
+ALX,2024-04-23,08:28,0,Ceasing to be a substantial holder,7,02798713,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798713
+ALX,2024-04-24,08:34,1,Q1 2024 Revenue and Traffic Update,7,02799245,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799245
+ALX,2024-04-26,08:13,0,Becoming a substantial holder,16,02799786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799786
+ALX,2024-04-26,08:23,0,Ceasing to be a substantial holder,4,02799846,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799846
+ALX,2024-05-01,08:25,0,Becoming a substantial holder,15,02802440,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02802440
+ALX,2024-05-02,11:54,0,Ceasing to be a substantial holder,7,02803247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02803247
+ALX,2024-05-03,17:10,0,Notification regarding unquoted securities - ALX,6,02803921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02803921
+ALX,2024-05-08,08:27,0,Presentation to 2024 Macquarie Australia Conference,16,02805164,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02805164
+ALX,2024-05-15,16:51,0,Change in substantial holding - IFM,15,02807792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02807792
+ALX,2024-05-16,09:33,0,Hearing Examiner Report on Dulles Greenway SCC Rate Case,2,02808033,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808033
+ALX,2024-05-16,09:50,0,2024 AGM Speeches,9,02808054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808054
+ALX,2024-05-16,12:57,0,2024 AGM Results,3,02808157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808157
+ALX,2024-05-16,13:00,0,Auditor Appointment,2,02808158,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808158
+ALX,2024-05-27,16:01,0,Change of Registry Address,2,02811630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02811630
+ALX,2024-05-29,08:26,0,Becoming a substantial holder,15,02812258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02812258
+ALX,2024-06-06,08:24,0,Ceasing to be a substantial holder,7,02815382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02815382
+ALX,2024-06-07,12:28,0,Change of Director's Interest Notice - Graeme Bevans,3,02816120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02816120
+ALX,2024-06-07,12:36,0,Notification regarding unquoted securities - ALX,6,02816123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02816123
+ALX,2024-06-12,08:22,0,Becoming a substantial holder,16,02817026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02817026
+ALX,2024-06-13,08:23,0,Ceasing to be a substantial holder,7,02817442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02817442
+ALX,2024-07-01,08:35,1,APRR Capital Management Initiatives,3,02823426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02823426
+ALX,2024-07-03,08:24,0,Becoming a substantial holder,17,02824684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824684
+ALX,2024-07-03,16:33,0,New ATLIX Bye-Laws,89,02825040,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02825040
+ALX,2024-07-08,08:19,0,Ceasing to be a substantial holder,7,02826222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826222
+ALX,2024-07-11,09:10,0,Completion of Chicago Skyway Refinancing,2,02827629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02827629
+ALX,2024-07-23,08:32,1,Q2 2024 Revenue and Traffic Update,7,02831090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831090
+ALX,2024-07-25,08:25,0,Becoming a substantial holder,17,02831934,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831934
+ALX,2024-07-26,08:21,0,Ceasing to be a substantial holder,7,02832383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02832383
+ALX,2024-07-30,08:24,0,Becoming a substantial holder,15,02833416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02833416
+ALX,2024-07-31,08:11,0,Ceasing to be a substantial holder,7,02834105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834105
+ALX,2024-07-31,09:04,0,Notice of H1 2024 Results Presentation,2,02834291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834291
+ALX,2024-08-01,08:23,0,Becoming a substantial holder,14,02835136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02835136
+ALX,2024-08-06,08:17,0,Ceasing to be a substantial holder,7,02836486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02836486
+ALX,2024-08-06,09:21,0,Danny Elia Appointment and Agreement on Governance,14,02836598,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02836598
+ALX,2024-08-06,15:15,0,Appendix 3X - Danny Elia,2,02836768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02836768
+ALX,2024-08-21,08:09,1,Hugh Wehby Appointed as CEO and Managing Director,5,02841740,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02841740
+ALX,2024-08-29,08:15,1,Appendix 4D and Interim Financial Report,33,02846068,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02846068
+ALX,2024-08-29,08:16,1,Half Year Results Announcement to 30 June 2024,5,02846071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02846071
+ALX,2024-08-29,08:20,1,Half Year Results Investor Presentation to 30 June 2024,59,02846082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02846082
+ALX,2024-08-29,08:21,1,Investor Reference Pack to 30 June 2024,26,02846084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02846084
+ALX,2024-09-03,15:04,0,Change of Director's Interest Notice - Ken Daley,2,02849119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849119
+ALX,2024-09-05,08:26,1,SCC Rate Case Outcome for Dulles Greenway,2,02849905,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849905
+ALX,2024-09-09,14:59,0,Change of Director's Interest Notice - Graeme Bevans,3,02851442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02851442
+ALX,2024-09-13,08:32,0,Outcome of Constitutional Review of New French Tax,2,02853184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02853184
+ALX,2024-09-16,08:52,0,S&P Global Ratings Update,2,02853830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02853830
+ALX,2024-09-17,09:07,0,APRR prices EUR500 million of Eurobonds,2,02854423,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02854423
+ALX,2024-09-19,08:22,1,Dividend/Distribution - ALX,5,02855332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855332
+ALX,2024-09-19,08:22,0,Announcement of the H1 2024 Distribution,2,02855334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855334
+ALX,2024-09-20,10:42,0,Change of Director's Interest Notice - Debbie Goodin,2,02856155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856155
+ALX,2024-09-23,08:31,0,Commencement of New CEO,2,02856697,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856697
+ALX,2024-09-23,09:25,0,Change of Director's Interest Notice - Debbie Goodin,2,02856793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856793
+ALX,2024-09-23,16:08,0,Change of Director's Interest Notice - Kiernan Bell,2,02857060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02857060
+ALX,2024-09-26,12:23,0,Change of Director's Interest Notice - John Wigglesworth,2,02858792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858792
+ALX,2024-10-04,08:37,0,Dulles Greenway Rate Case Notice of Appeal,2,02863437,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02863437
+ALX,2024-10-11,09:19,1,Draft Legislation for French Temporary Supplemental Tax,2,02866230,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02866230
+ALX,2024-10-15,12:45,0,Change of ATLIX Secretary,2,02867725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02867725
+ALX,2024-10-15,13:42,0,Change of Director's Interest Notice - Fiona Beck,4,02867742,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02867742
+ALX,2024-10-18,08:23,1,Q3 2024 Revenue and Traffic Update,7,02869171,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869171
+ALX,2024-11-11,08:42,0,Fitch Ratings Update,2,02880097,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880097
+ALX,2024-11-18,16:48,0,Change in substantial holding - IFM,16,02883187,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02883187
+ALX,2024-11-20,15:16,0,Appendix 3X - Hugh Wehby,2,02884380,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02884380
+ALX,2024-11-20,15:22,0,Appendix 3Z - Graeme Bevans,2,02884388,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02884388
+ALX,2024-11-28,08:24,0,Becoming a substantial holder,16,02888229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02888229
+ALX,2024-12-05,11:10,0,Change of Director's Interest Notice - Hugh Wehby,2,02892101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892101
+ALX,2024-12-05,11:20,0,Notification regarding unquoted securities - ALX,6,02892106,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892106
+ALX,2025-01-14,15:21,0,Notification of cessation of securities - ALX,4,02904328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02904328
+ALX,2025-01-21,20:13,0,Change in substantial holding,36,02906188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02906188
+ALX,2025-01-22,19:01,0,Change in substantial holding from MUFG,1492,02906508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02906508
+ALX,2025-01-29,08:59,1,Q4 2024 Toll Revenue and Traffic Update,7,02907932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02907932
+ALX,2025-01-31,08:19,0,APRR and AREA Toll Increases,2,02908938,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02908938
+ALX,2025-01-31,08:57,0,Notice of 2024 Results Presentation,2,02909090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909090
+ALX,2025-01-31,13:43,0,Correction to Release - Notice of 2024 Results Presentation,4,02909513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909513
+ALX,2025-02-07,08:38,1,Update on French Temporary Supplemental Tax,2,02911861,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02911861
+ALX,2025-02-12,16:06,0,Ceasing to be a substantial holder,4,02913594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913594
+ALX,2025-02-12,18:46,0,Ceasing to be a substantial holder from MUFG,35,02913666,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913666
+ALX,2025-02-20,13:42,0,Updated Securities Trading Policy,7,02916795,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916795
+ALX,2025-02-24,08:23,1,Dulles Greenway Lodges Federal Court Dispute,2,02917583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02917583
+ALX,2025-02-26,08:41,0,Financiere Eiffarie and APRR Debt Refinancing,2,02918998,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918998
+ALX,2025-02-27,08:15,1,Appendix 4E and 2024 Annual Report,156,02919748,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919748
+ALX,2025-02-27,08:18,1,2024 Full Year Results Announcement,6,02919755,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919755
+ALX,2025-02-27,08:20,1,2024 Full Year Results Presentation,55,02919761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919761
+ALX,2025-02-27,08:22,1,2024 Full Year Investor Reference Pack,28,02919767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919767
+ALX,2025-02-27,08:24,0,2024 Annual Report,154,02919773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919773
+ALX,2025-02-27,08:27,0,2024 Corporate Governance Statement and Appendix 4G,35,02919780,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919780
+ALX,2025-03-03,14:43,0,Change of Director's Interest Notice - David Bartholomew,2,02921844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02921844
+ALX,2025-03-04,08:19,0,Becoming a substantial holder,7,02922001,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922001
+ALX,2025-03-06,08:15,0,Ceasing to be a substantial holder,3,02923072,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923072
+ALX,2025-03-06,13:22,0,Change of Director's Interest Notice - John Wigglesworth,2,02923329,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923329
+ALX,2025-03-07,15:51,0,Notification of cessation of securities - ALX,4,02923943,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923943
+ALX,2025-03-11,08:24,0,Becoming a substantial holder,7,02924583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02924583
+ALX,2025-03-11,13:33,0,Annual General Meeting and Director Nominations,2,02924817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02924817
+ALX,2025-03-11,15:06,0,Change of Director's Interest Notice - Andrew Cook,2,02924857,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02924857
+ALX,2025-03-11,15:12,0,Change of Director's Interest Notice - Ken Daley,2,02924862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02924862
+ALX,2025-03-20,08:56,1,Dividend/Distribution - ALX,5,02928439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928439
+ALX,2025-03-20,09:04,0,Announcement of the H2 2024 Distribution,2,02928448,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928448
+ALX,2025-04-01,16:30,0,Change in substantial holding,34,02932906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02932906
+ALX,2025-04-03,13:52,0,2024 Sustainability Report,72,02933983,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933983
+ALX,2025-04-07,09:37,0,Notices of 2025 Annual General Meeting,26,02935005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02935005
+ALX,2025-04-10,10:19,0,Notification regarding unquoted securities - ALX,5,02936683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02936683
+ALX,2025-04-14,14:42,0,Notification of cessation of securities - ALX,4,02937888,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02937888
+ALX,2025-04-23,08:35,1,Q1 2025 Toll Revenue and Traffic Update,7,02940116,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02940116
+ALX,2025-04-24,15:28,0,S&P Global Ratings Update,2,02940839,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02940839
+ALX,2025-05-01,15:37,0,Resignation of Joint Company Secretary,2,02943940,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02943940
+ALX,2025-05-08,08:26,0,Presentation to 2025 Macquarie Australia Conference,17,02946281,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02946281
+ALX,2025-05-15,09:49,0,2025 AGM Speeches,9,02948616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02948616
+ALX,2025-05-15,12:19,0,Results of Meeting,3,02948691,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02948691
+ALX,2025-05-16,12:46,0,New Atlas Arteria International Ltd Bye-Laws,89,02949059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949059
+ALX,2025-05-16,12:47,0,New Atlas Arteria Ltd Constitution,80,02949060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949060
+ALX,2025-05-19,17:44,0,Change in substantial holding - IFM,18,02949763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949763
+ALX,2025-05-20,08:50,0,APRR Prices EUR500 million of Eurobonds,2,02949895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949895
+ALX,2025-05-23,16:54,0,Change of Director's Interest - Hugh Wehby,3,02951591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02951591
+ALX,2025-05-23,17:11,0,Notification regarding unquoted securities - ALX,6,02951610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02951610
+ALX,2025-05-27,14:46,0,Company Secretary Appointment/Resignation,2,02952420,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02952420
+ALX,2025-06-12,16:43,0,Change of registry address notification,2,02957832,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02957832
+ALX,2025-06-26,08:23,0,Ceasing to be a substantial holder,8,02962157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02962157
+ALX,2025-07-10,12:56,0,Notification regarding unquoted securities - ALX,6,02968204,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968204
+ALX,2025-07-11,15:47,0,Notification of cessation of securities - ALX,4,02968682,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968682
+ALX,2025-07-18,08:28,1,Virginia Supreme Court decision re. SCC Rate Case appeal,2,02970426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02970426
+ALX,2025-07-30,08:30,1,Q2 Toll Revenue and Traffic and France Conference Update,7,02974186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02974186
+ALX,2025-07-31,08:23,0,Notice of H1 2025 Results Presentation,2,02974816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02974816
+ALX,2025-08-07,08:25,0,Change in substantial holding,27,02977756,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02977756
+ALX,2025-08-28,08:37,1,Appendix 4D and Interim Financial Report,32,02986945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986945
+ALX,2025-08-28,08:39,1,Half Year Results Announcement to 30 June 2025,5,02986950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986950
+ALX,2025-08-28,08:40,1,Half Year Results Investor Presentation to 30 June 2025,52,02986953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986953
+ALX,2025-08-28,08:42,1,Investor Reference Pack to 30 June 2025,28,02986959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986959
+ALX,2025-09-02,10:56,0,Change of Director's Interest Notice,2,02990005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02990005
+ALX,2025-09-09,15:49,0,Change of Director's Interest Notice,3,02993101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02993101
+ALX,2025-09-09,15:52,0,Notification regarding unquoted securities - ALX,6,02993105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02993105
+ALX,2025-09-10,14:56,0,Change in substantial holding,14,02993619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02993619
+ALX,2025-09-19,08:24,1,Dividend/Distribution - ALX,5,02997227,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997227
+ALX,2025-09-19,08:24,1,Announcement of the H1 2025 Distribution,2,02997229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997229
+ALX,2025-09-29,14:55,0,Change of Director's Interest Notice,2,03001891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03001891
+ALX,2025-10-10,12:27,0,Notification regarding unquoted securities - ALX,6,03008161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03008161
+ALX,2025-10-13,08:26,0,Chicago Skyway prices US$325 million of Notes,2,03008589,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03008589
+ALX,2025-10-14,14:34,0,Notification of cessation of securities - ALX,4,03009665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03009665
+ALX,2025-10-22,08:26,1,Q3 Toll Revenue and Traffic and Business Leadership Update,7,03013407,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03013407
+ALX,2025-10-30,09:00,0,Atlas Arteria announces Executive Team changes,2,03018061,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03018061
+ALX,2025-11-18,16:47,0,Change in substantial holding - IFM,13,03028020,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03028020
+ALX,2025-12-12,11:11,0,Company Secretary Appointment/Resignation,2,03040505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03040505
+ALX,2025-12-17,08:56,0,Filing of application for toll increase at Dulles Greenway,2,03042093,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03042093
+ALX,2026-01-08,11:16,0,Notification of cessation of securities - ALX,4,03048256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048256
+ALX,2026-01-09,08:27,0,APRR prices EUR500 million of Eurobonds,2,03048509,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048509
+ALX,2026-01-28,08:14,0,Notice of 2025 Results Presentation,2,03053172,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03053172
+ALX,2026-01-30,08:32,1,Q4 2025 Toll Revenue and Traffic Update,7,03054490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03054490
+ALX,2026-02-02,08:21,0,APRR and AREA Toll Increases,2,03055473,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055473
+ALX,2026-02-03,09:53,1,Update on French Temporary Supplemental Tax,2,03056149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03056149
+ALX,2026-02-26,08:25,1,2025 Annual Report and Appendix 4E,160,03065288,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065288
+ALX,2026-02-26,08:25,1,2025 Full Year Results Announcement,4,03065290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065290
+ALX,2026-02-26,08:27,1,2025 Full Year Results Presentation,44,03065295,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065295
+ALX,2026-02-26,08:28,1,2025 Full Year Investor Reference Pack,32,03065299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065299
+ALX,2026-02-26,08:29,0,2025 Corporate Governance Statement and Appendix 4G,35,03065301,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065301
+ALX,2026-03-04,16:10,0,Notification of cessation of securities - ALX,4,03068362,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068362
+ALX,2026-03-12,08:32,0,Update on Virginia Highway Corporation Act of 1998,2,03071113,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071113
+ALX,2026-03-16,08:20,0,Annual General Meeting and Director Nominations,2,03072286,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072286
+ALX,2026-03-20,09:01,1,Dividend/Distribution - ALX,5,03074212,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074212
+ALX,2026-03-20,09:05,0,Announcement of the H2 2025 Distribution,2,03074221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074221
+ALX,2026-03-27,14:14,0,Application for quotation of securities - ALX,8,03076759,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076759
+ALX,2026-04-07,08:27,0,Notices of 2026 Annual General Meeting,25,03079562,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079562
+ALX,2026-04-13,08:18,0,Change in substantial holding,35,03081663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081663
+ALX,2026-04-20,10:28,0,Notification of cessation of securities - ALX,4,03084236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084236
+ALX,2026-04-21,08:23,1,Q1 2026 Toll Revenue and Traffic Update,6,03084501,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084501
+ALX,2026-04-27,09:12,1,Bidder's Statement,89,03086466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086466
+ALX,2026-04-27,09:23,0,Change in substantial holding,20,03086479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086479
+ALX,2026-04-27,09:49,1,Pause in Trading,1,03086513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086513
+ALX,2026-04-27,10:11,1,Atlas Arteria receives unsolicited Takeover Offer from IFM,2,03086527,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086527
+ALX,2026-05-01,08:23,1,Letter to Securityholders re. unsolicited takeover offer,4,03089190,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03089190
+ALX,2026-05-06,08:42,1,Reject IFM's Hostile Takeover Offer,6,03090853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090853
+ALX,2026-05-06,11:33,1,TOV: ALX - Panel Receives Application,2,03091066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091066
+ALX,2026-05-11,09:32,1,TOV: ALX - Panel Declines to Make Interim Order,1,03092540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092540
+ALX,2026-05-11,18:14,0,Completion of dispatch of Bidder's Statement,94,03092764,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092764
+ALX,2026-05-12,17:31,1,TOV: ALX - Panel Receives Application,4,03093197,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093197
+ALX,2026-05-13,09:21,1,2026 AGM addresses and proxy voting results,9,03093414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093414
+ALX,2026-05-13,12:41,0,Results of Meeting,3,03093529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093529
+ALX,2026-05-20,10:18,1,First Supplementary Bidder's Statement,1,03095801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095801
+ALX,2026-05-21,09:29,1,TOV: ALX - Panel Declines to Make Declaration,3,03096217,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096217
+ALX,2026-05-22,16:54,0,Application for quotation of securities - ALX,7,03096807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096807
+ALX,2026-05-22,16:59,0,Notification of cessation of securities - ALX,4,03096812,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096812
+ALX,2026-05-22,16:59,0,Notification regarding unquoted securities - ALX,6,03096813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096813
+ALX,2026-05-22,17:02,0,Change of Director's Interest Notice,3,03096820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096820
+ALX,2026-05-25,08:42,0,Expiry of Chicago Skyway ROFO,2,03097041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097041
+ALX,2026-05-25,09:47,1,TOV: ALX - Panel Declines to Conduct Proceedings,3,03097137,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097137
+ALX,2026-05-26,08:45,1,Lodgement of Atlas Arteria's Target's Statement,281,03097463,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097463
+ALX,2026-05-26,12:13,1,Second Supplementary Bidder's Statement,1,03097604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097604
+ALX,2026-06-01,09:51,1,Third Supplementary Bidder's Statement,9,03099628,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099628
+ALX,2026-06-02,09:21,1,Release of Supplementary Target's Statement,6,03100040,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03100040
+ALX,2026-06-03,16:53,1,Fourth Supplementary Bidder's Statement,2,03100768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03100768
+ALX,2026-06-05,09:05,1,Release of Second Supplementary Target's Statement,6,03101456,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101456
+ALX,2026-06-09,09:11,1,Fifth Supplementary Bidder's Statement,2,03102091,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102091
+ALX,2026-06-10,17:18,1,Sixth Supplementary Bidder's Statement,2,03102810,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102810
+ALX,2026-06-15,08:42,1,Seventh Supplementary Bidder's Statement,5,03103936,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103936
+ALX,2026-06-15,11:03,1,IFM's Seventh Supplementary Bidder's Statement,2,03104128,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104128
+ALX,2026-06-16,08:21,0,Change in substantial holding - IFM,18,03104366,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104366
+ALX,2026-06-16,09:14,1,Release of Third Supplementary Target's Statement,8,03104464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104464
+ALX,2026-06-17,12:45,1,Eighth Supplementary Bidder's Statement,3,03105014,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105014
+ALX,2026-06-18,09:14,1,Release of Fourth Supplementary Target's Statement,8,03105336,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105336
+ALX,2026-06-18,12:31,1,Notice of Status of Defeating Conditions,2,03105444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03105444
+ALX,2026-06-22,09:17,0,Change in substantial holding - IFM,14,03106280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106280
+ALX,2026-06-22,09:42,1,Ninth Supplementary Bidder's Statement,3,03106332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106332
+ALX,2026-06-22,09:50,1,Supp. Target Statement - asset sale and distribution update,7,03106340,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106340
+ALX,2026-06-23,09:09,0,Change in substantial holding - IFM,13,03106727,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106727
+ALX,2026-06-23,14:33,1,Tenth Supplementary Bidder's Statement,3,03106867,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106867
+ALX,2026-06-23,17:13,1,Notice of Automatic Extension of Offer Period,2,03106941,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106941
+ALX,2026-06-24,08:26,0,Change in substantial holding,18,03107061,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107061
+ALX,2026-06-24,08:27,1,Update on Takeover Offer from IFM,2,03107068,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107068
+ALX,2026-06-24,09:06,0,Change in substantial holding - IFM,13,03107153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107153
+ALX,2026-06-25,17:14,0,Change in substantial holding,107,03107928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107928
+ALX,2026-06-29,09:26,1,Dulles Greenway litigation update,2,03108791,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108791
+ALX,2026-06-29,09:30,1,Chicago Skyway update,3,03108794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108794
+ALX,2026-06-29,09:33,0,Chair Succession,3,03108803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108803
+ALX,2026-06-29,09:40,1,Release of Sixth Supplementary Target's Statement,11,03108815,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03108815
+ALX,2026-06-30,08:27,0,Change in substantial holding - IFM,15,03109248,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109248
+ALX,2026-07-02,09:23,0,Change in substantial holding - IFM,13,03110741,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110741
+ALX,2026-07-02,09:27,1,Eleventh Supplementary Bidder's Statement,3,03110750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110750
+ALX,2026-07-03,08:24,0,Change in substantial holding,13,03111252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111252
+ALX,2026-07-03,09:04,1,Release of Seventh Supplementary Target's Statement,6,03111301,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111301
+ALX,2026-07-06,09:10,0,Change in substantial holding - IFM,13,03111914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111914
+ALX,2026-07-06,17:44,0,Ceasing to be a substantial holder,9,03112237,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112237
+ALX,2026-07-07,08:26,0,Change in substantial holding - IFM,13,03112339,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112339
+ALX,2026-07-08,08:24,0,Change in substantial holding - IFM,13,03112813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112813
+ALX,2026-07-08,08:35,1,Close of the IFM Takeover Offer,3,03112837,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112837
+ALX,2026-07-09,09:13,0,Final Director's Interest Notice - D Goodin,2,03113457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113457
+ALX,2026-07-10,08:21,0,Change in substantial holding,22,03113738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113738
+ALX,2026-07-13,08:24,0,Ceasing to be a substantial holder,4,03114121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03114121
+ALX,2026-07-20,16:28,0,Close of IFM Offer - Notice under Listing Rule 3.4.2,3,03116422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116422
+ALX,2026-07-24,16:28,0,Application for quotation of securities - ALX,7,03118030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118030
+ALX,2026-07-24,16:42,0,Notification of cessation of securities - ALX,4,03118039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118039
+ALX,2026-07-24,16:44,0,Notification of cessation of securities - ALX,4,03118040,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118040
+ALX,2026-07-24,16:44,0,Notification of cessation of securities - ALX,4,03118041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118041
+ALX,2026-07-24,16:49,0,Change of Director's Interest Notice,3,03118045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118045
+ALX,2026-07-28,11:44,0,Notice of H1 2026 Results Presentation,2,03118881,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03118881
+ALX,2026-07-29,08:30,1,Q2 2026 Toll Revenue & Traffic Update & New Debt Facility,7,03119154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03119154
+ALX,2026-08-04,08:46,0,Update on potential divestment of Warnow Tunnel,2,03121604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03121604
+ALX,2026-08-21,08:14,0,Chicago Skyway Bank Debt Refinancing,2,03128005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03128005
+ALX,2026-08-27,08:16,1,Interim Reports and Appendix 4D for H1 2026,36,03130918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130918
+ALX,2026-08-27,08:17,1,H1 2026 Results Announcement and Distribution Guidance,5,03130920,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130920
+ALX,2026-08-27,08:23,1,H1 2026 Results Presentation,41,03130931,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130931
+ALX,2026-08-27,08:23,1,H1 2026 Investor Reference Pack,23,03130934,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130934
+ALX,2026-09-03,13:17,0,Change of Director's Interest Notice,2,03135380,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03135380
+ALX,2026-09-04,17:10,1,S&P DJI Announces September 2026 Quarterly Rebalance,6,03136141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136141
+ALX,2026-09-10,14:17,0,Change of Director's Interest Notice,3,03138181,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138181
+ALX,2026-09-18,08:25,1,Announcement of the H1 2026 Distribution,2,03140851,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140851
+ALX,2026-09-18,08:26,0,Dividend/Distribution - ALX,5,03140852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140852
+ALX,2026-09-28,11:50,0,Revised Securities Trading Policy,8,03144692,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144692
+ALX,2026-09-28,11:58,0,Change of Director's Interest Notice,5,03144699,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144699
+ALX,2026-09-30,09:51,1,2027 Potential French Tax Changes,3,03145965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145965
+ALX,2026-10-21,08:25,1,Q3 2026 Traffic Update & Potential French Tax Changes,7,03154915,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154915
+ALX,2026-11-16,09:06,0,Change of Director's Interest Notice,2,03165896,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165896
+ALX,2026-12-08,08:25,0,Executive Committee Change,2,03176095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176095

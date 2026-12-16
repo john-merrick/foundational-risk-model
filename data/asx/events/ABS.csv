@@ -1,0 +1,11 @@
+ticker,code,date,event_type,headline,ids_id,method
+ABS,ABS,2007-03-26,capital_raise,Placement in respect of DRP,00705767,rule
+ABS,ABS,2007-06-13,suspension,ABSPA - Suspension from Official Quotation RCPS,00729356,rule
+ABS,ABS,2007-09-28,capital_raise,Placement In Respect Of Dividend Reinvestment Plan,00764074,rule
+ABS,ABS,2008-06-10,capital_raise,Placement and Market Update,00849526,rule
+ABS,ABS,2008-08-25,suspension,Suspension from Official Quotation,00872767,rule
+ABS,ABS,2008-11-06,administration,Appointment of Voluntary Administrator,00900480,rule
+ABS,ABS,2008-11-10,administration,Circular to Creditors and Employees,00901497,judge
+ABS,ABS,2008-11-28,administration,ABC Administration - Committee of Creditors - Court Order,00909184,judge
+ABS,ABS,2009-08-28,delisting,Letter to Shareholders - Delisting Notice,00982780,rule
+ABS,ABS,2009-08-31,delisting,Removal from Official List,00983652,rule

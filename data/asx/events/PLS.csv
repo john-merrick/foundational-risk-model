@@ -1,0 +1,37 @@
+ticker,code,date,event_type,headline,ids_id,method
+PLS,PLS,2013-04-23,capital_raise,Non-Renounceable Rights Issue Offer Document,01401970,rule
+PLS,PLS,2013-05-07,capital_raise,Rights Issue Offer Document Despatched,01407122,rule
+PLS,PLS,2013-05-27,capital_raise,Rights Issue Update,01412417,rule
+PLS,PLS,2013-09-27,going_concern,"Going concern material uncertainty, FY2013 report p.25",01448067,report_text
+PLS,PLS,2014-06-30,capital_raise,Capital Raising to Commence Tantalum Production and Accelera,01529425,rule
+PLS,PLS,2014-07-07,capital_raise,Share Purchase Plan,01531750,rule
+PLS,PLS,2014-07-25,capital_raise,PILBARA RAISES $2.6M FOLLOWING OVERWHELMING RESPONSE TO SPP,01536237,rule
+PLS,PLS,2014-09-30,going_concern,"Going concern material uncertainty, FY2014 report p.39",01557372,report_text
+PLS,PLS,2015-06-01,capital_raise,Pilbara Undertaking $6.465m Capital Raising,01629732,rule
+PLS,PLS,2015-07-23,capital_raise,Placement to raise $2.5m,01643469,rule
+PLS,PLS,2015-10-01,going_concern,"Going concern material uncertainty, FY2015 report p.28",01668054,report_text
+PLS,PLS,2015-11-24,capital_raise,Pilbara Raises $12m in Placement,01688225,rule
+PLS,PLS,2016-04-07,capital_raise,Pilbara $100m Capital Raising,01729280,rule
+PLS,PLS,2016-04-15,capital_raise,SPP Update,01731650,rule
+PLS,PLS,2016-04-20,capital_raise,SPP Opens 20 April 2016,01732785,rule
+PLS,PLS,2016-05-25,capital_raise,SPP and Second Tranche Placement,01743650,rule
+PLS,PLS,2017-06-15,capital_raise,Pilbara Launches Equity Raising to Complete Project Funding,01865749,rule
+PLS,PLS,2017-06-19,capital_raise,Pilbara Raises $80M in Placement to Fund Pilgangoora,01866358,rule
+PLS,PLS,2017-06-27,capital_raise,Share Purchase Plan,01868866,rule
+PLS,PLS,2017-07-18,capital_raise,Share Purchase Plan Closes Oversubscribed,01874831,rule
+PLS,PLS,2017-08-01,capital_raise,Completion of Share Purchase Plan,01879922,rule
+PLS,PLS,2019-03-26,capital_raise,Pilbara Completes Ganfeng Equity Placement,02090074,rule
+PLS,PLS,2019-09-02,suspension,Suspension from Official Quotation,02142181,rule
+PLS,PLS,2019-09-04,capital_raise,Pilbara Minerals Equity Capital Raising,02143245,rule
+PLS,PLS,2019-09-05,capital_raise,Pilbara Minerals Completes Institutional Placement,02143744,rule
+PLS,PLS,2019-09-13,capital_raise,Share Purchase Plan,02146626,rule
+PLS,PLS,2019-10-08,capital_raise,Reminder SPP Closing Date and Shareholders' Meeting,02156361,rule
+PLS,PLS,2019-10-09,capital_raise,PRC Approvals received for CATL Placement,02157055,rule
+PLS,PLS,2019-10-14,capital_raise,SPP Closed Oversubscribed,02158892,rule
+PLS,PLS,2019-10-21,capital_raise,Completion of Tranche 2 of CATL Placement,02161726,rule
+PLS,PLS,2020-09-29,refinancing,Completion of Refinancing,02286768,rule
+PLS,PLS,2020-12-14,capital_raise,Equity Raising Launched to Acquire Altura Lithium Project,02321743,rule
+PLS,PLS,2020-12-16,capital_raise,Completion of Institutional Entitlement Offer,02322968,rule
+PLS,PLS,2020-12-18,capital_raise,Retail Entitlement Offer Open for Acceptance,02324067,rule
+PLS,PLS,2021-01-14,capital_raise,Completion of Retail Entitlement Offer,02330497,rule
+PLS,PLS,2021-07-29,suspension,Suspension from Official Quotation,02400670,rule

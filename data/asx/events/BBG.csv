@@ -1,0 +1,26 @@
+ticker,code,date,event_type,headline,ids_id,method
+BBG,BBG,2009-05-18,capital_raise,Entitlement Offer,00953722,rule
+BBG,BBG,2009-05-20,capital_raise,Billabong Institutional Capital Raising,00954472,rule
+BBG,BBG,2009-05-25,capital_raise,Retail Entitlement Offer,00955442,rule
+BBG,BBG,2009-05-29,capital_raise,Allotment of shares under Institutional Entitlement Offer,00956865,rule
+BBG,BBG,2009-06-16,capital_raise,Capital Raising Completion,00960874,rule
+BBG,BBG,2012-06-22,capital_raise,ASX Circular-Accelerated Non-Renounceable Pro Rata Ent Offer,01307884,rule
+BBG,BBG,2012-06-25,capital_raise,Billabong Institutional Capital Raising Completion,01308179,rule
+BBG,BBG,2012-06-29,capital_raise,Allotment of Shares under Institutional Entitlement Offer,01309779,rule
+BBG,BBG,2012-07-20,capital_raise,Billabong Capital Raising Completion,01315295,rule
+BBG,BBG,2013-04-04,suspension,Suspension from Official Quotation,01397012,rule
+BBG,BBG,2013-05-09,suspension,Suspension from Official Quotation,01407666,rule
+BBG,BBG,2013-07-16,refinancing,"Refinancing of Debts, Sale of DaKine, New CEO, New Directors",01425502,rule
+BBG,BBG,2013-07-23,refinancing,Refinancing and Dakine Sale Completion,01426951,rule
+BBG,BBG,2013-08-21,refinancing,Refinancing of Debt Facilities Revised Terms with Altamont,01435677,rule
+BBG,BBG,2013-09-19,capital_raise,Recapitalisation with Centerbridge/Oaktree Consortium,01445111,rule
+BBG,BBG,2013-12-18,capital_raise,GE Capital Credit Facility and Rights Issue Timetable Update,01478019,rule
+BBG,BBG,2014-02-21,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01493895,rule
+BBG,BBG,2014-02-26,capital_raise,Institutional Entitlement Offer completion,01495307,rule
+BBG,BBG,2014-03-06,capital_raise,Allotment of Shares under Institutional Entitlement Offer,01498393,rule
+BBG,BBG,2014-03-07,capital_raise,Entitlement Offer Supplementary Prospectus,01498832,rule
+BBG,BBG,2014-03-25,capital_raise,Retail Entitlement Offer Completion,01503882,rule
+BBG,BBG,2014-03-31,capital_raise,Issue of Ordinary Shares under Retail Entitlement Offer,01505155,rule
+BBG,BBG,2017-10-17,covenant,Financial Covenant in Centerbridge/Oaktree Debt Facility,01908640,judge
+BBG,BBG,2018-04-09,suspension,Suspension from Official Quotation - COT 9/4/2018,01969243,rule
+BBG,BBG,2018-04-26,delisting,Removal from Official List - Close of trading 26/04/2018,01974745,rule

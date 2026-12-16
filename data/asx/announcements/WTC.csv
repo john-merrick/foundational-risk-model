@@ -1,0 +1,925 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+WTC,2016-04-11,09:22,0,ASX Notice,3,01730016,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730016
+WTC,2016-04-11,10:06,1,Admission to Official List,1,01730087,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730087
+WTC,2016-04-11,10:08,0,Wisetech Global Limited - Prospectus,198,01730095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730095
+WTC,2016-04-11,10:16,0,Constitution,45,01730099,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730099
+WTC,2016-04-11,10:19,0,Appendix 1A,3,01730101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730101
+WTC,2016-04-11,10:24,0,Information Form and Checklist,14,01730105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730105
+WTC,2016-04-11,10:26,0,Indicative Distribution Schedule,1,01730108,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730108
+WTC,2016-04-11,10:28,0,Indicative Top 20 Shareholders List,2,01730110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730110
+WTC,2016-04-11,10:33,0,Share Acquisition Plan,18,01730112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730112
+WTC,2016-04-11,10:35,0,Long Term Incentive Plan,26,01730114,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730114
+WTC,2016-04-11,10:36,0,Securities Trading Policy,11,01730115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730115
+WTC,2016-04-11,10:37,0,Listing Rule 1.2.5A Statement,5,01730117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730117
+WTC,2016-04-11,10:47,0,Pre-quotation disclosure statement,4,01730120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730120
+WTC,2016-04-11,11:21,0,Financial Statements for year ended 30 June 2013,40,01730138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730138
+WTC,2016-04-11,11:25,0,Financial Statements for year ended 30 June 2014,34,01730143,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730143
+WTC,2016-04-11,11:30,0,Financial Statements for year ended 30 June 2015,53,01730145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730145
+WTC,2016-04-11,11:37,0,Financial Statements for half year ended 31 December 2015,21,01730148,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01730148
+WTC,2016-04-14,08:25,0,Becoming a substantial holder,3,01731023,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731023
+WTC,2016-04-14,09:39,0,Satisfaction of conditions for conditional market,1,01731123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731123
+WTC,2016-04-14,09:56,0,ASX Notice,2,01731146,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731146
+WTC,2016-04-14,13:59,0,Substantial holder notice -- WiseTech Global Limited,62,01731244,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731244
+WTC,2016-04-14,14:01,0,Substantial holder notice -- Richard White,5,01731247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731247
+WTC,2016-04-14,14:04,0,Substantial holder notice -- Charles Gibbon,3,01731248,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731248
+WTC,2016-04-14,14:05,0,Substantial holder notice -- Mike Gregg,4,01731249,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731249
+WTC,2016-04-15,10:11,0,Appendix 3X -- Richard White,2,01731549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731549
+WTC,2016-04-15,10:12,0,Appendix 3X -- Maree Isaacs,2,01731551,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731551
+WTC,2016-04-15,10:14,0,Appendix 3X -- Michael Gregg,2,01731552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731552
+WTC,2016-04-15,10:14,0,Appendix 3X -- Charles Gibbon,2,01731553,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731553
+WTC,2016-04-15,10:14,0,Appendix 3X -- Andrew Harrison,2,01731554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731554
+WTC,2016-04-15,11:04,0,Despatch of Holding Statements,1,01731573,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731573
+WTC,2016-04-15,11:40,0,Escrow Letter and Summary Table,19,01731591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731591
+WTC,2016-04-15,15:07,0,Top 20 and Distribution Schedule,4,01731666,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01731666
+WTC,2016-05-04,14:53,0,WTC acquires airline messaging distributor CCN Australia,2,01737887,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01737887
+WTC,2016-05-20,12:15,0,WiseTech Global announces corporate office roles,2,01742492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01742492
+WTC,2016-06-22,09:01,0,Company Secretary Appointment/Resignation,1,01750668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01750668
+WTC,2016-06-22,09:05,0,WTC Securities Trading Policy,11,01750674,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01750674
+WTC,2016-06-23,08:23,0,Change in substantial holding,4,01750989,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01750989
+WTC,2016-07-08,11:59,1,WTC increases SoftShip AG strategic holding to 43.0%,2,01756052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01756052
+WTC,2016-07-14,10:02,0,Release of restricted securities from escrow,1,01757353,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01757353
+WTC,2016-08-01,19:24,1,WTC confirms 50.01% majority holding in Softship AG,2,01763352,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01763352
+WTC,2016-08-08,16:48,0,Release of restricted securities from escrow,1,01765190,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01765190
+WTC,2016-08-24,08:44,1,Appendix 4E - FY16 preliminary final report,48,01770515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01770515
+WTC,2016-08-24,08:51,1,"WTC deliver strong growth in revenue, upgrades FY17 forecast",3,01770527,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01770527
+WTC,2016-08-24,08:52,0,WTC FY16 Results investor presentation,42,01770530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01770530
+WTC,2016-08-25,16:38,0,Change in substantial holding,53,01771664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01771664
+WTC,2016-09-02,08:23,1,S&P DJ Indices Announces September Quarterly Rebalance,4,01775222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01775222
+WTC,2016-09-09,16:34,0,About WiseTech Global - investor presentation,34,01777681,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01777681
+WTC,2016-09-22,16:37,0,WTC - Date of Annual General Meeting,1,01781489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01781489
+WTC,2016-09-30,10:33,0,Appendix 4G and Corporate Governance Statement,20,01784538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01784538
+WTC,2016-09-30,10:34,0,WiseTech Global 2016 Annual Report,88,01784540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01784540
+WTC,2016-09-30,11:32,0,Notice of Annual General Meeting/Proxy Form,6,01784600,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01784600
+WTC,2016-11-22,08:28,1,WTC AGM - Chair and CEO addresses,10,01804367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01804367
+WTC,2016-11-22,08:28,0,WTC AGM - presentation,18,01804371,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01804371
+WTC,2016-11-22,12:26,0,Results of Meeting,2,01804575,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01804575
+WTC,2017-01-31,19:11,0,WTC Dividend Reinvestment Plan Booklet and Rules,15,01824529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01824529
+WTC,2017-02-01,09:29,1,WTC acquire German customs solution provider znet group GmbH,2,01824786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01824786
+WTC,2017-02-08,16:18,0,WTC - Release of restricted securities from escrow,1,01826679,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01826679
+WTC,2017-02-10,08:39,1,WTC acquires customs solution provider ACO Informatica,2,01827175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827175
+WTC,2017-02-22,08:24,1,WTC 1H17 Report and Accounts,25,01830675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01830675
+WTC,2017-02-22,08:29,0,Dividend/Distribution - WTC,5,01830694,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01830694
+WTC,2017-02-22,08:29,1,"WTC accelerated growth in 1H17, on track to deliver FY17",4,01830699,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01830699
+WTC,2017-02-22,08:35,0,WTC 1H17 investor presentation,48,01830725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01830725
+WTC,2017-02-23,16:37,0,Appendix 3B,13,01831808,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01831808
+WTC,2017-02-23,16:49,0,About WiseTech Global - investor presentation,35,01831820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01831820
+WTC,2017-02-27,14:45,0,Change of Director's Interest Notice,2,01833193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01833193
+WTC,2017-03-15,16:23,0,Update - Dividend/Distribution - WTC,5,01839226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01839226
+WTC,2017-03-22,14:34,0,Update - Dividend/Distribution - WTC,5,01841156,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01841156
+WTC,2017-04-04,16:22,0,Appendix 3B,12,01845058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01845058
+WTC,2017-04-05,10:27,0,Change of Director's Interest Notice,2,01845397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01845397
+WTC,2017-05-03,08:35,0,WTC Investor conference presentation,17,01853794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01853794
+WTC,2017-06-06,16:16,0,WTC Key dates,1,01863479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01863479
+WTC,2017-07-05,11:18,1,"WTC to acquire Brazilian customs solution provider, Bysoft",2,01871773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01871773
+WTC,2017-08-09,11:09,0,"WTC acquires tariff compliance software provider, Digerati",2,01882163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01882163
+WTC,2017-08-09,16:34,0,WTC - Release of restricted securities from escrow,1,01882303,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01882303
+WTC,2017-08-11,10:46,0,"WTC to acquire Taiwan customs solutions provider, Prolink",2,01882949,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01882949
+WTC,2017-08-14,11:26,1,"WTC acquires land transport solutions provider, CMS",2,01883412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883412
+WTC,2017-08-18,08:21,1,WTC to acquire ocean carrier solution provider Softship AG,2,01884985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01884985
+WTC,2017-08-23,09:13,1,WTC FY17 Appendix 4E and preliminary final report,63,01886749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01886749
+WTC,2017-08-23,09:14,0,Dividend/Distribution - WTC,5,01886752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01886752
+WTC,2017-08-23,09:18,1,"WTC accelerates growth, FY17 revenue up 49%, EBITDA up 71%",6,01886760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01886760
+WTC,2017-08-23,09:19,0,WTC FY17 Results investor presentation,44,01886764,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01886764
+WTC,2017-08-24,10:54,0,Ceasing to be a substantial holder,3,01887674,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01887674
+WTC,2017-08-24,16:39,0,About WiseTech Global - investor presentation,38,01887880,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01887880
+WTC,2017-09-12,10:07,1,WTC acquires global solutions Cargoguide and CargoSphere,3,01895042,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01895042
+WTC,2017-09-12,16:36,0,Update - Dividend/Distribution - WTC,5,01895231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01895231
+WTC,2017-09-20,13:34,0,Update - Dividend/Distribution - WTC,5,01898008,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01898008
+WTC,2017-09-25,10:10,0,WiseTech Global 2017 annual report,100,01899440,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01899440
+WTC,2017-09-25,10:15,0,Appendix 4G and Corporate Governance Statement,20,01899441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01899441
+WTC,2017-10-03,11:17,0,Company Secretary Appointment/Resignation,1,01903630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01903630
+WTC,2017-10-04,10:37,0,Appendix 3B,12,01904174,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01904174
+WTC,2017-10-04,11:25,0,Change of Director's Interest Notice,2,01904205,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01904205
+WTC,2017-10-10,14:10,0,Notice of Annual General Meeting/Proxy Form,6,01906312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01906312
+WTC,2017-11-22,08:20,1,WTC AGM - Chair & CEO addresses and FY18 guidance update,6,01924190,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01924190
+WTC,2017-11-22,08:20,0,WTC AGM slides,17,01924192,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01924192
+WTC,2017-11-22,12:44,0,Results of Meeting,2,01924501,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01924501
+WTC,2017-11-23,10:16,0,WTC corrects misinformation on CEO shareholding,2,01925012,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01925012
+WTC,2017-11-24,16:14,0,Appendix 3B,12,01925955,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01925955
+WTC,2017-11-30,11:06,0,Change of Director's Interest Notice,2,01928508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01928508
+WTC,2017-11-30,11:08,0,Ceasing to be a substantial holder,3,01928510,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01928510
+WTC,2017-12-08,08:27,1,S&P DJ Indices Announces December Quarterly Rebalance,3,01931708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01931708
+WTC,2017-12-13,09:15,1,WTC acquires global WMS provider Microlistics,2,01933334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933334
+WTC,2017-12-13,17:30,0,WTC 2018 Key dates,1,01933610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933610
+WTC,2017-12-14,09:43,1,WTC CEO sale of 2% of issued share capital,4,01933822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933822
+WTC,2017-12-14,10:16,0,Change in substantial holding,2,01933866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933866
+WTC,2017-12-14,10:21,0,Change of Director's Interest Notice,2,01933871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933871
+WTC,2017-12-18,19:39,0,WTC - Completion of sale of shares by CEO,23,01935180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01935180
+WTC,2017-12-20,14:01,1,"WTC acquires 2 European vendors, ABM Data & CustomsMatters",3,01935986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01935986
+WTC,2018-02-05,16:28,0,WTC - Release of restricted securities from escrow,1,01947731,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01947731
+WTC,2018-02-07,09:47,1,WTC acquires Belgian logistics solutions provider Intris,2,01948360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01948360
+WTC,2018-02-21,08:53,1,WTC 1H18 Report and Accounts,32,01952868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01952868
+WTC,2018-02-21,08:53,0,Dividend/Distribution - WTC,5,01952869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01952869
+WTC,2018-02-21,08:55,1,"WTC revenue up 31% EBITDA up 32%, on track for FY18 guidance",6,01952877,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01952877
+WTC,2018-02-21,08:56,0,WTC 1H18 Results investor presentation,50,01952880,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01952880
+WTC,2018-02-28,09:45,0,WTC appoints Teresa Engelhard as Non-Executive Director,2,01956369,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01956369
+WTC,2018-03-01,16:16,0,Initial Director's Interest Notice,2,01957608,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01957608
+WTC,2018-03-14,11:23,0,WTC acquires Netherlands-based LSP Solutions,2,01961655,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01961655
+WTC,2018-03-15,08:32,0,Update - Dividend/Distribution - WTC,5,01961985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01961985
+WTC,2018-03-20,09:36,0,Appendix 3B,12,01963568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01963568
+WTC,2018-03-20,09:39,0,Notice under section 708A(5)(e),1,01963581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01963581
+WTC,2018-03-21,09:10,0,Update - Dividend/Distribution - WTC,5,01963919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01963919
+WTC,2018-04-06,09:10,0,Appendix 3B,12,01968757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01968757
+WTC,2018-04-09,08:54,0,Change of Director's Interest Notice,2,01969201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01969201
+WTC,2018-04-23,09:42,1,"WTC acquires Forward, Softcargo and EasyLog",3,01973577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01973577
+WTC,2018-05-01,08:22,1,"WTC Investor conference, FY18 revenue guidance updated",28,01977140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01977140
+WTC,2018-05-01,16:13,0,Appendix 3B,12,01977521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01977521
+WTC,2018-05-04,08:35,0,WTC Investor Day briefing materials,79,01978603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01978603
+WTC,2018-05-17,10:17,1,"WTC acquires Turkish logistics solutions provider, Ulukom",2,01982465,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01982465
+WTC,2018-05-21,08:37,1,WTC issue $100m in shares to a global institutional investor,1,01983117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01983117
+WTC,2018-05-22,16:29,0,Appendix 3B,12,01983781,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01983781
+WTC,2018-05-22,16:31,0,Notice under section 708A(5)(e),1,01983786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01983786
+WTC,2018-05-30,09:16,1,"WTC acquires LTL TMS solution provider, SaaS Transportation",2,01986051,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01986051
+WTC,2018-06-08,09:54,0,WTC acquires Canadian customs solutions provider Fenix,2,01988965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01988965
+WTC,2018-06-21,09:18,1,"WTC acquires US parcel shipping TMS provider, Pierbridge",2,01992377,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01992377
+WTC,2018-06-26,16:27,0,Appendix 3B,12,01993939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01993939
+WTC,2018-07-02,16:18,0,Appendix 3B,12,01995980,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01995980
+WTC,2018-08-09,09:50,1,"WTC acquires Spanish logistics solutions provider, Taric",2,02007844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02007844
+WTC,2018-08-16,11:11,1,WTC acquire US intermodal trucking TMS provider Trinium,2,02010222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02010222
+WTC,2018-08-22,08:36,1,WTC FY18 Appendix 4E and preliminary final report,67,02012094,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012094
+WTC,2018-08-22,08:37,0,Dividend/Distribution - WTC,5,02012095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012095
+WTC,2018-08-22,08:38,1,"WTC FY18 revenue up 44%, EBITDA up 45%, NPAT up 28%",7,02012097,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012097
+WTC,2018-08-22,08:39,1,WTC FY18 Results investor presentation,58,02012100,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012100
+WTC,2018-08-22,12:05,0,"WTC appoints independent Chair, Andrew Harrison",2,02012372,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012372
+WTC,2018-09-13,16:07,0,Update - Dividend/Distribution - WTC,5,02022227,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02022227
+WTC,2018-09-21,10:46,0,Update - Dividend/Distribution - WTC,5,02024948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02024948
+WTC,2018-09-28,14:21,0,WiseTech Global annual report,116,02028261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02028261
+WTC,2018-09-28,14:21,0,Appendix 4G and Corporate Governance Statement,21,02028263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02028263
+WTC,2018-10-02,16:09,0,Appendix 3B,12,02029853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02029853
+WTC,2018-10-08,15:23,0,Appendix 3B,12,02031837,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02031837
+WTC,2018-10-10,14:17,0,Change of Director's Interest Notice,2,02032674,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02032674
+WTC,2018-10-16,08:47,1,WTC acquires UK logistics software provider DataFreight,2,02034604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02034604
+WTC,2018-10-17,08:22,1,"WTC acquires parcel shipping software provider, SmartFreight",2,02035088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02035088
+WTC,2018-10-18,17:11,0,Notice of Annual General Meeting/Proxy Form,8,02036098,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02036098
+WTC,2018-10-25,08:48,1,"WTC investor conference, FY19 guidance upgraded",33,02038613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02038613
+WTC,2018-10-31,08:35,1,"WTC acquires Swedish customs solutions provider, CargoIT",2,02041830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02041830
+WTC,2018-11-01,16:18,0,Appendix 3B,8,02043539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02043539
+WTC,2018-11-15,11:19,0,"WTC appoints Non-Executive Director, Christine Holman",2,02048193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02048193
+WTC,2018-11-21,09:51,1,WTC AGM Chair & CEO addresses,7,02050334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050334
+WTC,2018-11-21,09:52,1,WTC AGM slides,22,02050336,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050336
+WTC,2018-11-21,13:29,0,Results of Meeting,2,02050507,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02050507
+WTC,2018-11-23,16:46,0,Securities Trading Policy,12,02051797,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051797
+WTC,2018-12-03,16:19,0,Initial Director's Interest Notice,2,02055844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055844
+WTC,2018-12-12,16:09,0,WTC 2019 Key dates,1,02059124,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02059124
+WTC,2018-12-20,16:51,0,Change of Director's Interest Notice,2,02062160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062160
+WTC,2019-02-01,09:56,1,WTC acquires Norwegian customs solutions provider Systema,2,02071865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02071865
+WTC,2019-02-01,16:39,0,Appendix 3B,8,02072043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072043
+WTC,2019-02-20,09:14,1,WTC 1H19 Report and Accounts,38,02077305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02077305
+WTC,2019-02-20,09:18,0,Dividend/Distribution - WTC,5,02077315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02077315
+WTC,2019-02-20,09:26,1,"WTC revenue up 68% EBITDA up 52% NPAT up 48%, on track FY19",9,02077335,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02077335
+WTC,2019-02-20,09:27,1,WTC 1H19 Results investor presentation,63,02077337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02077337
+WTC,2019-02-26,09:40,1,"WTC acquires Containerchain, FY19 revenue guidance updated",4,02079843,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02079843
+WTC,2019-03-12,16:34,0,Update - Dividend/Distribution - WTC,5,02085495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02085495
+WTC,2019-03-19,08:38,1,Trading Halt,2,02087737,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087737
+WTC,2019-03-19,08:48,1,WTC announces $250m underwritten institutional placement,55,02087759,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087759
+WTC,2019-03-20,08:52,1,WTC announces successful completion of $300m placement,2,02088152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02088152
+WTC,2019-03-20,09:17,0,Appendix 3B,8,02088185,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02088185
+WTC,2019-03-20,16:30,0,Update - Dividend/Distribution - WTC,5,02088394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02088394
+WTC,2019-03-25,09:50,0,Notice under section 708A(5)(e),1,02089432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089432
+WTC,2019-03-25,16:18,0,Change in substantial holding,2,02089580,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089580
+WTC,2019-03-27,08:34,0,WTC Share Purchase Plan booklet,12,02090146,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02090146
+WTC,2019-03-27,09:30,0,Becoming a substantial holder,6,02090216,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02090216
+WTC,2019-04-05,12:05,0,Appendix 3B,12,02093756,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02093756
+WTC,2019-04-08,16:17,0,Change of Director's Interest Notice,2,02094352,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02094352
+WTC,2019-04-10,08:20,0,Change in substantial holding,31,02094866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02094866
+WTC,2019-04-10,17:16,0,WTC - Release of restricted securities from escrow,1,02095207,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02095207
+WTC,2019-04-15,16:23,1,WTC share purchase plan raises $35.9 million,2,02096455,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02096455
+WTC,2019-04-16,13:30,0,Appendix 3B,12,02096841,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02096841
+WTC,2019-04-18,14:12,0,Appendix 3B,12,02097757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097757
+WTC,2019-04-23,16:21,0,Change of Director's Interest Notice (x7),14,02098267,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02098267
+WTC,2019-04-30,08:34,1,"WTC acquires messaging solutions provider, Xware",2,02100058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02100058
+WTC,2019-04-30,15:10,0,WTC Macquarie investor conference briefing materials,28,02100727,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02100727
+WTC,2019-05-02,16:19,0,Appendix 3B,12,02102177,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02102177
+WTC,2019-05-06,16:51,0,Change of Director's Interest Notice,2,02103145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02103145
+WTC,2019-05-06,17:18,0,Change in substantial holding,3,02103162,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02103162
+WTC,2019-05-09,08:26,0,Change in substantial holding,6,02104057,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02104057
+WTC,2019-05-09,16:16,0,Appendix 3B,12,02104360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02104360
+WTC,2019-05-28,16:34,0,Change of Director's Interest Notice,2,02109427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02109427
+WTC,2019-06-06,11:18,1,WTC Investor conference and briefing materials,39,02112173,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02112173
+WTC,2019-06-07,16:10,0,Appendix 3B,12,02112642,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02112642
+WTC,2019-06-13,16:15,0,WTC - Release of restricted securities from escrow,1,02113996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02113996
+WTC,2019-06-19,18:07,0,Appendix 3B,12,02115652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02115652
+WTC,2019-07-11,16:39,0,Appendix 3B,12,02122643,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02122643
+WTC,2019-08-08,13:25,0,Change in substantial holding,6,02131791,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02131791
+WTC,2019-08-19,11:58,1,"WTC acquires US container yard solutions, Depot Systems",2,02134966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02134966
+WTC,2019-08-21,08:33,1,WTC FY19 Appendix 4E and preliminary final report,69,02135961,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135961
+WTC,2019-08-21,08:33,0,Dividend/Distribution - WTC,5,02135965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135965
+WTC,2019-08-21,08:35,1,"WTC continued strong growth, revenue up 57%, NPAT up 33%",7,02135966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135966
+WTC,2019-08-21,09:00,1,WTC FY19 Results investor presentation,71,02136010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02136010
+WTC,2019-08-26,19:25,0,Change in substantial holding,6,02138486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02138486
+WTC,2019-08-29,16:30,0,Change of Director's Interest Notice,2,02140567,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140567
+WTC,2019-09-11,16:35,0,Update - Dividend/Distribution - WTC,5,02145934,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02145934
+WTC,2019-09-13,16:16,0,WTC - Release of restricted securities from escrow,1,02146798,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146798
+WTC,2019-09-17,08:17,0,Ceasing to be a substantial holder,5,02147505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02147505
+WTC,2019-09-18,10:40,0,Update - Dividend/Distribution - WTC,5,02148241,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02148241
+WTC,2019-09-25,08:30,0,WiseTech Global annual report,124,02150604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02150604
+WTC,2019-09-25,08:35,0,Appendix 4G and Corporate Governance Statement,21,02150610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02150610
+WTC,2019-10-03,16:21,0,Appendix 3B,8,02155392,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02155392
+WTC,2019-10-08,13:14,0,Change of Director's Interest Notice,2,02156605,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02156605
+WTC,2019-10-15,09:56,0,Non-Executive Director Christine Holman to retire,1,02159205,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02159205
+WTC,2019-10-15,13:24,0,WTC - Release of restricted securities from escrow,1,02159328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02159328
+WTC,2019-10-17,12:18,1,Pause in Trade,1,02160275,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160275
+WTC,2019-10-17,13:41,1,Trading Halt,2,02160309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160309
+WTC,2019-10-18,14:49,0,Non-Executive Director Holman resignation effective,1,02160893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160893
+WTC,2019-10-18,14:50,0,Final Director's Interest Notice,2,02160894,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160894
+WTC,2019-10-18,14:52,0,Notice of Annual General Meeting/Proxy Form,7,02160895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160895
+WTC,2019-10-18,16:41,1,WTC responds to misinformation in the market,4,02161027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02161027
+WTC,2019-10-21,10:55,1,Pause in Trading,1,02161434,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02161434
+WTC,2019-10-21,11:06,1,Trading Halt,2,02161438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02161438
+WTC,2019-10-23,08:31,1,WTC responds to misinformation in market report,6,02162422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02162422
+WTC,2019-11-19,09:33,1,"WTC AGM addresses, on track to deliver FY20 guidance",8,02174417,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02174417
+WTC,2019-11-19,09:35,0,WTC AGM slides,22,02174421,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02174421
+WTC,2019-11-19,12:54,0,Results of Meeting,2,02174584,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02174584
+WTC,2019-11-25,16:19,0,Appendix 3B,8,02177125,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02177125
+WTC,2019-12-10,08:43,0,"WTC acquires South Korean solutions provider, Ready Korea",2,02183704,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02183704
+WTC,2020-01-08,09:35,0,"WTC acquires leading solutions provider in Switzerland, SISA",2,02191432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02191432
+WTC,2020-01-08,09:38,0,Appendix 3B,9,02191433,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02191433
+WTC,2020-01-23,16:39,0,"Release of 63,807 ordinary shares from escrow",1,02195093,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02195093
+WTC,2020-01-29,16:28,0,Key dates,1,02196398,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02196398
+WTC,2020-01-30,16:30,0,Appendix 3G,12,02196968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02196968
+WTC,2020-02-04,16:24,0,Appendix 2A,15,02199223,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199223
+WTC,2020-02-06,16:31,0,Appendix 3G,12,02199969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199969
+WTC,2020-02-19,10:13,1,WTC 1H20 Appendix 4D and financial statements,37,02203966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203966
+WTC,2020-02-19,10:14,0,Dividend/Distribution - WTC,6,02203967,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203967
+WTC,2020-02-19,10:18,1,"WTC continued strong growth, revenue up 31%, EBITDA up 29%",9,02203971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203971
+WTC,2020-02-19,10:21,1,WTC 1H20 Results investor presentation,80,02203972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203972
+WTC,2020-03-02,16:46,0,Becoming a substantial holder,6,02209771,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02209771
+WTC,2020-03-03,16:20,0,Becoming a substantial holder,14,02210290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210290
+WTC,2020-03-04,10:13,0,Ceasing to be a substantial holder,6,02210570,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210570
+WTC,2020-03-04,16:17,0,Becoming a substantial holder Amendment,6,02210709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210709
+WTC,2020-03-10,16:44,0,Update - Dividend/Distribution - WTC,6,02212495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02212495
+WTC,2020-03-18,16:34,0,Update - Dividend/Distribution - WTC,6,02215842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02215842
+WTC,2020-03-31,17:19,0,Change in substantial holding,6,02220536,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02220536
+WTC,2020-04-02,16:39,0,Appendix 2A,15,02221662,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221662
+WTC,2020-04-02,17:26,0,Change in substantial holding,15,02221709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221709
+WTC,2020-04-06,16:30,0,"Release of 28,040 ordinary shares from escrow",1,02222708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02222708
+WTC,2020-04-06,16:32,0,Change of Director's Interest Notice,2,02222709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02222709
+WTC,2020-04-08,16:33,0,Appendix 2A,15,02223652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223652
+WTC,2020-04-22,09:00,1,WiseTech business update and FY20 guidance reaffirmed,3,02227112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227112
+WTC,2020-04-23,16:42,0,"Release of 113,430 ordinary shares from escrow",1,02227794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227794
+WTC,2020-04-30,16:49,0,"Release of 2,719 ordinary shares from escrow",1,02230776,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02230776
+WTC,2020-05-04,16:19,0,Change in substantial holding,6,02232038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02232038
+WTC,2020-05-06,17:18,0,Change in substantial holding,16,02232923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02232923
+WTC,2020-05-07,16:46,0,Appendix 3G,12,02233373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02233373
+WTC,2020-05-07,16:48,0,Appendix 2A,15,02233375,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02233375
+WTC,2020-05-11,16:40,0,Proposed issue of Securities - WTC,5,02234236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234236
+WTC,2020-05-12,16:32,0,Appendix 2A,15,02234671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234671
+WTC,2020-05-28,08:35,0,"WTC appoints independent Non-Exec Director, Arlene Tansey",2,02239160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239160
+WTC,2020-05-28,09:19,1,WTC updates acquisition earnout arrangements,3,02239218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239218
+WTC,2020-05-28,09:27,0,Proposed issue of Securities - WTC,5,02239235,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239235
+WTC,2020-05-28,13:11,0,Notice under section 708A(5)(e),1,02239375,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239375
+WTC,2020-05-28,13:23,0,Appendix 2A,15,02239381,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239381
+WTC,2020-05-29,16:37,0,"Release of 3,474 ordinary shares from escrow",1,02239962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02239962
+WTC,2020-06-01,16:39,0,Change in substantial holding,2,02240518,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240518
+WTC,2020-06-03,16:21,0,Initial Director's Interest Notice,2,02241350,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241350
+WTC,2020-06-11,17:03,0,Change of Director's Interest Notice,2,02243776,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02243776
+WTC,2020-06-29,16:31,0,Change of Director's Interest Notice,4,02249226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02249226
+WTC,2020-06-30,08:54,0,"WTC CEO sale of 2.4m shares, retains control of 151m shares",4,02249425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02249425
+WTC,2020-06-30,08:57,0,Change of Director's Interest Notice,4,02249430,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02249430
+WTC,2020-07-03,16:27,0,"Release of 21,025 ordinary shares from escrow",1,02251576,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02251576
+WTC,2020-07-07,16:27,0,Appendix 3G,12,02252640,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252640
+WTC,2020-07-08,09:16,0,WTC completion of earnout renegotiations,1,02252894,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252894
+WTC,2020-07-08,09:22,0,Proposed issue of Securities - WTC,5,02252904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252904
+WTC,2020-07-08,16:31,0,Appendix 2A,15,02253156,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253156
+WTC,2020-07-09,17:37,0,Change in substantial holding,6,02253637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253637
+WTC,2020-08-19,08:51,1,WTC FY20 Appendix 4E and financial report,103,02268460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268460
+WTC,2020-08-19,08:52,0,Dividend/Distribution - WTC,6,02268464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268464
+WTC,2020-08-19,08:55,1,"WTC continued strong growth, revenue up 23%, EBITDA up 17%",7,02268469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268469
+WTC,2020-08-19,09:06,1,WTC FY20 Results investor presentation,44,02268485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02268485
+WTC,2020-08-20,16:41,0,Appendix 3G,12,02269482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02269482
+WTC,2020-08-26,08:00,0,Change in substantial holding,6,02271561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02271561
+WTC,2020-08-31,16:30,0,Change of Director's Interest Notices,4,02275105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02275105
+WTC,2020-09-03,09:25,0,Change of Director's Interest Notices,6,02276784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276784
+WTC,2020-09-03,09:29,0,Change in substantial holding,19,02276796,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276796
+WTC,2020-09-09,08:17,0,Change in substantial holding,35,02278725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02278725
+WTC,2020-09-10,16:37,0,Change of Director's Interest Notices,4,02279631,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279631
+WTC,2020-09-10,16:41,0,Update - Dividend/Distribution - WTC,6,02279635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279635
+WTC,2020-09-16,16:35,0,Update - Dividend/Distribution - WTC,6,02281675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02281675
+WTC,2020-09-17,16:34,0,Change of Director's Interest Notices,4,02282169,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02282169
+WTC,2020-09-23,19:07,0,Change in substantial holding,12,02284501,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284501
+WTC,2020-09-24,16:44,0,Change of Director's Interest Notices,4,02284994,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284994
+WTC,2020-10-01,16:37,0,Change of Director's Interest Notices,4,02288797,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02288797
+WTC,2020-10-01,16:41,0,Appendix 2A,15,02288802,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02288802
+WTC,2020-10-06,16:28,0,Change of Director's Interest Notice,2,02290437,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02290437
+WTC,2020-10-08,16:51,0,Change of Director's Interest Notices,4,02291641,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02291641
+WTC,2020-10-15,08:54,0,WiseTech Global annual report,141,02294004,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294004
+WTC,2020-10-15,08:55,0,Appendix 4G,12,02294005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294005
+WTC,2020-10-15,16:38,0,Change of Director's Interest Notices,4,02294334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294334
+WTC,2020-10-21,17:02,0,Notice of Annual General Meeting/Proxy Form,15,02296889,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02296889
+WTC,2020-10-21,17:05,0,Letter to Shareholders,7,02296895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02296895
+WTC,2020-10-22,16:34,0,Change of Director's Interest Notices,4,02297552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02297552
+WTC,2020-10-29,16:37,0,Change of Director's Interest Notices,4,02301583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02301583
+WTC,2020-11-05,16:41,0,Change of Director's Interest Notices,4,02305325,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305325
+WTC,2020-11-05,16:43,0,Change in substantial holding,5,02305328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305328
+WTC,2020-11-05,16:44,0,Appendix 3G,12,02305332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305332
+WTC,2020-11-06,08:54,1,OFX: Strategic Alliance with WiseTech Global,2,02305535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305535
+WTC,2020-11-12,16:42,0,Change of Director's Interest Notices,4,02308120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02308120
+WTC,2020-11-12,16:45,0,"Release of 2,260 ordinary shares from escrow",1,02308121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02308121
+WTC,2020-11-19,16:52,0,Change of Director's Interest Notices,4,02311158,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02311158
+WTC,2020-11-26,08:25,1,"WTC AGM, Chair and CEO addresses",31,02313893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02313893
+WTC,2020-11-26,14:12,0,Results of Meeting,2,02314280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02314280
+WTC,2020-12-03,08:29,0,WTC Digital Investor Day 2020,117,02317656,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317656
+WTC,2020-12-03,16:41,0,Change of Director's Interest Notices,4,02318038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02318038
+WTC,2020-12-08,16:35,0,Appendix 3G,12,02319822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02319822
+WTC,2020-12-08,16:38,0,Change of Director's Interest Notice (x4),8,02319824,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02319824
+WTC,2020-12-10,16:30,0,Appendix 3G,12,02320827,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02320827
+WTC,2020-12-10,16:31,0,Change of Director's Interest Notices,4,02320830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02320830
+WTC,2020-12-17,16:43,0,Change of Director's Interest Notices,4,02323830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02323830
+WTC,2020-12-24,14:10,0,Change of Director's Interest Notices,4,02326774,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02326774
+WTC,2021-01-04,16:35,0,Change of Director's Interest Notice,2,02327995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02327995
+WTC,2021-01-13,16:29,0,Key dates,2,02330421,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02330421
+WTC,2021-01-20,16:35,0,Appendix 2A,15,02332211,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02332211
+WTC,2021-01-20,16:36,0,"Release of 119,356 ordinary shares from escrow",1,02332213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02332213
+WTC,2021-02-04,16:33,0,Appendix 3G,12,02338039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02338039
+WTC,2021-02-04,16:35,0,Proposed issue of Securities - WTC,5,02338042,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02338042
+WTC,2021-02-05,16:32,0,Appendix 2A,15,02338471,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02338471
+WTC,2021-02-24,08:33,1,WTC 1H21 Appendix 4D and financial statements,31,02345270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345270
+WTC,2021-02-24,08:37,0,Dividend/Distribution - WTC,6,02345283,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345283
+WTC,2021-02-24,08:42,1,"WTC 1H21 revenue up 16%, EBITDA up 43%",8,02345305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345305
+WTC,2021-02-24,08:46,1,WTC 1H21 Results investor presentation,39,02345335,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345335
+WTC,2021-02-25,16:32,0,Appendix 2A,15,02346769,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346769
+WTC,2021-02-25,16:38,0,Change of Director's Interest Notice (x4),10,02346786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02346786
+WTC,2021-03-16,16:42,0,Update - Dividend/Distribution - WTC,6,02354274,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354274
+WTC,2021-03-24,16:38,0,Update - Dividend/Distribution - WTC,6,02357054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357054
+WTC,2021-03-24,16:40,0,"Release of 47,367 ordinary shares from escrow",1,02357055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357055
+WTC,2021-04-08,16:37,0,Appendix 2A,15,02361752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02361752
+WTC,2021-04-12,16:47,0,Change of Director's Interest Notice,3,02362706,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02362706
+WTC,2021-04-16,18:04,0,Change in substantial holding,6,02364445,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02364445
+WTC,2021-04-19,16:37,0,Notice of Founder/CEO trading program recommencement,2,02364880,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02364880
+WTC,2021-04-19,16:37,0,Change of Director's Interest Notice,2,02364881,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02364881
+WTC,2021-04-20,08:21,0,Change in substantial holding,59,02364956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02364956
+WTC,2021-04-22,17:36,0,Appendix 3G,12,02366208,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02366208
+WTC,2021-04-22,17:39,0,"Conversion of 2,972 unquoted securities",1,02366209,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02366209
+WTC,2021-04-26,16:37,0,Change of Director's Interest Notice,2,02367123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367123
+WTC,2021-04-26,16:41,0,"Release of 12,460 ordinary shares from escrow",1,02367126,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367126
+WTC,2021-04-30,16:34,0,Change in substantial holding,5,02369985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02369985
+WTC,2021-04-30,16:36,0,Change of Director's Interest Notice,2,02369991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02369991
+WTC,2021-05-04,08:25,0,WiseTech Global Investor Conference,15,02370907,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02370907
+WTC,2021-05-05,17:29,0,Ceasing to be a substantial holder,3,02371758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371758
+WTC,2021-05-06,16:35,0,"Conversion of 2,531 unquoted securities",1,02372273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02372273
+WTC,2021-05-07,16:43,0,Change of Director's Interest Notice,2,02372772,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02372772
+WTC,2021-05-10,17:13,0,Ceasing to be a substantial holder,6,02373263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02373263
+WTC,2021-05-14,16:30,0,Change of Director's Interest Notice,2,02374900,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02374900
+WTC,2021-05-20,16:38,0,"Release of 2,046,552 ordinary shares from escrow",1,02376649,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02376649
+WTC,2021-05-20,16:41,0,"Conversion of 11,192 unquoted securities",1,02376650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02376650
+WTC,2021-05-21,16:36,0,Change of Director's Interest Notice,2,02377053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02377053
+WTC,2021-05-28,16:37,0,Change of Director's Interest Notice,2,02379515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02379515
+WTC,2021-06-03,16:38,0,"Conversion of 5,586 unquoted securities",1,02381592,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381592
+WTC,2021-06-04,16:32,0,Change of Director's Interest Notice,2,02382034,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02382034
+WTC,2021-06-11,16:35,0,Notification regarding unquoted securities - WTC,7,02384129,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02384129
+WTC,2021-06-11,16:38,0,Change of Director's Interest Notice,2,02384134,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02384134
+WTC,2021-06-18,16:35,0,Change of Director's Interest Notice,2,02386010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02386010
+WTC,2021-06-25,16:37,0,"Release of 470,357 ordinary shares from escrow",1,02388255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02388255
+WTC,2021-06-25,16:40,0,Change of Director's Interest Notice,2,02388260,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02388260
+WTC,2021-07-02,16:31,0,Change of Director's Interest Notice,2,02391511,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02391511
+WTC,2021-07-02,18:28,0,Becoming a substantial holder,14,02391613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02391613
+WTC,2021-07-05,17:30,0,Becoming a substantial holder from MUFG,518,02392133,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02392133
+WTC,2021-07-06,17:14,0,Ceasing to be a substantial holder,4,02392677,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02392677
+WTC,2021-07-07,17:31,0,Ceasing to be a substantial holder from MUFG,31,02393219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02393219
+WTC,2021-07-08,16:45,0,Notification regarding unquoted securities - WTC,6,02393605,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02393605
+WTC,2021-07-08,16:49,0,Notification regarding unquoted securities - WTC,6,02393606,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02393606
+WTC,2021-07-08,16:53,0,Notification of cessation of securities - WTC,4,02393608,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02393608
+WTC,2021-07-09,09:36,0,Application for quotation of securities - WTC,6,02393776,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02393776
+WTC,2021-07-14,16:39,0,Notification regarding unquoted securities - WTC,6,02395418,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02395418
+WTC,2021-08-25,08:30,1,WTC FY21 Appendix 4E and financial report,99,02411542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411542
+WTC,2021-08-25,08:32,0,Dividend/Distribution - WTC,6,02411548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411548
+WTC,2021-08-25,08:35,1,"WTC CargoWise revenue up 31% (ex FX), strong momentum",6,02411560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411560
+WTC,2021-08-25,08:38,1,WTC FY21 Results investor presentation,43,02411572,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411572
+WTC,2021-08-25,11:58,1,Pause in Trading,1,02411913,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411913
+WTC,2021-08-25,13:09,1,Response to ASX Price and Volume Query,4,02411956,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411956
+WTC,2021-08-26,16:40,0,Application for quotation of securities - WTC,7,02412963,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02412963
+WTC,2021-08-27,16:40,0,Notification regarding unquoted securities - WTC,7,02413872,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02413872
+WTC,2021-08-31,16:39,0,Change of Director's Interest Notice (x4),11,02415680,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02415680
+WTC,2021-08-31,16:45,0,Notification regarding unquoted securities - WTC,6,02415694,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02415694
+WTC,2021-09-03,16:34,0,Notice of Founder/CEO trading program recommencement,2,02417659,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417659
+WTC,2021-09-03,16:34,0,Change of Director's Interest Notice,2,02417660,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417660
+WTC,2021-09-10,16:39,0,Change of Director's Interest Notice,2,02420263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02420263
+WTC,2021-09-14,16:37,0,Update - Dividend/Distribution - WTC,6,02421392,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421392
+WTC,2021-09-17,16:40,0,Change of Director's Interest Notice,2,02423048,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02423048
+WTC,2021-09-22,16:43,0,Update - Dividend/Distribution - WTC,6,02424731,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02424731
+WTC,2021-09-24,16:35,0,Change of Director's Interest Notice,2,02426080,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02426080
+WTC,2021-10-01,16:37,0,Change of Director's Interest Notice,2,02430278,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02430278
+WTC,2021-10-07,16:42,0,Application for quotation of securities - WTC,6,02432786,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02432786
+WTC,2021-10-08,16:39,0,Change of Director's Interest Notice,2,02433420,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02433420
+WTC,2021-10-08,16:42,0,Notification regarding unquoted securities - WTC,6,02433424,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02433424
+WTC,2021-10-08,16:43,0,Notification regarding unquoted securities - WTC,6,02433425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02433425
+WTC,2021-10-08,16:45,0,Notification of cessation of securities - WTC,5,02433428,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02433428
+WTC,2021-10-11,16:35,0,Change of Director's Interest Notice,3,02434029,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02434029
+WTC,2021-10-13,16:32,0,WiseTech Global Annual Report 2021,161,02435180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02435180
+WTC,2021-10-13,16:32,0,Appendix 4G,14,02435181,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02435181
+WTC,2021-10-14,16:39,0,Notice of Annual General Meeting/Proxy Form,11,02435823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02435823
+WTC,2021-10-14,16:40,0,Letter to Shareholders,8,02435824,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02435824
+WTC,2021-10-15,16:37,0,Change of Director's Interest Notice,2,02436478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02436478
+WTC,2021-10-15,16:39,0,Notification regarding unquoted securities - WTC,6,02436480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02436480
+WTC,2021-10-20,17:20,0,Proposed issue of securities - WTC,5,02438460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438460
+WTC,2021-10-22,16:31,0,Change of Director's Interest Notice,2,02439895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02439895
+WTC,2021-10-26,08:57,0,WTC appoints two independent Non-Executive Directors,2,02441078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02441078
+WTC,2021-10-29,08:58,0,Proposed issue of securities - WTC,5,02443926,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02443926
+WTC,2021-10-29,16:35,0,Change of Director's Interest Notice,2,02444930,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02444930
+WTC,2021-11-01,09:17,0,Application for quotation of securities - WTC,6,02445569,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02445569
+WTC,2021-11-02,16:49,0,Application for quotation of securities - WTC,6,02446477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02446477
+WTC,2021-11-02,16:51,0,WiseTech Global Amended Securities Trading Policy,6,02446479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02446479
+WTC,2021-11-05,16:33,0,Change of Director's Interest Notice,2,02448351,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02448351
+WTC,2021-11-12,16:41,0,Change in substantial holding,5,02451630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451630
+WTC,2021-11-12,16:43,0,Change of Director's Interest Notice,2,02451632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451632
+WTC,2021-11-19,08:41,0,2021 AGM Chair and CEO addresses,30,02454528,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02454528
+WTC,2021-11-19,14:38,0,Results of Meeting,2,02454854,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02454854
+WTC,2021-11-19,15:32,0,Amended Constitution,45,02454883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02454883
+WTC,2021-11-19,16:32,0,Change of Director's Interest Notice,2,02454951,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02454951
+WTC,2021-11-25,16:40,0,Application for quotation of securities - WTC,6,02457871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02457871
+WTC,2021-11-26,16:48,0,Change of Director's Interest Notice,2,02458596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02458596
+WTC,2021-11-26,16:51,0,Notification regarding unquoted securities - WTC,6,02458602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02458602
+WTC,2021-12-01,16:42,0,Notification regarding unquoted securities - WTC,7,02461047,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461047
+WTC,2021-12-01,16:46,0,Change of Director's Interest Notice (x4),11,02461058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461058
+WTC,2021-12-01,16:49,0,Application for quotation of securities - WTC,6,02461064,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02461064
+WTC,2021-12-03,16:39,0,Change of Director's Interest Notice,2,02462307,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02462307
+WTC,2021-12-06,16:33,0,Initial Director's Interest Notices (x2),4,02463009,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02463009
+WTC,2021-12-10,16:36,0,Change of Director's Interest Notice,2,02465406,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02465406
+WTC,2021-12-16,08:36,0,Proposed issue of securities - WTC,5,02467458,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02467458
+WTC,2021-12-17,08:19,0,Key dates,1,02468092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02468092
+WTC,2021-12-17,08:21,0,Application for quotation of securities - WTC,6,02468110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02468110
+WTC,2021-12-17,16:48,0,Change of Director's Interest Notice (x2),5,02468624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02468624
+WTC,2021-12-23,09:17,0,Notice of Founder/CEO cash settled equity swap transaction,4,02470752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02470752
+WTC,2021-12-24,14:58,0,Change in substantial holding,4,02471621,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02471621
+WTC,2021-12-24,15:00,0,Change of Director's Interest Notice (x3),6,02471625,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02471625
+WTC,2021-12-24,15:04,0,Notification regarding unquoted securities - WTC,7,02471633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02471633
+WTC,2022-01-04,17:01,0,Change of Director's Interest Notice,2,02472886,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02472886
+WTC,2022-01-06,16:47,0,Notification regarding unquoted securities - WTC,6,02473534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02473534
+WTC,2022-01-06,16:47,0,Notification regarding unquoted securities - WTC,6,02473535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02473535
+WTC,2022-01-06,16:50,0,Notification of cessation of securities - WTC,5,02473537,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02473537
+WTC,2022-01-06,16:52,0,Notification regarding unquoted securities - WTC,6,02473539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02473539
+WTC,2022-01-06,16:53,0,"Release of 34,328 ordinary shares from escrow",1,02473540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02473540
+WTC,2022-01-25,16:47,0,Notification regarding unquoted securities - WTC,6,02478925,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478925
+WTC,2022-02-23,08:26,1,WTC 1H22 Appendix 4D and financial report,30,02490055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490055
+WTC,2022-02-23,08:30,0,Dividend/Distribution - WTC,6,02490074,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490074
+WTC,2022-02-23,08:38,1,CargoWise revenue up 33% ex FX - continued business momentum,6,02490088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490088
+WTC,2022-02-23,08:44,1,WTC 1H22 Results investor presentation,39,02490106,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490106
+WTC,2022-02-24,16:46,0,Application for quotation of securities - WTC,7,02491486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02491486
+WTC,2022-02-24,16:50,0,Change of Director's Interest Notice (x4),11,02491493,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02491493
+WTC,2022-02-28,16:36,0,Change of Director's Interest Notice,2,02493459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02493459
+WTC,2022-03-15,16:34,0,Update - Dividend/Distribution - WTC,6,02499334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02499334
+WTC,2022-03-23,16:36,0,Update - Dividend/Distribution - WTC,6,02502135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02502135
+WTC,2022-03-25,16:52,0,Change of Director's Interest Notice,2,02503110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02503110
+WTC,2022-04-01,16:41,0,Change of Director's Interest Notice,2,02505924,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02505924
+WTC,2022-04-06,08:27,0,Becoming a substantial holder,29,02507273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02507273
+WTC,2022-04-07,08:21,0,Becoming a substantial holder,9,02507890,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02507890
+WTC,2022-04-08,16:55,0,Application for quotation of securities - WTC,6,02508909,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508909
+WTC,2022-04-08,16:55,0,Change of Director's Interest Notice,2,02508910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508910
+WTC,2022-04-08,16:59,0,Notification regarding unquoted securities - WTC,7,02508916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508916
+WTC,2022-04-08,17:03,0,Notification regarding unquoted securities - WTC,6,02508919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508919
+WTC,2022-04-08,17:06,0,Notification of cessation of securities - WTC,5,02508921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508921
+WTC,2022-04-11,16:21,0,Change of Director's Interest Notice,3,02509435,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02509435
+WTC,2022-04-14,16:31,0,Change of Director's Interest Notice,2,02510921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02510921
+WTC,2022-04-22,16:50,0,Change of Director's Interest Notice,2,02512922,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02512922
+WTC,2022-04-29,16:55,0,Change of Director's Interest Notice,2,02516371,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02516371
+WTC,2022-05-06,16:53,0,Notification regarding unquoted securities - WTC,7,02519310,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02519310
+WTC,2022-05-06,16:56,0,Change of Director's Interest Notice,2,02519311,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02519311
+WTC,2022-05-13,16:53,0,Change of Director's Interest Notice,2,02521573,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02521573
+WTC,2022-05-20,16:52,0,Change of Director's Interest Notice,2,02523609,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02523609
+WTC,2022-05-27,16:56,0,Change of Director's Interest Notice,2,02525991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02525991
+WTC,2022-06-03,16:49,0,Change of Director's Interest Notice,2,02528520,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02528520
+WTC,2022-06-10,17:00,0,Change of Director's Interest Notices,4,02530916,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02530916
+WTC,2022-06-17,16:57,0,Change of Director's Interest Notice (x3),6,02532871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02532871
+WTC,2022-06-24,17:27,0,Change of Director's Interest Notice (x2),4,02535155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02535155
+WTC,2022-07-01,17:14,0,Change of Director's Interest Notice (x3),6,02537848,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02537848
+WTC,2022-07-01,17:16,0,"Release of 21,081 ordinary shares from escrow",1,02537852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02537852
+WTC,2022-07-05,16:45,0,Notification regarding unquoted securities - WTC,6,02538996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538996
+WTC,2022-07-05,16:49,0,Notification regarding unquoted securities - WTC,7,02538998,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02538998
+WTC,2022-07-05,16:51,0,Notification of cessation of securities - WTC,5,02539000,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02539000
+WTC,2022-07-07,16:35,0,Notification regarding unquoted securities - WTC,6,02539941,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02539941
+WTC,2022-07-15,08:21,1,WiseTech Global upgrades FY22 guidance,2,02542337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02542337
+WTC,2022-07-15,16:59,0,Application for quotation of securities - WTC,6,02542587,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02542587
+WTC,2022-07-15,17:03,0,Application for quotation of securities - WTC,6,02542594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02542594
+WTC,2022-08-24,08:20,1,WiseTech Global FY22 Appendix 4E and financial report,101,02557092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557092
+WTC,2022-08-24,08:20,0,Dividend/Distribution - WTC,6,02557094,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557094
+WTC,2022-08-24,08:23,1,WiseTech delivers strong FY22 performance and growth outlook,6,02557103,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557103
+WTC,2022-08-24,08:32,1,WiseTech Global FY22 results investor presentation,41,02557131,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557131
+WTC,2022-08-24,16:37,0,Notification regarding unquoted securities - WTC,7,02557628,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02557628
+WTC,2022-08-25,16:34,0,Application for quotation of securities - WTC,7,02558555,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02558555
+WTC,2022-08-25,16:42,0,Notification regarding unquoted securities - WTC,6,02558564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02558564
+WTC,2022-08-30,15:13,0,Response to media speculation,1,02561065,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561065
+WTC,2022-08-30,16:40,0,Change of Director's Interest Notice (x5),13,02561138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561138
+WTC,2022-08-30,16:44,0,Notification regarding unquoted securities - WTC,6,02561142,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02561142
+WTC,2022-09-01,16:38,0,Notification regarding unquoted securities - WTC,7,02563043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02563043
+WTC,2022-09-01,16:40,0,Change of Director's Interest Notice (x4),11,02563044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02563044
+WTC,2022-09-08,08:47,0,WiseTech Global investor conference presentation,22,02565644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02565644
+WTC,2022-09-09,18:07,0,Change in substantial holding,6,02566564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02566564
+WTC,2022-09-09,18:09,0,Change of Director's Interest Notice,2,02566566,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02566566
+WTC,2022-09-13,08:22,0,Proposed issue of securities - WTC,5,02567195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567195
+WTC,2022-09-13,09:08,0,Update - Dividend/Distribution - WTC,6,02567263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567263
+WTC,2022-09-14,08:13,0,Application for quotation of securities - WTC,6,02567758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02567758
+WTC,2022-09-16,16:52,0,Change of Director's Interest Notice,2,02569292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569292
+WTC,2022-09-21,16:43,0,Update - Dividend/Distribution - WTC,6,02571178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571178
+WTC,2022-09-23,16:56,0,Change of Director's Interest Notice,2,02571971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02571971
+WTC,2022-09-30,16:51,0,Change of Director's Interest Notice,2,02575945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02575945
+WTC,2022-10-07,16:35,0,Application for quotation of securities - WTC,6,02579542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02579542
+WTC,2022-10-07,16:37,0,Change of Director's Interest Notice,2,02579545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02579545
+WTC,2022-10-10,16:32,0,Change of Director's Interest Notice,3,02580231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580231
+WTC,2022-10-10,16:38,0,Notification regarding unquoted securities - WTC,7,02580235,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580235
+WTC,2022-10-10,16:40,0,Notification regarding unquoted securities - WTC,6,02580236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580236
+WTC,2022-10-10,16:42,0,Notification of cessation of securities - WTC,5,02580238,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580238
+WTC,2022-10-14,16:41,0,Change of Director's Interest Notice,2,02582683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582683
+WTC,2022-10-18,16:38,0,WiseTech Global Annual Report 2022,163,02584069,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584069
+WTC,2022-10-18,16:38,0,Appendix 4G,14,02584070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584070
+WTC,2022-10-18,16:39,0,Notice of Annual General Meeting/Proxy Form,15,02584071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584071
+WTC,2022-10-18,16:39,0,Letter to Shareholders,8,02584073,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584073
+WTC,2022-10-21,08:27,0,Board Retirements,1,02585546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02585546
+WTC,2022-10-21,16:46,0,Change of Director's Interest Notice,2,02586119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02586119
+WTC,2022-10-21,16:52,0,"Release of 14,998 ordinary shares from escrow",1,02586128,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02586128
+WTC,2022-10-28,16:51,0,Change of Director's Interest Notice,2,02590476,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02590476
+WTC,2022-11-04,16:54,0,Change of Director's Interest Notice,2,02594293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594293
+WTC,2022-11-11,16:47,0,Change of Director's Interest Notice,2,02597213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02597213
+WTC,2022-11-11,16:48,0,"Release of 87,338 ordinary shares from escrow",1,02597216,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02597216
+WTC,2022-11-18,16:50,0,Change of Director's Interest Notice,2,02600290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02600290
+WTC,2022-11-23,09:19,0,2022 AGM Chair and CEO addresses,32,02601877,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02601877
+WTC,2022-11-23,13:34,0,Results of Meeting,2,02602124,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602124
+WTC,2022-11-23,16:37,0,Final Director's Interest Notices (x2),4,02602273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02602273
+WTC,2022-11-24,16:45,0,Notification of cessation of securities - WTC,4,02603032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02603032
+WTC,2022-11-24,16:49,0,Application for quotation of securities - WTC,7,02603039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02603039
+WTC,2022-11-25,16:49,0,Change of Director's Interest Notice,2,02603822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02603822
+WTC,2022-12-02,16:46,0,Change of Director's Interest Notice,2,02607830,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02607830
+WTC,2022-12-09,16:45,0,Change of Director's Interest Notice,2,02610889,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02610889
+WTC,2022-12-16,09:38,0,Key dates,1,02613422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02613422
+WTC,2023-01-05,16:34,0,Notification regarding unquoted securities - WTC,6,02618850,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618850
+WTC,2023-01-05,16:35,0,Notification regarding unquoted securities - WTC,6,02618851,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618851
+WTC,2023-01-05,16:37,0,Notification of cessation of securities - WTC,4,02618853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02618853
+WTC,2023-01-25,08:25,1,WiseTech acquires leading landside logistics platform Envase,2,02623854,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02623854
+WTC,2023-01-25,08:25,0,Proposed issue of securities - WTC,5,02623855,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02623855
+WTC,2023-02-02,16:22,0,Application for quotation of securities - WTC,6,02627534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02627534
+WTC,2023-02-06,16:33,0,Notification regarding unquoted securities - WTC,6,02628542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02628542
+WTC,2023-02-17,09:10,1,WiseTech Global acquires Blume Global,2,02632571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02632571
+WTC,2023-02-17,09:15,0,Proposed issue of securities - WTC,5,02632578,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02632578
+WTC,2023-02-20,16:35,0,Application for quotation of securities - WTC,6,02633399,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633399
+WTC,2023-02-20,16:37,0,Application for quotation of securities - WTC,6,02633403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633403
+WTC,2023-02-22,08:18,1,WTC 1H23 Appendix 4D and financial report,33,02634184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634184
+WTC,2023-02-22,08:18,0,Dividend/Distribution - WTC,6,02634185,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634185
+WTC,2023-02-22,08:20,1,WiseTech delivers strong growth and margin expansion,5,02634192,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634192
+WTC,2023-02-22,08:27,1,WTC 1H23 Results investor presentation,46,02634219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634219
+WTC,2023-02-23,16:31,0,Application for quotation of securities - WTC,7,02635443,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02635443
+WTC,2023-02-23,16:36,0,Change of Director's Interest Notice (x3),9,02635446,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02635446
+WTC,2023-03-03,16:36,0,Change of Director's Interest Notice,2,02639763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02639763
+WTC,2023-03-10,16:53,0,Change of Director's Interest Notice,2,02642346,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02642346
+WTC,2023-03-14,09:48,0,Update - Dividend/Distribution - WTC,6,02643166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02643166
+WTC,2023-03-17,16:46,0,Change of Director's Interest Notice,2,02645263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645263
+WTC,2023-03-22,16:35,0,Update - Dividend/Distribution - WTC,6,02646637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02646637
+WTC,2023-03-24,16:49,0,Change of Director's Interest Notice,2,02647590,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02647590
+WTC,2023-04-04,16:36,0,Application for quotation of securities - WTC,6,02651417,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651417
+WTC,2023-04-04,17:19,0,Change in substantial holding,5,02651438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651438
+WTC,2023-04-06,08:49,0,Ceasing to be a substantial holder,8,02652206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652206
+WTC,2023-04-06,16:34,0,Application for quotation of securities - WTC,6,02652599,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652599
+WTC,2023-04-06,16:36,0,Notification regarding unquoted securities - WTC,7,02652602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652602
+WTC,2023-04-06,16:39,0,Notification regarding unquoted securities - WTC,6,02652607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652607
+WTC,2023-04-06,16:41,0,Notification of cessation of securities - WTC,5,02652608,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652608
+WTC,2023-06-16,16:36,0,Change of Director's Interest Notice,3,02677058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02677058
+WTC,2023-07-03,16:40,0,"Release of 41,832 ordinary shares from escrow",1,02682663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02682663
+WTC,2023-07-03,16:42,0,Notification regarding unquoted securities - WTC,6,02682669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02682669
+WTC,2023-07-05,16:35,0,Notification regarding unquoted securities - WTC,6,02683745,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02683745
+WTC,2023-07-05,16:37,0,Notification regarding unquoted securities - WTC,6,02683747,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02683747
+WTC,2023-07-05,16:38,0,Notification of cessation of securities - WTC,5,02683751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02683751
+WTC,2023-07-20,16:41,0,Notification regarding unquoted securities - WTC,7,02688800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688800
+WTC,2023-08-23,08:25,1,WiseTech Global FY23 Appendix 4E and financial report,102,02700869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700869
+WTC,2023-08-23,08:25,0,Dividend/Distribution - WTC,6,02700870,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700870
+WTC,2023-08-23,08:26,1,WiseTech delivers strong financial performance and outlook,6,02700873,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700873
+WTC,2023-08-23,08:30,1,WiseTech Global FY23 results investor presentation,46,02700880,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02700880
+WTC,2023-08-23,16:35,0,Notification regarding unquoted securities - WTC,7,02701261,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02701261
+WTC,2023-08-24,16:38,0,Application for quotation of securities - WTC,7,02702161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02702161
+WTC,2023-08-24,16:42,0,Change of Director's Interest Notice (x3),9,02702164,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02702164
+WTC,2023-08-24,16:47,0,Notification regarding unquoted securities - WTC,6,02702170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02702170
+WTC,2023-08-29,16:36,0,Application for quotation of securities - WTC,6,02704501,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02704501
+WTC,2023-08-31,16:37,0,Notification regarding unquoted securities - WTC,7,02706362,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02706362
+WTC,2023-08-31,16:40,0,Change of Director's Interest Notice (x3),9,02706367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02706367
+WTC,2023-09-11,16:31,0,Update - Dividend/Distribution - WTC,6,02710549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02710549
+WTC,2023-09-12,17:23,0,Proposed issue of securities - WTC,5,02711147,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711147
+WTC,2023-09-13,16:38,0,Application for quotation of securities - WTC,6,02711624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02711624
+WTC,2023-09-18,08:39,0,Proposed issue of securities - WTC,5,02713006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02713006
+WTC,2023-09-20,16:29,0,Update - Dividend/Distribution - WTC,6,02714413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02714413
+WTC,2023-10-03,16:32,0,Application for quotation of securities - WTC,6,02720773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02720773
+WTC,2023-10-06,16:51,0,Application for quotation of securities - WTC,6,02722569,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02722569
+WTC,2023-10-09,16:40,0,Notification regarding unquoted securities - WTC,7,02723226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723226
+WTC,2023-10-09,16:42,0,Notification regarding unquoted securities - WTC,6,02723229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723229
+WTC,2023-10-09,16:44,0,Notification of cessation of securities - WTC,4,02723230,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723230
+WTC,2023-10-12,16:41,0,WiseTech Global Annual Report 2023,165,02724866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02724866
+WTC,2023-10-12,16:43,0,Appendix 4G,14,02724868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02724868
+WTC,2023-10-17,16:27,0,Notice of Annual General Meeting/Proxy Form,15,02726683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726683
+WTC,2023-10-17,16:28,0,Letter to Shareholders,8,02726685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726685
+WTC,2023-11-24,08:45,0,WiseTech Chair succession,2,02745100,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745100
+WTC,2023-11-24,08:47,0,2023 AGM Chair and CEO addresses,28,02745105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745105
+WTC,2023-11-24,11:59,0,Results of Meeting,2,02745311,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745311
+WTC,2023-11-24,12:03,0,Amended Constitution,55,02745315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745315
+WTC,2023-11-27,08:37,0,Notification regarding unquoted securities - WTC,6,02745765,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745765
+WTC,2023-11-27,08:41,0,Change of Director's Interest Notice,3,02745768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02745768
+WTC,2023-11-29,16:38,0,Key dates,1,02747773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02747773
+WTC,2023-12-19,08:33,0,WTC appoints additional independent Non-Executive Directors,2,02756074,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02756074
+WTC,2023-12-20,16:35,0,Application for quotation of securities - WTC,6,02757003,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02757003
+WTC,2024-01-04,16:29,0,Notification regarding unquoted securities - WTC,6,02760548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02760548
+WTC,2024-01-04,16:34,0,Notification regarding unquoted securities - WTC,6,02760550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02760550
+WTC,2024-01-04,16:37,0,Notification of cessation of securities - WTC,5,02760554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02760554
+WTC,2024-01-23,08:42,0,"Release of 1,799,551 ordinary shares from escrow",1,02765136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02765136
+WTC,2024-02-01,16:33,0,Initial Director's Interest Notice (x2),4,02769046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02769046
+WTC,2024-02-01,16:35,0,Application for quotation of securities - WTC,6,02769048,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02769048
+WTC,2024-02-08,16:34,0,"Release of 69,417 ordinary shares from escrow",1,02771285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02771285
+WTC,2024-02-21,08:26,1,WTC 1H24 Appendix 4D and financial report,34,02775332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02775332
+WTC,2024-02-21,08:26,0,Dividend/Distribution - WTC,5,02775333,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02775333
+WTC,2024-02-21,08:28,1,WiseTech delivers strong financial performance and outlook,5,02775339,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02775339
+WTC,2024-02-21,08:35,1,WTC 1H24 Results investor presentation,42,02775353,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02775353
+WTC,2024-02-22,16:35,0,Application for quotation of securities - WTC,7,02776491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776491
+WTC,2024-02-22,16:38,0,Change of Director's Interest Notice (x3),9,02776497,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776497
+WTC,2024-03-05,16:33,0,Application for quotation of securities - WTC,6,02781910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02781910
+WTC,2024-03-05,16:36,0,Update - Dividend/Distribution - WTC,5,02781914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02781914
+WTC,2024-03-12,16:34,0,Change of Director's Interest Notice,3,02784438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02784438
+WTC,2024-03-20,16:43,0,Update - Dividend/Distribution - WTC,5,02787634,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787634
+WTC,2024-03-20,16:47,0,"Release of 2,945,949 ordinary shares from escrow",1,02787637,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787637
+WTC,2024-03-26,16:39,0,Company Secretary resignation,1,02789547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789547
+WTC,2024-04-02,16:46,0,Final Director's Interest Notice,2,02791582,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791582
+WTC,2024-04-02,16:51,0,Application for quotation of securities - WTC,7,02791589,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791589
+WTC,2024-04-02,16:53,0,Notification of cessation of securities - WTC,4,02791592,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791592
+WTC,2024-04-03,08:35,0,Board retirement,1,02791795,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02791795
+WTC,2024-04-05,17:15,0,Application for quotation of securities - WTC,6,02793232,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793232
+WTC,2024-04-05,17:24,0,Notification regarding unquoted securities - WTC,7,02793237,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793237
+WTC,2024-04-05,17:25,0,Notification regarding unquoted securities - WTC,5,02793239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793239
+WTC,2024-04-05,17:30,0,Notification of cessation of securities - WTC,5,02793243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793243
+WTC,2024-04-11,16:36,0,Final Director's Interest Notice,2,02795157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795157
+WTC,2024-04-11,16:40,0,Application for quotation of securities - WTC,7,02795161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795161
+WTC,2024-04-11,16:42,0,Notification of cessation of securities - WTC,4,02795163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795163
+WTC,2024-04-19,18:38,0,Change of Director's Interest Notice (x2),5,02798092,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798092
+WTC,2024-04-24,17:21,0,Change of Director's Interest Notice,3,02799695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02799695
+WTC,2024-04-26,18:40,0,Change of Director's Interest Notice (x2),5,02800318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02800318
+WTC,2024-05-03,18:36,0,Change of Director's Interest Notice (x2),5,02803959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02803959
+WTC,2024-05-10,18:39,0,Change of Director's Interest Notice (x2),5,02806461,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02806461
+WTC,2024-05-17,18:36,0,Change of Director's Interest Notice (x2),5,02808717,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808717
+WTC,2024-05-24,18:47,0,Change of Director's Interest Notice (x2),5,02811186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02811186
+WTC,2024-05-31,18:34,0,Change of Director's Interest Notice (x2),5,02813770,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813770
+WTC,2024-06-07,17:10,1,S&P DJI Announces June 2024 Quarterly Rebalance,3,02816288,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02816288
+WTC,2024-06-07,18:40,0,Change of Director's Interest Notice (x2),5,02816326,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02816326
+WTC,2024-06-14,18:35,0,Change of Director's Interest Notice (x2),5,02818303,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02818303
+WTC,2024-06-17,18:07,0,Change in substantial holding,4,02818788,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02818788
+WTC,2024-06-21,18:33,0,Change of Director's Interest Notice (x2),5,02820672,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02820672
+WTC,2024-06-24,16:34,0,Change of Director's Interest Notice,3,02821131,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02821131
+WTC,2024-06-28,18:46,0,Change of Director's Interest Notice (x2),5,02823279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02823279
+WTC,2024-07-05,16:34,0,Notification regarding unquoted securities - WTC,6,02826053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826053
+WTC,2024-07-05,16:37,0,Notification regarding unquoted securities - WTC,5,02826056,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826056
+WTC,2024-07-05,16:39,0,Notification of cessation of securities - WTC,5,02826057,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826057
+WTC,2024-07-05,16:41,0,Notification regarding unquoted securities - WTC,6,02826060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826060
+WTC,2024-07-19,17:00,0,Proposed issue of securities - WTC,5,02830482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02830482
+WTC,2024-07-22,08:33,0,Application for quotation of securities - WTC,6,02830631,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02830631
+WTC,2024-08-06,08:35,0,CFO Retirement,2,02836545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02836545
+WTC,2024-08-13,08:42,0,Application for quotation of securities - WTC,6,02838743,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838743
+WTC,2024-08-13,08:56,0,Update to key dates,1,02838761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838761
+WTC,2024-08-13,09:02,0,"Release of 3,334 ordinary shares from escrow",1,02838772,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838772
+WTC,2024-08-15,19:03,0,Becoming a substantial holder,8,02840066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840066
+WTC,2024-08-21,08:28,1,WiseTech Global FY24 Appendix 4E and financial report,110,02841794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02841794
+WTC,2024-08-21,08:32,0,Dividend/Distribution - WTC,5,02841804,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02841804
+WTC,2024-08-21,08:33,1,WiseTech delivers strong financial performance and outlook,5,02841806,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02841806
+WTC,2024-08-21,08:38,1,WiseTech Global FY24 results investor presentation,48,02841820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02841820
+WTC,2024-08-22,08:31,0,Application for quotation of securities - WTC,7,02842498,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842498
+WTC,2024-08-22,08:33,0,Change of Director's Interest Notice,3,02842508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842508
+WTC,2024-08-22,08:42,0,Notification regarding unquoted securities - WTC,6,02842538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842538
+WTC,2024-08-26,17:58,0,Update - Dividend/Distribution - WTC,5,02844270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844270
+WTC,2024-08-26,17:59,0,Notification regarding unquoted securities - WTC,6,02844274,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844274
+WTC,2024-08-30,18:34,0,Notification regarding unquoted securities - WTC,6,02848002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02848002
+WTC,2024-08-30,18:40,0,Notification regarding unquoted securities - WTC,6,02848007,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02848007
+WTC,2024-08-30,18:44,0,Change of Director's Interest Notice (x4),11,02848014,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02848014
+WTC,2024-09-02,08:44,0,Company appointments,1,02848196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02848196
+WTC,2024-09-06,18:35,0,Change of Director's Interest Notice (x2),5,02850972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02850972
+WTC,2024-09-13,18:34,0,Change of Director's Interest Notice (x2),5,02853683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02853683
+WTC,2024-09-18,09:02,0,Update - Dividend/Distribution - WTC,5,02855045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02855045
+WTC,2024-09-20,18:34,0,Change of Director's Interest Notice (x2),5,02856551,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856551
+WTC,2024-09-20,18:48,0,"Release of 445,769 ordinary shares from escrow",1,02856560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856560
+WTC,2024-09-26,08:24,0,Ceasing to be a substantial holder,5,02858463,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858463
+WTC,2024-09-27,18:38,0,Change of Director's Interest Notice (x2),5,02859980,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02859980
+WTC,2024-10-04,08:21,0,Application for quotation of securities - WTC,6,02863378,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02863378
+WTC,2024-10-04,18:42,0,Notification regarding unquoted securities - WTC,7,02864040,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864040
+WTC,2024-10-04,18:42,0,Notification regarding unquoted securities - WTC,5,02864042,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864042
+WTC,2024-10-04,18:42,0,Notification of cessation of securities - WTC,4,02864043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864043
+WTC,2024-10-04,18:47,0,Change of Director's Interest Notice (x2),5,02864046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864046
+WTC,2024-10-04,18:48,0,Change in substantial holding,4,02864047,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864047
+WTC,2024-10-10,16:34,0,WiseTech Global Annual Report 2024,171,02865996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865996
+WTC,2024-10-10,16:35,0,Appendix 4G,14,02865997,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865997
+WTC,2024-10-10,16:36,0,Notice of Annual General Meeting/Proxy Form,19,02865999,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02865999
+WTC,2024-10-10,16:42,0,Letter to Shareholders,7,02866002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02866002
+WTC,2024-10-10,20:09,0,Change of Director's Interest Notice (x2),5,02866086,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02866086
+WTC,2024-10-18,20:20,0,Change of Director's Interest Notice (x2),5,02869774,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869774
+WTC,2024-10-21,09:13,0,Response to Media Reports,1,02869974,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869974
+WTC,2024-10-24,16:36,1,Key Business Update,3,02872152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02872152
+WTC,2024-10-25,20:03,0,Notification regarding unquoted securities - WTC,6,02873061,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02873061
+WTC,2024-10-25,20:08,0,Final Director's Interest Notice,2,02873063,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02873063
+WTC,2024-11-13,09:57,0,Reports of potential Class Action,1,02881250,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02881250
+WTC,2024-11-15,08:36,0,Application for quotation of securities - WTC,6,02882298,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02882298
+WTC,2024-11-22,09:26,1,"2024 AGM Chair, Interim CEO addresses and Founder message",36,02885478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885478
+WTC,2024-11-22,09:26,1,Update to FY25 Guidance,2,02885479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885479
+WTC,2024-11-22,09:28,0,Update on Board Review,4,02885484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885484
+WTC,2024-11-22,14:42,0,Results of Meeting,2,02885769,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885769
+WTC,2024-11-22,16:28,0,Notification regarding unquoted securities - WTC,6,02885868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885868
+WTC,2024-11-22,16:32,0,Change of Director's Interest Notice,3,02885876,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02885876
+WTC,2024-11-29,18:53,0,Change of Director's Interest Notice,4,02889856,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02889856
+WTC,2024-12-03,10:30,0,Investor Day 2024,81,02890882,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02890882
+WTC,2024-12-06,10:45,0,Change of Director's Interest Notice,4,02892696,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02892696
+WTC,2024-12-09,13:19,0,Ceasing to be a substantial holder,17,02893431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02893431
+WTC,2024-12-10,08:24,0,Change in Functional and Presentational Currency,17,02893724,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02893724
+WTC,2024-12-10,08:24,0,"Release of 71,548 ordinary shares from escrow",1,02893727,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02893727
+WTC,2024-12-11,08:42,0,Change of Director's Interest Notice,3,02894342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02894342
+WTC,2024-12-11,15:54,0,Change of Director's Interest Notice,3,02894658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02894658
+WTC,2024-12-24,13:25,0,Change in substantial holding,4,02900120,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02900120
+WTC,2025-01-07,08:28,0,Proposed issue of securities - WTC,5,02902211,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02902211
+WTC,2025-01-13,16:44,0,Notification regarding unquoted securities - WTC,6,02903964,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903964
+WTC,2025-01-13,16:51,0,Notification regarding unquoted securities - WTC,5,02903967,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903967
+WTC,2025-01-13,16:57,0,Notification of cessation of securities - WTC,5,02903972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903972
+WTC,2025-01-20,16:41,0,Change of registry address,1,02905821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02905821
+WTC,2025-01-20,16:43,0,"Release of 38,516 ordinary shares from escrow",1,02905822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02905822
+WTC,2025-02-05,08:29,0,Key dates,1,02910964,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02910964
+WTC,2025-02-05,08:32,0,Notification regarding unquoted securities - WTC,6,02910969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02910969
+WTC,2025-02-10,09:21,0,Media commentary,1,02912438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02912438
+WTC,2025-02-17,16:22,0,"Release of 16,043 ordinary shares from escrow",1,02915079,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02915079
+WTC,2025-02-20,09:58,1,Pause in Trading,1,02916701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916701
+WTC,2025-02-20,10:32,1,Trading Halt,2,02916725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916725
+WTC,2025-02-21,08:17,0,Change in substantial holding,28,02916978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916978
+WTC,2025-02-24,08:45,1,WiseTech Board changes and guidance update,3,02917644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02917644
+WTC,2025-02-24,13:09,1,Response to ASX Aware Letter,9,02917900,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02917900
+WTC,2025-02-26,08:35,1,WTC 1H25 Appendix 4D and financial report,34,02918979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918979
+WTC,2025-02-26,08:35,0,Dividend/Distribution - WTC,5,02918981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918981
+WTC,2025-02-26,08:37,1,"WiseTech delivers strong 1H result, progress on 3P strategy",5,02918988,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918988
+WTC,2025-02-26,08:38,1,WTC 1H25 Results investor presentation,42,02918990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918990
+WTC,2025-02-26,09:44,1,New Board Update,2,02919218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919218
+WTC,2025-02-26,16:38,0,Final Director's Interest Notice (x4),8,02919446,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919446
+WTC,2025-02-26,16:41,0,Notification of cessation of securities - WTC,4,02919449,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919449
+WTC,2025-02-28,16:43,0,Initial Director's Interest Notice (x2),4,02921243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02921243
+WTC,2025-03-05,10:40,0,Update on compliance with ASX Listing Rules 12.7 and 12.8,2,02922725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922725
+WTC,2025-03-18,08:29,0,Update - Dividend/Distribution - WTC,6,02927497,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02927497
+WTC,2025-03-19,09:11,1,Update on Board Review,9,02928030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928030
+WTC,2025-03-26,08:25,0,Update - Dividend/Distribution - WTC,6,02930292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02930292
+WTC,2025-03-31,09:39,0,Update on Shareholder Engagement Survey,2,02931967,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02931967
+WTC,2025-03-31,09:43,0,Appointment of Independent Non-Executive Directors,3,02931979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02931979
+WTC,2025-04-01,08:27,0,Proposed issue of securities - WTC,5,02932536,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02932536
+WTC,2025-04-01,11:56,0,Application for quotation of securities - WTC,6,02932756,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02932756
+WTC,2025-04-03,08:31,0,Interim CEO Employment Agreement,2,02933744,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933744
+WTC,2025-04-04,16:39,0,Initial Director's Interest Notice (x2),4,02934646,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934646
+WTC,2025-04-04,16:40,0,Notification regarding unquoted securities - WTC,7,02934647,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934647
+WTC,2025-04-04,16:42,0,Notification regarding unquoted securities - WTC,5,02934650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934650
+WTC,2025-04-04,16:54,0,Notification of cessation of securities - WTC,5,02934662,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934662
+WTC,2025-04-11,08:24,0,Application for quotation of securities - WTC,6,02936990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02936990
+WTC,2025-04-16,09:52,1,Executive Chair agreement & update on succession planning,2,02938792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02938792
+WTC,2025-04-16,09:52,0,Chief of Staff & Deputy Chief Innovation Officer appointment,2,02938793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02938793
+WTC,2025-04-17,08:49,0,Change of registered office address,1,02939143,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939143
+WTC,2025-05-01,19:23,1,Response to media speculation,1,02944078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02944078
+WTC,2025-05-02,09:03,0,Application for quotation of securities - WTC,6,02944189,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02944189
+WTC,2025-05-06,08:26,0,WiseTech Global at Macquarie Australia Conference,10,02945178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02945178
+WTC,2025-05-19,08:22,0,Becoming a substantial holder,34,02949370,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949370
+WTC,2025-05-26,08:33,1,WiseTech Global announces strategic acquisition of e2open,5,02951742,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02951742
+WTC,2025-05-26,08:37,1,Acquisition of e2open investor presentation,30,02951751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02951751
+WTC,2025-06-19,09:07,0,Board changes,2,02959936,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02959936
+WTC,2025-07-01,16:38,0,Final Director's Interest Notice,2,02964618,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02964618
+WTC,2025-07-01,16:42,0,Initial Director's Interest Notice (x2),4,02964632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02964632
+WTC,2025-07-04,16:36,0,Notification regarding unquoted securities - WTC,6,02966300,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02966300
+WTC,2025-07-04,16:40,0,Notification regarding unquoted securities - WTC,6,02966308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02966308
+WTC,2025-07-04,16:41,0,Notification regarding unquoted securities - WTC,5,02966309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02966309
+WTC,2025-07-04,16:47,0,Notification of cessation of securities - WTC,5,02966314,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02966314
+WTC,2025-07-28,08:27,1,Appointment of Chief Executive Officer,3,02973065,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02973065
+WTC,2025-07-30,16:36,0,"Release of 8,103 ordinary shares from escrow",1,02974616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02974616
+WTC,2025-08-04,08:34,0,WiseTech Global completes strategic acquisition of e2open,2,02976301,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02976301
+WTC,2025-08-07,16:07,0,Ceasing to be a substantial holder,12,02978089,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02978089
+WTC,2025-08-27,09:05,1,WiseTech Global FY25 Appendix 4E and financial report,120,02986195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986195
+WTC,2025-08-27,09:06,0,Dividend/Distribution - WTC,5,02986199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986199
+WTC,2025-08-27,09:13,1,"EBITDA margin exceeds expectations, long-term growth runway",5,02986223,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986223
+WTC,2025-08-27,09:15,1,WiseTech Global FY25 results investor presentation,47,02986232,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02986232
+WTC,2025-08-29,16:47,0,Notification regarding unquoted securities - WTC,6,02988816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02988816
+WTC,2025-09-04,18:23,0,Change of Director's Interest Notice (x3),7,02991355,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991355
+WTC,2025-09-04,18:24,0,Notification regarding unquoted securities - WTC,6,02991357,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991357
+WTC,2025-09-12,18:52,0,Change in substantial holding,5,02994911,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02994911
+WTC,2025-09-12,18:52,0,Change of Director's Interest Notice,2,02994912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02994912
+WTC,2025-09-16,08:37,0,Update - Dividend/Distribution - WTC,6,02995629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02995629
+WTC,2025-09-19,19:03,0,Change of Director's Interest Notice,2,02997754,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997754
+WTC,2025-09-19,19:06,0,Notification regarding unquoted securities - WTC,6,02997757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02997757
+WTC,2025-09-24,08:50,0,Update - Dividend/Distribution - WTC,6,02999252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02999252
+WTC,2025-09-26,19:07,0,Change of Director's Interest Notice,2,03001312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03001312
+WTC,2025-09-29,17:19,0,Proposed issue of securities - WTC,5,03002011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03002011
+WTC,2025-09-29,17:22,0,Notification regarding unquoted securities - WTC,6,03002017,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03002017
+WTC,2025-09-30,08:36,0,Application for quotation of securities - WTC,6,03002270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03002270
+WTC,2025-10-03,16:33,0,Notification regarding unquoted securities - WTC,7,03005337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03005337
+WTC,2025-10-03,16:34,0,Notification regarding unquoted securities - WTC,5,03005339,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03005339
+WTC,2025-10-03,16:36,0,Notification of cessation of securities - WTC,5,03005340,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03005340
+WTC,2025-10-03,19:10,0,Change of Director's Interest Notice,2,03005490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03005490
+WTC,2025-10-08,18:58,0,WiseTech Global Annual Report 2025,205,03007222,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007222
+WTC,2025-10-08,19:00,0,Appendix 4G,14,03007225,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007225
+WTC,2025-10-08,19:03,0,Notice of Annual General Meeting/Proxy Form,20,03007228,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007228
+WTC,2025-10-08,19:06,0,Letter to Shareholders,7,03007231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007231
+WTC,2025-10-10,08:38,0,Application for quotation of securities - WTC,6,03007934,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007934
+WTC,2025-10-10,19:04,0,Change of Director's Interest Notice (x2),4,03008441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03008441
+WTC,2025-10-17,18:59,0,Change in substantial holding,4,03011888,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011888
+WTC,2025-10-17,19:00,0,Change of Director's Interest Notice,2,03011889,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011889
+WTC,2025-10-24,19:04,0,Change of Director's Interest Notice,4,03015388,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03015388
+WTC,2025-10-24,19:05,0,Change of Director's Interest Notice,2,03015389,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03015389
+WTC,2025-10-28,08:49,1,WiseTech Global Ltd Update,1,03016419,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03016419
+WTC,2025-10-31,19:01,0,Change of Director's Interest Notice,2,03019712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019712
+WTC,2025-11-07,16:39,0,"Release of 7,826 ordinary shares from escrow",1,03022534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03022534
+WTC,2025-11-18,17:51,0,Becoming a substantial holder,88,03028069,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03028069
+WTC,2025-11-20,08:47,0,Board retirement and committee changes,2,03029202,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03029202
+WTC,2025-11-21,08:26,0,2025 AGM addresses and presentation,41,03029910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03029910
+WTC,2025-11-21,14:36,0,Results of Meeting,3,03030263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03030263
+WTC,2025-11-21,16:27,0,Notification regarding unquoted securities - WTC,6,03030337,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03030337
+WTC,2025-11-21,16:32,0,Change of Director's Interest Notice,3,03030345,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03030345
+WTC,2025-11-21,16:38,0,Final Director's Interest Notice,2,03030350,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03030350
+WTC,2025-11-27,08:40,0,Appointment of additional Independent Non-Executive Director,2,03032831,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03032831
+WTC,2025-12-03,12:48,0,2025 Investor Day,56,03036416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03036416
+WTC,2025-12-18,19:12,0,Completion of Board Review,5,03043137,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043137
+WTC,2025-12-19,19:00,0,Change in substantial holding,33,03043825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043825
+WTC,2025-12-19,19:01,0,Notice of Executive Chair Collar Arrangement,4,03043826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043826
+WTC,2025-12-19,19:01,0,Change of Director's Interest Notice,3,03043827,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043827
+WTC,2025-12-23,17:24,0,Becoming a substantial holder from MQG,459,03045022,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03045022
+WTC,2025-12-29,16:34,0,Change of Director's Interest Notice,3,03045911,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03045911
+WTC,2025-12-31,10:06,0,Divestiture of Expedient Software Pty Ltd,2,03046322,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03046322
+WTC,2025-12-31,13:07,0,Change of Director's Interest Notice,3,03046406,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03046406
+WTC,2026-01-02,17:26,0,Initial Director's Interest Notice,2,03046803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03046803
+WTC,2026-01-06,08:32,0,Proposed issue of securities - WTC,5,03047299,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03047299
+WTC,2026-01-09,16:45,0,Notification regarding unquoted securities - WTC,6,03048701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048701
+WTC,2026-01-09,16:49,0,Notification regarding unquoted securities - WTC,5,03048702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048702
+WTC,2026-01-09,16:50,0,Notification of cessation of securities - WTC,5,03048703,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03048703
+WTC,2026-01-13,08:55,0,Application for quotation of securities - WTC,6,03049253,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049253
+WTC,2026-01-13,08:56,0,Application for quotation of securities - WTC,6,03049254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049254
+WTC,2026-01-23,09:47,0,Key dates,1,03052318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052318
+WTC,2026-02-02,16:52,0,Application for quotation of securities - WTC,5,03055853,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055853
+WTC,2026-02-02,16:57,0,Notification regarding unquoted securities - WTC,6,03055858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055858
+WTC,2026-02-20,09:06,0,Notification regarding unquoted securities - WTC,6,03062620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062620
+WTC,2026-02-25,09:10,1,WTC 1H26 Appendix 4D and financial report,36,03064629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064629
+WTC,2026-02-25,09:11,0,Dividend/Distribution - WTC,5,03064633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064633
+WTC,2026-02-25,09:13,1,WTC reaffirms FY26 guidance & accelerates AI transformation,5,03064644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064644
+WTC,2026-02-25,09:15,1,WiseTech Global 1H26 results and investor briefing,45,03064654,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064654
+WTC,2026-02-26,09:03,0,Application for quotation of securities - WTC,7,03065413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065413
+WTC,2026-02-26,16:45,0,Change of Director's Interest Notice,3,03065827,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03065827
+WTC,2026-02-27,09:05,0,WiseTech CEO share purchase,1,03066209,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066209
+WTC,2026-02-27,09:07,0,Application for quotation of securities - WTC,6,03066220,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03066220
+WTC,2026-03-03,08:43,0,Change of Director's Interest Notice (x3),9,03067548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03067548
+WTC,2026-03-03,08:43,0,Notification regarding unquoted securities - WTC,6,03067549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03067549
+WTC,2026-03-10,08:34,0,Notification regarding unquoted securities - WTC,6,03070075,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03070075
+WTC,2026-03-10,08:38,0,"Release of 84,313 ordinary shares from escrow",1,03070078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03070078
+WTC,2026-03-17,08:25,0,Update - Dividend/Distribution - WTC,6,03072866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072866
+WTC,2026-03-25,08:38,0,Update - Dividend/Distribution - WTC,6,03075570,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075570
+WTC,2026-04-02,16:39,0,Notification regarding unquoted securities - WTC,7,03079276,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079276
+WTC,2026-04-02,16:40,0,Notification regarding unquoted securities - WTC,5,03079281,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079281
+WTC,2026-04-02,16:42,0,Notification of cessation of securities - WTC,5,03079291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079291
+WTC,2026-04-10,08:34,0,Application for quotation of securities - WTC,6,03081252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081252
+WTC,2026-04-10,08:39,0,Change of Director's Interest Notice,3,03081259,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081259
+WTC,2026-04-10,16:36,0,Change in substantial holding from MQG,2290,03081539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081539
+WTC,2026-04-15,08:28,0,Change of Director's Interest Notice,4,03082669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082669
+WTC,2026-04-20,08:33,0,Change of Director's Interest Notice,3,03084065,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084065
+WTC,2026-04-20,08:34,0,"Release of 62,276 ordinary shares from escrow",1,03084066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084066
+WTC,2026-04-22,17:11,0,Board Changes,2,03085291,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085291
+WTC,2026-04-24,16:50,0,Change in substantial holding,121,03086263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086263
+WTC,2026-05-05,08:25,0,WiseTech Global at Macquarie Australia Conference,17,03090313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090313
+WTC,2026-05-29,16:13,0,Ceasing to be a substantial holder from MQG,1154,03099204,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099204
+WTC,2026-06-05,16:16,0,Becoming a substantial holder from MQG,172,03101690,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101690
+WTC,2026-06-09,15:52,0,Ceasing to be a substantial holder from MQG,35,03102323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03102323
+WTC,2026-06-23,08:18,0,Response to media commentary,1,03106639,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106639
+WTC,2026-07-01,08:28,0,Final Director's Interest Notice,2,03109955,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109955
+WTC,2026-07-03,08:35,0,Notification regarding unquoted securities - WTC,6,03111266,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111266
+WTC,2026-07-03,08:36,0,Notification regarding unquoted securities - WTC,5,03111269,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111269
+WTC,2026-07-03,08:38,0,Notification of cessation of securities - WTC,5,03111270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111270
+WTC,2026-07-07,10:02,0,New Independent Chair appointed & succession planning update,2,03112482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03112482
+WTC,2026-07-10,09:47,0,Clarification regarding the WiseTech relationship with DSV,2,03113834,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113834
+WTC,2026-07-22,08:48,0,WiseTech Global to acquire FRDM.ai to accelerate VerifyWise,3,03117050,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117050
+WTC,2026-07-22,08:52,0,Proposed issue of securities - WTC,5,03117054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117054
+WTC,2026-08-04,09:41,0,Application for quotation of securities - WTC,6,03121710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03121710
+WTC,2026-08-06,18:52,0,Update on compliance with ASX Listing Rule 12.7,2,03122798,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03122798
+WTC,2026-08-19,12:05,0,WiseTech Global Ltd Update,1,03126954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126954
+WTC,2026-08-25,08:53,0,Appointment of Non-Executive Director & ARC Chair,2,03129478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129478
+WTC,2026-08-26,08:54,1,WTC FY26 Appendix 4E and financial report,164,03130193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130193
+WTC,2026-08-26,08:54,0,Dividend/Distribution - WTC,5,03130194,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130194
+WTC,2026-08-26,08:57,1,"WTC record revenue, up 79%, exceeds guidance EBITDA, up 54%",6,03130201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130201
+WTC,2026-08-26,08:58,1,WiseTech Global FY26 results investor presentation,41,03130205,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03130205
+WTC,2026-08-27,08:43,0,Application for quotation of securities - WTC,7,03131010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131010
+WTC,2026-08-27,16:36,0,Change of Director's Interest Notice,3,03131604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03131604
+WTC,2026-09-01,08:52,0,Appointment of Chief Financial Officer,2,03133960,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133960
+WTC,2026-09-02,08:32,0,Initial Director's Interest Notice,2,03134521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134521
+WTC,2026-09-04,17:10,1,S&P DJI Announces September 2026 Quarterly Rebalance,6,03136141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136141
+WTC,2026-09-15,08:37,0,Update - Dividend/Distribution - WTC,6,03139526,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139526
+WTC,2026-09-23,08:57,0,Update - Dividend/Distribution - WTC,6,03142594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142594
+WTC,2026-10-02,16:42,0,Notification regarding unquoted securities - WTC,6,03148013,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148013
+WTC,2026-10-02,16:44,0,Notification regarding unquoted securities - WTC,5,03148020,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148020
+WTC,2026-10-02,16:47,0,Notification of cessation of securities - WTC,5,03148027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148027
+WTC,2026-10-05,18:51,0,Change in substantial holding,160,03148545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148545
+WTC,2026-10-09,08:37,0,Application for quotation of securities - WTC,6,03150399,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03150399
+WTC,2026-10-13,09:07,0,WiseTech Global Annual Report 2026,239,03151512,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151512
+WTC,2026-10-13,09:08,0,Appendix 4G,14,03151513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151513
+WTC,2026-10-13,09:10,0,Notice of Annual General Meeting/Proxy Form,22,03151521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151521
+WTC,2026-10-13,09:12,0,Letter to Shareholders,7,03151531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03151531
+WTC,2026-10-15,08:48,1,Resolution of ASIC matters,2,03152687,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152687
+WTC,2026-10-23,08:34,0,Notification regarding unquoted securities - WTC,6,03156058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156058
+WTC,2026-10-28,08:26,0,Notification regarding unquoted securities - WTC,6,03158155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158155
+WTC,2026-11-03,19:58,0,Change in substantial holding,31,03161675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161675
+WTC,2026-11-09,08:21,0,WiseTech announces governance and company secretary changes,1,03163323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03163323
+WTC,2026-11-25,08:22,1,Richard White confirms conclusion of AFP investigation,1,03170149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170149
+WTC,2026-11-27,09:00,1,"2026 AGM addresses, presentation slides and trading update",57,03171677,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171677
+WTC,2026-11-27,15:09,0,Results of Meeting,2,03171966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171966
+WTC,2026-11-27,16:41,0,Notification regarding unquoted securities - WTC,6,03172054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172054
+WTC,2026-11-27,16:43,0,Change of Director's Interest Notice (x4),11,03172057,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172057
+WTC,2026-12-07,18:08,1,Richard White enters new Collar Arrangement via RealWise,20,03175952,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175952
+WTC,2026-12-07,18:15,1,RealWise Holdings Pty Ltd Cleansing Notice,2,03175959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175959
+WTC,2026-12-07,18:16,1,WiseTech Global Limited Cleansing Notice,1,03175962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175962
+WTC,2026-12-09,17:04,0,Substantial Holding Notice,27,03177027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177027
+WTC,2026-12-09,17:40,0,Change of Director's Interest Notice,3,03177055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177055
+WTC,2026-12-11,08:19,0,Becoming a substantial holder from MQG,174,03177618,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177618
+WTC,2026-12-11,10:38,0,MQG: Submission of separate Market Statement from MQG,2,03177825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177825
+WTC,2026-12-11,19:21,0,Change in substantial holding from MQG,21,03178084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178084
+WTC,2026-12-14,16:43,0,Proposed issue of securities - WTC,5,03178554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178554
+WTC,2026-12-15,08:29,0,Application for quotation of securities - WTC,6,03178742,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178742
+WTC,2026-12-15,08:33,0,Change of Director's Interest Notice (x2),6,03178750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178750
+WTC,2026-12-15,19:24,0,Ceasing to be a substantial holder from MQG,32,03179116,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179116

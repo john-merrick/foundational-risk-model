@@ -1,0 +1,26 @@
+ticker,code,date,event_type,headline,ids_id,method
+SFR,SFR,2008-07-03,capital_raise,Completion of $7.23M placement to Posco Australia,00857196,rule
+SFR,SFR,2008-07-11,capital_raise,Share Placement to Posco Australia Pty Ltd complete,00859716,rule
+SFR,SFR,2008-08-01,suspension,Suspension from Official Quotation,00866134,rule
+SFR,SFR,2009-07-22,capital_raise,Non-Renounceable Issue / Offer Document,00970603,rule
+SFR,SFR,2009-08-05,capital_raise,Non-Renounceable Issue despatch of Offer Document,00975198,rule
+SFR,SFR,2009-08-24,capital_raise,Shortfall Non-Renounceable Entitlements Issue,00980479,rule
+SFR,SFR,2010-02-25,capital_raise,Sandfire Launches $50 Million Placement Plus SPP,01041069,rule
+SFR,SFR,2010-02-26,capital_raise,Sandfire Completes Placement,01041804,rule
+SFR,SFR,2010-03-12,capital_raise,Share Purchase Plan Offer,01046559,rule
+SFR,SFR,2010-04-09,capital_raise,POSCO Placement and Notice in accordace with S708(A),01053608,rule
+SFR,SFR,2010-04-16,capital_raise,Completion of Share Purchase Plan,01055629,rule
+SFR,SFR,2010-07-23,capital_raise,"Capital Raising, Strategic Alliance and Sales Agreement",01081525,rule
+SFR,SFR,2010-11-16,capital_raise,Entitlement Offer and Placement,01121092,rule
+SFR,SFR,2010-11-18,capital_raise,Completion of Institutional Entitlement Offer and Placement,01122061,rule
+SFR,SFR,2010-11-22,capital_raise,Retail Entitlement Offer Booklet,01123409,rule
+SFR,SFR,2010-12-13,capital_raise,Sandfire completes $103 million Capital Raising,01131958,rule
+SFR,SFR,2016-10-25,capital_raise,Sandfire Supports Tintina Resources Rights Issue,01793587,rule
+SFR,SFR,2019-05-17,capital_raise,MNC:Execution of Bid ImplementationAgreement&Capital Raising,02106507,rule
+SFR,SFR,2021-09-27,capital_raise,Completion of Institutional Entitlement Offer and Placement,02426408,rule
+SFR,SFR,2021-09-30,capital_raise,Retail Entitlement Offer Booklet and Entitlement Form,02428700,rule
+SFR,SFR,2021-10-18,capital_raise,Completion of Retail Entitlement Offer,02436917,rule
+SFR,SFR,2022-11-18,capital_raise,Sandfire Announces Entitlement Offer,02599919,rule
+SFR,SFR,2022-11-21,capital_raise,Successful Completion of Institutional Entitlement Offer,02600538,rule
+SFR,SFR,2022-11-25,capital_raise,Retail Entitlement Offer Booklet and Entitlement Form,02603614,rule
+SFR,SFR,2022-12-12,capital_raise,Successful Completion of Retail Entitlement Offer,02611570,rule

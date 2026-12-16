@@ -1,0 +1,19 @@
+ticker,code,date,event_type,headline,ids_id,method
+ARI,ARI,2013-06-03,refinancing,Debt Refinancing - Substantially Over-Subscribed,01414163,rule
+ARI,ARI,2013-09-02,capital_raise,CAA:Acquisition of OneSteel Aluminium business and Placement,01440185,rule
+ARI,ARI,2014-06-16,refinancing,Debt Refinancing - Substantially Over-Subscribed,01525457,rule
+ARI,ARI,2014-09-17,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01553692,rule
+ARI,ARI,2014-09-18,capital_raise,Retail Entitlement Offer Booklet,01553846,rule
+ARI,ARI,2014-10-13,capital_raise,Retail Entitlement Offer,01561661,rule
+ARI,ARI,2015-05-21,refinancing,Refinancing FY17 Maturing Debt Facilities,01627110,rule
+ARI,ARI,2016-02-22,capital_raise,Recapitalisation Plan,01713889,rule
+ARI,ARI,2016-04-06,suspension,Suspension from Official Quotation,01728855,rule
+ARI,ARI,2016-04-07,administration,Appointment of Voluntary Administrators,01729173,rule
+ARI,ARI,2016-04-08,administration,Voluntary Administration - Clarification,01729727,rule
+ARI,ARI,2016-04-13,administration,Replacement of Voluntary Administrators,01730941,rule
+ARI,ARI,2016-05-24,capital_raise,Update on the Recapitalisation/Sale Process,01743146,rule
+ARI,ARI,2016-07-04,capital_raise,Update on the Recapitalisation / Sale Process,01754582,rule
+ARI,ARI,2017-07-13,administration,Arrium Creditor Committee approves sale to GFG Alliance,01873972,judge
+ARI,ARI,2017-09-22,administration,First $500 million begins to flow for Arrium creditors,01898763,judge
+ARI,ARI,2018-12-21,administration,Update from Administrators - Report to creditors,02062715,judge
+ARI,ARI,2019-04-08,delisting,Administrator Update - ASX Delisting,02093980,rule

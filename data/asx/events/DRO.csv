@@ -1,0 +1,27 @@
+ticker,code,date,event_type,headline,ids_id,method
+DRO,DRO,2017-02-27,going_concern,"Going concern material uncertainty, FY2016 report p.56",01832982,report_text
+DRO,DRO,2017-06-01,capital_raise,Underwritten Share Purchase Plan,01862160,rule
+DRO,DRO,2017-06-28,capital_raise,DroneShield raises $1.25m through SPP and Placement,01869107,rule
+DRO,DRO,2017-10-26,suspension,Suspension from Official Quotation,01912754,rule
+DRO,DRO,2017-10-27,capital_raise,DroneShield completes $2.32m million placement,01913446,rule
+DRO,DRO,2018-02-22,going_concern,"Going concern material uncertainty, FY2017 report p.64",01954031,report_text
+DRO,DRO,2018-03-22,suspension,Suspension from Official Quotation,01964474,rule
+DRO,DRO,2018-03-23,capital_raise,DroneShield completes $2.55 million placement,01964810,rule
+DRO,DRO,2018-10-17,capital_raise,Share Purchase Plan,02035154,rule
+DRO,DRO,2018-11-08,capital_raise,DroneShield raises $1.7 million through SPP and Placement,02045835,rule
+DRO,DRO,2019-02-15,capital_raise,DroneShield completes $1.3 million placement,02075807,rule
+DRO,DRO,2019-02-20,going_concern,"Going concern material uncertainty, FY2018 report p.67",02077364,report_text
+DRO,DRO,2019-08-02,capital_raise,DroneShield receives commitments for $9.55m placement,02129784,rule
+DRO,DRO,2020-08-06,capital_raise,Placement and Share Purchase Plan,02263749,rule
+DRO,DRO,2020-08-11,capital_raise,Share Purchase Plan - Offer Letter,02265305,rule
+DRO,DRO,2020-08-13,capital_raise,Successful Completion of $7.5 million Placement,02266306,rule
+DRO,DRO,2020-09-08,capital_raise,Results of Share Purchase Plan,02278385,rule
+DRO,DRO,2022-11-21,capital_raise,Successful Completion of $3.7 million Epirus Placement,02600638,rule
+DRO,DRO,2023-02-06,capital_raise,Completion of $10.9 million Placement and SPP Launch,02628258,rule
+DRO,DRO,2023-02-09,capital_raise,Share Purchase Plan - Offer Letter,02629592,rule
+DRO,DRO,2023-03-07,capital_raise,Outstanding Shareholder Support for Share Purchase Plan,02640546,rule
+DRO,DRO,2024-04-18,capital_raise,$70m Fully Underwritten Placement and up to $5m SPP,02797295,rule
+DRO,DRO,2024-04-22,capital_raise,Completion of Upsized Underwritten $100m Placement,02798273,rule
+DRO,DRO,2024-04-30,capital_raise,SPP Early Closure Due To Excess Demand,02801643,rule
+DRO,DRO,2024-05-07,capital_raise,Strong Shareholder Support for Share Purchase Plan,02804676,rule
+DRO,DRO,2024-08-01,capital_raise,Successful Completion of $120m Underwritten Placement,02835217,rule

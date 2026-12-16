@@ -1,0 +1,9 @@
+ticker,code,date,event_type,headline,ids_id,method
+ORA,ORA,2015-05-01,capital_raise,Orora plans to enter US Private Placement market for US$250m,01621718,rule
+ORA,ORA,2015-07-17,capital_raise,Orora completes US Private Placement for US$250 million,01642077,rule
+ORA,ORA,2023-08-30,suspension,Suspension from Quotation,02705159,rule
+ORA,ORA,2023-09-01,suspension,Continuation of Suspension from Quotation,02706874,rule
+ORA,ORA,2023-09-05,capital_raise,ORA- Acquisition of Saverglass and associated equity raising,02708043,rule
+ORA,ORA,2023-09-06,capital_raise,ORA - Completion of Institutional Entitlement Offer,02708594,rule
+ORA,ORA,2023-09-12,capital_raise,ORA - Retail Entitlement Offer,02710724,rule
+ORA,ORA,2023-09-28,capital_raise,ORA - Completion of Retail Entitlement Offer,02717712,rule

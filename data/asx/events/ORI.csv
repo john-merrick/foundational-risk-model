@@ -1,0 +1,24 @@
+ticker,code,date,event_type,headline,ids_id,method
+ORI,ORI,2007-12-24,suspension,Suspension from Official Quotation of 5% Preference - ORIPA,00799210,rule
+ORI,ORI,2008-01-14,delisting,Removal from the Official List of 5% Preference Shares,00802635,rule
+ORI,ORI,2008-07-21,capital_raise,Pro Rata Entitlement Offer and Demerger of Consumer Products,00861854,rule
+ORI,ORI,2008-07-22,capital_raise,Letter Step-Up Preference holders-Pro Rate Entitlement Offer,00862081,rule
+ORI,ORI,2008-07-23,capital_raise,Open Briefing - Entitlement Offer and Demerger,00862552,rule
+ORI,ORI,2008-07-24,capital_raise,ASX Circular: Entitlement Offer,00862878,rule
+ORI,ORI,2008-07-28,capital_raise,Successful Completion of Institutional Entitlement Offer,00863484,rule
+ORI,ORI,2010-08-11,capital_raise,Orica Completes US$600 Million Private Placement Note Issue,01087110,rule
+ORI,ORI,2011-11-09,suspension,ORIPB Suspension from official quotation (preference shares),01239100,rule
+ORI,ORI,2013-09-19,capital_raise,Orica completes US$415 Million Private Placement Note Issue,01445103,rule
+ORI,ORI,2017-05-04,capital_raise,Orica completes US Private Placement Note Issue,01854330,rule
+ORI,ORI,2020-02-19,capital_raise,Orica Announces Acquisition and Capital Raising,02203800,rule
+ORI,ORI,2020-02-20,capital_raise,Successful Completion of $500 million Placement,02204466,rule
+ORI,ORI,2020-02-26,capital_raise,Orica Share Purchase Plan Offer Opens,02206930,rule
+ORI,ORI,2020-03-20,capital_raise,Orica Completes Share Purchase Plan,02216498,rule
+ORI,ORI,2020-06-25,capital_raise,Orica Completes Successful Long-Term US Private Placement,02247982,rule
+ORI,ORI,2022-08-03,capital_raise,Orica Announces Acquisition and Equity Raising,02549300,rule
+ORI,ORI,2022-08-04,capital_raise,Orica Announces Successful Completion of Placement,02549698,rule
+ORI,ORI,2022-09-02,capital_raise,Orica Completes Share Purchase Plan,02563201,rule
+ORI,ORI,2024-02-21,capital_raise,Orica Announces Acquisition and Capital Raising,02775348,rule
+ORI,ORI,2024-02-22,capital_raise,Orica Announces Successful Completion of Placement,02776062,rule
+ORI,ORI,2024-03-25,capital_raise,Orica Completes Share Purchase Plan,02788745,rule
+ORI,ORI,2025-07-16,capital_raise,Successful Completion of Long-Term US Private Placement,02969630,rule

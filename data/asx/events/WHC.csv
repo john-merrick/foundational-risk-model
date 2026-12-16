@@ -1,0 +1,13 @@
+ticker,code,date,event_type,headline,ids_id,method
+WHC,WHC,2007-11-28,capital_raise,Capital Raising and Project Acquisition,00788191,rule
+WHC,WHC,2007-12-07,capital_raise,Letter to Shareholders re Share Purchase Plan,00792868,rule
+WHC,WHC,2009-07-30,capital_raise,Market Update and Capital Raising Announcement,00972743,rule
+WHC,WHC,2009-07-31,capital_raise,Successful Completion of Institutional Placement,00973313,rule
+WHC,WHC,2009-08-10,capital_raise,Share Purchase Plan Details,00976130,rule
+WHC,WHC,2009-09-07,capital_raise,Share Purchase Plan Completed,00985875,rule
+WHC,WHC,2009-10-30,refinancing,Whitehaven Coal Debt Refinancing,01005344,rule
+WHC,WHC,2011-10-11,refinancing,Whitehaven Bank Refinancing,01227344,rule
+WHC,WHC,2015-03-12,refinancing,Whitehaven Coal Secures A$1.4 Billion Refinancing,01607475,rule
+WHC,WHC,2015-03-27,refinancing,Whitehaven Coal Completes A$1.4 Billion Refinancing,01611861,rule
+WHC,WHC,2017-08-08,refinancing,Whitehaven Coal Refinances Senior Bank Facility,01881963,rule
+WHC,WHC,2023-12-18,refinancing,Whitehaven refinances acquisition bridge facility,02755537,rule

@@ -1,0 +1,20 @@
+ticker,code,date,event_type,headline,ids_id,method
+STO,STO,2009-05-11,capital_raise,Santos announces equity raising,00951766,rule
+STO,STO,2009-05-15,capital_raise,Santos Equity Raising Retail Entitlement Offer,00953602,rule
+STO,STO,2009-06-16,capital_raise,Successful Completion of Retail Component of Equity Raising,00960975,rule
+STO,STO,2009-09-21,suspension,STOPB Suspension from Official Quotation,00989885,rule
+STO,STO,2009-10-19,delisting,STOPB - Removal from Official List at close 20/10/09,00999836,rule
+STO,STO,2010-12-17,capital_raise,GLNG Update and Equity Raising Presentation,01133905,rule
+STO,STO,2010-12-20,capital_raise,Successful completion of A$500m institutional placement,01134390,rule
+STO,STO,2015-11-09,capital_raise,Correction to Record Date for Entitlement Offer,01682868,rule
+STO,STO,2015-11-12,capital_raise,Santos completes Institutional Entitlement Offer,01684006,rule
+STO,STO,2015-11-13,capital_raise,Retail Entitlement Offer Booklet,01684705,rule
+STO,STO,2015-11-18,capital_raise,Despatch of Retail Entitlement Offer Booklet,01686226,rule
+STO,STO,2015-12-02,capital_raise,Santos successfully completes Retail Entitlement Offer,01692449,rule
+STO,STO,2016-12-14,capital_raise,Santos Institutional Placement and SPP,01813013,rule
+STO,STO,2016-12-15,capital_raise,Successful completion of Institutional Placement,01813159,rule
+STO,STO,2016-12-22,capital_raise,Santos launches Share Purchase Plan Offer,01815975,rule
+STO,STO,2017-02-06,capital_raise,Completion of Share Purchase Plan,01825797,rule
+STO,STO,2021-11-23,capital_raise,TBN:Tamboran Secures Strategic US Investor - $35M placement,02455912,rule
+STO,STO,2022-08-30,refinancing,Santos announces refinancing of syndicated debt facilities,02560642,rule
+STO,STO,2024-09-23,refinancing,Santos announces refinancing of syndicated debt facility,02856776,rule

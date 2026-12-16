@@ -1,0 +1,22 @@
+ticker,code,date,event_type,headline,ids_id,method
+NIC,NIC,2018-08-16,going_concern,"Going concern material uncertainty, FY2017 report p.49",02010393,report_text
+NIC,NIC,2019-06-05,capital_raise,Successful Placement Raises A$55M,02111751,rule
+NIC,NIC,2020-05-21,capital_raise,Successful Completion of Institutional Entitlement Offer,02237192,rule
+NIC,NIC,2020-05-26,capital_raise,Retail Entitlement Offer,02238314,rule
+NIC,NIC,2020-06-11,capital_raise,Successful Completion of Retail Entitlement Offer,02243488,rule
+NIC,NIC,2020-12-02,capital_raise,A$364M equity raising to fund 30% interest in Angel Nickel,02317323,rule
+NIC,NIC,2020-12-03,capital_raise,Entitlement Offer ASX Condition Satisfied,02317750,rule
+NIC,NIC,2020-12-04,capital_raise,Successful completion of Institutional Entitlement Offer,02318219,rule
+NIC,NIC,2020-12-09,capital_raise,Retail Entitlement Offer,02320008,rule
+NIC,NIC,2020-12-22,capital_raise,Successful completion of Retail Entitlement Offer,02325348,rule
+NIC,NIC,2022-02-10,capital_raise,Successful Completion of Institutional Placement,02485324,rule
+NIC,NIC,2022-02-16,capital_raise,Share Purchase Plan - Letter to Eligible Shareholders,02487202,rule
+NIC,NIC,2022-03-11,capital_raise,Withdrawal of Share Purchase Plan,02497956,rule
+NIC,NIC,2022-04-28,capital_raise,FIRB Approval Received for Placement to Shanghai Decent,02514406,rule
+NIC,NIC,2023-01-19,capital_raise,Successful completion of Institutional Placement,02622406,rule
+NIC,NIC,2023-01-27,capital_raise,Share Purchase Plan - Letter to Eligible Shareholders,02624465,rule
+NIC,NIC,2023-03-03,capital_raise,Results of Share Purchase Plan,02639592,rule
+NIC,NIC,2023-06-09,capital_raise,"Share Placement and Collaboration Agreement, ENC Expansion",02674767,rule
+NIC,NIC,2023-07-03,capital_raise,FIRB Approval Received for Placement to Shanghai Decent,02682546,rule
+NIC,NIC,2023-09-22,capital_raise,Completion of Placement to United Tractors,02715201,rule
+NIC,NIC,2026-04-24,going_concern,"Going concern material uncertainty, FY2025 report p.126",03086059,report_text

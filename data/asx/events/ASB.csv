@@ -1,0 +1,15 @@
+ticker,code,date,event_type,headline,ids_id,method
+ASB,ASB,2010-11-08,suspension,Suspension from Official Quotation,01118298,rule
+ASB,ASB,2012-11-19,suspension,Suspension from Official Quotation,01357495,rule
+ASB,ASB,2012-11-22,capital_raise,Non-Renounceable Issue,01358682,rule
+ASB,ASB,2012-11-23,capital_raise,Completion of Institutional Component of Entitlement Offer,01359323,rule
+ASB,ASB,2012-11-30,capital_raise,Retail Entitlement Offer opens,01362457,rule
+ASB,ASB,2012-12-21,capital_raise,Completion of Retail Entitlement Offer,01369715,rule
+ASB,ASB,2015-10-14,refinancing,Austal Refinancing Update,01671914,rule
+ASB,ASB,2015-11-20,refinancing,Refinancing Update,01687396,rule
+ASB,ASB,2017-11-23,suspension,Suspension from Official Quotation,01925453,rule
+ASB,ASB,2025-03-11,capital_raise,A$200m institutional placement to expand US capacity,02924831,rule
+ASB,ASB,2025-03-12,capital_raise,Completion of placement and resumption of trading,02925288,rule
+ASB,ASB,2025-03-18,capital_raise,Share Purchase Plan - Letter to eligible Shareholders,02927734,rule
+ASB,ASB,2025-04-07,capital_raise,Completion of Share Purchase Plan,02935136,rule
+ASB,ASB,2025-06-27,refinancing,Austal Refinances Debt Faciities to Support Future Growth,02962976,rule

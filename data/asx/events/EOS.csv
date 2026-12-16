@@ -1,0 +1,33 @@
+ticker,code,date,event_type,headline,ids_id,method
+EOS,EOS,2007-05-08,capital_raise,Completion of Share Placement,00719225,rule
+EOS,EOS,2017-03-27,capital_raise,Placement of $8.5m,01842151,rule
+EOS,EOS,2017-09-19,capital_raise,Oversubscribed placement raises $20.9m,01897609,rule
+EOS,EOS,2018-01-31,suspension,Suspension from Official Quotation,01945523,rule
+EOS,EOS,2018-02-06,capital_raise,Oversubscribed placement raises $60m plus SPP of $5m,01947956,rule
+EOS,EOS,2019-11-21,capital_raise,Upgraded FY2020 guidance and capital raising,02175492,rule
+EOS,EOS,2019-11-22,capital_raise,Successful completion of A$68m institutional placement,02176105,rule
+EOS,EOS,2019-12-11,capital_raise,EOS Completes Share Purchase Plan,02184470,rule
+EOS,EOS,2020-04-15,capital_raise,Equity raising to enhance liquidity and fund ongoing growth,02224907,rule
+EOS,EOS,2020-04-16,capital_raise,Completion of A$134 million institutional placement,02225287,rule
+EOS,EOS,2020-05-12,capital_raise,Close of Share Purchase Plan,02234541,rule
+EOS,EOS,2022-04-26,going_concern,"Going concern material uncertainty, FY2021 report p.65",02513414,report_text
+EOS,EOS,2022-06-29,capital_raise,Successful A$15 million placement and launch of SPP,02536433,rule
+EOS,EOS,2022-07-05,capital_raise,Share Purchase Plan,02538914,rule
+EOS,EOS,2022-07-25,capital_raise,Close of Share Purchase Plan,02545095,rule
+EOS,EOS,2022-09-01,suspension,Suspension from Official Quotation,02562785,rule
+EOS,EOS,2023-04-17,going_concern,"Going concern material uncertainty, FY2022 report p.63",02654729,report_text
+EOS,EOS,2023-10-13,covenant,EOS update re lender WHSP dispute,02725553,judge
+EOS,EOS,2023-10-30,covenant,EOS update re dispute with lender WHSP,02732538,judge
+EOS,EOS,2023-11-03,covenant,EOS update re dispute with lender WHSP,02736309,judge
+EOS,EOS,2023-11-10,covenant,EOS update re dispute with lender WHSP,02738967,judge
+EOS,EOS,2023-11-24,covenant,EOS update re dispute with lender WHSP,02745621,judge
+EOS,EOS,2023-12-11,covenant,EOS update re dispute with lender WHSP,02752601,judge
+EOS,EOS,2023-12-22,covenant,EOS Resolves Dispute With Lender WHSP,02758261,judge
+EOS,EOS,2024-03-22,capital_raise,EOS announces $35m fully underwritten placement and $5m SPP,02788243,rule
+EOS,EOS,2024-03-25,capital_raise,Successful completion of $35m institutional placement,02788738,rule
+EOS,EOS,2024-04-02,capital_raise,Share Purchase Plan Opens,02791221,rule
+EOS,EOS,2024-04-17,capital_raise,Close of share purchase plan,02797101,rule
+EOS,EOS,2026-05-18,capital_raise,Capital Raising to Support Growth Opportunities,03094865,rule
+EOS,EOS,2026-05-20,capital_raise,$150m Placement Complete & $40m Strategic Placement launched,03095761,rule
+EOS,EOS,2026-05-25,capital_raise,Share Purchase Plan Opens,03097026,rule
+EOS,EOS,2026-06-12,capital_raise,Completion and Upsize of Share Purchase Plan,03103493,rule

@@ -1,0 +1,7 @@
+ticker,code,date,event_type,headline,ids_id,method
+DNL,IPL,2008-12-10,capital_raise,Completion of Retail Entitlement Offer,00912254,rule
+DNL,IPL,2009-06-05,capital_raise,CNX Successfully Completes a $32 Million Capital Raising,00958631_NPS,rule
+DNL,IPL,2020-05-11,capital_raise,IPL announces equity raising,02233953,rule
+DNL,IPL,2020-05-12,capital_raise,IPL successfully completes A$600 million Placement,02234422,rule
+DNL,IPL,2020-05-19,capital_raise,IPL Share Purchase Plan Opens,02236401,rule
+DNL,IPL,2020-06-12,capital_raise,IPL announces completion of Share Purchase Plan,02243901,rule

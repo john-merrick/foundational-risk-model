@@ -1,0 +1,10 @@
+ticker,code,date,event_type,headline,ids_id,method
+AFG,AFG,2008-01-03,capital_raise,AFG Announces Creation and Initial Capital Raising Allco SIF,00800457,rule
+AFG,AFG,2008-02-13,suspension,Suspension from Official Quotation,00811568,rule
+AFG,AFG,2008-08-29,refinancing,Senior debt refinanced,00875069,rule
+AFG,AFG,2008-11-04,administration,AFG Appointment of Voluntary Administrator,00899875,rule
+AFG,AFG,2008-11-05,suspension,Suspension from Official Quotation,00899961,rule
+AFG,AFG,2009-01-02,administration,Administrators appointed,00917379,rule
+AFG,AFG,2009-05-25,administration,Meeting of Creditors,00955471,judge
+AFG,AFG,2009-05-26,administration,Results of Meeting of Creditors,00955973,judge
+AFG,AFG,2009-08-31,delisting,Removal from Official List,00983652,rule

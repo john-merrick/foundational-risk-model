@@ -1,0 +1,21 @@
+ticker,code,date,event_type,headline,ids_id,method
+DXS,DXS,2008-11-24,refinancing,DEXUS (DXS) obtains refinancing for all 2009 debt maturities,00906024,rule
+DXS,DXS,2008-12-03,capital_raise,DEXUS Property Group - Announces proposed equity raising,00910454,rule
+DXS,DXS,2008-12-18,capital_raise,DEXUS Property Group announces draft SPP Terms,00914785,rule
+DXS,DXS,2009-01-05,capital_raise,DEXUS Property Group announces SPP Opening,00917549,rule
+DXS,DXS,2009-04-21,capital_raise,DEXUS Property Group announces Equity Raising and Asset Sale,00945794,rule
+DXS,DXS,2009-05-20,capital_raise,DEXUS Property Group Close of Retail Entitlement Offer,00954697,rule
+DXS,DXS,2009-05-25,capital_raise,DEXUS Property Group Retail Entitlement Offer Update,00955664,rule
+DXS,DXS,2009-05-27,capital_raise,DEXUS Property Group announces completion of Equity Raising,00956142,rule
+DXS,DXS,2013-05-01,capital_raise,Successful pricing of long-dated US Private Placement,01405504,rule
+DXS,DXS,2013-12-16,capital_raise,Successful pricing of long-dated US Private Placement,01477023,rule
+DXS,DXS,2015-04-21,capital_raise,DEXUS announces equity raising,01617778,rule
+DXS,DXS,2015-04-22,capital_raise,Successful completion of institutional placement,01617891,rule
+DXS,DXS,2015-04-28,capital_raise,Issue & allotment for Institutional Placement & SPP details,01619414,rule
+DXS,DXS,2017-06-21,capital_raise,Dexus announces acquisitions and equity raising,01867179,rule
+DXS,DXS,2017-06-22,capital_raise,Successful completion of $500m institutional placement,01867566,rule
+DXS,DXS,2017-06-27,capital_raise,Institutional placement allotment and cleansing statement,01868802,rule
+DXS,DXS,2019-05-02,capital_raise,Acquisition and equity raising 80 Collins Street Melbourne,02101974,rule
+DXS,DXS,2019-05-03,capital_raise,Successful completion of $900m institutional placement,02102376,rule
+DXS,DXS,2019-05-08,capital_raise,Institutional placement allotment and cleansing statement,02103712,rule
+DXS,DXS,2021-07-08,delisting,"DIT, DOT and DDF - Removal from Official List",02393457,rule

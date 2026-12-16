@@ -1,0 +1,36 @@
+code,candidate_year,asx_list_source,name_on_asx,delisted,status
+ARI,2016,issuerId=7756,A.C.N. 004 410 833 LIMITED (Arrium),2019-04-08,VERIFIED: administration 2016-04-07 (01729173) - see distress_cases.csv
+TEN,2017,issuerId=3889,TEN NETWORK HOLDINGS LIMITED,2017-11-24,VERIFIED: administration 2017-06-14 (01865369); receivership 2017-07-03 (01870724) - see distress_cases.csv
+VAH,2020,asxCode=VAH,VIRGIN AUSTRALIA HOLDINGS LIMITED,2020-11-17,VERIFIED: administration 2020-04-21 (02226694) - see distress_cases.csv
+DSH,2016,asxCode=DSH,DSHE HOLDINGS LIMITED (Dick Smith),2016-08-30,VERIFIED: administration 2016-01-05 (01701190); receivership 2016-01-05 (01701353) - see distress_cases.csv
+RCR,2018,issuerId=3371,RCR TOMLINSON LIMITED,2019-07-05,VERIFIED: administration 2018-11-22 (02051139) - see distress_cases.csv
+SGH_6353,2017,issuerId=6353 (code SGH now SGH Ltd),SLATER & GORDON LIMITED,2023-04-28,VERIFIED: recapitalisation 2017-06-29 (01869618); creditor_scheme 2017-11-28 (01926808) - see distress_cases.csv
+BLY,2017,asxCode=BLY,BOART LONGYEAR GROUP LTD,2024-04-11,VERIFIED: recapitalisation 2017-04-03 (01844308); creditor_scheme 2017-08-22 (01886226) - see distress_cases.csv
+PDN,2017,asxCode=PDN (universe member),PALADIN ENERGY LTD,,VERIFIED: administration 2017-07-03 (01871152); administration 2018-02-02 (01946961) - see distress_cases.csv
+EHL,2017,asxCode=EHL,EMECO HOLDINGS LIMITED,,VERIFIED: recapitalisation 2016-09-23 (01782223); creditor_scheme 2017-03-15 (01839214) - see distress_cases.csv
+BBG,2013,asxCode=BBG,BILLABONG INTERNATIONAL LIMITED,2018-04-26,VERIFIED: recapitalisation 2013-09-19 (01445111) - see distress_cases.csv
+SDA,2020,asxCode=SDA,SPEEDCAST INTERNATIONAL LIMITED,2021-03-17,VERIFIED: recapitalisation 2020-04-23 (02227836); liquidation 2021-03-12 (02352863) - see distress_cases.csv
+FGE,2014,none,,,"NOT VERIFIABLE: announcements.do?asxCode=FGE returns HTTP 500 for every year tried (2012-2015, 2026)"
+HST,2012,asxCode=HST,HASTIE GROUP LIMITED,2013-08-30,VERIFIED: administration 2012-05-28 (01300778); liquidation 2013-02-05 (01379867) - see distress_cases.csv
+AGO,2015,issuerId=5556,ATLAS IRON LIMITED,2018-11-23,VERIFIED: creditor_scheme 2016-04-22 (01733477); creditor_scheme 2016-04-29 (01735389) - see distress_cases.csv
+MBN,2014,asxCode=MBN,MIRABELA NICKEL LIMITED,2016-08-30,VERIFIED: administration 2014-02-26 (01495410); receivership 2015-10-29 (01678150) - see distress_cases.csv
+NXS,2014,none,,,NOT VERIFIABLE: ASX code NXS no longer linked to any issuer (empty lists 2010-2026)
+DML,2014,issuerId=6242,DISCOVERY METALS LIMITED,2015-09-01,VERIFIED: administration 2015-02-27 (01603836) - see distress_cases.csv
+LNC,2016,asxCode=LNC,LINC ENERGY LTD,2013-12-19,NOT VERIFIABLE FROM ASX: delisted from ASX 2013-12-19 (moved to SGX) before its 2016 liquidation
+RFG,2019,asxCode=RFG,RETAIL FOOD GROUP LIMITED,,VERIFIED: recapitalisation 2019-10-11 (02157968) - see distress_cases.csv
+ABS,2008,asxCode=ABS,A.B.C. LEARNING CENTRES LIMITED,2009-09-01,VERIFIED: administration 2008-11-06 (00900480) - see distress_cases.csv
+TIM,2009,asxCode=TIM,TIMBERCORP LIMITED,2011-08-30,VERIFIED: administration 2009-04-23 (00946249) - see distress_cases.csv
+GTP,2009,asxCode=GTP,GREAT SOUTHERN LIMITED,2010-08-31,VERIFIED: administration 2009-05-18 (00953695); receivership 2009-05-19 (00954344); liquidation 2009-12-02 (01018503) - see distress_cases.csv
+BNB,2009,asxCode=BNB,BABCOCK & BROWN LIMITED,2009-06-18,VERIFIED: administration 2009-03-13 (00936172) - see distress_cases.csv
+AFG,2008,issuerId=6057 (code AFG now Australian Finance Group),ALLCO FINANCE GROUP LIMITED,2009-09-01,VERIFIED: administration 2008-11-04 (00899875) - see distress_cases.csv
+CNP,2008,asxCode=CNP,CNPR GROUP (Centro Properties),2013-01-31,VERIFIED: creditor_scheme 2011-11-22 (01244061); creditor_scheme 2011-12-02 (01249211) - see distress_cases.csv
+ELD,2009,asxCode=ELD,ELDERS LIMITED,,EXCLUDED: 2009 'recapitalisation and refinancing' (00985541) was an equity raising with lenders extending facilities; no lender debt write-down/conversion or insolvency process
+PBG,2009,asxCode=PBG,PACIFIC BRANDS LIMITED,2016-07-19,EXCLUDED: 2009 debt maturity extension (00945467) and equity raisings (00951740); no insolvency process or lender-driven recapitalisation
+QIN,2018,asxCode=QIN,QUINTIS LIMITED,2019-08-29,VERIFIED (added by AsxGaps): administration 2018-01-22 (01942703); receivership 2018-01-23 (01943263); creditor_scheme 2018-10-05 (02031143) - see distress_cases.csv
+GNS,2012,asxCode=GNS,GUNNS LIMITED,2013-08-30,VERIFIED (added by AsxGaps): administration 2012-09-25 (01336503); receivership 2012-10-03 (01339711) - see distress_cases.csv
+KZL,2012,asxCode=KZL,KAGARA LIMITED,2014-08-08,VERIFIED (added by AsxGaps): administration 2012-04-30 (01291839); liquidation 2013-12-09 (01475198) - see distress_cases.csv
+OCV,2008,asxCode=OCV (MFS Limited renamed Octaviar 2008-04-01),OCTAVIAR LIMITED,2009-09-01,VERIFIED (added by AsxGaps): administration 2008-09-15 (00879952); receivership 2008-09-15 (00880146) - see distress_cases.csv
+PPX,2015,none,PaperlinX,,"NOT VERIFIABLE: announcements.do?asxCode=PPX matches no company (2008, 2013); issuer id not found"
+VPG,2009,issuerId=5008,VALAD PROPERTY GROUP,2011-08-30,EXCLUDED: 2009 'Debt Restructure' (00932604) and 2011 Blackstone acquisition scheme (01175283); no insolvency process or creditor scheme
+CER,2011,asxCode=CER,CENTRO RETAIL GROUP,2012-01-17,EXCLUDED as separate case: its 2011 schemes were securityholder schemes within the Centro restructure; the creditor schemes were CNP's (in distress_cases.csv)
+ION,2008,issuerId=3435,ION LIMITED,2013-08-30,NOT ADDED: ASX 200 membership not evidenced; not crawled

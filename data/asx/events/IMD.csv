@@ -1,0 +1,16 @@
+ticker,code,date,event_type,headline,ids_id,method
+IMD,IMD,2007-03-22,capital_raise,Announcement of $16.5 Milion Capital Raising,00705327,rule
+IMD,IMD,2015-08-20,suspension,Suspension from Official Quotation,01652371,rule
+IMD,IMD,2015-08-21,capital_raise,$28 million Placement,01653108,rule
+IMD,IMD,2015-08-28,capital_raise,Placement Tranche 1,01656139,rule
+IMD,IMD,2015-08-31,capital_raise,Share Placement re General meeting,01656644,rule
+IMD,IMD,2016-09-05,capital_raise,$40m Placement,01775773,rule
+IMD,IMD,2016-09-09,suspension,Suspension from Official Quotation,01777469,rule
+IMD,IMD,2016-09-12,capital_raise,SPP Offer Document,01778095,rule
+IMD,IMD,2016-10-18,capital_raise,Placement of SPP shortfall shares,01790560,rule
+IMD,IMD,2016-12-28,refinancing,New Bank Facility and Sale of O&G Businesses,01816603,rule
+IMD,IMD,2020-08-12,suspension,Suspension from Official Quotation,02265768,rule
+IMD,IMD,2023-01-19,capital_raise,Announcement of Entitlement Offer - Shareholder Notification,02622608,rule
+IMD,IMD,2023-01-31,capital_raise,Institutional Placement Cleansing Statement,02625589,rule
+IMD,IMD,2023-02-09,capital_raise,Completion of Retail Component of A$224M Equity Raising,02629810,rule
+IMD,IMD,2025-06-10,refinancing,IMDEX Refinancing Facilities Announcement,02956541,rule

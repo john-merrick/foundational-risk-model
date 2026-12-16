@@ -1,0 +1,32 @@
+ticker,code,date,event_type,headline,ids_id,method
+SGH,SGH,2010-06-28,capital_raise,Acquisition of Trilby Misso Lawyers and Capital Raising,01074632,rule
+SGH,SGH,2010-06-29,capital_raise,Letter to Shareholders re Share Purchase Plan,01075217,rule
+SGH,SGH,2010-08-05,capital_raise,Update on Share Purchase Plan,01085971,rule
+SGH,SGH,2013-05-07,capital_raise,Capital raising to accelerate UK expansion,01406867,rule
+SGH,SGH,2013-05-08,capital_raise,Completion of placement,01407225,rule
+SGH,SGH,2013-05-13,capital_raise,SPP Sample Application Form,01408316,rule
+SGH,SGH,2013-06-14,capital_raise,Completion of Share Purchase Plan,01417070,rule
+SGH,SVW,2014-12-31,administration,Completion of Nexus Energy Deed of Company Arrangement,01588931,rule
+SGH,SGH,2015-03-30,capital_raise,PSD Acquisition and Entitlement Offer,01612245,rule
+SGH,SGH,2015-04-02,capital_raise,Completion of Institutional Entitlement Offer,01613747,rule
+SGH,SGH,2015-04-09,capital_raise,Retail Entitlement Offer - Letter to Ineligible Shareholders,01614867,rule
+SGH,SGH,2015-04-23,capital_raise,Completion of Retail Entitlement Offer,01618451,rule
+SGH,SGH,2016-02-24,suspension,Suspension from Official Quotation,01715134,rule
+SGH,SGH,2017-06-29,capital_raise,Recapitalisation Agreement,01869618,rule
+SGH,SGH,2017-08-31,capital_raise,Market Update Amended Recapitalisation Agreement,01891512,rule
+SGH,SVW,2017-09-20,capital_raise,Seven Group Holdings Announces Equity Raising,01898199,rule
+SGH,SVW,2017-09-21,capital_raise,SVW Completes 375m Placement,01898603,rule
+SGH,SVW,2017-10-03,capital_raise,Share Placement Plan Offer Booklet,01903754,rule
+SGH,SVW,2017-10-23,capital_raise,Seven Group Holdings Completes Share Purchase Plan,01911183,rule
+SGH,SGH,2017-10-30,capital_raise,Slater and Gordon Recapitalisation,01914486,rule
+SGH,SGH,2017-11-28,administration,Result of Senior Lender Scheme Meeting,01926808,judge
+SGH,SGH,2017-11-29,capital_raise,Recapitalisation and AGM,01927569,rule
+SGH,SGH,2019-08-30,capital_raise,Non-Renounceable Issue,02140966,rule
+SGH,SGH,2019-09-02,capital_raise,Completion of Institutional Entitlement Offer,02142163,rule
+SGH,SVW,2021-04-19,capital_raise,Seven Group Announces $500m Underwritten Equity Raising,02364618,rule
+SGH,SVW,2021-04-20,capital_raise,Seven Group Completes $500m Equity Raising,02365027,rule
+SGH,SVW,2021-04-26,capital_raise,Seven Group Holdings Share Purchase Plan,02366845,rule
+SGH,SVW,2021-05-10,capital_raise,Seven Group Holdings extension of SPP Closing Date,02373322,rule
+SGH,SVW,2021-05-20,capital_raise,Seven Group Holdings Completes Share Purchase Plan,02376398,rule
+SGH,SGH,2023-04-24,suspension,Suspension from Quotation,02657537,rule
+SGH,SGH,2023-04-28,delisting,Removal from Official List,02659818,rule

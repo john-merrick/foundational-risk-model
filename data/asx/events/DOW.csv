@@ -1,0 +1,26 @@
+ticker,code,date,event_type,headline,ids_id,method
+DOW,DOW,2008-05-26,refinancing,Downer EDI completes refinancing of A$ Facility,00845121,rule
+DOW,DOW,2010-05-21,capital_raise,Downer Confirms No Capital Raising for Reliance Rail,01065833,rule
+DOW,DOW,2010-11-25,refinancing,Downer A$ Syndicated Loan Refinancing,01125103,rule
+DOW,DOW,2011-02-28,capital_raise,Downer Announces $279m Capital Raising,01156040,rule
+DOW,DOW,2011-03-03,capital_raise,Successful Completion of Institutional Entitlement Offer,01157987,rule
+DOW,DOW,2011-03-08,capital_raise,Retail Entitlement Offer Booklet,01159424,rule
+DOW,DOW,2011-03-28,capital_raise,Completion of the Retail Entitlement Offer,01165717,rule
+DOW,DOW,2011-12-02,refinancing,Downer refinances $260 million Waratah bonding facility,01249016,rule
+DOW,DOW,2013-04-16,refinancing,Downer A$ Syndicated Credit Facility Refinancing,01400295,rule
+DOW,DOW,2015-04-15,refinancing,Downer Completes Syndicated Debt Facility Extension,01616377,rule
+DOW,DOW,2015-06-11,capital_raise,US Private Placement Issue,01632623,rule
+DOW,DOW,2016-04-14,refinancing,Downer completes syndicated debt facility extension,01731072,rule
+DOW,DOW,2017-03-21,capital_raise,Downer equity raising to support takeover offer for Spotless,01840625,rule
+DOW,DOW,2017-03-24,capital_raise,Completion of Institutional Entitlement Offer,01841666,rule
+DOW,DOW,2017-03-30,capital_raise,Entitlement Offer Notification to Ineligible Retail Holders,01843165,rule
+DOW,DOW,2017-04-18,capital_raise,DOWNER ANNOUNCES COMPLETION OF RETAIL ENTITLEMENT OFFER,01848556,rule
+DOW,DOW,2018-05-16,refinancing,Downer and Spotless complete refinancing,01981898,rule
+DOW,DOW,2020-07-21,capital_raise,Creating a stronger Downer and equity raising,02256844,rule
+DOW,DOW,2020-07-22,capital_raise,Completion of Institutional Entitlement Offer,02257353,rule
+DOW,DOW,2020-07-28,capital_raise,Retail Entitlement Offer documents,02259091,rule
+DOW,DOW,2020-08-19,capital_raise,Downer completes Retail Entitlement Offer,02268563,rule
+DOW,DOW,2021-10-21,refinancing,Refinance of $1.4b Sustainability Linked Loan,02438901,rule
+DOW,DOW,2023-12-06,refinancing,Refinance of Syndicated Sustainability Linked Loan facility,02750949,rule
+DOW,DOW,2025-06-23,refinancing,Refinancing $1B of Syndicated Sustainability Linked Facility,02960828,rule
+DOW,DOW,2026-11-30,refinancing,Refinance of $1.2b Syndicated Sustainability Linked Loan,03172466,rule

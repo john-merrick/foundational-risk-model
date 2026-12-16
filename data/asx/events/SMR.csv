@@ -1,0 +1,18 @@
+ticker,code,date,event_type,headline,ids_id,method
+SMR,SMR,2010-10-01,capital_raise,Capital Raising,01104140,rule
+SMR,SMR,2010-10-13,capital_raise,Dispatch of Renounceable Entitlement Offer Documentation,01107625,rule
+SMR,SMR,2010-11-04,capital_raise,Renounceable Entitlement Offer Closed Oversubscribed,01117662,rule
+SMR,SMR,2010-11-08,capital_raise,Renounceable Entitlement Offer - Date Corrections,01118518,rule
+SMR,SMR,2011-12-08,capital_raise,Stanmore Coal raises $14.1m via institutional placement,01251041,rule
+SMR,SMR,2011-12-09,capital_raise,Share Purchase Plan underwriting,01251563,rule
+SMR,SMR,2011-12-13,capital_raise,Share Purchase Plan Offer Booklet,01252371,rule
+SMR,SMR,2012-01-19,capital_raise,$10m raised through share purchase plan and placement,01260868,rule
+SMR,SMR,2012-06-28,capital_raise,SMR secures $36m through placement and cooperation agreement,01309443,rule
+SMR,SMR,2014-10-28,capital_raise,Presentation - QEC Capital Raising Seminar,01567386,rule
+SMR,SMR,2016-12-14,capital_raise,Capital raising presentation,01812774,rule
+SMR,SMR,2017-08-31,refinancing,Stanmore completes debt refinance,01890983,rule
+SMR,SMR,2019-07-01,refinancing,Stanmore Completes Debt Refinance,02119088,rule
+SMR,SMR,2022-03-03,capital_raise,Renounceable Entitlement Offer,02495030,rule
+SMR,SMR,2022-03-07,capital_raise,Institutional Offer Results Announcement,02496011,rule
+SMR,SMR,2022-03-24,capital_raise,Successful Completion of Retail Entitlement Offer,02502649,rule
+SMR,SMR,2024-08-26,refinancing,Refinance of Debt Facilities,02843789,rule

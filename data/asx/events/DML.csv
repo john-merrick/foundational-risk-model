@@ -1,0 +1,35 @@
+ticker,code,date,event_type,headline,ids_id,method
+DML,DML,2007-03-07,capital_raise,Placement To Botswana Institutions,00700565,rule
+DML,DML,2007-09-18,capital_raise,Discovery Metals in Landmark AUD$11.4M Capital Raising,00760008,rule
+DML,DML,2008-08-13,capital_raise,AUD$8.2M capital raising to progress BFS at Boseto Project,00869015,rule
+DML,DML,2009-02-16,capital_raise,AUD$2.3M Capital Raising to progress BFS at Boseto,00927665,rule
+DML,DML,2009-04-24,capital_raise,AUD$4M Capital Raising to progress BFS,00946886,rule
+DML,DML,2009-10-23,capital_raise,AUD$13.1M Capital Raising,01001779,rule
+DML,DML,2009-10-26,capital_raise,Share Purchase Plan,01002613,rule
+DML,DML,2009-10-28,capital_raise,Share Purchase Plan documents,01004337,rule
+DML,DML,2010-11-04,capital_raise,Fully Underwritten Institutional Placement and Rights Issue,01117415,rule
+DML,DML,2010-11-05,capital_raise,Institutional Placement Component Successfully Completed,01117818,rule
+DML,DML,2010-11-17,capital_raise,Non-Renounceable Rights Issue Offer Document,01121981,rule
+DML,DML,2010-12-07,capital_raise,Rights Issue Successfully Completed raising A$91 million,01130164,rule
+DML,DML,2012-08-08,capital_raise,A$50 Million Underwritten Institutional Placement and SPP,01321218,rule
+DML,DML,2012-08-09,capital_raise,Successful Institutional Placement Raises A$50 Million,01321574,rule
+DML,DML,2012-08-13,capital_raise,2012 Share Purchase Plan,01322327,rule
+DML,DML,2012-09-19,capital_raise,Completion of Share Purchase Plan,01334678,rule
+DML,DML,2013-03-26,refinancing,DML Refinancing Update,01394863,rule
+DML,DML,2013-04-26,suspension,Suspension from Official Quotation,01402895,rule
+DML,DML,2013-09-19,suspension,Suspension from Official Quotation,01445137,rule
+DML,DML,2013-09-19,capital_raise,USD108 Million Recapitalisation Proposal,01445302,rule
+DML,DML,2013-12-19,capital_raise,Blumont recapitalisation update,01478415,rule
+DML,DML,2013-12-31,covenant,Lenders waivers,01480995,judge
+DML,DML,2014-04-01,capital_raise,USD105 Million Recapitalisation Proposal,01505629,rule
+DML,DML,2014-05-13,capital_raise,Recapitalisation Proposal and Lenders Update,01517342,rule
+DML,DML,2014-05-15,suspension,Suspension from Official Quotation,01517942,rule
+DML,DML,2014-05-29,capital_raise,Successful Transamine Placement raises $2.8 million,01521409,rule
+DML,DML,2014-09-01,capital_raise,Intention to Undertake 2 for 1 Renounceable Rights Issue,01548784,rule
+DML,DML,2014-09-16,suspension,Suspension from Official Quotation,01553192,rule
+DML,DML,2015-01-30,suspension,Suspension from Official Quotation,01594446,rule
+DML,DML,2015-02-27,administration,Appointment of Administrators,01603836,rule
+DML,DML,2015-02-27,suspension,Suspension from Official Quotation,01603838,rule
+DML,DML,2015-06-11,administration,Administrators Appointed,01632360,rule
+DML,DML,2015-08-25,suspension,Suspension from Official Quotation - Annual Listing Fees,01654067,rule
+DML,DML,2015-08-31,delisting,Removal from Official List,01657310,rule

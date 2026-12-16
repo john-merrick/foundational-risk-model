@@ -1,0 +1,819 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+CEN,2015-09-23,10:09,1,Admission to Official List,1,01664386,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664386
+CEN,2015-09-23,10:12,0,ASX Notice,3,01664391,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664391
+CEN,2015-09-23,10:13,0,Appendix 1C Listing Application and Agreement,4,01664393,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664393
+CEN,2015-09-23,10:16,0,Information Form and Checklist,6,01664394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664394
+CEN,2015-09-23,10:17,0,Constitution,40,01664396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664396
+CEN,2015-09-23,10:19,0,2015 Annual Report,43,01664399,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01664399
+CEN,2015-10-08,15:16,0,Notice of issue of Shares under Employee Equity Scheme,1,01670124,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01670124
+CEN,2015-10-14,15:17,0,Disclsoure of Directors and Senior Managers interests,6,01671999,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01671999
+CEN,2015-10-15,13:21,1,Contact Energy announces on-market share buyback,1,01672397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01672397
+CEN,2015-10-16,08:58,1,September 2015 Operational Data,7,01672693,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01672693
+CEN,2015-10-21,08:56,0,Victoria Crone and Rob McDonald to join Contact Board,1,01674274,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01674274
+CEN,2015-10-22,07:32,0,Wairakei site tour presentation,21,01674715,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01674715
+CEN,2015-10-22,08:30,0,2015 Annual Meeting and Director Nominations,1,01674751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01674751
+CEN,2015-10-23,07:46,0,Notice of acquisition of Shares,1,01675236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01675236
+CEN,2015-10-23,08:28,0,Zero Commission NZ Limited - Unsolicited Offer,1,01675289,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01675289
+CEN,2015-10-27,08:27,0,Notice of acquisition of shares,1,01676734,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01676734
+CEN,2015-10-28,07:52,0,Notice of acquisition of Shares,1,01677403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01677403
+CEN,2015-10-28,14:57,0,Disclsoure of Directors and Senior Managers interests,16,01677847,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01677847
+CEN,2015-10-29,07:30,0,Notice of acquisition of Shares,1,01678123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01678123
+CEN,2015-10-30,07:43,0,Notice of acquisition of Shares,1,01678933,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01678933
+CEN,2015-11-02,07:56,0,Notice of acquisition of Shares,1,01680387,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01680387
+CEN,2015-11-04,07:30,0,Notice of acquisition of Shares,1,01681327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01681327
+CEN,2015-11-05,07:35,0,Notice of acquisition of Shares,1,01681769,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01681769
+CEN,2015-11-09,07:49,0,Contact Energy investor presentation,50,01682557,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01682557
+CEN,2015-11-11,07:30,0,Notice of acquisition of shares,1,01683482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01683482
+CEN,2015-11-12,07:39,0,Notice of acquisition of Shares,1,01683901,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01683901
+CEN,2015-11-13,07:41,0,Notice of acquisition of Shares,1,01684420,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01684420
+CEN,2015-11-13,14:50,0,Disclosure of Directors and Senior Managers Interests,4,01684725,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01684725
+CEN,2015-11-16,07:32,0,Notice of acquisition of Shares,1,01684931,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01684931
+CEN,2015-11-16,07:46,1,October 2015 Operational Data,7,01684933,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01684933
+CEN,2015-11-17,08:16,0,Contact Energy presentation to UBS Australasia Conference,14,01685495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01685495
+CEN,2015-11-19,07:57,0,Notice of acquisition of Shares (CENAA),1,01686501,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01686501
+CEN,2015-11-19,14:08,0,Notice of issue of Options under Employee Equity Scheme,1,01686847,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01686847
+CEN,2015-11-20,08:05,0,Notice of acquisition of Shares (CENAA),1,01687086,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01687086
+CEN,2015-11-23,07:52,0,Notice of acquisition of Shares (CENAA),1,01687612,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01687612
+CEN,2015-11-23,10:41,0,2015 Notice of Annual Meeting and webcast details,7,01687823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01687823
+CEN,2015-11-24,07:56,0,Notice of acquisition of Shares (CENAA),1,01688121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01688121
+CEN,2015-11-25,07:50,0,Notice of acquisition of Shares (CENAA),1,01688702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01688702
+CEN,2015-11-25,14:52,0,Disclosure of Directors and Senior Managers interests,2,01689115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01689115
+CEN,2015-11-26,07:58,0,Notice of acquisition of shares (CENAA),1,01689386,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01689386
+CEN,2015-11-30,07:39,0,Notice of acquisition of Shares,1,01690806,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01690806
+CEN,2015-12-01,08:02,0,Notice of acquisition of Shares (CENAA),1,01691621,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01691621
+CEN,2015-12-02,07:57,0,Notice of acquisition of Shares (CENAA),1,01692157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01692157
+CEN,2015-12-03,07:33,0,Notice of acquisition of Shares (CENAA),1,01692641,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01692641
+CEN,2015-12-04,08:03,0,Notice of acquisition of Shares (CENAA),1,01693047,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01693047
+CEN,2015-12-04,15:25,0,Disclosure of Directors and Senior Managers interests,4,01693331,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01693331
+CEN,2015-12-07,07:40,1,November 2015 Operating Statistics and Performance Update,8,01693476,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01693476
+CEN,2015-12-09,08:00,0,Chairman's Address to Contact 2015 AGM,4,01694328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01694328
+CEN,2015-12-09,08:01,0,CEO's Address to Contact 2015 AGM,8,01694329,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01694329
+CEN,2015-12-09,13:40,0,Contact Energy 2015 Annual Meeting Results,1,01694565,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01694565
+CEN,2015-12-15,07:54,0,Notice of acquisition of Shares (CENAA),1,01696121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01696121
+CEN,2015-12-16,08:03,0,Notice of acquisition of Shares (CENAA),1,01696577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01696577
+CEN,2015-12-17,07:43,0,Notice of acquisition of Shares (CENAA),1,01697087,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01697087
+CEN,2015-12-17,08:06,0,Half Year Results announcement date,1,01697088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01697088
+CEN,2015-12-18,08:04,0,Notice of acquisition of Shares (CENAA),1,01697588,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01697588
+CEN,2015-12-22,07:52,0,Notice of acquisition of Shares (CENAA),1,01698616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01698616
+CEN,2016-01-11,13:27,0,Disclosure of Directors and Senior Managers interests,4,01702350,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01702350
+CEN,2016-01-15,14:39,0,Disclosure of Directors and Senior Managers interests,4,01703503,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01703503
+CEN,2016-01-29,08:27,1,December 2015 Operational Data,8,01706533,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01706533
+CEN,2016-02-02,15:11,0,Disclosure of Directors and Senior Managers interests,2,01708442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01708442
+CEN,2016-02-11,16:50,0,Becoming a substantial holder from PPT,16,01711004,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711004
+CEN,2016-02-12,15:48,0,PPT - Cancellation of incorrect Form 603 lodgement (CEN),1,01711315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711315
+CEN,2016-02-15,07:36,1,Contact sells Otahuhu power station land,1,01711456,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711456
+CEN,2016-02-15,07:36,1,Contact Energy Limited - HY16 Results and Half Year Report,60,01711457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711457
+CEN,2016-02-15,07:57,0,Dividend/Distribution - CEN,4,01711461,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711461
+CEN,2016-02-15,15:38,0,Update - Dividend/Distribution - CEN,4,01711749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711749
+CEN,2016-02-16,07:22,0,Resumption of share buyback programme,1,01711871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01711871
+CEN,2016-02-17,07:32,0,Notice of acquisition of Shares (CENAA),1,01712270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01712270
+CEN,2016-02-18,07:50,0,Notice of acquisition of Shares (CENAA),1,01712752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01712752
+CEN,2016-02-18,15:05,0,Disclosure of Directors and Senior Managers Interests,4,01713053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01713053
+CEN,2016-02-19,07:56,0,Notice of acquisition of Shares (CENAA),1,01713213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01713213
+CEN,2016-02-19,09:04,0,January 2016 Operational Data,7,01713324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01713324
+CEN,2016-02-23,07:39,0,Notice of acquisition of Shares (CENAA),1,01714305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01714305
+CEN,2016-02-24,07:35,0,Notice of acquisition of Shares (CENAA),1,01714901,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01714901
+CEN,2016-02-25,08:05,0,Notice of acquisition of Shares (CENAA),1,01715545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01715545
+CEN,2016-02-26,07:57,0,Notice of acquisition of Shares (CENAA),1,01716313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01716313
+CEN,2016-03-01,07:57,0,Notice of acquisition of Shares (CENAA),1,01717936,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01717936
+CEN,2016-03-02,07:33,0,Notice of acquisition of Shares (CENAA),1,01718440,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01718440
+CEN,2016-03-02,13:01,0,Contact presentation to New Zealand Downstream Conference,15,01718675,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01718675
+CEN,2016-03-03,07:52,0,Notice of acquisition of Shares (CENAA),1,01718862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01718862
+CEN,2016-03-04,07:51,0,Notice of acquisition of Shares (CENAA),1,01719241,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01719241
+CEN,2016-03-07,07:43,0,Notice of acquisition of Shares (CENAA),1,01719716,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01719716
+CEN,2016-03-07,15:17,0,Update - Dividend/Distribution - CEN,4,01720024,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01720024
+CEN,2016-03-08,07:50,0,Notice of acquisition of Shares (CENAA),1,01720168,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01720168
+CEN,2016-03-10,07:42,0,Notice of acquisition of Shares (CENAA),1,01721024,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721024
+CEN,2016-03-11,07:48,0,Notice of acquisition of Shares (CENAA),1,01721395,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721395
+CEN,2016-03-11,08:25,1,S&P DJ Indices Announces March Quarterly Review,9,01721408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721408
+CEN,2016-03-11,14:55,0,Disclosure of Directors and Senior Managers Interests,4,01721667,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01721667
+CEN,2016-03-15,07:32,0,February 2016 Operational Data,7,01722353,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01722353
+CEN,2016-03-18,07:43,0,Notice of acquisition of Shares (CENAA),1,01723787,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01723787
+CEN,2016-03-21,07:44,0,Notice of acquisition of Shares (CENAA),1,01724239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01724239
+CEN,2016-03-22,07:48,0,Notice of acquisition of Shares (CENAA),1,01724615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01724615
+CEN,2016-03-23,07:43,0,Notice of acquisition of Shares (CENAA),1,01725010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01725010
+CEN,2016-03-23,07:56,0,HY16 Shareholder letter,2,01725011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01725011
+CEN,2016-03-24,07:52,0,Notice of acquisition of Shares (CENAA),1,01725467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01725467
+CEN,2016-03-29,07:31,0,Notice of acquisition of Shares (CENAA),1,01725932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01725932
+CEN,2016-03-30,07:32,0,Notice of acquisition of Shares (CENAA),1,01726320,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01726320
+CEN,2016-03-31,07:31,0,Notice of acquisition of Shares (CENAA),1,01726712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01726712
+CEN,2016-04-01,07:30,0,Notice of acquisition of Shares (CENAA),1,01727296,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01727296
+CEN,2016-04-04,07:33,0,Notice of acquisition of Shares (CENAA),1,01727825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01727825
+CEN,2016-04-05,07:30,0,Notice of acquisition of Shares (CENAA),1,01728331,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01728331
+CEN,2016-04-05,07:30,0,Contact Energy completes share buyback for FY16,1,01728333,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01728333
+CEN,2016-04-19,07:30,0,March 2016 Operational Data,7,01732139,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01732139
+CEN,2016-05-04,14:54,0,Disclosure of Director and Senior Managers Interests,6,01737888,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01737888
+CEN,2016-05-05,07:56,0,Contact presentation to Macquarie Australian Conference,19,01738000,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01738000
+CEN,2016-05-16,07:36,1,April 2016 Operational Data,7,01740826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01740826
+CEN,2016-05-24,14:54,0,Disclosure of Director and Senior Managers Interests,2,01743316,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01743316
+CEN,2016-05-26,07:33,0,Investor Roadshow presentation - May/June 2016,24,01743793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01743793
+CEN,2016-05-26,14:49,0,Disclosure of Director and Senior Managers Interests,2,01744031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01744031
+CEN,2016-06-14,07:32,0,FY16 Results announcement date,1,01748292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01748292
+CEN,2016-06-16,07:55,0,May 2016 Operational Data,7,01749156,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01749156
+CEN,2016-07-06,15:00,0,Disclosure of Directors and Senior Managers interests,4,01755317,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01755317
+CEN,2016-07-28,08:03,0,June 2016 Operational Data,7,01761036,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01761036
+CEN,2016-08-15,07:33,1,Contact Energy Limited - 2016 Full Year Results,47,01766821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01766821
+CEN,2016-08-15,07:35,0,2016 Annual Report,47,01766822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01766822
+CEN,2016-08-15,08:28,0,Dividend/Distribution - CEN,4,01766879,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01766879
+CEN,2016-08-15,15:55,0,Disclosure to Shareholders of Financial Assistance,1,01767171,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01767171
+CEN,2016-08-16,07:32,1,July 2016 Operational Data,7,01767275,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01767275
+CEN,2016-08-22,08:19,0,Contact announces Elena Trout to join Board,1,01769281,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01769281
+CEN,2016-08-22,08:50,0,2016 Annual Meeting and Director Nominations,1,01769328,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01769328
+CEN,2016-08-26,08:00,0,FY16 Shareholder letter and related documents,5,01771817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01771817
+CEN,2016-09-09,14:43,0,Update - Dividend/Distribution - CEN,4,01777613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01777613
+CEN,2016-09-16,07:30,1,August 2016 Operational Data,7,01779408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01779408
+CEN,2016-09-23,07:44,0,2016 Notice of Annual Meeting and webcast details,7,01781597,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01781597
+CEN,2016-10-12,07:47,1,September 2016 Operational Data,10,01788514,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01788514
+CEN,2016-10-12,07:48,0,Chairman's Address to Contact 2016 AGM,3,01788515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01788515
+CEN,2016-10-12,07:49,0,CEO's Address to Contact 2016 AGM,6,01788516,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01788516
+CEN,2016-10-12,12:54,0,Contact Energy 2016 Annual Meeting Results,1,01788752,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01788752
+CEN,2016-11-07,08:14,0,Contact Energy presentation to UBS Australasia Conference,10,01799159,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01799159
+CEN,2016-11-10,12:29,0,Notice of issue of Options under Employee Equity Scheme,1,01800760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01800760
+CEN,2016-11-16,08:07,1,October 2016 Operational Data,10,01802350,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01802350
+CEN,2016-11-23,07:30,0,Contact Energy Investor Presentation,45,01804831,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01804831
+CEN,2016-12-15,08:28,0,Half Year results announcement date,1,01813157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01813157
+CEN,2016-12-16,08:02,1,November 2016 Operating Report,10,01813543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01813543
+CEN,2016-12-19,13:37,0,Substantial Product Holder Notice - ACC,3,01814331,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01814331
+CEN,2017-01-04,14:09,0,Substantial Product Holder Notice - ACC,4,01817859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01817859
+CEN,2017-01-18,11:26,0,Substantial Product Holder Notice - ACC,3,01820658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01820658
+CEN,2017-01-27,08:19,1,December 2016 Operating Report,10,01822486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01822486
+CEN,2017-02-07,11:12,1,Contact Energy considers public bond offer,1,01826188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01826188
+CEN,2017-02-08,07:42,0,Contact Energy changes reporting segments,2,01826394,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01826394
+CEN,2017-02-13,07:30,1,2017 Half Year Results,44,01827494,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827494
+CEN,2017-02-13,07:31,0,2017 Half Year Report,15,01827495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827495
+CEN,2017-02-13,07:31,1,January 2017 Operating Report,10,01827496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827496
+CEN,2017-02-13,07:32,0,Contact Energy launches public bond offer,39,01827497,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827497
+CEN,2017-02-13,09:12,0,Contact Energy retail bond CEN040 series,7,01827596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827596
+CEN,2017-02-13,09:35,0,Dividend/Distribution - CEN,4,01827629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01827629
+CEN,2017-02-17,14:09,1,Contact Energy sets rate on bond offer,9,01829422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01829422
+CEN,2017-02-23,10:00,0,Notice of allotment of Retail Fixed Rate Bonds (CEN040),1,01831571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01831571
+CEN,2017-03-03,12:16,0,Update - Dividend/Distribution - CEN,4,01835656,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01835656
+CEN,2017-03-14,07:51,1,February 2017 Operating Report,10,01838324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01838324
+CEN,2017-03-16,08:35,0,Contact to offer new rewards with AA Smartfuel,1,01839425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01839425
+CEN,2017-03-17,09:24,0,HY17 Shareholder letter,2,01839942,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01839942
+CEN,2017-04-04,07:30,0,Investor Roadshow presentation - April 2017,27,01844709,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01844709
+CEN,2017-04-20,07:38,1,March 2017 Operating Report,10,01849011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01849011
+CEN,2017-05-12,07:31,1,April 2017 Operating Report,10,01856763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01856763
+CEN,2017-06-13,07:32,1,May 2017 Operating Report,10,01864759,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01864759
+CEN,2017-06-16,07:42,0,FY17 Results announcement date,1,01865890,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01865890
+CEN,2017-07-19,07:56,1,June 2017 Operating Report,10,01875121,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01875121
+CEN,2017-07-28,14:47,0,FY17 Results teleconference details,1,01878060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01878060
+CEN,2017-08-14,07:31,1,Contact Energy - 2017 Full Year Results,51,01883168,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883168
+CEN,2017-08-14,07:31,1,July 2017 Operating Report,10,01883169,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883169
+CEN,2017-08-14,07:31,0,2017 Annual Report,46,01883170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883170
+CEN,2017-08-14,07:32,0,Contact's new Green Borrowing Programme,2,01883172,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883172
+CEN,2017-08-14,07:44,0,2017 Annual Meeting and Director Nominations,1,01883175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883175
+CEN,2017-08-14,08:14,0,Dividend/Distribution - CEN,4,01883176,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01883176
+CEN,2017-08-22,09:22,0,FY17 Shareholder letter and Section 209C Notice,4,01886148,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01886148
+CEN,2017-08-29,10:56,0,Notice of issue of Shares under Employee Equity Scheme,1,01889531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01889531
+CEN,2017-09-05,13:57,0,Update - Dividend/Distribution - CEN,4,01892859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01892859
+CEN,2017-09-13,08:37,0,2017 Notice of Annual Meeting and webcast details,7,01895363,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01895363
+CEN,2017-09-15,07:37,1,August 2017 Operating Report,10,01896324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01896324
+CEN,2017-10-11,07:30,0,Chairman's Address to 2017 Annual Shareholder Meeting,2,01906490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01906490
+CEN,2017-10-11,07:30,0,CEO's Address to 2017 Annual Shareholder Meeting,5,01906491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01906491
+CEN,2017-10-11,12:11,0,Contact Energy 2017 Annual Meeting Results,1,01906732,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01906732
+CEN,2017-10-13,11:31,0,Notice of issue of Shares under Employee Equity Scheme,1,01907624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01907624
+CEN,2017-10-17,08:51,1,September 2017 Operating Report,13,01908600,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01908600
+CEN,2017-10-24,09:51,0,NZX Substantial Product Holder Notice,11,01911576,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01911576
+CEN,2017-10-26,08:01,0,Financial Assistance Disclosure,1,01912695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01912695
+CEN,2017-11-07,14:52,0,Notice of issue of Options to acquire Ordinary Shares,1,01918782,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01918782
+CEN,2017-11-13,14:27,0,Notice of issue of Shares under Employee Equity Scheme,1,01920718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01920718
+CEN,2017-11-17,07:30,1,October 2017 Operating Report,10,01922502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922502
+CEN,2017-11-22,07:30,1,Investor Briefing,3,01924160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01924160
+CEN,2017-11-30,14:32,0,Half Year Results announcement date,1,01928714,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01928714
+CEN,2017-12-04,07:35,0,NZX Substantial Product Holder Notice,10,01929613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01929613
+CEN,2017-12-05,07:37,0,Notice of issue of Shares under Employee Equity Scheme,1,01930203,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01930203
+CEN,2017-12-18,07:46,1,November 2017 Operating Report,11,01934717,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01934717
+CEN,2017-12-21,07:44,1,Contact Energy to sell AGS to Gas Services New Zealand,17,01936198,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01936198
+CEN,2018-01-17,12:42,0,FY18 Interim results - conference call details,1,01941895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01941895
+CEN,2018-01-30,07:54,1,December 2017 Operating Report,12,01944692,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01944692
+CEN,2018-02-12,07:30,1,Contact Energy - 2018 Half Year Results,52,01949381,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949381
+CEN,2018-02-12,07:30,0,Contact Energy 2018 Half Year Report,15,01949382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949382
+CEN,2018-02-12,07:30,1,Operating Report January 2018,10,01949383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949383
+CEN,2018-02-12,07:41,0,Dividend/Distribution - CEN,4,01949384,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949384
+CEN,2018-03-16,07:30,1,February 2018 Operating Report,10,01962453,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01962453
+CEN,2018-03-21,07:32,0,Update - Dividend/Distribution - CEN,4,01963841,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01963841
+CEN,2018-04-06,07:31,0,Letter to Shareholders,2,01968667,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01968667
+CEN,2018-04-12,11:36,0,Sue Sheldon to retire from Contact Energy Board of Directors,1,01970586,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01970586
+CEN,2018-04-13,07:30,1,March 2018 Operating Report,10,01970789,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01970789
+CEN,2018-05-01,07:43,0,Contact to support Tiwai expansion,1,01977031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01977031
+CEN,2018-05-17,07:30,1,April 2018 Operating Report,10,01982285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01982285
+CEN,2018-05-28,07:30,1,Contact announces departure of Chief Financial Officer,1,01985069,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01985069
+CEN,2018-06-06,12:41,0,Notice of issue of Shares under Employee Equity Scheme,1,01988265,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01988265
+CEN,2018-06-08,07:30,0,Appendix 3B,14,01988842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01988842
+CEN,2018-06-14,09:21,0,Changes to the Contact Energy Board of Directors,2,01990288,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01990288
+CEN,2018-06-19,07:30,1,May 2018 Operating Report,10,01991444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01991444
+CEN,2018-06-19,07:32,0,FY18 Results announcement date,1,01991446,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01991446
+CEN,2018-06-29,14:51,0,Appendix 3B,12,01995206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01995206
+CEN,2018-07-16,07:30,0,Director Appointment/Resignation,1,01999517,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01999517
+CEN,2018-07-20,07:33,1,June 2018 Operating Report,10,02000945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02000945
+CEN,2018-07-31,07:36,1,Sale of Contacts LPG business Rockgas,12,02003886,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02003886
+CEN,2018-07-31,08:18,0,Sale of Rockgas - conference call details,1,02003891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02003891
+CEN,2018-08-09,07:30,0,Webcast and conference call details,1,02007691,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02007691
+CEN,2018-08-13,07:30,1,Contact Energy FY18 Full Year Results,62,02008497,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008497
+CEN,2018-08-13,07:30,1,July 2018 Operating Report,10,02008499,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008499
+CEN,2018-08-13,07:30,0,Contact Energy Annual Report 2018,76,02008500,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008500
+CEN,2018-08-13,07:52,0,Dividend/Distribution - CEN,4,02008502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008502
+CEN,2018-08-28,13:18,0,Notice of issue of Shares under Employee Equity Scheme,12,02015050,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02015050
+CEN,2018-09-04,10:20,0,Update - Dividend/Distribution - CEN,4,02018701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02018701
+CEN,2018-09-04,12:30,0,Contact appoints new Chief Financial Officer,1,02018768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02018768
+CEN,2018-09-13,07:30,1,August 2018 Operating Report,10,02021852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02021852
+CEN,2018-09-18,10:47,0,FY18 Shareholder letter,2,02023543,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02023543
+CEN,2018-09-20,10:11,0,Investor Roadshow presentation - September 2018,39,02024373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02024373
+CEN,2018-09-20,15:10,0,Notice of issue of Shares under Employee Equity Scheme,12,02024538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02024538
+CEN,2018-09-25,07:31,0,David Smol to join Contact Board,1,02025747,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02025747
+CEN,2018-09-25,14:51,0,2018 Annual Meeting and Director Nominations,1,02026063,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02026063
+CEN,2018-10-01,11:13,0,Contact completes the sale of Ahuroa Gas Storage facility,1,02029279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02029279
+CEN,2018-10-04,07:32,0,Jon Macdonald to join Contact Board,1,02030456,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02030456
+CEN,2018-10-15,14:59,0,Appendix 3B,12,02034335,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02034335
+CEN,2018-10-17,07:45,0,Notice of Annual General Meeting/Proxy Form,8,02035060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02035060
+CEN,2018-10-18,07:30,1,September 2018 Operating Report,10,02035614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02035614
+CEN,2018-10-29,07:31,0,Provision of Financial Assistance under Employee Share Plan,1,02040038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02040038
+CEN,2018-11-02,07:30,0,Contact investor day webcast details,1,02043654,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02043654
+CEN,2018-11-02,11:18,0,Issue of Options to acquire Ordinary Shares,1,02043883,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02043883
+CEN,2018-11-06,07:30,1,October 2018 Operating Report,10,02044533,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02044533
+CEN,2018-11-06,07:30,1,Investor presentation,60,02044535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02044535
+CEN,2018-11-14,07:32,0,Chairman's address to 2018 Annual Meeting,4,02047363,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02047363
+CEN,2018-11-14,07:36,0,Chief Executive's address to 2018 Annual Meeting,6,02047365,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02047365
+CEN,2018-11-14,14:01,0,Results of 2018 Annual Meeting of Shareholders,1,02047728,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02047728
+CEN,2018-11-30,10:40,0,Contact completes the sale of Rockgas,1,02054781,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02054781
+CEN,2018-12-04,15:10,0,Notice of issue of Shares under Employee Equity Scheme,12,02056401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02056401
+CEN,2018-12-13,13:50,0,Half year results announcement date,1,02059524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02059524
+CEN,2018-12-21,07:30,1,November 2018 Operating Report,14,02062256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062256
+CEN,2019-01-15,07:31,0,Transition to revised NZX Listing Rules,1,02066632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02066632
+CEN,2019-01-18,07:51,1,December 2018 Operating Report,13,02067502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02067502
+CEN,2019-01-30,14:47,0,New operating segments,10,02070210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02070210
+CEN,2019-02-05,14:56,0,Interim results - webcast and conference call details,1,02072768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02072768
+CEN,2019-02-11,07:30,1,Contact Energy - 2019 Interim Results,18,02073978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02073978
+CEN,2019-02-11,07:30,0,Contact Energy considers a retail Green Bond offer,1,02073979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02073979
+CEN,2019-02-11,07:30,0,2019 Interim Results Presentation,43,02073980,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02073980
+CEN,2019-02-11,08:02,0,Dividend/Distribution - CEN,4,02073982,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02073982
+CEN,2019-02-15,08:08,1,January 2019 Operating Report,9,02075651,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02075651
+CEN,2019-02-18,07:31,0,Contact Energy NZX retail green bond offer,12,02076088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076088
+CEN,2019-02-18,07:31,0,Retail bond offer investor presentation,28,02076089,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076089
+CEN,2019-02-22,11:16,0,Contact Energy closes its NZX Green Bond Offer,1,02078663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02078663
+CEN,2019-02-22,12:58,0,Contact Energy sets rate on Green Bond offer,11,02078711,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02078711
+CEN,2019-02-28,07:34,0,Appendix 3B,12,02080949,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02080949
+CEN,2019-03-01,07:38,0,Substantial Product Holder Notice AustralianSuper Pty Ltd,4,02082011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02082011
+CEN,2019-03-04,07:55,0,NZX Capital Change Notice - CEN050,2,02082613,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02082613
+CEN,2019-03-06,08:59,0,Contact announces departure of Chief People Officer,1,02083523,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083523
+CEN,2019-03-12,13:36,0,Appendix 3B,12,02085398,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02085398
+CEN,2019-03-13,07:30,1,February 2019 Operating Report,9,02085598,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02085598
+CEN,2019-03-29,09:36,0,Update - Dividend/Distribution - CEN,4,02091135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02091135
+CEN,2019-04-09,10:10,0,Contact Energy shareholder letter,1,02094648,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02094648
+CEN,2019-04-18,07:31,1,March 2019 Operating Report,9,02097462,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097462
+CEN,2019-04-24,07:30,0,International Investor Roadshow Presentation,54,02098346,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02098346
+CEN,2019-05-17,07:30,1,April 2019 Operating Report,9,02106390,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02106390
+CEN,2019-05-29,13:06,0,Contact takes next step in geothermal development,2,02109711,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02109711
+CEN,2019-06-11,07:37,0,Contact invests in Simply Energy,2,02112750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02112750
+CEN,2019-06-14,10:24,0,Contact secures gas supply,1,02114247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114247
+CEN,2019-06-17,07:31,1,May 2019 Operating Report,9,02114552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114552
+CEN,2019-06-17,07:31,1,Contact CEO succession underway,1,02114553,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02114553
+CEN,2019-06-20,16:14,0,Contact FY19 results announcement date,1,02115946,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02115946
+CEN,2019-06-27,07:30,0,Decarbonising New Zealand,2,02117763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02117763
+CEN,2019-07-26,07:33,1,June 2019 Operating Report,9,02126442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02126442
+CEN,2019-08-09,09:33,0,Contact Energy 2019 Full Year Results Presentation,1,02132105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132105
+CEN,2019-08-12,07:30,1,Contact Energy FY19 Results,10,02132412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132412
+CEN,2019-08-12,07:31,1,Contact Energy FY19 Annual Report,92,02132413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132413
+CEN,2019-08-12,07:31,1,FY19 Full Year Results Presentation,49,02132414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132414
+CEN,2019-08-12,07:32,0,Dividend/Distribution - CEN,4,02132415,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02132415
+CEN,2019-08-20,07:32,1,July 2019 Operating Report,9,02135194,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135194
+CEN,2019-08-28,08:45,0,Contact appoints new Chief People Officer,1,02139388,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02139388
+CEN,2019-09-02,08:04,0,2019 Annual Meeting and Director Nominations,1,02141907,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02141907
+CEN,2019-09-03,13:41,1,Update - Dividend/Distribution - CEN,4,02142876,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02142876
+CEN,2019-09-13,07:32,1,August 2019 Operating Report,9,02146422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02146422
+CEN,2019-09-17,07:30,1,Contact Board appoints Mike Fuge as next CEO,2,02147496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02147496
+CEN,2019-10-10,07:33,0,Contact Energy Governance Roadshow,12,02157281,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02157281
+CEN,2019-10-15,07:31,1,September 2019 Operating Report,9,02158992,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02158992
+CEN,2019-10-15,08:03,0,Notice of Meeting,11,02158993,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02158993
+CEN,2019-10-15,14:46,0,Appendix 3B,12,02159373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02159373
+CEN,2019-10-16,07:30,0,International Roadshow Investor Presentation,60,02159522,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02159522
+CEN,2019-10-18,13:30,0,Appendix 3B,12,02160839,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02160839
+CEN,2019-10-22,14:33,0,Financial assistance disclosure,1,02162117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02162117
+CEN,2019-10-23,07:32,0,"Investor presentation London, Boston, New York",61,02162359,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02162359
+CEN,2019-11-07,09:48,0,Capital Change Notice - issue of unquoted PSRs/DSRs,2,02170161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02170161
+CEN,2019-11-13,07:36,0,Chair's address to 2019 Annual Shareholder Meeting,4,02172066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172066
+CEN,2019-11-13,07:38,0,CEO's address to 2019 Annual Shareholder Meeting,4,02172067,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172067
+CEN,2019-11-13,14:24,0,Contact Energy 2019 Annual Shareholder Meeting Results,2,02172420,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172420
+CEN,2019-11-13,14:26,0,Amendment to Constitution,46,02172421,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172421
+CEN,2019-11-14,07:30,1,October 2019 Monthly Operating Report,9,02172587,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02172587
+CEN,2019-11-18,10:53,0,Appendix 3B,12,02173978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02173978
+CEN,2019-11-19,07:32,0,Investor presentation,8,02174256,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02174256
+CEN,2019-12-03,07:31,1,Contact fast-tracks transmission build with Transpower,2,02181081,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02181081
+CEN,2019-12-13,07:58,1,November 2019 Operating Report,9,02185155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185155
+CEN,2019-12-16,09:48,0,Half Year Results Announcement Date,1,02185835,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185835
+CEN,2019-12-17,07:30,0,Appendix 3B,12,02186174,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02186174
+CEN,2020-01-15,07:30,0,Westpac NZ and Contact agree sustainability-linked loan,2,02192861,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02192861
+CEN,2020-01-17,07:30,1,Contact CEO succession,1,02193432,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02193432
+CEN,2020-01-22,07:31,1,December 2019 Operating Report,8,02194482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02194482
+CEN,2020-01-24,07:30,0,Contact 2020 Half Year Results Presentation webcast details,1,02195148,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02195148
+CEN,2020-02-05,13:37,0,Substantial Product Holder Notice,15,02199518,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02199518
+CEN,2020-02-07,07:52,0,Substantial Product Holder Notices,33,02200037,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200037
+CEN,2020-02-10,07:31,1,Contact secures gas supply,1,02200475,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200475
+CEN,2020-02-10,07:32,1,Contact Energy FY20 Interim Result,17,02200476,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200476
+CEN,2020-02-10,07:32,0,FY20 Interim Results Presentation,53,02200477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200477
+CEN,2020-02-10,07:32,0,Dividend/Distribution - CEN,5,02200478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02200478
+CEN,2020-02-18,07:32,0,January 2020 Operating Report,8,02203114,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02203114
+CEN,2020-03-10,07:48,0,Substantial Product Holder Notice,6,02212081,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02212081
+CEN,2020-03-11,09:12,0,Substantial Product Holder Notice,3,02212710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02212710
+CEN,2020-03-12,07:30,0,Investor presentation,8,02213174,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02213174
+CEN,2020-03-13,09:39,0,Substantial Product Holder Notice,6,02213856,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02213856
+CEN,2020-03-18,07:32,1,February 2020 Operating Report,8,02215487,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02215487
+CEN,2020-03-25,12:25,0,Contact confirmed as essential business,1,02218250,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02218250
+CEN,2020-03-26,13:28,0,Substantial Product Holder Notice,13,02218779,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02218779
+CEN,2020-03-30,14:22,0,Update - Dividend/Distribution - CEN,5,02219835,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02219835
+CEN,2020-04-01,14:26,0,Becoming a substantial holder,2,02221078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221078
+CEN,2020-04-07,14:56,0,Substantial Product Holder Notice,14,02223141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223141
+CEN,2020-04-08,11:16,0,Substantial Product Holder Notice,6,02223530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223530
+CEN,2020-04-16,07:31,1,March 2020 Operating Report,8,02225191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02225191
+CEN,2020-04-21,15:13,0,Substantial Product Holder Notice,20,02226922,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02226922
+CEN,2020-05-04,07:31,0,Transpower work on Clutha-Upper Waitaki Lines delayed,1,02231638,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02231638
+CEN,2020-05-15,07:30,1,April 2020 Operating Report,8,02235542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235542
+CEN,2020-06-16,08:06,0,Contact FY20 results announcement date,1,02244769,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02244769
+CEN,2020-06-16,08:12,0,Appendix 2A,15,02244771,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02244771
+CEN,2020-06-18,07:31,1,May 2020 Operating Report,8,02245599,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02245599
+CEN,2020-06-23,07:31,0,Contact confirms world-class Tauhara geothermal resource,2,02246864,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02246864
+CEN,2020-06-30,08:30,0,Contact notes EAs preliminary view on UTS claim,1,02249396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02249396
+CEN,2020-07-01,08:53,0,Update on Clutha Upper Waitaki Lines Project,1,02250144,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250144
+CEN,2020-07-09,07:58,1,Contact says smelter closure is disappointing,2,02253246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02253246
+CEN,2020-07-15,07:30,0,Contact announces leadership team changes,1,02255030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02255030
+CEN,2020-07-17,07:32,1,June 2020 Operating Report,8,02255912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02255912
+CEN,2020-07-30,08:37,0,2020 Full Year Results Presentation - webcast details,1,02260213,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02260213
+CEN,2020-08-06,10:35,0,Substantial Product Holder Notice,7,02263761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02263761
+CEN,2020-08-10,07:30,1,Contact Energy FY20 Full Year Results,67,02264598,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264598
+CEN,2020-08-10,07:31,1,Contact Energy 2020 Integrated Report,104,02264600,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264600
+CEN,2020-08-10,07:31,0,Contact Energy takes full ownership of Simply Energy,1,02264601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264601
+CEN,2020-08-10,08:42,0,Dividend/Distribution - CEN,5,02264695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02264695
+CEN,2020-08-18,07:46,1,July 2020 Operating Report,8,02267672,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267672
+CEN,2020-08-24,12:25,0,Substantial Product Holder Notice,5,02270603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02270603
+CEN,2020-08-28,12:00,0,Substantial Product Holder Notice,14,02273778,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02273778
+CEN,2020-09-01,07:30,0,Contact completes Simply Energy ownership deal,1,02275466,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02275466
+CEN,2020-09-01,14:51,0,Update - Dividend/Distribution - CEN,5,02275944,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02275944
+CEN,2020-09-10,14:36,0,2020 Annual Shareholder Meeting Director Nominations,1,02279574,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02279574
+CEN,2020-09-14,07:30,1,August 2020 Operating Report,8,02280184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02280184
+CEN,2020-09-28,14:08,0,Labours proposed smelter extension is good news,2,02286210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02286210
+CEN,2020-10-12,07:30,1,September 2020 Operating Report,8,02292246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02292246
+CEN,2020-10-13,07:56,0,Notice of Meeting 2020,11,02292811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02292811
+CEN,2020-10-16,08:58,0,Appendix 2A,15,02294551,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294551
+CEN,2020-10-16,15:20,0,Substantial Product Holder Notice,9,02294865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02294865
+CEN,2020-10-20,13:50,0,Substantial Product Holder Notice BlackRock Inc. and Relat,5,02296130,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02296130
+CEN,2020-10-29,14:13,0,Financial Assistance Disclosure,1,02301400,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02301400
+CEN,2020-11-03,12:02,0,Substantial Product Holder Notice,4,02304187,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02304187
+CEN,2020-11-04,13:50,0,Substantial Product Holder Notice,3,02304664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02304664
+CEN,2020-11-05,12:06,0,Ceasing to be a substantial holder,1,02305175,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305175
+CEN,2020-11-06,07:31,0,Capital Change Notice - issue of unquoted PSRs and DSRs,2,02305445,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305445
+CEN,2020-11-11,07:30,0,Contact director standing down in March,1,02307075,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307075
+CEN,2020-11-11,07:30,1,October 2020 Operating Report,9,02307076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307076
+CEN,2020-11-11,07:30,0,Chair's address to ASM,4,02307078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307078
+CEN,2020-11-11,07:31,0,CEO's address to ASM,4,02307080,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307080
+CEN,2020-11-11,10:55,0,Annual Shareholder Meeting Results,1,02307354,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02307354
+CEN,2020-11-13,08:29,0,Re-issue of October 2020 Operating Report,10,02308304,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02308304
+CEN,2020-11-16,07:34,0,New director to join Contact in March 2021,1,02308834,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02308834
+CEN,2020-11-16,07:47,0,"SPH Notice - The Vanguard Group, Inc",2,02308842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02308842
+CEN,2020-11-18,10:07,0,Substantial Holding Notice Blackrock,6,02310206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02310206
+CEN,2020-12-02,07:37,0,OMV advises Contact of reduced gas supply estimate for 2021,1,02317017,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317017
+CEN,2020-12-04,07:54,0,Substantial Product Holder Notice - Vanguard,3,02318140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02318140
+CEN,2020-12-04,07:56,0,Substantial Product Holder Notice - Blackrock,6,02318141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02318141
+CEN,2020-12-14,07:06,1,November 2020 Operating Report,8,02321536,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321536
+CEN,2020-12-14,09:36,0,Substantial Product Holder Notice - Vanguard,2,02321724,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321724
+CEN,2020-12-16,07:31,0,Interim Results Announcement Date,1,02322772,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02322772
+CEN,2020-12-24,13:29,0,Substantial Product Holder Notice,6,02326727,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02326727
+CEN,2021-01-11,07:31,0,Substantial Product Holder Notice - Blackrock,5,02329474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02329474
+CEN,2021-01-14,07:37,1,Contact says extension for NZAS is good news,1,02330481,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02330481
+CEN,2021-01-21,07:30,1,December 2020 Operating Report,8,02332292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02332292
+CEN,2021-01-21,09:25,0,Contact 2021 Half Year Results Presentation details,1,02332410,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02332410
+CEN,2021-02-15,07:30,1,January 2021 Operating Report,8,02340919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02340919
+CEN,2021-02-15,08:16,1,"Contact to build Tauhara power station, raise $400m equity",143,02340958,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02340958
+CEN,2021-02-15,08:19,1,Cleansing Notice,2,02340979,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02340979
+CEN,2021-02-15,08:27,0,Substantial Product Holder Notice,4,02341016,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341016
+CEN,2021-02-15,08:35,1,Trading Halt,3,02341030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341030
+CEN,2021-02-15,08:56,1,Dividend/Distribution - CEN,5,02341088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341088
+CEN,2021-02-16,10:54,1,Contact $325 million placement fully subscribed,2,02341785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341785
+CEN,2021-02-18,07:31,1,Opening of NZ$75 million Retail Offer,31,02342661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342661
+CEN,2021-02-18,07:32,0,Appendix 2A,14,02342665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02342665
+CEN,2021-02-19,12:03,0,NZX Capital Change Notice,2,02343581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02343581
+CEN,2021-02-24,15:05,0,"SPH Notice - The Vanguard Group, Inc",2,02345755,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02345755
+CEN,2021-03-11,07:30,1,Contact $75 million Retail Offer oversubscribed,1,02352196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352196
+CEN,2021-03-12,07:30,0,Appendix 2A,14,02352706,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352706
+CEN,2021-03-12,11:14,0,NZX Capital Change Notice,2,02352882,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352882
+CEN,2021-03-12,12:48,0,Contact Energy announces departure of Chief Customer Officer,1,02352932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352932
+CEN,2021-03-12,14:18,0,Updated NZX Distribution Notice,2,02352984,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02352984
+CEN,2021-03-19,07:30,1,February 2021 Operating Report,8,02355330,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02355330
+CEN,2021-03-22,13:02,0,Update - Dividend/Distribution - CEN,5,02356042,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02356042
+CEN,2021-03-23,11:51,0,Wind generation experts Roaring40s team up with Contact,1,02356483,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02356483
+CEN,2021-03-24,13:02,1,Contact enters gas tolling agreement,1,02356952,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02356952
+CEN,2021-03-30,07:30,0,Dame Therese Walsh to leave Contact Board,1,02358578,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02358578
+CEN,2021-03-30,07:39,0,Dividend Reinvestment Plan Offer Document,21,02358581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02358581
+CEN,2021-04-06,07:30,0,Contact buys geothermal specialists Western Energy Services,1,02360360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02360360
+CEN,2021-04-15,07:30,1,March 2021 Operating Report,8,02363657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02363657
+CEN,2021-04-20,08:27,0,Substantial Product Holder Notice - Blackrock,17,02365006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02365006
+CEN,2021-04-22,16:00,0,Milford Asset Management Limited SPH Notice,2,02366156,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02366156
+CEN,2021-05-04,10:51,0,Substantial Product Holder Notice - Blackrock,14,02371071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371071
+CEN,2021-05-06,08:48,0,Contact Energy 2021 Capital Markets Day - Webcast,1,02371919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02371919
+CEN,2021-05-07,07:30,1,April 2021 Operating Report,8,02372346,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02372346
+CEN,2021-05-20,07:30,1,Capital Markets Day 2021 Presentation,91,02376308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02376308
+CEN,2021-06-01,07:30,0,Deputy CEO James Kilty set to depart,1,02380199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02380199
+CEN,2021-06-08,07:31,1,May 2021 Operating Report,8,02382567,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02382567
+CEN,2021-06-18,12:38,0,Contact FY21 results announcement date,1,02385921,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02385921
+CEN,2021-06-21,08:10,0,Substantial Product Holder Notice - Vanguard,5,02386110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02386110
+CEN,2021-06-22,08:24,0,Substantial Product Holder Notice - Milford Asset Management,2,02386596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02386596
+CEN,2021-07-16,13:45,0,Details for Contact's 2021 full year results presentation,1,02396236,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02396236
+CEN,2021-07-19,07:30,1,June 2021 Operating Report,8,02396396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02396396
+CEN,2021-07-22,07:30,0,NZ could be worlds first large producer of green hydrogen,2,02397745,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397745
+CEN,2021-08-03,07:32,0,Substantial Product Holder Notice - Vanguard,1,02402862,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02402862
+CEN,2021-08-06,07:30,0,Sandra Dodds to join Contact Board,1,02404188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02404188
+CEN,2021-08-12,07:33,1,Contact and Genesis announce long-term electricity agreement,2,02406067,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02406067
+CEN,2021-08-16,07:30,1,July 2021 Operating Report,8,02406957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02406957
+CEN,2021-08-16,07:31,1,Contact Energy FY21 Full Year Results,61,02406958,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02406958
+CEN,2021-08-16,07:31,1,Contact Energy 2021 Integrated Report,112,02406959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02406959
+CEN,2021-08-16,07:55,0,Dividend/Distribution - CEN,6,02406962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02406962
+CEN,2021-08-25,07:44,0,Substantial Product Holder Notice Milford Asset Management,2,02411355,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02411355
+CEN,2021-08-30,08:54,0,2021 Annual Shareholder Meeting Director Nominations,1,02414238,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02414238
+CEN,2021-08-31,09:32,1,Contact to supply electricity for data centre near Clyde,2,02415224,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02415224
+CEN,2021-09-02,13:53,0,Update - Dividend/Distribution - CEN,6,02417031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417031
+CEN,2021-09-02,14:07,0,DRP Strike Price,1,02417041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02417041
+CEN,2021-09-07,08:24,0,Two additions to the Contact leadership team,1,02418307,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02418307
+CEN,2021-09-16,07:30,1,August 2021 Operating Report,8,02421968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421968
+CEN,2021-09-16,07:30,0,Application for quotation of securities - CEN,5,02421969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421969
+CEN,2021-10-05,07:30,0,Contact to supply Oji and Pan Pac electricity for 10 years,1,02430923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02430923
+CEN,2021-10-12,07:30,0,Notice of Meeting 2021,15,02434149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02434149
+CEN,2021-10-18,07:30,1,September 2021 Operating Report,9,02436614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02436614
+CEN,2021-10-18,09:57,0,Application for quotation of securities - CEN,6,02436930,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02436930
+CEN,2021-10-19,13:21,0,Substantial Product Holder Notice - Blackrock Inc.,14,02437695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02437695
+CEN,2021-10-21,07:30,0,Application for quotation of securities - CEN,6,02438561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438561
+CEN,2021-10-26,07:30,0,Contact considers green Capital Bond offer,1,02440936,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02440936
+CEN,2021-10-29,10:18,0,Cleansing Notice,1,02444246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02444246
+CEN,2021-10-29,12:53,0,Contact registers PDS for green Capital Bond offer,82,02444505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02444505
+CEN,2021-11-04,07:30,0,NZX Capital Change Notice - issue of unquoted PSRs and DRS,2,02447210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02447210
+CEN,2021-11-08,08:33,0,Indicative pricing for green Capital Bond offer,17,02448566,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02448566
+CEN,2021-11-10,07:30,0,Application for quotation of securities - CEN,6,02449683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449683
+CEN,2021-11-10,07:30,0,Chair's address to ASM,5,02449685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449685
+CEN,2021-11-10,07:30,0,CEO's address to ASM,6,02449686,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02449686
+CEN,2021-11-10,13:00,0,2021 Annual Shareholder Meeting Results,1,02450070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02450070
+CEN,2021-11-12,11:26,0,Contact closes offer and sets margin for green Capital Bonds,1,02451351,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451351
+CEN,2021-11-12,12:49,0,Contact sets interest rate for green Capital Bonds,16,02451430,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451430
+CEN,2021-11-15,07:34,1,October 2021 Operating Report,9,02451798,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451798
+CEN,2021-11-15,07:35,0,UBS Australasia Conference Presentation,16,02451801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02451801
+CEN,2021-11-15,12:44,0,Enabling NZ's transition to 100% renewable generation,62,02452191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02452191
+CEN,2021-11-22,07:31,0,NZX Capital Change Notice - Capital Bonds,2,02455078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02455078
+CEN,2021-12-01,07:31,0,Application for quotation of securities - CEN,6,02460415,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02460415
+CEN,2021-12-01,07:53,0,NZX Capital Change Notice - issue of unquoted DSRs,2,02460417,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02460417
+CEN,2021-12-14,07:31,1,November 2021 Operating Report,9,02466178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02466178
+CEN,2021-12-16,13:46,0,Interim Results Announcement Date,1,02467852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02467852
+CEN,2022-01-25,07:31,1,December 2021 Operating Report,9,02478490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478490
+CEN,2022-01-28,09:02,0,SPH Notice - Milford Asset Management Limited,2,02479759,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02479759
+CEN,2022-02-03,07:30,0,Webcast details - Contact Energy HY22 Results Presentation,1,02482720,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02482720
+CEN,2022-02-08,07:30,0,Tauhara Project Update,10,02484180,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484180
+CEN,2022-02-14,07:30,1,January 2022 Operating Report,9,02485984,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02485984
+CEN,2022-02-14,07:30,1,Contact Energy FY22 Interim Result,18,02485985,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02485985
+CEN,2022-02-14,07:30,1,FY22 Interim Results Presentation,43,02485986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02485986
+CEN,2022-02-14,07:30,0,Dividend/Distribution - CEN,6,02485987,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02485987
+CEN,2022-03-04,17:02,1,S&P DJI Announces March 2022 Quarterly Rebalance,10,02495881,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02495881
+CEN,2022-03-16,07:30,1,February 2022 Operating Report,9,02499470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02499470
+CEN,2022-03-17,13:21,0,DRP strike price,1,02500359,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500359
+CEN,2022-03-17,13:26,0,Update - Dividend/Distribution - CEN,6,02500360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02500360
+CEN,2022-03-22,13:12,0,Update - Dividend/Distribution - CEN,6,02501602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02501602
+CEN,2022-03-30,08:01,0,Application for quotation of securities - CEN,5,02504147,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02504147
+CEN,2022-04-19,07:31,1,March 2022 Operating Report,9,02511039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02511039
+CEN,2022-04-20,12:07,0,NZX Minimum Holdings Notice,3,02511810,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02511810
+CEN,2022-04-21,08:48,0,Contact & Lightsource bp partner on NZ solar development,2,02512100,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02512100
+CEN,2022-04-26,08:50,0,Substantial Product Holder Notice - Blackrock Inc.,17,02513160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02513160
+CEN,2022-05-05,07:30,0,Macquarie Conference Presentation,13,02518338,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02518338
+CEN,2022-05-16,07:30,1,April 2022 Operating Report,9,02521645,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02521645
+CEN,2022-05-31,07:31,0,Substantial Product Holder Notice - Blackrock Inc.,14,02526616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02526616
+CEN,2022-06-01,11:32,0,Substantial Product Holder Notice - Blackrock Inc.,5,02527486,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02527486
+CEN,2022-06-09,07:30,1,May 2022 Operating Report,9,02530155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02530155
+CEN,2022-06-17,07:31,0,Contact FY22 results announcement date,1,02532474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02532474
+CEN,2022-06-21,07:31,0,Te Rapa power station closing in June 2023,2,02533380,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02533380
+CEN,2022-06-21,12:36,0,International Roadshow Presentation,42,02533630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02533630
+CEN,2022-07-20,07:30,1,June 2022 Operating Report,9,02543471,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02543471
+CEN,2022-08-01,07:32,0,Details for Contact's 2022 full year results presentation,1,02548130,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02548130
+CEN,2022-08-10,13:07,0,Change of External Auditor,1,02551776,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02551776
+CEN,2022-08-15,07:31,1,Contact Energy FY22 Full Year Results,58,02552877,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552877
+CEN,2022-08-15,07:31,1,Contact Energy 2022 Integrated Report,132,02552878,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552878
+CEN,2022-08-15,07:31,1,July 2022 Operating Report,9,02552879,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552879
+CEN,2022-08-15,07:32,0,Dividend/Distribution - CEN,6,02552881,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552881
+CEN,2022-08-25,09:42,0,Substantial Product Holder Notice - BlackRock Inc.,17,02558191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02558191
+CEN,2022-08-30,08:23,0,Substantial Product Holder Notice - BlackRock Inc.,5,02560491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02560491
+CEN,2022-09-07,07:30,0,2022 Annual Shareholder Meeting Director Nominations,1,02564918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02564918
+CEN,2022-09-16,11:59,0,Update - Dividend/Distribution - CEN,6,02569108,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569108
+CEN,2022-09-19,07:31,0,Contact considers retail Green Bond offer,1,02569370,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569370
+CEN,2022-09-19,07:31,0,DRP strike price,1,02569371,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569371
+CEN,2022-09-20,07:30,1,August 2022 Operating Report,9,02569958,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02569958
+CEN,2022-09-27,07:32,0,Contact launches retail Green Bond offer,37,02572684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02572684
+CEN,2022-09-27,09:39,0,Application for quotation of securities - CEN,5,02572906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02572906
+CEN,2022-09-30,09:14,0,Contact closes its Green Bond offer and sets margin,1,02575074,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02575074
+CEN,2022-09-30,09:58,0,Contact sets interest rate for its Green Bond offer,11,02575192,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02575192
+CEN,2022-10-12,07:30,0,NZX Capital Change Notice - Bonds,2,02580905,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02580905
+CEN,2022-10-17,07:31,1,September 2022 Operating Report,9,02582844,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582844
+CEN,2022-10-17,07:36,0,Application for quotation of securities - CEN,6,02582847,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582847
+CEN,2022-10-18,07:32,0,Notice of Meeting 2022,11,02583549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02583549
+CEN,2022-10-19,15:12,0,Application for quotation of securities - CEN,6,02584630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584630
+CEN,2022-11-11,09:24,0,NZX Capital Change Notice - issue of share rights,2,02596935,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02596935
+CEN,2022-11-14,07:30,0,UBS Australasia Conference Presentation,19,02597320,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02597320
+CEN,2022-11-16,07:30,1,October 2022 Operating Report,9,02598478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02598478
+CEN,2022-11-16,07:52,0,2022 Annual Shareholder Meeting,9,02598482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02598482
+CEN,2022-11-16,12:43,0,2022 Annual Shareholder Meeting Results,1,02598823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02598823
+CEN,2022-12-13,07:32,0,Contact Energy joins worlds top sustainability leaders,2,02611579,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02611579
+CEN,2022-12-14,07:30,1,November 2022 Operating Report,9,02612087,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02612087
+CEN,2022-12-16,13:33,0,Interim Results Announcement Date,1,02613610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02613610
+CEN,2022-12-19,12:33,0,Contact refreshes sustainability-linked lending programme,2,02614226,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614226
+CEN,2022-12-21,07:30,0,Ahuroa Gas Storage facility update,2,02615099,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02615099
+CEN,2023-01-27,07:30,1,December 2022 Operating Report,9,02624312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02624312
+CEN,2023-01-31,07:30,0,Webcast details - Contact Energy HY23 Results Presentation,1,02625560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02625560
+CEN,2023-02-09,07:30,0,Giant step forward for one of NZs largest solar farms,3,02629517,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02629517
+CEN,2023-02-13,07:31,1,Dividend/Distribution - CEN,6,02630324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02630324
+CEN,2023-02-13,07:31,1,January 2023 Operating Report,9,02630325,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02630325
+CEN,2023-02-13,07:31,1,Contact Energy FY23 Interim Result,19,02630326,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02630326
+CEN,2023-02-13,07:32,1,FY23 Interim Results Presentation,41,02630327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02630327
+CEN,2023-03-15,07:32,1,February 2023 Operating Report,9,02643529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02643529
+CEN,2023-03-16,13:28,0,Update - Dividend/Distribution - CEN,6,02644581,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02644581
+CEN,2023-03-16,13:31,0,DRP Strike Price,1,02644583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02644583
+CEN,2023-03-20,08:10,0,Contact considers retail Green Bond offer,1,02645367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645367
+CEN,2023-03-21,11:23,0,Update - Dividend/Distribution - CEN,6,02646083,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02646083
+CEN,2023-03-27,07:40,0,Investor Update,20,02647679,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02647679
+CEN,2023-03-27,08:43,0,Contact launches retail Green Bond offer,13,02647770,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02647770
+CEN,2023-03-30,10:11,0,Contact closes its Green Bond offer and sets margin,1,02649275,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649275
+CEN,2023-03-30,11:03,0,Contact sets interest rate for its Green Bond offer,11,02649311,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649311
+CEN,2023-03-31,07:34,0,Application for quotation of securities - CEN,5,02649560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02649560
+CEN,2023-04-11,07:30,0,NZX Capital Change Notice - Bonds,2,02652718,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02652718
+CEN,2023-04-14,07:31,1,March 2023 Operating Report,9,02654130,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654130
+CEN,2023-05-18,07:30,1,April 2023 Operating Report,9,02667127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02667127
+CEN,2023-05-18,07:30,0,Contact Energy 2023 Capital Markets Day - Webcast Details,1,02667128,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02667128
+CEN,2023-05-22,07:31,0,CEN - pioneering renewable energy agreement with NZ Steel,2,02668007,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02668007
+CEN,2023-05-25,07:30,0,CEN signs 10-year renewable energy agreement with Microsoft,2,02669342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02669342
+CEN,2023-05-29,07:31,1,Capital Markets Day 2023 Presentation,74,02670308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02670308
+CEN,2023-06-15,07:30,1,May 2023 Operating Report,9,02676178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02676178
+CEN,2023-06-21,07:31,0,Contact Energy 2023 Full Year Results Announcement Date,1,02678002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02678002
+CEN,2023-07-13,07:30,0,Details for Contact's 2023 Full Year Results Presentation,1,02686302,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02686302
+CEN,2023-07-24,07:30,1,June 2023 Operating Report,9,02689238,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02689238
+CEN,2023-08-03,07:30,0,Contact takes next steps to renew geothermal fleet,1,02693797,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02693797
+CEN,2023-08-10,07:30,0,Contact to invite interest in electricity supply agreements,13,02696083,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696083
+CEN,2023-08-14,07:30,1,Contact Energy FY23 Full Year Results,55,02696899,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696899
+CEN,2023-08-14,07:30,1,Contact Energy 2023 Integrated Report,130,02696901,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696901
+CEN,2023-08-14,07:31,1,July 2023 Operating Report,9,02696903,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696903
+CEN,2023-08-14,07:31,0,Dividend/Distribution - CEN,6,02696906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696906
+CEN,2023-08-15,07:30,0,Vic Crone to leave Contact Board,1,02697410,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02697410
+CEN,2023-08-15,10:50,0,Distribution investment clarification,1,02697669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02697669
+CEN,2023-09-06,07:30,0,2023 Annual Shareholder Meeting Director Nominations,1,02708377,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02708377
+CEN,2023-09-15,07:31,0,Update - Dividend/Distribution - CEN,6,02712240,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02712240
+CEN,2023-09-18,07:30,1,August 2023 Operating Report,9,02712884,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02712884
+CEN,2023-09-26,10:46,0,Application for quotation of securities - CEN,5,02716585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02716585
+CEN,2023-09-29,07:30,0,CEN - Introductory presentation and Tauhara update,28,02718493,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02718493
+CEN,2023-10-17,07:30,0,Notice of Meeting 2023,15,02726260,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726260
+CEN,2023-10-17,07:30,0,Application for quotation of securities - CEN,6,02726267,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726267
+CEN,2023-10-18,07:31,1,September 2023 Operating Report,9,02726800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02726800
+CEN,2023-10-20,12:51,0,Application for quotation of securities - CEN,6,02728264,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02728264
+CEN,2023-11-10,07:30,1,Tauhara commissioning update,1,02738488,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02738488
+CEN,2023-11-10,07:30,0,UBS Geothermal Commissioning Update,9,02738489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02738489
+CEN,2023-11-13,07:30,1,October 2023 Operating Report,9,02739056,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02739056
+CEN,2023-11-15,07:30,0,2023 Annual Shareholder Meeting,10,02740298,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02740298
+CEN,2023-11-15,11:06,0,2023 Annual Shareholder Meeting Results,1,02740630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02740630
+CEN,2023-11-21,13:36,0,Contact issues Australian $400m Green Medium Term Notes,1,02743219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02743219
+CEN,2023-11-23,07:30,0,Interim Results Announcement Date,1,02744263,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02744263
+CEN,2023-12-12,07:30,0,Application for quotation of securities - CEN,6,02753109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02753109
+CEN,2023-12-12,07:30,0,Contact tops NZ companies in leading sustainability index,2,02753111,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02753111
+CEN,2023-12-14,07:30,1,November 2023 Operating Report,9,02754201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02754201
+CEN,2023-12-19,14:45,0,NZX Capital Change Notice - issue of share rights,2,02756367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02756367
+CEN,2024-01-24,07:30,1,December 2023 Operating Report,9,02765439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02765439
+CEN,2024-02-05,09:56,0,Webcast details - Contact Energy HY23 Results Presentation,1,02769801,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02769801
+CEN,2024-02-08,07:30,0,David Gibson to join Contact Board,1,02770952,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770952
+CEN,2024-02-19,07:34,1,January 2024 Operating Report,9,02774170,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02774170
+CEN,2024-02-19,07:35,1,Contact Energy FY24 Interim Result,17,02774174,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02774174
+CEN,2024-02-19,07:35,1,FY24 Interim Results Presentation,41,02774176,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02774176
+CEN,2024-02-19,07:36,0,Dividend/Distribution - CEN,5,02774178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02774178
+CEN,2024-03-07,07:30,0,Update - Dividend/Distribution - CEN,5,02782586,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02782586
+CEN,2024-03-07,07:53,0,Update to gas supply forecast,1,02782589,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02782589
+CEN,2024-03-18,07:30,1,February 2024 Operating Report,9,02786354,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02786354
+CEN,2024-03-18,14:31,0,Application for quotation of securities - CEN,5,02786655,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02786655
+CEN,2024-03-28,07:30,0,Tauhara commissioning progress update,1,02790140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02790140
+CEN,2024-04-17,07:30,1,March 2024 Operating Report,9,02796696,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02796696
+CEN,2024-05-01,16:13,0,Becoming a substantial holder,4,02802842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02802842
+CEN,2024-05-08,07:30,0,Macquarie Australia Conference Presentation,16,02805096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02805096
+CEN,2024-05-15,07:30,1,April 2024 Operating Report,9,02807418,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02807418
+CEN,2024-05-17,07:30,1,Contact to revisit Wairakei development options,1,02808349,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808349
+CEN,2024-05-29,14:32,0,Lines costs forecast to increase,1,02812524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02812524
+CEN,2024-05-31,07:31,1,NZAS to stay for the long term,2,02813184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813184
+CEN,2024-06-17,07:30,1,May 2024 Operating Report,9,02818333,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02818333
+CEN,2024-06-17,07:30,0,Contact Energy 2024 Full Year Results Announcement Date,1,02818336,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02818336
+CEN,2024-06-19,07:30,0,NZAS long-term deal receives EA clearance,1,02819351,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02819351
+CEN,2024-07-01,07:30,0,Contact confirms investment in grid-scale battery,6,02823313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02823313
+CEN,2024-07-03,07:30,0,NZAS long term agreement unconditional,1,02824640,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824640
+CEN,2024-07-08,07:30,1,Tauhara milestone supports expected dividend uplift,2,02826210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02826210
+CEN,2024-07-22,07:30,1,June 2024 Operating Report,9,02830550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02830550
+CEN,2024-08-01,07:30,0,Webcast details - Contact Energy FY24 Results Presentation,1,02835111,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02835111
+CEN,2024-08-13,07:31,0,Contact secures gas from Methanex,1,02838635,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838635
+CEN,2024-08-14,07:36,1,July 2024 Operating Report,9,02839122,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02839122
+CEN,2024-08-16,07:30,0,Contact invests in Kowhai Park Solar Farm,2,02840076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840076
+CEN,2024-08-19,07:30,1,Contact Energy FY24 Full Year Results,62,02840552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840552
+CEN,2024-08-19,07:30,1,Contact Energy 2024 Integrated Report,134,02840555,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840555
+CEN,2024-08-19,07:31,0,Contact Energy 2024 Climate Statement,33,02840558,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840558
+CEN,2024-08-19,07:31,0,Dividend/Distribution - CEN,5,02840561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02840561
+CEN,2024-09-03,14:02,0,Update - Dividend/Distribution - CEN,5,02849094,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849094
+CEN,2024-09-03,14:55,0,DRP Strike Price,1,02849115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02849115
+CEN,2024-09-05,14:53,0,Update - Dividend/Distribution - CEN,5,02850228,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02850228
+CEN,2024-09-06,07:30,0,2024 Annual Shareholder Meeting Director Nominations,1,02850392,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02850392
+CEN,2024-09-09,07:30,1,August 2024 Operating Report,8,02851032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02851032
+CEN,2024-09-11,07:30,1,Contact accelerates strategy with acquisition of Manawa,228,02852110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02852110
+CEN,2024-09-11,07:30,0,Update - Dividend/Distribution - CEN,6,02852112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02852112
+CEN,2024-09-11,12:36,0,Amendment to Contact DRP distribution notice,3,02852383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02852383
+CEN,2024-09-17,12:21,0,Contact considers green Capital Bond offer,1,02854566,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02854566
+CEN,2024-09-23,07:30,0,Contact announces indicative pricing for green Capital Bond,48,02856596,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856596
+CEN,2024-09-26,10:16,0,Contact closes offer & sets margin for green Capital Bonds,1,02858726,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858726
+CEN,2024-09-26,11:15,0,Contact sets interest rate for green Capital Bonds,1,02858761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858761
+CEN,2024-09-26,11:20,0,Contact green Capital Bond offer - final terms sheet,16,02858765,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858765
+CEN,2024-09-27,13:31,0,Application for quotation of securities - CEN,5,02859644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02859644
+CEN,2024-10-04,07:30,0,NZX Capital Change Notice - Capital Bond,2,02863294,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02863294
+CEN,2024-10-15,07:30,0,Notice of Meeting 2024,15,02867427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02867427
+CEN,2024-10-16,07:30,1,September 2024 Operating Report,9,02867989,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02867989
+CEN,2024-10-21,07:38,0,Application for quotation of securities - CEN,6,02869813,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869813
+CEN,2024-10-30,07:30,0,Application for quotation of securities - CEN,6,02874728,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02874728
+CEN,2024-11-12,07:30,0,NZX Capital Change Notice - issue of unquoted PSRs and DSRs,2,02880503,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880503
+CEN,2024-11-13,07:30,1,October 2024 Operating Report,9,02880987,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880987
+CEN,2024-11-13,07:30,0,Contact invests to redevelop Wairakei,7,02880988,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880988
+CEN,2024-11-13,07:31,0,2024 Annual Shareholder Meeting,10,02880991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02880991
+CEN,2024-11-13,11:09,0,2024 Annual Shareholder Meeting Results,1,02881293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02881293
+CEN,2024-11-18,07:31,0,CFO promoted to Chief Development & Major Projects Officer,1,02882771,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02882771
+CEN,2024-11-28,07:30,0,Interim Results Announcement Date,1,02888158,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02888158
+CEN,2024-12-16,07:30,1,November 2024 Operating Report,9,02895989,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02895989
+CEN,2024-12-17,13:24,0,Contact appoints Matt Forbes as Acting CFO,1,02897015,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02897015
+CEN,2025-01-23,07:30,1,December 2024 Operating Report,9,02906529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02906529
+CEN,2025-01-23,07:30,1,Contact secures gas supply,1,02906530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02906530
+CEN,2025-01-23,07:44,1,December operating report (revised),9,02906531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02906531
+CEN,2025-02-03,07:30,0,Contact Energy 2025 Half Year Results Presentation,1,02909970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909970
+CEN,2025-02-06,07:30,0,Manawa transaction update,1,02911308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02911308
+CEN,2025-02-12,07:33,1,GNE: Exploring options for Huntly Power Station,1,02913229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913229
+CEN,2025-02-12,10:22,0,Contact to be added to MSCI Global Standard Index,6,02913455,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913455
+CEN,2025-02-13,07:31,0,Contact enters supply agreement with Fonterra,1,02913693,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913693
+CEN,2025-02-17,07:30,1,Contact Energy Interim Result,64,02914629,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914629
+CEN,2025-02-17,07:30,1,January 2025 Operating Report,9,02914631,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914631
+CEN,2025-02-17,07:30,0,Dividend/Distribution - CEN,5,02914633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02914633
+CEN,2025-03-04,09:15,0,"SPH Notice, Blackrock Inc",18,02922096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922096
+CEN,2025-03-06,07:30,0,Update - Dividend/Distribution - CEN,5,02923031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923031
+CEN,2025-03-06,07:31,0,DRP Strike Price,1,02923032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923032
+CEN,2025-03-18,07:30,1,February 2025 Operating Report,9,02927430,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02927430
+CEN,2025-03-18,07:30,0,Application for quotation of securities - CEN,5,02927431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02927431
+CEN,2025-03-18,13:14,0,Contact consent for Southland Wind Farm is declined,1,02927695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02927695
+CEN,2025-03-27,07:33,0,Contact to appeal Southland Wind Farm decision,1,02930656,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02930656
+CEN,2025-03-31,07:30,0,Manawa transaction update,1,02931708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02931708
+CEN,2025-04-07,07:30,1,March 2025 Operating Report,9,02934789,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934789
+CEN,2025-05-07,07:30,1,Commerce Commission clears Manawa acquisition,1,02945657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02945657
+CEN,2025-05-07,09:02,0,Contact secures gas from Methanex,1,02945798,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02945798
+CEN,2025-05-12,07:30,1,April Operating Report,8,02947049,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02947049
+CEN,2025-05-14,07:30,0,Contact Appoints New CFO,2,02947970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02947970
+CEN,2025-05-19,07:31,0,Manawa Booklet Despatch,151,02949314,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949314
+CEN,2025-06-03,14:04,0,Contact issues Australian $400m Green Medium Term Notes,1,02954840,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02954840
+CEN,2025-06-16,08:01,0,Contact Energy 2025 Full Year Results Announcement Date,1,02958436,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02958436
+CEN,2025-06-17,07:30,1,May 2025 Operating Report,9,02958938,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02958938
+CEN,2025-06-17,08:28,1,Amended. May Operating Report. Last 2 lines page 7 corrected,10,02958995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02958995
+CEN,2025-06-18,15:15,0,Manawa shareholders approve acquisition by Contact,1,02959710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02959710
+CEN,2025-06-30,07:30,0,Deion Campbell to join Contact Board,1,02963208,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02963208
+CEN,2025-07-03,11:43,0,High Court approves Contact's acquisition of Manawa,1,02965590,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02965590
+CEN,2025-07-04,07:30,0,Greymouth gas deal,1,02965835,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02965835
+CEN,2025-07-11,09:23,0,Contact completes Manawa Energy acquisition,1,02968489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968489
+CEN,2025-07-11,09:25,0,Capital Change Notice,2,02968492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968492
+CEN,2025-07-11,09:27,0,Application for quotation of securities - CEN,5,02968497,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968497
+CEN,2025-07-11,10:00,0,IFT - SPH Disclosure of beginning to have SPH,3,02968536,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02968536
+CEN,2025-07-14,15:40,0,Change in substantial holding,6,02969090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02969090
+CEN,2025-07-15,07:46,0,Initial Disclosure D Campbell,1,02969229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02969229
+CEN,2025-07-21,07:30,1,June Operating Report,9,02970792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02970792
+CEN,2025-07-24,07:30,0,2025 ASM Date and Director Nominations,1,02972028,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02972028
+CEN,2025-07-25,07:30,0,Contact Energy FY25 Financial Results Presentation,1,02972498,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02972498
+CEN,2025-08-15,14:30,0,Ceasing to be a substantial holder,2,02980906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02980906
+CEN,2025-08-18,07:31,1,FY25 powered by geothermal expansion and resilience,63,02981119,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981119
+CEN,2025-08-18,07:32,1,Contact Integrated Report,138,02981125,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981125
+CEN,2025-08-18,07:33,0,Dividend/Distribution - CEN,5,02981132,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981132
+CEN,2025-08-18,07:33,1,July Operating Report,9,02981133,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981133
+CEN,2025-08-18,07:33,0,Notice of Meeting 2025,14,02981134,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981134
+CEN,2025-08-18,07:34,0,Contact extends partnership with NZ Steel,1,02981135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981135
+CEN,2025-08-18,07:34,0,Contact Energy Director Resignation - Elena Trout,1,02981136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02981136
+CEN,2025-09-01,13:27,0,DRP Strike Price,1,02989489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02989489
+CEN,2025-09-01,13:29,0,Update - Dividend/Distribution - CEN,5,02989491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02989491
+CEN,2025-09-15,07:31,1,August 2025 Operating Report,9,02994929,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02994929
+CEN,2025-09-16,07:41,0,ASM 2025 - Chair and CEO addresses,16,02995524,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02995524
+CEN,2025-09-16,10:14,0,2025 Annual Shareholder Meeting Results,1,02995803,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02995803
+CEN,2025-09-23,07:31,0,Contact to supply gas under All of Government contract,1,02998485,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02998485
+CEN,2025-09-24,07:30,0,Application for quotation of securities - CEN,5,02999089,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02999089
+CEN,2025-09-24,07:30,0,Capital Change Notice,2,02999090,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02999090
+CEN,2025-09-30,10:23,0,D & O On-going disclosures,14,03002470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03002470
+CEN,2025-10-01,07:31,0,Government announces New Zealand Energy Package,1,03003343,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03003343
+CEN,2025-10-15,07:30,1,September Operating Report,9,03009902,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03009902
+CEN,2025-10-16,07:30,0,Contact announces EMTN debt investor roadshow,1,03010568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03010568
+CEN,2025-10-17,07:30,0,Application for quotation of securities - CEN,6,03011135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011135
+CEN,2025-10-17,07:31,0,Capital Change Notice,2,03011136,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011136
+CEN,2025-10-20,07:30,0,Change in substantial holding,3,03011953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03011953
+CEN,2025-10-22,07:30,0,Application for quotation of securities - CEN,6,03013316,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03013316
+CEN,2025-10-22,07:30,0,Capital Change Notice,2,03013318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03013318
+CEN,2025-10-24,07:30,0,Contact prices inaugural EURO500 million green EMTN,1,03014649,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03014649
+CEN,2025-10-24,07:30,0,ASX Listing Rule Waivers,1,03014650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03014650
+CEN,2025-10-29,07:30,0,NZX D & O On going disclosures,6,03017083,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03017083
+CEN,2025-10-31,08:57,0,D & O Ongoing disclosure,2,03018893,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03018893
+CEN,2025-10-31,10:00,0,Application for quotation of securities - CEN,5,03019103,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019103
+CEN,2025-10-31,10:29,0,Offer Circular,155,03019148,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019148
+CEN,2025-10-31,10:29,0,EMTN Programme Pricing Supplement,17,03019149,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03019149
+CEN,2025-11-11,07:30,0,Contact Energy Capital Markets Day 2025 Webcast details,1,03023488,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03023488
+CEN,2025-11-18,07:30,1,Monthly Operating Report - October 2025,9,03027549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03027549
+CEN,2025-11-25,07:30,0,"Contact31 Strategy, Capital Markets Day 2025",79,03031209,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03031209
+CEN,2025-11-28,07:31,0,Interim Results Announcement Date,1,03033550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03033550
+CEN,2025-12-16,07:31,1,November 2025 Operating Report,9,03041513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03041513
+CEN,2025-12-19,07:30,0,NZX Capital Change Notice issue of unquoted share rights,2,03043166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043166
+CEN,2025-12-19,10:55,0,D & O ongoing disclosure,2,03043464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043464
+CEN,2026-01-22,07:30,1,December 2025 Operating Report,9,03051799,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03051799
+CEN,2026-02-02,07:30,0,Contact Energy 2026 Half Year Results Presentation,1,03055401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055401
+CEN,2026-02-16,07:32,1,CEN offers to purchase remaining 25% of King Country Energy,1,03060309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060309
+CEN,2026-02-16,07:32,1,January 2026 Operating Report,9,03060310,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060310
+CEN,2026-02-16,07:32,1,"CEN advances investments, $525m equity raise announced",108,03060312,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060312
+CEN,2026-02-16,07:32,0,Proposed issue of securities - CEN,9,03060313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060313
+CEN,2026-02-16,07:49,0,Waiver from NZX Listing Rule 3.14.1,5,03060327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060327
+CEN,2026-02-16,08:45,1,Trading Halt,3,03060459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060459
+CEN,2026-02-16,09:04,0,ASX Appendix 3A.1 Notification of Dividend,29,03060487,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060487
+CEN,2026-02-16,13:27,1,Amended release. NZX results announcement form,2,03060679,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03060679
+CEN,2026-02-17,09:00,1,Contact successfully completes NZ$450m Placement,2,03061004,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061004
+CEN,2026-02-19,07:30,0,CEN announces opening of NZ$75 million Retail Offer,34,03061868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061868
+CEN,2026-02-19,09:29,0,Application for quotation of securities - CEN,5,03062185,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062185
+CEN,2026-02-20,09:46,0,Capital Change Notice - placement,3,03062671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062671
+CEN,2026-02-20,14:41,0,Becoming a substantial holder,3,03062805,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062805
+CEN,2026-02-23,14:24,0,Initial SPH Notice - Milford Asset Management Ltd,2,03063492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063492
+CEN,2026-02-24,11:32,0,SPH Notice - Milford Asset Management Ltd,2,03064059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064059
+CEN,2026-02-25,11:51,0,D & O Ongoing disclosure,2,03064822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03064822
+CEN,2026-03-12,07:30,1,Contact Retail Offer oversubscribed,2,03071043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071043
+CEN,2026-03-12,07:30,0,Updated ASX Appendix 3A.1,29,03071044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071044
+CEN,2026-03-12,14:17,0,Amended ASX Appendix 3A.1 (correction of 2A.9a),29,03071334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071334
+CEN,2026-03-13,07:30,0,Capital Change Notice - Retail Offer,3,03071539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071539
+CEN,2026-03-13,07:30,0,Application for quotation of securities - CEN,5,03071540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071540
+CEN,2026-03-16,16:06,0,Ceasing to be a substantial holder,2,03072619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072619
+CEN,2026-03-18,07:30,1,February 2026 Operating Report,10,03073244,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073244
+CEN,2026-03-18,16:14,0,Becoming a substantial holder,3,03073561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073561
+CEN,2026-03-19,07:30,0,Ongoing disclosure notices,14,03073671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073671
+CEN,2026-03-25,07:58,0,Capital Change Notice - DRP,2,03075477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075477
+CEN,2026-03-25,08:01,0,Application for quotation of securities - CEN,5,03075478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075478
+CEN,2026-03-30,07:30,0,On-going disclosure notices,14,03076995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03076995
+CEN,2026-04-16,07:30,1,March 2026 Operating Report,9,03083071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083071
+CEN,2026-04-17,07:30,0,Corporate Action Notice - Placement,3,03083502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083502
+CEN,2026-04-17,07:30,0,Contact purchases remaining King Country Energy shares,1,03083504,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083504
+CEN,2026-04-17,07:30,0,KCE acquisition Capital Change Notice,2,03083505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083505
+CEN,2026-04-17,07:30,0,Application for quotation of securities - CEN,5,03083506,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083506
+CEN,2026-04-24,07:30,0,Ongoing disclosure notice,2,03085809,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085809
+CEN,2026-05-01,07:30,1,"Contact Chair to retire this year, new Chair appointed",1,03089110,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03089110
+CEN,2026-05-05,07:34,0,Macquarie Australia Conference Presentation,15,03090216,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03090216
+CEN,2026-05-19,07:30,1,April 2026 Operating Report,9,03095096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095096
+CEN,2026-05-20,07:31,0,IFT: Infratil reduces Contact stake to support future growth,2,03095539,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095539
+CEN,2026-05-20,07:32,0,Change in substantial holding from IFT,14,03095541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095541
+CEN,2026-05-20,09:24,1,Trading Halt,3,03095723,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095723
+CEN,2026-05-20,10:09,1,SPH - Infratil - disclosure of movement of 1% or more,14,03095792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095792
+CEN,2026-05-20,10:09,1,SPH - Macquarie - beginning to have substantial holding,52,03095793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03095793
+CEN,2026-05-21,08:23,1,Contact Energy trading halt lifted,1,03096091,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096091
+CEN,2026-05-25,12:50,0,Change in substantial holding from IFT,3,03097197,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097197
+CEN,2026-05-26,07:32,0,SPH - Macquarie - ceasing to hold substantial holding,41,03097373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097373
+CEN,2026-06-15,07:31,0,Contact Energy 2026 Full Year Results Announcement Date,1,03103836,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03103836
+CEN,2026-06-16,07:30,1,May 2026 Operating Report,9,03104323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104323
+CEN,2026-06-16,07:31,0,Craigs Conference Presentation,21,03104324,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104324
+CEN,2026-07-21,07:30,1,June 2026 Operating Report,9,03116513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116513
+CEN,2026-07-22,07:30,0,Webcast details for 2026 Full Year Results Presentation,1,03116914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116914
+CEN,2026-07-23,07:31,0,Alison Barrass to join Contact Board,1,03117357,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117357
+CEN,2026-07-23,07:31,0,"2026 Annual Shareholder Meeting, Director Nominations",1,03117358,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117358
+CEN,2026-08-10,07:30,1,Contact Energy FY26 Results,50,03123272,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123272
+CEN,2026-08-10,07:30,1,Contact Energy FY26 Results,55,03123273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123273
+CEN,2026-08-10,07:30,0,Contact Energy FY26 Results,138,03123274,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123274
+CEN,2026-08-10,07:31,0,Dividend/Distribution - CEN,5,03123275,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123275
+CEN,2026-08-10,07:31,0,Contact CDC partner to explore data centre development,3,03123276,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03123276
+CEN,2026-08-14,07:31,1,July 2026 Operating Report,9,03125044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125044
+CEN,2026-08-14,13:26,0,Update - Dividend/Distribution - CEN,5,03125258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03125258
+CEN,2026-08-19,07:33,0,Notice of Meeting 2026,15,03126570,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03126570
+CEN,2026-08-25,07:32,0,Update - Dividend/Distribution - CEN,5,03129247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129247
+CEN,2026-08-26,07:31,0,DRP Strike Price,1,03129953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03129953
+CEN,2026-09-04,17:10,1,S&P DJI Announces September 2026 Quarterly Rebalance,6,03136141,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136141
+CEN,2026-09-07,07:30,0,On-going disclosure notice,2,03136225,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03136225
+CEN,2026-09-15,07:30,0,On-going disclosure notice - J Macdonald,2,03139411,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139411
+CEN,2026-09-16,07:32,0,2026 Annual Shareholder Meeting,11,03139850,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139850
+CEN,2026-09-16,10:56,0,2026 Annual Shareholders Meeting Results,1,03140089,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140089
+CEN,2026-09-17,07:31,1,August 2026 Operating Report,9,03140332,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03140332
+CEN,2026-09-23,07:30,0,Capital Change Notice - DRP,2,03142416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142416
+CEN,2026-09-23,07:30,0,Application for quotation of securities - CEN,5,03142417,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03142417
+CEN,2026-09-28,07:31,0,On-going disclosure notices,12,03144338,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144338
+CEN,2026-10-15,07:30,1,September 2026 Operating Report,9,03152534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03152534
+CEN,2026-10-16,07:30,0,Application for quotation of securities - CEN,6,03153053,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153053
+CEN,2026-10-16,07:30,0,NZX Capital Change Notice,2,03153054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153054
+CEN,2026-10-19,07:30,0,Contact considers green Capital Bond offer,4,03153664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03153664
+CEN,2026-10-19,12:24,0,NZX Product Operations - Early call notice,1,03154011,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154011
+CEN,2026-10-21,07:31,0,International Investor Roadshow Presentation Oct - Nov 2026,24,03154834,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154834
+CEN,2026-10-22,07:31,0,Cleansing Notice Capital Bond offer,1,03155422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155422
+CEN,2026-10-22,08:01,0,Contact lodges product disclosure statement Capital Bonds,76,03155427,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155427
+CEN,2026-10-22,08:55,0,NZX Listing Rule 3.14.1(c) waiver,5,03155547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03155547
+CEN,2026-10-26,07:32,0,Application for quotation of securities - CEN,6,03156692,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156692
+CEN,2026-10-28,07:30,0,On going disclosure notices,6,03158019,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158019
+CEN,2026-11-02,07:36,0,Contact launches green Capital Bond offer,13,03160760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03160760
+CEN,2026-11-05,11:06,0,Contact green Capital Bond offer closes,1,03162422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162422
+CEN,2026-11-05,11:28,0,Rate set annoucement,1,03162426,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162426
+CEN,2026-11-05,11:54,0,Contact releases final terms sheet for green Capital Bonds,11,03162445,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162445
+CEN,2026-11-05,12:10,0,Contact to redeem CEN060 Capital Bonds,4,03162452,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162452
+CEN,2026-11-05,14:25,0,NZX Quotation Notice Contact Energy Limited Bonds,2,03162530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162530
+CEN,2026-11-16,07:30,1,October 2026 Operating Report,9,03165736,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03165736
+CEN,2026-11-17,07:30,0,New Rio Tinto power deal to support Line 4 restart,1,03166316,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03166316
+CEN,2026-11-19,10:49,0,NZX Capital Change Notices,4,03167818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03167818
+CEN,2026-11-25,07:30,0,On going disclosure notice,2,03170086,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170086
+CEN,2026-11-25,07:30,0,Capital Change Notice - unquoted share rights,2,03170088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170088
+CEN,2026-11-27,07:30,0,Interim Results Announcement Date,1,03171568,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171568
+CEN,2026-12-01,14:41,0,SPH - Firstcape Group - ceasing to be a SPH,2,03173483,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173483
+CEN,2026-12-01,14:48,0,Ceasing to be a substantial holder,2,03173487,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173487
+CEN,2026-12-14,07:31,1,November 2026 Operating Report,9,03178112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178112

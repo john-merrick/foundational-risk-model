@@ -1,0 +1,31 @@
+ticker,code,date,event_type,headline,ids_id,method
+TAH,TAH,2009-01-29,capital_raise,$300 million institutional placement,00922122,rule
+TAH,TAH,2009-01-30,capital_raise,Tabcorp completes institutional placement,00922683,rule
+TAH,TAH,2009-02-05,capital_raise,Section 708A(5)(e) notice - shares issued under placement,00924844,rule
+TAH,TAH,2009-02-09,capital_raise,Further details of Share Purchase Plan,00925556,rule
+TAH,TAH,2009-02-27,capital_raise,Tabcorp extends SPP Offer to Wednesday 4 March 2009,00931933,rule
+TAH,TAH,2009-03-05,capital_raise,Tabcorp completes Share Purchase Plan,00934196,rule
+TAH,TAH,2009-03-20,capital_raise,Change of Directors Interest pursuant to Share Purchase Plan,00938308,rule
+TAH,TAH,2010-10-18,capital_raise,Demerger and Entitlement Offer presentation,01108820,rule
+TAH,TAH,2010-10-19,capital_raise,ASX Circular - Accelerated Pro Rata Renounceable Offer,01109514,rule
+TAH,TAH,2010-10-21,capital_raise,Tabcorp Completes Institutional Entitlement Offer,01110282,rule
+TAH,TAH,2010-11-15,capital_raise,Tabcorp closes retail entitlement offer,01120845,rule
+TAH,TAH,2010-11-23,capital_raise,Change of Director`s Interest pursuant to Entitlement Offer,01123761,rule
+TAH,TAH,2011-05-30,capital_raise,US$460m debt raising in US private placement market by Echo,01184778,rule
+TAH,TAH,2012-04-30,refinancing,Tabcorp completes refinancing of FY13 debt maturities,01291715,rule
+TAH,TAH,2015-02-05,capital_raise,Special dividend and capital raising,01596613,rule
+TAH,TAH,2015-02-10,capital_raise,Completion of the institutional component of capital raising,01597600,rule
+TAH,TAH,2015-02-16,capital_raise,Despatch of Retail Entitlement Offer Documents,01599175,rule
+TAH,TAH,2015-03-05,capital_raise,Tabcorp retail entitlement offer closes,01605821,rule
+TAH,TAH,2015-03-06,capital_raise,Tabcorp completes the retail component of capital raising,01606036,rule
+TAH,TAH,2015-03-13,capital_raise,Change of Director Interest pursuant to Entitlement Offer,01608139,rule
+TAH,TAH,2017-02-03,dividend_suspension,Suspension of dividend reinvestment plan,01825362,rule
+TAH,TAH,2017-03-10,suspension,Suspension from Official Quotation - TAHHB,01837756,rule
+TAH,TAH,2018-03-23,refinancing,Refinancing of Tatts Acquisition Facility,01964770,rule
+TAH,TAH,2020-05-19,covenant,"COVID-19 Update - Covenant Waivers, Dividend and Liquidity",02236400,rule
+TAH,TAH,2020-06-04,covenant,COVID-19 Update - USPP Covenant Adjustments,02241559,judge
+TAH,TAH,2020-08-19,capital_raise,Tabcorp Announces Entitlement Offer,02268504,rule
+TAH,TAH,2020-08-24,capital_raise,TAH completes institutional component of Entitlement Offer,02270392,rule
+TAH,TAH,2020-08-28,capital_raise,Retail Entitlement Offer - Retail Offer Booklet,02273671,rule
+TAH,TAH,2020-09-15,capital_raise,TAH completes retail component of Entitlement Offer,02281185,rule
+TAH,TAH,2022-12-02,capital_raise,Tabcorp Issues US$289M Notes in US Private Placement Market,02607574,rule

@@ -1,0 +1,984 @@
+code,date,time,price_sensitive,headline,pages,ids_id,url
+TLX,2017-11-14,17:12,0,ASX Notice - Admission and Quotation,3,01921349,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921349
+TLX,2017-11-15,10:18,1,Admission to Official List,1,01921614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921614
+TLX,2017-11-15,10:24,0,Pre-quotation Disclosure,4,01921616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921616
+TLX,2017-11-15,10:25,0,Top 20 Holders,2,01921621,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921621
+TLX,2017-11-15,10:29,0,Information Form and Checklist,15,01921623,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921623
+TLX,2017-11-15,10:31,0,Constitution,54,01921624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921624
+TLX,2017-11-15,10:34,0,Audited Accounts for period ended 30 June 2017,29,01921625,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921625
+TLX,2017-11-15,10:38,0,Therapeia GmbH & Co.KG Audited Accounts 2016 and 2015,24,01921628,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921628
+TLX,2017-11-15,10:41,0,Therapeia GmbH & Co.KG Half Year Accounts for 30 June 2017,19,01921632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921632
+TLX,2017-11-15,11:13,0,Distribution Schedule,1,01921654,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921654
+TLX,2017-11-15,11:14,0,Appendix 1A,4,01921656,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921656
+TLX,2017-11-15,11:16,0,Prospectus,173,01921657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921657
+TLX,2017-11-15,11:16,0,Equity Incentive Plan,28,01921658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921658
+TLX,2017-11-15,11:17,0,Securities Trading Policy,12,01921659,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921659
+TLX,2017-11-15,11:17,0,Terms of Issue of Options,3,01921661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921661
+TLX,2017-11-15,11:27,0,ASX Notice - Admission and Quotation Update,1,01921665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921665
+TLX,2017-11-15,11:32,0,Appendix 3X - Nelson,2,01921667,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921667
+TLX,2017-11-15,11:33,0,Appendix 3X - McCann,2,01921669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921669
+TLX,2017-11-15,11:35,0,Appendix 3X - Kluge,2,01921671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921671
+TLX,2017-11-15,11:35,0,Appendix 3X - Buck,2,01921672,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921672
+TLX,2017-11-15,11:36,0,Appendix 3X - Behrenbruch,2,01921673,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01921673
+TLX,2017-11-16,16:58,0,Becoming a substantial holder,3,01922428,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922428
+TLX,2017-11-16,16:59,0,Becoming a substantial holder,2,01922429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922429
+TLX,2017-11-16,18:12,0,Becoming a substantial holder,7,01922459,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922459
+TLX,2017-11-17,12:11,0,Becoming a substantial holder,3,01922749,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01922749
+TLX,2017-11-20,08:21,0,Becoming a substantial holder,2,01923050,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01923050
+TLX,2017-12-04,08:26,0,Appointment of Dr Bernard Lambert,1,01929684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01929684
+TLX,2017-12-13,08:25,1,Manufacturing Partnership with JFE Engineering Corporation,2,01933262,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933262
+TLX,2017-12-14,08:35,1,Renal Cancer Collaboration with Memorial Sloan Kettering,2,01933740,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01933740
+TLX,2017-12-22,14:12,0,Notification regarding release of restricted securities,1,01937126,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01937126
+TLX,2018-01-15,08:31,0,App 3B - shares released from ASX mandatory escrow,13,01941142,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01941142
+TLX,2018-01-15,12:41,0,Summary of voluntary escrow arrangements,1,01941283,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01941283
+TLX,2018-01-15,12:52,1,Telix establishes Japanese subsidiary,2,01941284,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01941284
+TLX,2018-01-30,09:54,1,Appendix 4C - December 2017 quarter,6,01944895,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01944895
+TLX,2018-02-09,09:41,0,Notification regarding release of restricted securities,2,01949115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01949115
+TLX,2018-02-21,12:19,1,Shareholder Update,23,01953150,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01953150
+TLX,2018-02-26,08:10,1,Appendix 4E and 2017 Annual Report,58,01954825,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01954825
+TLX,2018-02-26,08:10,0,Appendix 4G - key to governance disclosures,11,01954826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01954826
+TLX,2018-02-26,08:10,0,Corporate Governance Statement,9,01954827,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01954827
+TLX,2018-03-01,09:56,0,Odile Jaume to lead Telix European Operations,1,01957368,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01957368
+TLX,2018-03-06,11:18,0,Appendix 3B - release of shares from mandatory escrow,13,01958867,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01958867
+TLX,2018-03-15,08:28,1,Telix and Radboud University Medical Centre Collaboration,2,01961973,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01961973
+TLX,2018-03-15,15:23,0,AGM Notice of Meeting and Proxy Form,17,01962252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01962252
+TLX,2018-03-26,08:40,1,Drug Master File for Prostate Imaging Product Filed with FDA,2,01965186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01965186
+TLX,2018-03-28,13:50,1,Update - prostate imaging program,15,01966265,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01966265
+TLX,2018-04-10,09:34,1,Telix JV Entity Contract with Endocyte for Prostate Imaging,1,01969662,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01969662
+TLX,2018-04-16,08:28,1,Translational Research Partnership with INSERM and ARRONAX,3,01971285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01971285
+TLX,2018-04-19,11:34,0,Chairman and CEO Address to Shareholders,3,01972768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01972768
+TLX,2018-04-19,14:56,0,AGM - Results of Meeting,2,01972824,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01972824
+TLX,2018-04-27,08:27,1,Appendix 4C - March 2018 quarter,6,01974996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01974996
+TLX,2018-05-30,08:20,1,Telix and Osaka U receive funding for Alpha Nuclide Research,2,01985973,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01985973
+TLX,2018-05-31,12:39,0,CEO presentation to Wilsons Rapid Insights Conference,22,01986671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01986671
+TLX,2018-06-04,08:23,0,Appendix 3B - unlisted options under equity incentive plan,13,01987358,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01987358
+TLX,2018-06-04,18:41,0,App 3B - options under equity incentive plan - correction,13,01987644,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01987644
+TLX,2018-06-18,08:22,1,SEIF Grant Awarded for Advanced Biologics Manufacturing,2,01991076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01991076
+TLX,2018-06-19,08:21,0,Appointment of Jann Skinner to the Board of Directors,1,01991457,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01991457
+TLX,2018-06-19,08:21,0,Appendix 3X - Jann Skinner,2,01991458,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01991458
+TLX,2018-06-25,12:11,1,Telix and Isologic conclude manufacturing agreement,2,01993390,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=01993390
+TLX,2018-07-25,08:57,1,Prostate imaging regulatory update - FDA review of DMF,2,02002088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02002088
+TLX,2018-07-26,08:30,1,TLX and JFE progress Japanese manufacturing partnership,2,02002454,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02002454
+TLX,2018-07-26,10:59,1,Appendix 4C - June 2018 Quarter,7,02002591,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02002591
+TLX,2018-07-26,10:59,0,Quarterly Program Update,9,02002592,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02002592
+TLX,2018-08-03,08:25,1,Telix receives $55m Overseas Finding,2,02005990,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02005990
+TLX,2018-08-10,08:44,1,Telix JV Entity Extends Contract with Endocyte to Include EU,1,02008138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008138
+TLX,2018-08-13,08:28,0,First Patient Imaged in Prostate Imaging Study,2,02008538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02008538
+TLX,2018-08-16,08:21,1,Collaboration on Renal Cancer Imaging for Japanese market,2,02009997,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02009997
+TLX,2018-08-16,15:53,0,Appendix 3B - lapse of unlisted share options,13,02010315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02010315
+TLX,2018-08-17,12:46,0,3B clarification unquoted securities subject to restriction,13,02010685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02010685
+TLX,2018-08-23,08:17,1,Telix files Ph III trial for Kidney Cancer Imaging in Europe,2,02012743,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02012743
+TLX,2018-08-24,08:05,0,"Telix, U Melb and Peter Mac collaborate on colorectal cancer",3,02013374,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02013374
+TLX,2018-08-31,08:06,1,Half Yearly Report and Accounts,21,02016785,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016785
+TLX,2018-08-31,08:06,0,Policy- Compassionate Use Access to Investigational Medicine,2,02016787,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02016787
+TLX,2018-09-04,09:18,1,TLX receives ethics approval to commence Glioblastoma Study,2,02018611,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02018611
+TLX,2018-09-10,09:20,1,Trading Halt,2,02020482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02020482
+TLX,2018-09-11,08:56,1,Telix completes acquisition of Atlab Pharma,3,02020969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02020969
+TLX,2018-09-11,08:56,0,Atlab Transaction - Market Briefing,15,02020970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02020970
+TLX,2018-09-11,08:57,0,Atlab Transaction - Conference Call,2,02020971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02020971
+TLX,2018-09-11,13:33,0,Section 708A(5)(e) Notice - Cleansing Notice,1,02021153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02021153
+TLX,2018-09-11,13:35,0,Appendix 3B - issue of consideration shares and warrants,14,02021154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02021154
+TLX,2018-09-14,08:22,0,Atlab Investor Conference Call - link to audio recording,1,02022358,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02022358
+TLX,2018-09-14,11:53,0,Appendix 3Y change of director's interests - Jann Skinner,2,02022578,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02022578
+TLX,2018-09-14,16:54,0,Ceasing to be a substantial holder,2,02022768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02022768
+TLX,2018-10-03,08:27,0,Agreement with Cardinal Health for Prostate Cancer Imaging,2,02030009,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02030009
+TLX,2018-10-04,10:47,0,Illumet Commercial Update,15,02030692,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02030692
+TLX,2018-10-10,08:27,1,Strategic Collaboration Agreement with GenesisCare,2,02032416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02032416
+TLX,2018-10-15,08:28,1,Cyclotek Manufacturing Partnership for Kidney Cancer Imaging,2,02033984,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02033984
+TLX,2018-10-15,08:28,1,Telix and ANMI Expand PSMA Imaging Partnership,2,02033986,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02033986
+TLX,2018-10-15,08:34,1,Interim Analysis of ZIR-DOSE Study Shows Improved Dosimetry,2,02034017,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02034017
+TLX,2018-10-16,08:29,0,Seibersdorf Laboratories Appointed for Glioblastoma Program,2,02034564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02034564
+TLX,2018-10-17,08:30,0,RTM to Manufacture Kidney Imaging Program in Europe,2,02035115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02035115
+TLX,2018-10-18,08:57,0,Telix Receives Approval to Commence Glioblastoma Trial,2,02035702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02035702
+TLX,2018-10-23,08:32,1,Telix Commences ZIRCON Phase III Renal Cancer Imaging Trial,2,02037477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02037477
+TLX,2018-10-31,08:13,1,Appendix 4C - September Quarter,7,02041702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02041702
+TLX,2018-10-31,08:23,0,Quarterly Program Update,9,02041770,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02041770
+TLX,2018-11-26,08:30,1,Telix Acquires Advanced Nuclear Medicine Ingredients SA,3,02051941,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051941
+TLX,2018-11-26,08:30,1,ANMI Transaction - Market Briefing,15,02051942,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051942
+TLX,2018-11-26,08:31,0,ANMI Transaction - Investor Conference Call Details,2,02051944,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02051944
+TLX,2018-11-27,08:32,0,Atlab Acquisition - Voluntary Escrow Shares to be released,1,02052502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02052502
+TLX,2018-11-29,08:29,1,Nihon Medi-Physics Collaboration on Actinium Renal Cancer,2,02053833,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02053833
+TLX,2018-12-03,08:26,0,ANMI Investor Conference Call - link to audio recording,1,02055469,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02055469
+TLX,2018-12-19,08:26,0,TLX250 ZIR-DOSE Clinical Study Completes Enrolment,3,02061323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02061323
+TLX,2018-12-19,08:26,0,Renal Cancer Imaging Program - Japanese Regulatory Update,3,02061325,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02061325
+TLX,2018-12-21,08:27,0,Appointment of Nannette Rich to Lead US Sales & Marketing,3,02062297,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062297
+TLX,2018-12-24,08:23,1,Telix Pharmaceuticals Completes Acquisition of ANMI SA,2,02062928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062928
+TLX,2018-12-24,08:23,0,Cleansing Notice - Issue of Consideration Shares,1,02062931,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062931
+TLX,2018-12-24,08:23,0,Appendix 3B - Issue of Consideration Shares,13,02062933,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02062933
+TLX,2019-01-08,08:29,1,Update - Acceleration of Prostate Cancer Therapy Program,4,02065251,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02065251
+TLX,2019-01-08,08:43,0,Investor Presentation and Program Update,19,02065253,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02065253
+TLX,2019-01-09,08:21,1,Detailed Program Update - January 2019,81,02065532,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02065532
+TLX,2019-01-24,09:49,1,Telix Group Expands Prostate Imaging Capability through ININ,4,02068789,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068789
+TLX,2019-01-24,13:48,0,Appendix 3B - issue of unlisted share options,13,02068874,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02068874
+TLX,2019-01-31,08:19,1,Appendix 4C - December 2018 quarter,7,02070414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02070414
+TLX,2019-02-18,14:50,0,Telix appoints Gabriel Liberatore as Group COO,1,02076430,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02076430
+TLX,2019-02-28,15:52,0,Appendix 4G - Key to Governance Disclosures,11,02081611,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081611
+TLX,2019-02-28,15:52,0,Corporate Governance Statement,9,02081612,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081612
+TLX,2019-02-28,15:56,1,Appendix 4E - Summary of Results,1,02081615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081615
+TLX,2019-02-28,15:58,0,Annual Report 2018,86,02081618,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02081618
+TLX,2019-03-06,13:01,0,ANMI Acquisition - Voluntary Escrow Shares to be released,1,02083688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02083688
+TLX,2019-03-18,08:28,0,EAU issues updated prostate cancer imaging guidelines,2,02087290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02087290
+TLX,2019-03-20,08:27,0,cGMP Manufacturing of TLX250 Renal Cancer Therapy Complete,3,02088134,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02088134
+TLX,2019-03-21,08:33,0,Telix and Cyclotek Manufacture VisAct ImmunoPET Tracer,2,02088558,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02088558
+TLX,2019-03-26,11:40,1,Non-Deal Roadshow Presentation March-April 2019,24,02089896,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02089896
+TLX,2019-04-18,08:38,0,AGM Notice of Meeting and Proxy Form,36,02097531,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02097531
+TLX,2019-04-26,08:27,1,Fractionated Prostate Cancer Therapy Published,3,02098793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02098793
+TLX,2019-04-29,15:09,1,Appendix 4C - March 2019 Quarter,7,02099673,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02099673
+TLX,2019-05-22,10:07,0,Chairman's Address to AGM,3,02107761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02107761
+TLX,2019-05-22,10:19,0,CEO's Address to AGM,12,02107767,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02107767
+TLX,2019-05-22,11:55,0,AGM Results of Meeting,3,02107806,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02107806
+TLX,2019-05-28,09:41,1,Prostate Imaging Program - Commercial and Regulatory Update,3,02109255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02109255
+TLX,2019-05-31,08:29,0,Telix and Emory collaborate on Prostate Cancer Imaging Trial,3,02110292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110292
+TLX,2019-05-31,15:29,0,Response to ASX Query Letter,5,02110570,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02110570
+TLX,2019-06-04,08:38,0,Telix to present to Jefferies Healthcare Conference,1,02111189,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02111189
+TLX,2019-06-04,08:43,0,Presentation to Jefferies Healthcare Conference,28,02111196,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02111196
+TLX,2019-06-12,08:28,1,Telix and Osaka University Extend Collaboration,3,02113247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02113247
+TLX,2019-06-13,09:41,1,Telix and Monrol Manufacturing and Distribution Agreement,3,02113817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02113817
+TLX,2019-06-19,08:30,0,CEO presentation to Macquarie Emerging Leaders Conference,25,02115357,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02115357
+TLX,2019-07-02,08:29,0,Telix and PI Medical Distribution Agreement for Netherlands,3,02119509,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02119509
+TLX,2019-07-03,08:28,0,Telix and Grupo RPH LATAM Manufacturing and Distribution,3,02119981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02119981
+TLX,2019-07-15,08:33,1,Telix Reports Positive Phase III Meeting with the FDA,4,02123091,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123091
+TLX,2019-07-15,08:54,1,Trading Halt,2,02123115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123115
+TLX,2019-07-17,09:11,1,Telix announces completion of $40.0 million Placement,3,02123865,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123865
+TLX,2019-07-17,09:13,1,Investor Presentation,32,02123866,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02123866
+TLX,2019-07-18,14:28,1,Telix Receives $9.3m R&D Tax Refund,1,02124374,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02124374
+TLX,2019-07-19,08:24,0,Japanese Regulatory Update for Renal Cancer Imaging Program,2,02124495,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02124495
+TLX,2019-07-22,08:23,0,Prostate Imaging Agent - Positive EU Approval Consultation,3,02124858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02124858
+TLX,2019-07-23,08:23,0,Appendix 3B - issue of Placement Shares,13,02125245,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02125245
+TLX,2019-07-24,08:24,0,Cleansing Notice under s708A Corporations Act,1,02125662,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02125662
+TLX,2019-07-29,08:51,0,Telix Share Purchase Plan Booklet,11,02126965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02126965
+TLX,2019-07-31,09:57,1,Appendix 4C - June 2019 Quarter,5,02128373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02128373
+TLX,2019-07-31,09:59,1,Sales Note to Accompany June 2019 Quarter Appendix 4C,3,02128379,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02128379
+TLX,2019-08-01,08:25,1,Telix and Merck Group Combination Therapy Collaboration,1,02129280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02129280
+TLX,2019-08-01,10:01,0,Lancet Publication Demonstrates Superiority of PSMA Imaging,2,02129435,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02129435
+TLX,2019-08-05,08:24,0,Collaboration with DKFZ for Image-Guided Prostate Surgery,3,02130178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02130178
+TLX,2019-08-08,08:24,1,Telix and GenesisCare Commence Prostate Cancer Study,3,02131577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02131577
+TLX,2019-08-08,08:25,0,ENHANCING Prostate Cancer Clinical Study - Investor Overview,10,02131578,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02131578
+TLX,2019-08-19,15:46,1,Telix Pharmaceuticals announces results of successful SPP,2,02135052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135052
+TLX,2019-08-20,13:42,1,First Australian Patient Dosed in ZIRCON Phase III Trial,3,02135605,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02135605
+TLX,2019-08-22,16:37,0,Appendix 3B - issue of shares under Share Purchase Plan,13,02137115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02137115
+TLX,2019-08-22,16:47,1,Appendix 4D and Financial Report for half-year to 30 June 19,27,02137122,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02137122
+TLX,2019-08-23,12:29,0,App 3B for issue of shares under SPP - correction at Q8,13,02137522,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02137522
+TLX,2019-08-28,08:12,1,FDA Pre-NDA Meeting Outcomes - TLX591-CDx illumet,3,02139280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02139280
+TLX,2019-08-30,08:13,0,Telix to Commence Renal Cancer Imaging Study in Japan,3,02140800,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02140800
+TLX,2019-09-17,10:54,0,App 3B - issue of shares following exercise of options,13,02147730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02147730
+TLX,2019-09-17,10:55,0,App 3Y - Change in interests following exercise of options,3,02147731,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02147731
+TLX,2019-10-03,08:24,1,Telix to Acquire European Production Facility,2,02155031,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02155031
+TLX,2019-10-07,08:26,0,David Cade appointed Chief Business Officer and Head of IR,2,02156055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02156055
+TLX,2019-10-14,08:29,0,Telix and GE data - 68Ga supply for prostate cancer imaging,2,02158418,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02158418
+TLX,2019-10-29,08:17,0,Notice of release of securities from Mandatory Escrow,1,02165199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02165199
+TLX,2019-10-29,08:18,1,Appendix 4C - September 2019 quarter,5,02165200,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02165200
+TLX,2019-10-29,08:18,0,Sales Note to accompany Appendix 4C,2,02165201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02165201
+TLX,2019-10-30,08:13,1,"Telix and AusHealth Partner for Lung, Ovarian Cancer",2,02165858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02165858
+TLX,2019-11-04,08:20,0,Program Update - Q3 2019,19,02168733,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02168733
+TLX,2019-11-15,08:24,0,"Appendix 3B - quotation of escrow shares, issue of options",13,02173205,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02173205
+TLX,2019-11-15,08:24,0,Ceasing as substantial holder - following release of escrow,2,02173206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02173206
+TLX,2019-11-15,08:24,0,"Change in substantial, dilution of voting due to Placement",3,02173207,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02173207
+TLX,2019-11-15,08:25,0,"Change in substantial, dilution of voting due to Placement",3,02173208,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02173208
+TLX,2019-11-21,08:23,0,CEO presentation to Jefferies London Healthcare Conference,31,02175451,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02175451
+TLX,2019-11-25,09:01,0,Webcast of CEO presentation to Jefferies Conference,1,02176766,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02176766
+TLX,2019-12-16,08:37,1,Telix and ATONCO Partner for Bladder Cancer,2,02185730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02185730
+TLX,2019-12-19,16:05,1,Telix and Vic Cancer Centre receive Cancer Australia grant,2,02187484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02187484
+TLX,2019-12-23,08:55,0,TLX101 for Brain Cancer IPAX-1 Study Update,15,02188418,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188418
+TLX,2019-12-24,08:52,1,Zircon P3 IND submitted to US FDA,2,02188948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02188948
+TLX,2019-12-27,08:25,1,NDA Clinical Briefing Package Submitted to the US FDA,2,02189316,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02189316
+TLX,2020-01-16,08:25,0,Appendix 3G - issue of unlisted share options,14,02193177,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02193177
+TLX,2020-01-23,10:13,1,Telix Granted FDA Approval for ZIRCON Renal Cancer Imaging,1,02194981,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02194981
+TLX,2020-01-29,09:19,1,Appendix 4C - December 2019 Quarter,5,02196118,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02196118
+TLX,2020-01-29,09:21,0,Sales Note to accompany December 2019 quarter Appendix 4C,2,02196123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02196123
+TLX,2020-02-13,11:31,0,Appendix 3G - exercise of unlisted share options,12,02202032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02202032
+TLX,2020-02-13,11:34,0,Appendix 3Y - O Buck - exercise of share options,3,02202038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02202038
+TLX,2020-02-13,14:34,0,App 2A - Quotation of shares issued on exercise of options,17,02202115,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02202115
+TLX,2020-02-21,13:34,0,European Leadership Changes and Appointment VP Sales,2,02205254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205254
+TLX,2020-02-24,10:02,0,Appendix 4G - Key to Governance Disclosures,11,02205779,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205779
+TLX,2020-02-24,10:03,0,Corporate Governance Statement for year ended 31 Dec 19,9,02205781,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205781
+TLX,2020-02-24,10:05,1,Appendix 4E - Summary of Results,1,02205788,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205788
+TLX,2020-02-24,10:07,0,Annual Report for year ended 31 December 2019,96,02205794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02205794
+TLX,2020-02-25,08:57,1,Positive FDA feedback on NDA submission process,2,02206229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02206229
+TLX,2020-03-04,12:08,0,Appendix 3Y - Change in Director Interests - M Nelson,3,02210612,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02210612
+TLX,2020-03-09,08:23,0,Prof. Frederik Giesel joins Scientific Advisory Board,2,02211717,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02211717
+TLX,2020-03-13,15:43,0,Business Update - COVID-19,2,02214152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214152
+TLX,2020-03-16,08:51,1,Telix and partners receive 500k CRC research grant,3,02214616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02214616
+TLX,2020-04-03,08:26,1,Telix completes acquisition of licensed production facility,2,02221802,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02221802
+TLX,2020-04-08,09:54,1,Commercial Distribution Agmt for Prostate Cancer Diagnostic,2,02223477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02223477
+TLX,2020-04-09,14:55,0,AGM Notice of Meeting,29,02224091,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02224091
+TLX,2020-04-21,08:23,1,Appendix 4C and Activity Report March 2020 quarter,8,02226671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02226671
+TLX,2020-04-22,08:19,0,Quarterly Shareholder Update,12,02227062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227062
+TLX,2020-04-22,09:21,0,Investor conference call - transcript of CEO presentation,8,02227144,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02227144
+TLX,2020-04-27,08:22,0,Telix enters exclusive licence with Osaka University,2,02228344,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02228344
+TLX,2020-04-28,08:28,0,Seneffe Manufacturing Facility - Shareholder Walkthrough,12,02228760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02228760
+TLX,2020-04-28,11:20,0,Cover note to Seneffe Facility - Shareholder Walkthrough,1,02229006,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02229006
+TLX,2020-05-01,08:13,0,Submission of European Marketing Authorisation Application,2,02231101,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02231101
+TLX,2020-05-12,08:21,0,Chairman's Address to Annual General Meeting,2,02234341,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234341
+TLX,2020-05-12,08:22,0,CEO's Address to Annual General Meeting,14,02234346,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234346
+TLX,2020-05-12,14:26,0,AGM - Results of Meeting,2,02234624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234624
+TLX,2020-05-12,16:20,0,Appendix 3G - issue of unlisted Share Options following AGM,13,02234658,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234658
+TLX,2020-05-12,16:22,0,App 3Y Change in Director Interests - C Behrenbruch,3,02234661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02234661
+TLX,2020-05-14,08:41,0,July Pre-IND Meeting with US FDA for Ph III ProstACT Study,1,02235192,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235192
+TLX,2020-05-15,08:20,0,Appendix 2A - issues of shares on exercise of options,15,02235564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235564
+TLX,2020-05-15,08:36,0,Telix and Pharmalogic US Distribution Agreement,2,02235597,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02235597
+TLX,2020-06-01,08:28,0,Appendix 2A - shares issued on exercise of options,15,02240155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240155
+TLX,2020-06-02,08:19,0,Appointment of Dr Colin Hayward as Chief Medical Officer,2,02240640,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02240640
+TLX,2020-06-04,08:26,0,Presentation to Jefferies Virtual Healthcare Conference,21,02241493,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02241493
+TLX,2020-06-10,08:25,0,Update on New Drug Application for Prostate Cancer Imaging,1,02243037,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02243037
+TLX,2020-06-12,08:16,1,S&P DJI Announces June 2020 Quarterly Rebalance,10,02243842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02243842
+TLX,2020-06-18,08:20,0,Recommencement of ZIRCON Phase III Trial Recruitment in EU,1,02245612,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02245612
+TLX,2020-07-01,08:42,1,FDA grants breakthrough designation for TLX250-CDx product,1,02250123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250123
+TLX,2020-07-02,08:19,0,App 3G - issue and lapse of unlisted share options,13,02250710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02250710
+TLX,2020-07-08,08:22,0,FDA feedback on Prostate Cancer Therapy Phase 3 Trial Design,2,02252814,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252814
+TLX,2020-07-08,08:23,0,Strategic collaboration with RefleXion for high-risk cancers,2,02252821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02252821
+TLX,2020-07-15,08:20,0,App 2A - issue of shares following exercise of options,15,02255071,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02255071
+TLX,2020-07-21,10:08,1,Receipt of $11.4M R&D tax rebate,1,02256988,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02256988
+TLX,2020-07-27,08:22,1,Appendix 4C and Activities Report - June 2020 quarter,10,02258624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02258624
+TLX,2020-08-11,08:15,0,Investor call - H1 Results and Company Update,1,02265140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02265140
+TLX,2020-08-11,08:16,0,Drug Master File for Glioblastoma Product Filed with FDA,2,02265145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02265145
+TLX,2020-08-18,08:14,0,First patient dosed in renal cancer imaging study in Japan,2,02267689,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02267689
+TLX,2020-08-20,17:16,1,Report for half-year to 30 June 2020,29,02269508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02269508
+TLX,2020-08-21,07:32,0,Half Year Shareholder Update,34,02269606,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02269606
+TLX,2020-08-31,08:10,1,FDA grants orphan drug designation for TLX102,2,02274307,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02274307
+TLX,2020-09-01,08:09,1,IRE Distribution Partnership for Prostate Cancer Imaging,2,02275559,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02275559
+TLX,2020-09-03,08:21,1,Strategic Collaboration with Varian for Prostate Imaging,2,02276661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02276661
+TLX,2020-09-21,08:23,0,First patients dosed in Phase I study of APOMAB theranostic,2,02282958,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02282958
+TLX,2020-09-24,08:24,1,Telix submits NDA to US FDA for Prostate Cancer Imaging,2,02284614,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02284614
+TLX,2020-10-06,08:21,1,FDA grants Orphan Drug Designation for glioma imaging agent,2,02290059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02290059
+TLX,2020-10-13,08:05,0,Appendix 3G - issue of Rights under Equity Incentive Plan,13,02292851,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02292851
+TLX,2020-10-27,08:18,0,Completion of PhI Enrolment of Japanese Renal Cancer Study,2,02299309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02299309
+TLX,2020-10-28,08:22,0,Licence Agmt with DKFZ for Image-Guided Prostate Surgery,2,02300123,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02300123
+TLX,2020-10-30,08:23,1,App 4C and Activities Report for September 2020 Quarter,11,02301859,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02301859
+TLX,2020-10-30,08:24,1,Trading Halt,2,02301868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02301868
+TLX,2020-11-02,14:20,1,Strategic Licence and Partnership for Greater China Market,3,02303685,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02303685
+TLX,2020-11-02,14:20,0,Appendix 3B - Proposed Issue of Securities,52,02303686,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02303686
+TLX,2020-11-02,14:21,0,Investor Call - Strategic Licence and Commercial Partnership,1,02303688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02303688
+TLX,2020-11-03,08:21,1,Investor Briefing - Asia Strategy,15,02303982,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02303982
+TLX,2020-11-03,09:35,0,Appendix 2A - issue of shares on exercise of options,15,02304082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02304082
+TLX,2020-11-03,09:36,0,Cleansing Notice - issue of shares from exercise of options,1,02304085,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02304085
+TLX,2020-11-03,09:38,0,Appendix 3Y - change in Director interests - O Buck,2,02304088,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02304088
+TLX,2020-11-06,08:23,0,App 2A quotation for shares issued in strategic transaction,15,02305498,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02305498
+TLX,2020-11-09,16:32,0,Becoming a substantial holder,36,02306439,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02306439
+TLX,2020-11-19,08:50,0,TLX receives EUR545k Belgian Research Grant,2,02310712,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02310712
+TLX,2020-11-24,08:22,1,NDA for Prostate Cancer Imaging accepted by US FDA,2,02312489,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02312489
+TLX,2020-11-25,09:21,1,Prostate Cancer Therapy FDA Meeting Update,1,02313273,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02313273
+TLX,2020-11-27,08:26,1,Trading Halt,2,02314630,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02314630
+TLX,2020-11-30,09:03,1,Telix Acquires TheraPharm GmbH,4,02315519,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02315519
+TLX,2020-11-30,09:03,0,Proposed issue of Securities - TLX,5,02315522,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02315522
+TLX,2020-11-30,09:07,1,Acquisition of TheraPharm GmbH - Investor Call,1,02315528,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02315528
+TLX,2020-12-01,08:23,1,Briefing for Investor call - TheraPharm GmbH Acquisition,17,02316408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02316408
+TLX,2020-12-02,08:49,0,FDA Approves 68Ga-PSMA Imaging for Use at UCLA and UCSF,1,02317138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317138
+TLX,2020-12-02,08:55,0,Approval for Ph I study of next generation product TLX592,2,02317153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317153
+TLX,2020-12-02,08:57,0,Investor Briefing on First-in-Human Translation of TLX592,13,02317156,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317156
+TLX,2020-12-03,08:25,1,Telix and DuChemBio - South Korea Partnership,2,02317647,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317647
+TLX,2020-12-03,08:25,1,ProstACT Phase III Study Clinical Development Update,2,02317649,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317649
+TLX,2020-12-03,08:25,0,Overview of ProstACT Phase III Study - Investor supplement,8,02317652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02317652
+TLX,2020-12-07,10:39,1,TGA Priority Review Granted for Prostate Cancer Imaging,2,02319045,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02319045
+TLX,2020-12-09,08:21,1,FDA New Drug Application for TLX591-CDx Proceeds to Review,2,02319973,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02319973
+TLX,2020-12-10,08:20,0,Release of shares from voluntary escrow,1,02320468,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02320468
+TLX,2020-12-14,08:23,0,Telix and Kanazawa University Phase I trial of TLX591-CDx,2,02321582,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321582
+TLX,2020-12-14,08:23,1,Telix Completes Acquisition of TheraPharm GmbH,1,02321583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321583
+TLX,2020-12-14,08:23,0,Appendix 2A - shares issued as consideration for acquisition,15,02321584,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321584
+TLX,2020-12-14,08:24,0,Appendix 2A - issue of shares from exercise of options,15,02321585,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321585
+TLX,2020-12-14,08:24,0,Cleansing Notice under section 708A Corporations Act,1,02321587,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321587
+TLX,2020-12-14,08:33,1,IP Agreement with U Southampton for access to TRALA data,2,02321601,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02321601
+TLX,2020-12-16,08:21,0,Urologic Oncology Alliance with Mauna Kea Technologies,2,02322820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02322820
+TLX,2020-12-16,09:05,1,New Drug Submission filed with Health Canada for TLX591-CDx,2,02322879,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02322879
+TLX,2020-12-17,08:19,0,Change in substantial holding,4,02323369,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02323369
+TLX,2020-12-17,08:22,0,Appendix 2A - issue of shares from exercise of options,15,02323397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02323397
+TLX,2020-12-17,08:23,0,Cleansing Notice under section 708A Corporations Act,1,02323398,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02323398
+TLX,2020-12-23,08:24,0,TLX101 Glioblastoma Therapy - Clinical Update,2,02325858,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02325858
+TLX,2021-01-25,09:02,0,First US patients dosed in Ph III ZIRCON trial,2,02333205,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02333205
+TLX,2021-01-29,08:43,1,Appendix 4C and Activities Report for December 2020 Quarter,10,02334957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02334957
+TLX,2021-01-29,08:49,0,Appendix 3G - issue of unlisted share options,13,02334982,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02334982
+TLX,2021-02-08,08:26,0,Telix Pursues Direct Benelux Product Distribution,2,02338680,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02338680
+TLX,2021-02-10,08:22,0,Collaboration with Heidelberg University Hospital,2,02339604,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02339604
+TLX,2021-02-16,08:14,0,Notification of Conference Call for FY2020 Results,1,02341532,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341532
+TLX,2021-02-16,08:14,1,Czech Republic Grants National Authorisation for TLX591 Kit,2,02341535,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02341535
+TLX,2021-02-22,08:24,0,PMDA clearance to commence Prostate Cancer Imaging Study,2,02343947,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02343947
+TLX,2021-02-26,07:47,1,Shareholder update - year ended 31 December 2020,34,02347002,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347002
+TLX,2021-02-26,08:57,0,Appendix 4G - key to governance disclosures,11,02347239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347239
+TLX,2021-02-26,08:58,0,Corporate Governance Statement year ended 31 December 2020,10,02347243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347243
+TLX,2021-02-26,09:01,1,Appendix 4E - Results for announcement to the market,1,02347255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347255
+TLX,2021-02-26,09:06,0,2020 Annual Report,104,02347270,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02347270
+TLX,2021-03-02,10:36,0,App 2A - quotation of shares on exercise of options,15,02348951,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02348951
+TLX,2021-03-02,10:37,0,Cleansing Notice - issue of shares upon exercise of options,1,02348953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02348953
+TLX,2021-03-09,08:25,0,App 2A - quotation of shares on exercise of options,15,02351152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02351152
+TLX,2021-03-09,08:25,0,Cleansing Notice - issue of shares upon exercise of options,1,02351153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02351153
+TLX,2021-03-12,17:02,1,S&P DJI Announces March 2021 Quarterly Rebalance,9,02353152,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02353152
+TLX,2021-03-18,08:24,0,Global Agreements with ITM for Lutetium-177 Supply,2,02354932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02354932
+TLX,2021-03-26,08:23,0,App 2A - quotation of shares issued upon exercise of options,15,02357611,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357611
+TLX,2021-03-26,08:24,0,Cleansing Notice - shares issued upon exercise of options,1,02357615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02357615
+TLX,2021-03-31,08:24,0,Agreement with GRAM for commercial manufacture of Illucix,2,02359106,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02359106
+TLX,2021-04-12,08:18,0,AGM Notice of Meeting and Explanatory Memorandum,20,02362360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02362360
+TLX,2021-04-14,08:20,1,TGA commences priority evaluation process for Illuccix,2,02363249,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02363249
+TLX,2021-04-19,08:23,1,Launch of International NOBLE Registry for SPECT Imaging,2,02364522,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02364522
+TLX,2021-04-21,08:24,1,Japanese Renal Cancer Imaging Trial Meets Study Objectives,2,02365412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02365412
+TLX,2021-04-22,08:24,1,Activities Report and App 4C for quarter ended 31 March 2021,10,02365867,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02365867
+TLX,2021-04-27,08:21,0,Manufacturing Agreement with Global Medical Solutions,2,02367221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02367221
+TLX,2021-05-03,08:08,0,Telix Appoints Mr Richard Valeix as EMEA President,2,02370315,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02370315
+TLX,2021-05-03,08:08,0,Executive Leadership Appointments and Establishment of APAC,2,02370317,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02370317
+TLX,2021-05-10,08:21,1,Phase III Prostate Cancer Therapy Clinical Trial Commences,2,02372931,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02372931
+TLX,2021-05-12,10:31,0,Chairmans Address to AGM,4,02373953,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02373953
+TLX,2021-05-12,10:33,0,CEOs Address to AGM,11,02373954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02373954
+TLX,2021-05-12,13:42,0,AGM Results of Meeting,2,02374019,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02374019
+TLX,2021-05-12,14:17,0,App 3Y - issue of CEO options following Shareholder approval,3,02374029,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02374029
+TLX,2021-05-18,08:21,1,German Distribution Agreement with Eckert and Ziegler,2,02375513,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02375513
+TLX,2021-05-25,08:22,0,1st Patient Dosed in Japanese Prostate Cancer Imaging Study,2,02377668,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02377668
+TLX,2021-05-25,08:40,1,TLX66 Meets Study Objectives in Patients with AL Amyloidosis,2,02377710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02377710
+TLX,2021-05-25,12:21,0,Shareholder Update - TRALA Trial of TLX66 in SALA,10,02377923,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02377923
+TLX,2021-06-02,18:10,0,Presentation to Jefferies Healthcare Conference,25,02381166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381166
+TLX,2021-06-03,10:19,1,US Co-Promotion with EZAG for Prostate Cancer Imaging,2,02381403,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02381403
+TLX,2021-06-07,08:25,0,Telix and ATS $1.56M Eurostars Grant for Alpha Therapy,2,02382188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02382188
+TLX,2021-06-17,08:20,1,Update on FDA New Drug Application Review for Illuccix,2,02385279,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02385279
+TLX,2021-06-21,08:23,1,TLX101 for Glioblastoma Therapy - Clinical Trial Update,2,02386161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02386161
+TLX,2021-06-23,09:03,0,1st patient dosed in TLX250-CDx study in Bladder Cancer,2,02387076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02387076
+TLX,2021-07-02,08:26,0,Cleansing Notice - issue of shares upon exercise of options,1,02391062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02391062
+TLX,2021-07-02,08:27,0,Application for quotation of securities - TLX,6,02391069,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02391069
+TLX,2021-07-05,19:25,0,Change in substantial holding,3,02392191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02392191
+TLX,2021-07-12,08:29,0,Ky Williamson to lead corporate communications and IR,2,02394161,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02394161
+TLX,2021-07-20,08:19,1,ZIRCON Phase 3 Renal Cancer Imaging Study - Progress Update,3,02396871,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02396871
+TLX,2021-07-22,08:15,0,Notification regarding unquoted securities - TLX,7,02397757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397757
+TLX,2021-07-22,08:15,0,Notification regarding unquoted securities - TLX,7,02397758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397758
+TLX,2021-07-22,08:15,0,Notification of cessation of securities - TLX,4,02397760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397760
+TLX,2021-07-22,08:15,0,Notification of cessation of securities - TLX,4,02397761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397761
+TLX,2021-07-22,08:15,0,Notification of cessation of securities - TLX,4,02397762,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397762
+TLX,2021-07-22,08:16,0,Notification of cessation of securities - TLX,4,02397763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397763
+TLX,2021-07-22,08:16,0,Notification of cessation of securities - TLX,4,02397764,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397764
+TLX,2021-07-22,08:18,1,App 4C and Activities Report for June 2021 Quarter,11,02397784,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02397784
+TLX,2021-07-30,08:14,1,Telix Seneffe Production Facility - Progress Update,2,02401164,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02401164
+TLX,2021-08-05,08:23,0,1st Patient Dosed in CUPID study of TLX592,3,02403842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02403842
+TLX,2021-08-11,08:18,0,Telix H1 2021 Results and Company Update Conference Call,1,02405657,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02405657
+TLX,2021-08-17,08:19,1,TLX66 in Phase II Academic Study of Pediatric Leukemia,2,02407559,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02407559
+TLX,2021-08-18,08:54,0,Two studies explore TLX assets in Breast Cancer Theranostics,3,02408251,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408251
+TLX,2021-08-18,09:26,1,Telix and Merck pan-cancer clinical collaboration,2,02408323,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408323
+TLX,2021-08-19,08:07,0,GenesisCare Collaboration Expands Prostate Cancer Activity,2,02408698,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408698
+TLX,2021-08-19,08:07,1,App 4D and Report for Half-Year Ended 30 June 2021,33,02408699,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408699
+TLX,2021-08-19,08:07,1,Results Presentation and Shareholder Update 1H 2021,31,02408700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02408700
+TLX,2021-08-23,08:16,0,Collaboration with Lightpoint Medical on Radioguided Surgery,2,02409914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02409914
+TLX,2021-09-01,19:15,0,Change in substantial holding,2,02416663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02416663
+TLX,2021-09-09,08:23,0,Japanese Prostate Cancer Imaging Study Completes Enrolment,2,02419405,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02419405
+TLX,2021-09-13,08:21,1,Telix and Radius sign Distribution Agreement for Italy,2,02420413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02420413
+TLX,2021-09-14,08:22,1,FDA Approves Phase II Kidney Cancer Therapy Study,2,02421026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421026
+TLX,2021-09-14,10:00,0,NCCN Guidelines updated to include PSMA-PET Imaging,2,02421204,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421204
+TLX,2021-09-15,08:23,0,Telix Supporting Amgen PSMA-Targeting Therapy Trial,2,02421526,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02421526
+TLX,2021-09-23,08:39,1,FDA Extends New Drug Application Review Period for Illuccix,2,02424962,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02424962
+TLX,2021-09-28,08:25,1,"$12.1M R&D Tax Refund, Overseas Finding Increased to $139M",2,02426842,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02426842
+TLX,2021-09-29,08:23,0,Application for quotation of securities - TLX,8,02427397,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02427397
+TLX,2021-09-29,08:23,0,Appendix 3Y - Change of Directors Interest Notice - Nelson,3,02427399,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02427399
+TLX,2021-09-29,08:24,0,Appendix 3Y - Change of Directors Interest Notice - McCann,3,02427401,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02427401
+TLX,2021-09-29,08:24,0,Cleansing Notice under S708A Corporations Act,1,02427408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02427408
+TLX,2021-10-20,08:26,1,IPAX-1 Presentation at Congress of Neurological Surgeons,3,02438052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438052
+TLX,2021-10-21,08:19,0,Release of Shares from Voluntary Escrow,1,02438621,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438621
+TLX,2021-10-21,08:19,1,Activities Report and App 4C - September 2021 quarter,12,02438622,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02438622
+TLX,2021-11-02,09:29,1,Australian TGA Approves Illuccix for Prostate Cancer Imaging,2,02446258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02446258
+TLX,2021-11-16,08:17,1,Investor Presentation - November 2021,38,02452482,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02452482
+TLX,2021-12-01,08:19,1,Illuccix Granted Use Authorisation in Brazil,2,02460496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02460496
+TLX,2021-12-08,08:20,1,NUCLIBER - Distribution Agreement for Illuccix in Spain,2,02463869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02463869
+TLX,2021-12-10,08:19,1,Illuccix EU Regulatory Submission Progress Update,2,02465035,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02465035
+TLX,2021-12-20,08:27,1,FDA Approves Telix Prostate Cancer Imaging Product Illuccix,3,02468807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02468807
+TLX,2021-12-21,08:25,1,Targeted Alpha Therapy for Bladder Cancer 1st patient dosed,3,02469468,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469468
+TLX,2021-12-21,08:26,0,Notification of cessation of securities - TLX,5,02469474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02469474
+TLX,2022-01-11,09:43,0,Investor Presentation to JP Morgan Healthcare Conference,45,02474542,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02474542
+TLX,2022-01-20,08:39,1,Trading Halt,2,02477188,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02477188
+TLX,2022-01-24,08:58,1,Telix completes $175M placement and launches $25M SPP,4,02478132,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478132
+TLX,2022-01-24,08:59,1,Capital Raise Presentation,62,02478135,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478135
+TLX,2022-01-24,08:59,1,Appendix 4C and Activities Report for December 2021 Quarter,12,02478138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478138
+TLX,2022-01-24,09:00,0,Proposed issue of securities - TLX,10,02478140,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02478140
+TLX,2022-01-27,08:22,1,1st Patient Dosed ProstACT Prostate Cancer Therapy Program,2,02479112,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02479112
+TLX,2022-01-27,12:01,0,Application for quotation of securities - TLX,5,02479389,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02479389
+TLX,2022-01-28,10:00,0,Cleansing Notice under S708A(5)(e) Corporations Act 2001,1,02479939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02479939
+TLX,2022-01-31,08:29,0,App 3Y Change of Directors Interest Notice - C Behrenbruch,4,02480534,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480534
+TLX,2022-01-31,08:29,0,Application for quotation of securities - TLX,6,02480538,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480538
+TLX,2022-01-31,08:29,0,Notice of change of interests of substantial holder,2,02480541,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480541
+TLX,2022-01-31,08:29,0,Cleansing Notice under S708A(5)(e) Corporations Act 2001,1,02480544,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480544
+TLX,2022-01-31,08:29,0,Notice of change of interests of substantial holder,2,02480545,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480545
+TLX,2022-01-31,08:30,0,App 3Y Change of Directors Interest Notice - A Kluge,3,02480547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480547
+TLX,2022-01-31,08:30,0,Despatch of SPP Booklet to Eligible Shareholders,12,02480549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02480549
+TLX,2022-02-03,09:40,0,Telix Full Year Results and Investor Conference Call details,1,02482792,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02482792
+TLX,2022-02-03,15:37,0,Appendix 3Y - C Behrenbruch - exercise of options,4,02483009,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483009
+TLX,2022-02-03,15:41,0,Notice of change of interests of substantial holder,2,02483010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483010
+TLX,2022-02-03,15:43,0,Application for quotation of securities - TLX,6,02483012,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483012
+TLX,2022-02-03,17:37,1,ZSP:Sydney Airport to be removed from the S&P/ASX 200 Index,2,02483068,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483068
+TLX,2022-02-07,08:31,1,Telix Granted Illuccix EU Regulatory Review Extension,3,02483693,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02483693
+TLX,2022-02-08,08:28,0,Application for quotation of securities - TLX,6,02484255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484255
+TLX,2022-02-08,08:31,0,Cleansing Notice under S708A(5)(e) Corporations Act 2001,1,02484260,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484260
+TLX,2022-02-09,08:22,0,Share Purchase Plan extended to Friday 25 February 2022,2,02484708,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484708
+TLX,2022-02-09,08:23,0,Update - Proposed issue of securities - TLX,10,02484710,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02484710
+TLX,2022-02-14,08:13,0,Ceasing to be a substantial holder,2,02485996,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02485996
+TLX,2022-02-16,09:00,1,Commercial Distribution Agreement for Illuccix for Australia,2,02487195,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02487195
+TLX,2022-02-24,08:18,1,Appendix 4E - Results for announcement to the market,1,02490804,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490804
+TLX,2022-02-24,08:19,0,Appendix 4G - Key to Governance Disclosures,11,02490807,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490807
+TLX,2022-02-24,08:20,0,Corporate Governance Statement,10,02490810,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490810
+TLX,2022-02-24,08:26,0,Annual Report for the year ended 31 December 2021,114,02490832,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490832
+TLX,2022-02-24,08:26,1,2021 Full Year Results Presentation,33,02490835,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02490835
+TLX,2022-02-28,08:58,0,Application for quotation of securities - TLX,7,02492823,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02492823
+TLX,2022-02-28,09:01,0,Cleansing Notice under S708A(5)(e) Corporations Act,1,02492837,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02492837
+TLX,2022-02-28,12:09,0,Appendix 4G - Key to Governance Disclosures - replacement,14,02493201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02493201
+TLX,2022-02-28,12:12,0,FY21 Corporate Governance Statement - replacement,10,02493206,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02493206
+TLX,2022-03-02,09:05,1,Cancellation of Share Purchase Plan,2,02494467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02494467
+TLX,2022-03-08,08:46,1,ZIRCON Phase 3 Imaging Study Completes Targets Enrolment,2,02496554,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02496554
+TLX,2022-03-10,08:27,0,Notice Required Under ASX Listing Rule 3.13.1,1,02497473,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02497473
+TLX,2022-03-14,08:24,0,Application for quotation of securities - TLX,9,02498490,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02498490
+TLX,2022-03-14,08:24,0,Cleansing Notice under S708A(5)(e) Corporations Act,1,02498491,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02498491
+TLX,2022-03-22,09:17,1,Radiopharmaceutical Production Facility Buildout Commences,3,02501467,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02501467
+TLX,2022-03-23,10:02,1,Development of Glioblastoma Therapy Program,3,02501957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02501957
+TLX,2022-03-24,08:19,0,Application for quotation of securities - TLX,7,02502267,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02502267
+TLX,2022-03-24,08:19,0,Cleansing Notice under S708A(5)(e) Corporations Act,1,02502269,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02502269
+TLX,2022-03-29,08:53,1,Telix and Xiel Sign U.K. and Ireland Distribution Agreement,3,02503775,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02503775
+TLX,2022-03-29,11:05,1,FDA Orphan Drug Designation for Bone Marrow Conditioning,2,02503928,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02503928
+TLX,2022-03-31,08:54,0,Change of Composition of the Telix Board of Directors,3,02504757,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02504757
+TLX,2022-03-31,08:54,0,Appendix 3X - Initial Directors Interest Notice,2,02504758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02504758
+TLX,2022-04-04,08:24,1,Commercial Launch - Illuccix Now Available to Order in US,2,02506158,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02506158
+TLX,2022-04-04,10:00,1,"Telix, GMS & Monash Awarded $23 million Federal Funding",3,02506335,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02506335
+TLX,2022-04-08,08:20,0,Notification regarding unquoted securities - TLX,8,02508503,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02508503
+TLX,2022-04-11,08:16,1,Telix Enters Licence Agreement with Lilly for Olaratumab,3,02509052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02509052
+TLX,2022-04-12,09:28,1,ProstACT TARGET Phase II Study Ethics Approval,3,02509676,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02509676
+TLX,2022-04-14,09:52,0,"2022 AGM Notice of Meeting, Proxy Form and Online Guide",40,02510624,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02510624
+TLX,2022-04-14,09:57,0,Securities Dealing Policy - adopted 11 April 2022,8,02510634,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02510634
+TLX,2022-04-22,08:21,1,Appendix 4C and Activities Report for March 2022 quarter,13,02512508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02512508
+TLX,2022-04-28,08:21,0,Appendix 3Y - Change in Directors Interests - O Buck,2,02514363,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02514363
+TLX,2022-05-05,08:21,0,AGM - change to proposed amendments to Telix Constitution,3,02518416,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02518416
+TLX,2022-05-18,09:22,0,Chairman's Address to Annual General Meeting,4,02522650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02522650
+TLX,2022-05-18,09:29,0,CEO's Address to AGM,18,02522665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02522665
+TLX,2022-05-18,14:08,0,Results of 2022 Annual General Meeting,3,02522780,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02522780
+TLX,2022-05-24,08:11,0,App 3Z - Final Directors Interests Notice - O Buck,2,02524198,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524198
+TLX,2022-05-24,08:11,0,App 3Y - Change in Directors Interests - T Olson,2,02524199,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524199
+TLX,2022-05-24,08:22,0,App 3Y - Change in Directors Interests - C Behrenbruch,4,02524228,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524228
+TLX,2022-05-24,08:22,0,Notification regarding unquoted securities - TLX,7,02524231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02524231
+TLX,2022-05-30,08:23,1,Illuccix Reimbursement Milestone and Launch Updates,3,02526155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02526155
+TLX,2022-06-01,08:24,1,Leadership changes including Darren Smith appointment as CFO,2,02527300,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02527300
+TLX,2022-06-06,08:23,0,App 3Y Change in Director interests - T Olson,2,02528650,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02528650
+TLX,2022-06-07,08:27,1,Telix receives AUD$17.25 million R&D tax refund,2,02529258,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02529258
+TLX,2022-06-10,08:25,0,Presentation to Jefferies Global Healthcare Conference,32,02530617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02530617
+TLX,2022-06-10,08:38,1,Expansion of Partnership with RefleXion for Prostate Cancer,3,02530636,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02530636
+TLX,2022-06-14,08:17,0,Notification of cessation of securities - TLX,4,02531076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02531076
+TLX,2022-06-14,08:18,0,Application for quotation of securities - TLX,7,02531077,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02531077
+TLX,2022-06-14,08:19,0,Notification regarding unquoted securities - TLX,7,02531079,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02531079
+TLX,2022-06-14,08:19,0,Cleansing Notice under S708A(5)(e) Corporations Act 2001,1,02531081,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02531081
+TLX,2022-06-23,08:24,1,Distribution Agreement with Isologic for Illuccix in Canada,2,02534322,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02534322
+TLX,2022-07-01,08:24,0,Application for quotation of securities - TLX,6,02537318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02537318
+TLX,2022-07-11,08:21,1,Zircon Kidney Cancer Imaging Study completes Enrollment,3,02540492,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02540492
+TLX,2022-07-11,08:23,1,"Kevin Richardson appointed as CEO, Telix Americas",2,02540515,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02540515
+TLX,2022-07-21,09:08,1,Appendix 4C and Activities Report for June 2022 Quarter,12,02544044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02544044
+TLX,2022-08-02,08:18,1,APAC Regulatory Progress Prostate and Kidney Cancer Imaging,3,02548797,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02548797
+TLX,2022-08-05,08:22,0,Telix 1H 2022 Financial Results Investor Call Notification,2,02550109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02550109
+TLX,2022-08-15,08:14,1,Grand Pharmaceutical Group's investment in Telix,4,02552965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02552965
+TLX,2022-08-18,08:08,1,Appendix 4D - Results for announcement to the market,1,02554514,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02554514
+TLX,2022-08-18,08:09,0,2022 Interim Report,39,02554518,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02554518
+TLX,2022-08-18,08:09,1,1H 2022 - Results Presentation,33,02554521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02554521
+TLX,2022-08-18,16:13,0,Ceasing to be a substantial holder,23,02555041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02555041
+TLX,2022-08-29,17:15,0,Notification of cessation of securities - TLX,6,02560232,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02560232
+TLX,2022-08-29,17:17,0,Application for quotation of securities - TLX,7,02560234,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02560234
+TLX,2022-08-29,17:19,0,Application for quotation of securities - TLX,6,02560239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02560239
+TLX,2022-09-21,08:22,1,Final IPAX-1 Study Data Confirms Safety Tolerability Profile,3,02570649,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02570649
+TLX,2022-09-28,08:13,1,Telix Withdraws Marketing Application for Illuccix in Europe,2,02573384,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02573384
+TLX,2022-09-28,08:18,1,Chinese NMPA Approves TLX250 Phase III registration study,2,02573409,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02573409
+TLX,2022-10-14,10:12,1,Health Canada Approves Illuccix for Prostate Cancer Imaging,2,02582347,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582347
+TLX,2022-10-17,08:22,0,Notification of upcoming quarterly results and investor call,2,02582939,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582939
+TLX,2022-10-17,08:23,0,Chinese NMPA approves Phase III study of TLX591-CDx,2,02582941,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582941
+TLX,2022-10-17,08:27,1,Expansion of partnership with GE Healthcare in PET imaging,3,02582959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02582959
+TLX,2022-10-18,08:49,1,TLX250-CDx Indication Expansion - Preliminary Data,5,02583664,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02583664
+TLX,2022-10-20,08:45,1,Appendix 4C and Activities Report - September 2022 Quarter,10,02584908,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584908
+TLX,2022-10-20,09:01,1,Q3 2022 Business Update to accompany quarterly results,17,02584932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02584932
+TLX,2022-10-25,10:45,0,Notification of cessation of securities - TLX,5,02587464,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02587464
+TLX,2022-10-26,10:45,0,Notification regarding unquoted securities - TLX,7,02588224,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02588224
+TLX,2022-11-07,08:22,1,ZIRCON Ph III Imaging Study - Positive Top-Line Results,3,02594455,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594455
+TLX,2022-11-07,08:22,1,ZIRCON Ph III Imaging Study - Top-Line data presentation,17,02594456,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594456
+TLX,2022-11-07,09:05,0,Application for quotation of securities - TLX,7,02594549,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594549
+TLX,2022-11-07,09:05,0,Notification regarding unquoted securities - TLX,7,02594550,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594550
+TLX,2022-11-07,09:10,0,Cleansing Notice,1,02594558,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02594558
+TLX,2022-11-10,08:12,0,Application for quotation of securities - TLX,6,02596214,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02596214
+TLX,2022-11-10,08:12,0,Cleansing Notice,1,02596216,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02596216
+TLX,2022-11-10,08:13,0,Appendix 3Y - Change of Directors Interest Notice,2,02596224,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02596224
+TLX,2022-11-14,08:25,1,Telix Acquires Optimal Tracers,2,02597381,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02597381
+TLX,2022-11-28,08:20,0,Release of shares from voluntary escrow,2,02604079,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02604079
+TLX,2022-11-28,08:21,0,Application for quotation of securities - TLX,10,02604080,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02604080
+TLX,2022-11-28,08:21,0,Cleansing Notice,1,02604082,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02604082
+TLX,2022-12-05,08:25,0,"Leadership Changes, including Company Secretary Appointment",2,02608062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02608062
+TLX,2022-12-15,09:04,0,App 3Y Change in Director Interests - T Olsen,2,02612817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02612817
+TLX,2022-12-19,13:19,0,Application for quotation of securities - TLX,9,02614252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614252
+TLX,2022-12-19,13:22,0,Cleansing Notice,1,02614254,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02614254
+TLX,2022-12-22,08:25,1,ZIRCON Ph III Renal Cancer Study to be Presented at ASCO GU,2,02615751,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02615751
+TLX,2022-12-30,08:24,0,Application for quotation of securities - TLX,7,02617564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02617564
+TLX,2022-12-30,08:24,0,Cleansing Notice,1,02617565,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02617565
+TLX,2023-01-09,08:20,1,JP Morgan Healthcare Conference and Trading Update,2,02619292,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02619292
+TLX,2023-01-09,08:20,1,JP Morgan Healthcare Conference Presentation,33,02619293,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02619293
+TLX,2023-01-09,08:26,0,Notification of cessation of securities - TLX,4,02619304,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02619304
+TLX,2023-01-10,12:58,1,Webcast link correction - JP Morgan Conference Presentation,2,02619899,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02619899
+TLX,2023-01-12,08:25,0,Notification of upcoming quarterly results and investor call,2,02620465,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02620465
+TLX,2023-01-18,08:27,1,Appendix 4C and Activities Report - December 2022 Quarter,10,02621960,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02621960
+TLX,2023-01-18,08:27,1,Q4 2022 Business update to accompany quarterly results,18,02621961,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02621961
+TLX,2023-02-02,09:07,0,Application for quotation of securities - TLX,10,02627302,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02627302
+TLX,2023-02-02,09:08,0,Cleansing Notice,1,02627305,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02627305
+TLX,2023-02-10,08:24,0,Investor briefing on ASCO-GU Zircon Phase III Results,2,02629957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02629957
+TLX,2023-02-21,08:04,1,Telix Full Year Results and Investor Conference Call Details,2,02633560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02633560
+TLX,2023-02-23,08:18,0,Application for quotation of securities - TLX,7,02634906,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634906
+TLX,2023-02-23,08:18,0,Cleansing Notice,1,02634909,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02634909
+TLX,2023-02-27,16:08,1,Appendix 4E and 2022 Annual Report,165,02636995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02636995
+TLX,2023-02-27,16:09,1,2022 Full Year Results Release,2,02636999,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02636999
+TLX,2023-02-27,16:11,1,2022 Full Year Results Presentation,32,02637004,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02637004
+TLX,2023-02-27,16:11,0,Corporate governance statement - Appendix 4G,14,02637005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02637005
+TLX,2023-03-06,08:17,0,Date of 2022 AGM,1,02639930,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02639930
+TLX,2023-03-16,10:36,1,FDA approval of expanded indication of Illuccix in the US,3,02644502,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02644502
+TLX,2023-03-17,09:46,0,App 3Y Change in Director Interests - T Olson,2,02645010,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645010
+TLX,2023-03-21,08:18,0,Application for quotation of securities - TLX,7,02645875,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645875
+TLX,2023-03-21,08:20,0,Cleansing Notice,1,02645885,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02645885
+TLX,2023-03-29,08:22,0,Non-Executive Director Leave of Absence,1,02648665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02648665
+TLX,2023-04-03,08:27,1,Illuccix European Marketing Authorisation Application Update,2,02650408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02650408
+TLX,2023-04-05,08:14,0,Application for quotation of securities - TLX,6,02651561,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651561
+TLX,2023-04-05,08:16,0,Cleansing Notice,1,02651566,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651566
+TLX,2023-04-05,08:16,0,Notification of cessation of securities - TLX,5,02651571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651571
+TLX,2023-04-05,08:16,0,Notification of upcoming quarterly results and investor call,2,02651572,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02651572
+TLX,2023-04-17,08:23,1,Telix Preclinical Development of Radiolabelled Olaratumab,3,02654682,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654682
+TLX,2023-04-17,08:23,0,Telix-Grand Pharma Investor Webcast Notification,2,02654684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02654684
+TLX,2023-04-17,15:51,1,Appendix 4C and Activities Report - March 2023 Quarter,10,02655076,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02655076
+TLX,2023-04-17,15:53,1,Q1 2023 Business update to accompany quarterly results,21,02655078,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02655078
+TLX,2023-04-21,08:18,0,"AGM Notice of Meeting, Proxy Form and Online Guide",24,02656633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02656633
+TLX,2023-04-27,08:12,1,Telix Accelerates AI Development with Dedicaid Acquisition,3,02658327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02658327
+TLX,2023-04-27,08:12,1,Presentation to Accompany AI Development Program Update,14,02658329,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02658329
+TLX,2023-04-27,08:15,0,Proposed issue of securities - TLX,5,02658354,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02658354
+TLX,2023-05-01,08:14,1,ZIRCON Data Presented at AUA Confirms Efficacy in 2cm Masses,2,02660602,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02660602
+TLX,2023-05-01,08:40,0,Application for quotation of securities - TLX,20,02660670,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02660670
+TLX,2023-05-01,08:41,0,Cleansing Notice,1,02660672,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02660672
+TLX,2023-05-02,08:16,0,Application for quotation of securities - TLX,10,02661264,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02661264
+TLX,2023-05-02,08:16,0,Cleansing Notice,1,02661267,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02661267
+TLX,2023-05-05,08:00,0,Notification regarding unquoted securities - TLX,7,02662714,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02662714
+TLX,2023-05-24,10:29,1,Annual General Meeting - Chairman and CEO Addresses,7,02669153,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02669153
+TLX,2023-05-24,10:30,1,Annual General Meeting - Presentation,14,02669154,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02669154
+TLX,2023-05-24,14:35,0,Results of Annual General Meeting,3,02669221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02669221
+TLX,2023-05-30,08:19,0,Securities Dealing Policy - updated,10,02670817,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02670817
+TLX,2023-06-02,08:19,0,Application for quotation of securities - TLX,7,02672405,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02672405
+TLX,2023-06-02,08:20,0,Cleansing Notice,1,02672406,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02672406
+TLX,2023-06-02,08:20,0,Notification regarding unquoted securities - TLX,7,02672408,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02672408
+TLX,2023-06-02,08:20,0,Appendix 3Y Change in Director Interests - C Behrenbruch,4,02672414,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02672414
+TLX,2023-06-19,08:30,1,Phase II study for indication expansion of TLX250-CDx doses,2,02677235,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02677235
+TLX,2023-06-21,08:22,0,Telix Urology Innovation Showcase,3,02678052,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02678052
+TLX,2023-06-21,18:11,1,Lightpoint Acquisition to Expand Telix Urologic Pipeline,5,02678446,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02678446
+TLX,2023-06-21,18:12,0,Proposed issue of securities - TLX,7,02678447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02678447
+TLX,2023-06-28,08:23,0,Application for quotation of securities - TLX,7,02680316,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02680316
+TLX,2023-06-28,08:23,0,Cleansing Notice,1,02680318,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02680318
+TLX,2023-07-10,08:20,0,Notification regarding unquoted securities - TLX,7,02685060,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02685060
+TLX,2023-07-10,08:21,0,Notification of cessation of securities - TLX,5,02685069,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02685069
+TLX,2023-07-13,08:19,0,Notification of upcoming quarterly results and investor call,2,02686348,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02686348
+TLX,2023-07-19,16:13,1,Activities Report and Appendix 4C - June 2023 Quarter,11,02688402,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688402
+TLX,2023-07-19,16:16,1,Q2 2023 Business Update to Accompany Quarterly Results,26,02688405,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02688405
+TLX,2023-07-27,08:20,0,Application for quotation of securities - TLX,6,02690620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02690620
+TLX,2023-07-27,08:21,0,Cleansing Notice,1,02690633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02690633
+TLX,2023-08-11,09:05,1,First Patient Dosed in Phase 3 Illuccix China Study,3,02696619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02696619
+TLX,2023-08-15,08:05,0,Telix Half Year Results and Investor Conference Call Details,2,02697472,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02697472
+TLX,2023-08-16,08:18,0,Application for quotation of securities - TLX,6,02697961,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02697961
+TLX,2023-08-16,08:18,0,Cleansing Notice,1,02697964,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02697964
+TLX,2023-08-23,18:44,1,1H 2023 Appendix 4D and Interim Report,43,02701346,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02701346
+TLX,2023-08-23,18:44,1,1H 2023 Results Release,3,02701347,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02701347
+TLX,2023-08-23,18:45,1,1H 2023 Results Presentation,31,02701348,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02701348
+TLX,2023-09-06,08:19,0,Application for quotation of securities - TLX,9,02708451,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02708451
+TLX,2023-09-06,08:20,0,Cleansing Notice,1,02708454,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02708454
+TLX,2023-09-27,08:20,0,Application for quotation of securities - TLX,7,02716960,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02716960
+TLX,2023-09-27,08:20,0,Cleansing Notice,1,02716965,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02716965
+TLX,2023-10-11,08:36,0,Notification of upcoming quarterly results and investor call,2,02723926,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02723926
+TLX,2023-10-13,08:21,0,Application for quotation of securities - TLX,7,02725027,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02725027
+TLX,2023-10-13,08:21,0,Cleansing Notice,1,02725028,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02725028
+TLX,2023-10-13,08:24,0,Notification of cessation of securities - TLX,4,02725044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02725044
+TLX,2023-10-18,16:42,1,Activities Report and Appendix 4C - September 2023 Quarter,10,02727245,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02727245
+TLX,2023-10-18,16:44,1,Q3 2023 Business Update to Accompany Quarterly Results,22,02727247,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02727247
+TLX,2023-10-19,08:18,1,ProstACT SELECT Study of TLX591 Positive Interim Readout,17,02727370,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02727370
+TLX,2023-11-01,19:26,1,Telix Completes Acquisition of Lightpoint Medical,2,02735241,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02735241
+TLX,2023-11-02,08:18,0,Application for quotation of securities - TLX,6,02735334,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02735334
+TLX,2023-11-02,08:18,0,Cleansing Notice,1,02735336,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02735336
+TLX,2023-11-02,08:21,0,Notification regarding unquoted securities - TLX,7,02735342,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02735342
+TLX,2023-11-10,08:19,0,Application for quotation of securities - TLX,7,02738521,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02738521
+TLX,2023-11-10,08:19,0,Cleansing Notice,1,02738523,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02738523
+TLX,2023-11-13,08:32,1,First Patient Dosed in Ph III ProstACT GLOBAL Therapy Study,3,02739157,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02739157
+TLX,2023-11-14,09:20,1,Telix Announces Proposed Acquisition of QSAM Biosciences,3,02739854,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02739854
+TLX,2023-11-16,14:41,0,Telix ProstACT (TLX591) Expert Forum - Webcast Notification,2,02741386,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02741386
+TLX,2023-11-30,08:20,0,Application for quotation of securities - TLX,6,02748038,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02748038
+TLX,2023-11-30,08:20,0,Cleansing Notice,1,02748039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02748039
+TLX,2023-12-18,08:33,0,Update on Financial Reporting Requirements,1,02755460,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02755460
+TLX,2023-12-19,08:22,1,Telix Submits BLA for TLX250-CDx for Kidney Cancer Imaging,2,02756062,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02756062
+TLX,2023-12-20,08:19,0,Appointment of Dr David Cade to Group Chief Medical Officer,2,02756633,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02756633
+TLX,2023-12-22,08:24,0,Application for quotation of securities - TLX,7,02757848,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02757848
+TLX,2023-12-22,08:24,0,Cleansing Notice,1,02757849,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02757849
+TLX,2024-01-05,08:24,1,Telix Plans U.S. Registered Public Offering and Listing,2,02760651,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02760651
+TLX,2024-01-08,08:24,0,Notification of cessation of securities - TLX,4,02761046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02761046
+TLX,2024-01-08,08:25,0,Notification regarding unquoted securities - TLX,7,02761049,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02761049
+TLX,2024-01-08,17:11,1,JP Morgan Healthcare Conference and Trading Update,2,02761382,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02761382
+TLX,2024-01-08,17:12,1,JP Morgan Healthcare Conference Presentation,31,02761383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02761383
+TLX,2024-01-22,08:22,0,Application for quotation of securities - TLX,6,02764701,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02764701
+TLX,2024-01-22,08:23,0,Cleansing Notice,1,02764702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02764702
+TLX,2024-01-22,08:24,0,Appendix 3Y Change in Director Interests - C Behrenbruch,4,02764706,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02764706
+TLX,2024-02-07,08:13,0,Telix 2023 Full Year Results and Investor Webcast/Call,2,02770560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770560
+TLX,2024-02-08,08:17,1,Telix Acquires QSAM and its Bone Cancer Targeting Platform,4,02770991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770991
+TLX,2024-02-08,08:17,1,Presentation to Accompany QSAM Acquisition,12,02770992,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770992
+TLX,2024-02-08,08:17,0,Proposed issue of securities - TLX,6,02770993,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02770993
+TLX,2024-02-09,08:22,0,Application for quotation of securities - TLX,6,02771413,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02771413
+TLX,2024-02-09,08:22,0,Cleansing Notice,1,02771415,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02771415
+TLX,2024-02-22,18:34,1,Appendix 4E and 2023 Annual Report,181,02776569,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776569
+TLX,2024-02-22,18:35,1,2023 Full Year Results Release,3,02776570,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776570
+TLX,2024-02-22,18:35,1,2023 Full Year Results Presentation,25,02776571,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776571
+TLX,2024-02-22,18:36,0,Appendix 4G and 2023 Corporate Governance Statement,31,02776572,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02776572
+TLX,2024-02-27,08:01,1,Telix to Acquire IsoTherapeutics (US R&D and Manufacturing),3,02777972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02777972
+TLX,2024-02-27,08:01,0,Proposed issue of securities - TLX,5,02777974,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02777974
+TLX,2024-03-05,09:16,1,Telix to Acquire ARTMS (Isotope Production Platform),4,02781661,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02781661
+TLX,2024-03-05,09:16,1,Presentation to Accompany ARTMS Acquisition,12,02781663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02781663
+TLX,2024-03-05,09:17,0,Proposed issue of securities - TLX,5,02781665,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02781665
+TLX,2024-03-06,08:19,0,"Telix Notice of General Meeting, Proxy Form and Online Guide",40,02782109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02782109
+TLX,2024-03-12,08:25,0,Appointment of Darren Patti to Group Chief Operating Officer,2,02784075,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02784075
+TLX,2024-03-21,08:24,0,Application for quotation of securities - TLX,6,02787738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787738
+TLX,2024-03-21,08:24,0,Cleansing Notice,1,02787741,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02787741
+TLX,2024-03-27,08:26,0,Notification regarding unquoted securities - TLX,6,02789688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02789688
+TLX,2024-04-05,10:02,1,Telix General Meeting Chairman and CEO Addresses,7,02792971,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02792971
+TLX,2024-04-05,10:02,1,Telix General Meeting Presentation,16,02792972,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02792972
+TLX,2024-04-05,12:06,0,Telix General Meeting Results,3,02793054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793054
+TLX,2024-04-09,08:23,1,Telix Completes Acquisition of IsoTherapeutics,2,02793945,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793945
+TLX,2024-04-09,08:23,0,Application for quotation of securities - TLX,6,02793947,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793947
+TLX,2024-04-09,08:23,0,Cleansing Notice,1,02793950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793950
+TLX,2024-04-09,08:24,0,Application for quotation of securities - TLX,7,02793952,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793952
+TLX,2024-04-09,08:24,0,Cleansing Notice,1,02793954,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02793954
+TLX,2024-04-10,08:25,0,Notification of cessation of securities - TLX,5,02794412,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02794412
+TLX,2024-04-11,14:02,1,Telix Completes Acquisition of ARTMS,3,02795084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795084
+TLX,2024-04-11,14:02,0,Application for quotation of securities - TLX,6,02795086,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795086
+TLX,2024-04-11,14:02,0,Cleansing Notice,1,02795087,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02795087
+TLX,2024-04-16,08:24,1,TLX101-CDx (Pixclara) Granted FDA Fast Track Designation,4,02796313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02796313
+TLX,2024-04-17,16:07,1,Telix Q1 2024 Revenue and Business Update,3,02797063,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797063
+TLX,2024-04-18,08:26,0,Pending Release of Shares from Voluntary Escrow,2,02797231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02797231
+TLX,2024-04-22,08:40,0,"Telix Notice of AGM, Proxy Form and Online Guide",33,02798200,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798200
+TLX,2024-04-23,13:51,0,Pending Release of Shares from Voluntary Escrow,2,02798970,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02798970
+TLX,2024-05-03,08:24,1,Telix Completes Acquisition of QSAM,3,02803496,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02803496
+TLX,2024-05-07,08:54,0,Application for quotation of securities - TLX,7,02804682,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02804682
+TLX,2024-05-07,08:55,0,Cleansing Notice,1,02804683,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02804683
+TLX,2024-05-15,08:26,0,Notification regarding unquoted securities - TLX,7,02807449,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02807449
+TLX,2024-05-17,19:08,0,Telix to File Registration Statement for Proposed US IPO,2,02808728,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808728
+TLX,2024-05-17,19:09,1,Telix Reports Q1 2024 Financial Performance,2,02808730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808730
+TLX,2024-05-20,08:19,1,Telix has Filed Registration Statement for Proposed US IPO,2,02808746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02808746
+TLX,2024-05-20,12:04,0,Application for quotation of securities - TLX,6,02809055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809055
+TLX,2024-05-20,12:05,0,Cleansing Notice,1,02809058,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809058
+TLX,2024-05-20,12:05,0,Notification regarding unquoted securities - TLX,7,02809059,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809059
+TLX,2024-05-21,08:21,1,Telix Completes Proof-of-Concept Study for Alpha Therapy,3,02809347,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809347
+TLX,2024-05-21,17:01,0,Becoming a substantial holder,94,02809680,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809680
+TLX,2024-05-21,17:03,0,Becoming a substantial holder,94,02809684,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809684
+TLX,2024-05-21,17:05,0,Becoming a substantial holder from MS,357,02809690,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809690
+TLX,2024-05-21,17:07,0,Becoming a substantial holder,95,02809695,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809695
+TLX,2024-05-21,17:58,0,Becoming a substantial holder,5,02809722,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809722
+TLX,2024-05-22,09:49,1,Telix Annual General Meeting - Chairman and CEO Addresses,6,02809947,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809947
+TLX,2024-05-22,09:50,1,Telix Annual General Meeting - Presentation,18,02809950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02809950
+TLX,2024-05-22,14:31,0,Telix Results of Annual General Meeting,3,02810070,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02810070
+TLX,2024-05-22,18:05,0,Becoming a substantial holder from MUFG,290,02810184,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02810184
+TLX,2024-05-27,08:29,1,Telix Submits NDA for New Prostate Cancer Imaging Agent,3,02811286,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02811286
+TLX,2024-05-28,09:58,1,Response to ASX Query,6,02811938,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02811938
+TLX,2024-05-31,08:18,1,ProstACT SELECT Study of TLX591 rADC Therapy - Positive rPFS,3,02813193,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813193
+TLX,2024-05-31,09:25,0,Update - Application for quotation of securities - TLX,6,02813365,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813365
+TLX,2024-06-03,08:21,1,Telix Completes TLX250-CDx (Zircaix) BLA Submission,3,02813815,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02813815
+TLX,2024-06-06,08:21,1,Telix Launches Proposed US IPO,2,02815366,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02815366
+TLX,2024-06-13,08:31,1,Trading Halt,2,02817483,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02817483
+TLX,2024-06-14,08:52,1,Telix Elects to Withdraw from Proposed U.S. Listing,2,02817949,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02817949
+TLX,2024-06-27,08:19,0,Notification regarding unquoted securities - TLX,6,02822177,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02822177
+TLX,2024-06-27,08:20,0,Appendix 3Y Change in Director Interests - C Behrenbruch,4,02822181,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02822181
+TLX,2024-06-27,08:31,0,Application for quotation of securities - TLX,6,02822252,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02822252
+TLX,2024-06-27,08:32,0,Cleansing Notice,1,02822255,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02822255
+TLX,2024-07-02,17:28,0,Ceasing to be a substantial holder,4,02824556,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824556
+TLX,2024-07-02,18:25,0,Ceasing to be a substantial holder from MS,180,02824603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824603
+TLX,2024-07-02,18:46,0,Ceasing to be a substantial holder,2,02824619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824619
+TLX,2024-07-02,18:47,0,Ceasing to be a substantial holder,2,02824620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824620
+TLX,2024-07-03,08:24,0,Pending Release of Shares from Voluntary Escrow,2,02824686,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824686
+TLX,2024-07-03,12:37,0,Ceasing to be a substantial holder from MUFG,627,02824910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824910
+TLX,2024-07-03,13:20,0,Ceasing to be a substantial holder,2,02824929,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02824929
+TLX,2024-07-04,08:26,0,Application for quotation of securities - TLX,6,02825200,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02825200
+TLX,2024-07-04,08:26,0,Cleansing Notice,1,02825201,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02825201
+TLX,2024-07-10,08:23,0,Notification of cessation of securities - TLX,4,02827178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02827178
+TLX,2024-07-11,09:49,1,CMS proposes payment improvement for radiopharma diagnostics,2,02827689,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02827689
+TLX,2024-07-18,08:32,1,"Telix Q2 2024 Revenue/Business Highlights, Guidance Upgrade",4,02829810,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02829810
+TLX,2024-07-23,16:57,1,Telix Announces A$600 Million Convertible Bonds Offering,3,02831362,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831362
+TLX,2024-07-23,16:59,0,Telix Investor Presentation July 2024,24,02831363,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831363
+TLX,2024-07-24,08:57,1,Telix Successfully Prices A$650M Convertible Bonds,3,02831547,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831547
+TLX,2024-07-24,09:04,0,Appendix 3B,55,02831560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831560
+TLX,2024-07-24,09:28,0,FDA Accepts Telix NDA for New Prostate Cancer Imaging Agent,2,02831603,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02831603
+TLX,2024-07-26,17:07,0,Becoming a substantial holder,34,02832728,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02832728
+TLX,2024-07-29,08:12,0,Becoming a substantial holder,39,02832794,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02832794
+TLX,2024-07-30,08:32,1,Convertible Bond Cleansing Notice,283,02833477,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02833477
+TLX,2024-07-30,13:02,1,Telix Completes A$650 Million of Convertible Bonds,1,02833804,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02833804
+TLX,2024-07-30,13:38,0,Appendix 3G,18,02833819,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02833819
+TLX,2024-07-31,09:56,0,BLA Filing Update for Renal Cancer Imaging Agent TLX250-CDx,3,02834470,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834470
+TLX,2024-07-31,09:57,0,Investor Conference Call - TLX250-CDx BLA Filing Update,2,02834474,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02834474
+TLX,2024-08-05,08:15,0,Ceasing to be a substantial holder,22,02836044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02836044
+TLX,2024-08-07,17:38,0,Ceasing to be a substantial holder,6,02837301,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02837301
+TLX,2024-08-13,08:10,0,Becoming a substantial holder,40,02838663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838663
+TLX,2024-08-13,08:15,0,Telix 2024 Half-Year Results Investor Webcast Notification,2,02838688,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02838688
+TLX,2024-08-14,14:47,0,Ceasing to be a substantial holder,4,02839429,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02839429
+TLX,2024-08-21,18:07,0,Becoming a substantial holder,46,02842250,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842250
+TLX,2024-08-22,16:40,1,Telix 1H 2024 Appendix 4D and Interim Report,49,02842888,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842888
+TLX,2024-08-22,16:41,1,Telix 1H 2024 Results Release,3,02842890,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842890
+TLX,2024-08-22,16:42,1,Telix 1H 2024 Results Presentation,24,02842891,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842891
+TLX,2024-08-22,17:23,0,Securities Dealing Policy - Updated,11,02842932,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842932
+TLX,2024-08-22,18:10,0,Ceasing to be a substantial holder,4,02842957,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02842957
+TLX,2024-08-27,08:08,0,Telix Reorganisation to Deliver on Strategic Priorities,2,02844396,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02844396
+TLX,2024-08-28,08:17,1,Telix Submits NDA for TLX101-CDx Brain Cancer Imaging Agent,3,02845210,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02845210
+TLX,2024-08-30,18:35,0,Becoming a substantial holder,47,02848003,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02848003
+TLX,2024-09-09,08:26,0,Application for quotation of securities - TLX,6,02851117,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02851117
+TLX,2024-09-11,08:21,0,Notification regarding unquoted securities - TLX,7,02852178,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02852178
+TLX,2024-09-23,08:25,1,Telix to Acquire RLS for US Manufacturing and Distribution,3,02856632,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02856632
+TLX,2024-09-26,08:25,0,Application for quotation of securities - TLX,6,02858473,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02858473
+TLX,2024-10-08,08:25,0,Application for quotation of securities - TLX,6,02864556,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864556
+TLX,2024-10-08,08:26,0,Notification of cessation of securities - TLX,5,02864557,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02864557
+TLX,2024-10-17,17:08,1,Telix Q3 2024 Revenue and Business Update,5,02869034,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869034
+TLX,2024-10-17,17:10,0,Andreas Kluge to Retire from Telix Board,2,02869035,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869035
+TLX,2024-10-17,17:10,0,Appendix 3Z Final Director Notice (A Kluge),2,02869036,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869036
+TLX,2024-10-18,08:21,1,Telix Files Form 20-F Registration Statement for Nasdaq ADS,2,02869166,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02869166
+TLX,2024-10-23,08:22,0,Pending Release of Shares from Voluntary Escrow,2,02871138,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02871138
+TLX,2024-10-24,08:25,1,FDA accepts NDA and grants priority review for Pixclara,3,02871760,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02871760
+TLX,2024-11-04,08:37,1,CMS payment improvement decision for radiopharma diagnostics,3,02877616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02877616
+TLX,2024-11-14,08:24,0,Telix ADSs Commence Trading on Nasdaq,2,02881616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02881616
+TLX,2024-11-14,08:25,0,Securities Dealing Policy - Updated,11,02881617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02881617
+TLX,2024-11-19,08:22,1,Telix Adds FAP-Targeting Theranostic Candidates to Pipeline,3,02883327,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02883327
+TLX,2024-11-19,08:22,1,Presentation to Accompany FAP-Targeting Acquisition,14,02883329,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02883329
+TLX,2024-11-28,08:27,0,Application for quotation of securities - TLX,6,02888235,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02888235
+TLX,2024-11-28,08:29,0,Notification regarding unquoted securities - TLX,8,02888239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02888239
+TLX,2024-12-13,08:23,0,Securities Dealing Policy - Updated,13,02895409,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02895409
+TLX,2024-12-30,08:24,0,Telix Files TLX250-CDx (Zircaix) BLA for Kidney Imaging,2,02900577,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02900577
+TLX,2024-12-30,08:24,0,Managing Director and Group CEO Remuneration Update,3,02900580,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02900580
+TLX,2025-01-09,08:20,0,Notification of cessation of securities - TLX,4,02902978,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02902978
+TLX,2025-01-13,08:24,1,TLX to Acquire Next-Gen Therapeutics and Biologics Platform,5,02903702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903702
+TLX,2025-01-13,08:25,1,Presentation to Accompany Biologics Platform Acquisition,14,02903703,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903703
+TLX,2025-01-13,08:32,0,Proposed issue of securities - TLX,6,02903711,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903711
+TLX,2025-01-13,17:10,1,Telix Exceeds FY24 Guidance with US$142M Q4 Revenue,4,02903983,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903983
+TLX,2025-01-13,17:11,1,Telix JP Morgan Healthcare Conference 2025 Presentation,33,02903984,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02903984
+TLX,2025-01-17,08:23,1,Illuccix Receives European Approval,3,02905163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02905163
+TLX,2025-01-28,08:27,1,Telix Completes Acquisition of RLS (USA) Inc,3,02907386,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02907386
+TLX,2025-01-31,08:31,1,"Telix Completes Acquisition of Tx Assets, Biologics Platform",4,02909016,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909016
+TLX,2025-01-31,08:35,0,Application for quotation of securities - TLX,6,02909026,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909026
+TLX,2025-01-31,08:37,0,Cleansing Notice,1,02909030,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909030
+TLX,2025-01-31,08:38,0,Notification regarding unquoted securities - TLX,6,02909032,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909032
+TLX,2025-01-31,08:43,0,Application for quotation of securities - TLX,6,02909043,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909043
+TLX,2025-01-31,08:43,0,Cleansing Notice,1,02909046,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02909046
+TLX,2025-02-11,08:17,0,Telix 2024 Full Year Results and Investor Webcast/Call,2,02912868,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02912868
+TLX,2025-02-13,08:15,1,Illuccix Approved in the United Kingdom,3,02913702,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02913702
+TLX,2025-02-20,19:00,1,Appendix 4E and 2024 Annual Report,178,02916910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916910
+TLX,2025-02-20,19:01,1,2024 Full Year Results Announcement,4,02916911,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916911
+TLX,2025-02-20,19:02,1,2024 Full Year Results Presentation,41,02916912,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916912
+TLX,2025-02-20,19:03,0,Appendix 4G and 2024 Corporate Governance Statement,32,02916914,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02916914
+TLX,2025-02-25,08:42,1,Telix Announces Change in Reporting Currency to USD,2,02918300,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02918300
+TLX,2025-02-26,08:51,0,Telix Announces Board Renewal,3,02919028,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919028
+TLX,2025-02-26,09:58,1,FDA accepts BLA and grants priority review for Zircaix,3,02919246,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919246
+TLX,2025-02-26,17:07,0,Notice of Pending Sale of Shares by Telix CEO,2,02919480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919480
+TLX,2025-02-27,08:53,0,Completion of Sale of Shares by Telix CEO,2,02919841,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919841
+TLX,2025-02-27,08:58,0,App 3Y Change in Director Interests - C Behrenbruch,3,02919852,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02919852
+TLX,2025-03-03,08:23,0,App 3X Initial Director Interests - M McDonald,2,02921551,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02921551
+TLX,2025-03-04,08:36,0,Telix Investor Webinar -Tx Urology Showcase and Expert Forum,2,02922041,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922041
+TLX,2025-03-05,08:35,0,App 3Y Change in Director Interests - HK McCann,3,02922546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02922546
+TLX,2025-03-06,08:32,0,App 3Y Change in Director Interests - T Olson,2,02923109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923109
+TLX,2025-03-07,08:19,0,App 3Y Change in Director Interests - M McDonald,2,02923579,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02923579
+TLX,2025-03-12,08:30,1,Telix Completes FAP-Targeting Theranostic Acquisition,3,02925106,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02925106
+TLX,2025-03-12,08:48,0,App 3Y Change of Director Interests - C Behrenbruch,3,02925127,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02925127
+TLX,2025-03-12,08:50,0,Notification of cessation of securities - TLX,4,02925131,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02925131
+TLX,2025-03-17,08:25,0,Application for quotation of securities - TLX,6,02926964,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02926964
+TLX,2025-03-17,08:25,0,Cleansing Notice,1,02926966,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02926966
+TLX,2025-03-17,08:25,0,Application for quotation of securities - TLX,6,02926969,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02926969
+TLX,2025-03-17,08:26,0,Cleansing Notice,1,02926975,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02926975
+TLX,2025-03-18,08:30,0,Illuccix Approved in Brazil - 1st PSMA-PET Approval in LATAM,4,02927500,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02927500
+TLX,2025-03-21,08:24,1,FDA Approves New Prostate Cancer Imaging Agent Gozellix,3,02928775,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928775
+TLX,2025-03-21,08:29,0,Application for quotation of securities - TLX,8,02928793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02928793
+TLX,2025-03-25,08:20,0,Pending Release of Shares from Voluntary Escrow,2,02929839,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02929839
+TLX,2025-04-02,08:27,0,Pending Release of Shares from Voluntary Escrow,2,02933104,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933104
+TLX,2025-04-02,17:16,0,Change in substantial holding,70,02933552,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933552
+TLX,2025-04-03,08:24,0,Pending Release of Shares from Voluntary Escrow,2,02933730,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933730
+TLX,2025-04-03,09:08,0,Pending Release of Shares from Voluntary Escrow,2,02933793,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933793
+TLX,2025-04-03,09:18,0,Application for quotation of securities - TLX,8,02933810,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933810
+TLX,2025-04-03,09:18,0,Notification of cessation of securities - TLX,4,02933811,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02933811
+TLX,2025-04-04,08:21,0,Anne Whitaker Appointed as Non-Executive Director,2,02934229,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934229
+TLX,2025-04-04,08:22,0,App 3X Initial Director Interests - A Whitaker,2,02934233,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02934233
+TLX,2025-04-07,13:37,0,Telix Responds to Recent U.S. Government Actions,3,02935145,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02935145
+TLX,2025-04-14,16:48,0,Change of Registry Address Notification,1,02938049,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02938049
+TLX,2025-04-16,08:20,0,IPAX-Linz Promising Efficacy for TLX101 Glioma Tx Candidate,3,02938616,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02938616
+TLX,2025-04-17,08:24,0,"Telix Notice of AGM, Proxy Form and Online Guide",45,02939083,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939083
+TLX,2025-04-22,08:22,0,Pending Release of Shares from Voluntary Escrow,2,02939674,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939674
+TLX,2025-04-22,17:01,1,"Telix Reports US$186M Q1 Revenue, Up 62% YOY",5,02939995,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02939995
+TLX,2025-04-24,08:20,0,Pending Release of Shares from Voluntary Escrow,2,02940526,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02940526
+TLX,2025-04-28,08:33,1,Telix Provides Regulatory Update on TLX101-CDx,3,02941162,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02941162
+TLX,2025-04-29,08:26,0,Anne Whitaker Board Resignation,2,02941818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02941818
+TLX,2025-05-01,09:12,0,App 3Z Final Director Interests - A Whitaker,2,02943731,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02943731
+TLX,2025-05-06,08:21,0,Application for quotation of securities - TLX,6,02945142,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02945142
+TLX,2025-05-06,08:21,0,Cleansing Notice,1,02945144,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02945144
+TLX,2025-05-09,08:30,0,Notification regarding unquoted securities - TLX,6,02946674,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02946674
+TLX,2025-05-16,17:30,0,Notification of cessation of securities - TLX,4,02949230,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949230
+TLX,2025-05-16,17:30,0,Notification regarding unquoted securities - TLX,6,02949231,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949231
+TLX,2025-05-16,17:37,0,Application for quotation of securities - TLX,7,02949250,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949250
+TLX,2025-05-19,08:23,0,Pending Release of Shares from Voluntary Escrow,2,02949373,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02949373
+TLX,2025-05-21,10:02,0,Telix Annual General Meeting Chairman and CEO Addresses,12,02950480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02950480
+TLX,2025-05-21,10:03,0,Telix Annual General Meeting Presentation,15,02950481,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02950481
+TLX,2025-05-21,14:43,0,Telix Results of Annual General Meeting,5,02950594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02950594
+TLX,2025-05-22,08:19,0,App 3Z Final Director Interests - K McCann,2,02950795,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02950795
+TLX,2025-06-05,08:23,0,Notification regarding unquoted securities - TLX,7,02955525,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955525
+TLX,2025-06-05,08:23,0,Notification regarding unquoted securities - TLX,8,02955528,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955528
+TLX,2025-06-05,08:23,0,Application for quotation of securities - TLX,8,02955529,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955529
+TLX,2025-06-05,08:23,0,Notification regarding unquoted securities - TLX,5,02955530,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02955530
+TLX,2025-06-11,16:48,1,Telix Investor Day Presentation,127,02957447,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02957447
+TLX,2025-06-18,08:22,0,Notification regarding unquoted securities - TLX,7,02959431,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02959431
+TLX,2025-06-18,08:23,0,App 3Y - Change in Director Interests - C Behrenbruch,4,02959438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02959438
+TLX,2025-06-20,08:20,0,Application for quotation of securities - TLX,8,02960243,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02960243
+TLX,2025-07-09,08:06,0,Notification of cessation of securities - TLX,5,02967564,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02967564
+TLX,2025-07-09,08:28,0,Application for quotation of securities - TLX,7,02967623,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02967623
+TLX,2025-07-09,11:41,1,Gozellix Receives Permanent HCPCS Code,3,02967761,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02967761
+TLX,2025-07-22,16:35,1,"Telix Reports US$204M Q2 Revenue, Up 63% YOY",6,02971537,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02971537
+TLX,2025-07-23,08:40,0,Pending Release of Shares from Voluntary Escrow,2,02971707,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02971707
+TLX,2025-07-30,08:29,0,Telix H1 2025 Results - Investor Webcast Notification,2,02974177,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02974177
+TLX,2025-08-05,08:30,1,Historical Financials in USD and H12025 OPEX (Unaudited),10,02976845,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02976845
+TLX,2025-08-21,08:28,1,Telix H1 2025 Appendix 4D and Interim Report,53,02983099,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983099
+TLX,2025-08-21,08:28,1,Telix H1 2025 Results Announcement,4,02983105,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983105
+TLX,2025-08-21,08:29,1,Telix H1 2025 Results Presentation,38,02983109,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02983109
+TLX,2025-08-25,16:36,0,Becoming a substantial holder from CGF,11,02984950,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02984950
+TLX,2025-08-28,09:03,1,Telix Provides Regulatory Update on TLX250-CDx,3,02987054,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02987054
+TLX,2025-09-01,16:45,0,Ceasing to be a substantial holder from CGF,7,02989609,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02989609
+TLX,2025-09-05,08:24,0,Pending Release of Shares from Voluntary Escrow,2,02991442,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991442
+TLX,2025-09-05,08:24,0,Application for quotation of securities - TLX,8,02991444,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991444
+TLX,2025-09-05,16:35,0,Becoming a substantial holder from CGF,7,02991903,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02991903
+TLX,2025-09-09,08:32,1,Telix and FDA Agree Resubmission Pathway for Pixclara NDA,3,02992790,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02992790
+TLX,2025-09-12,16:52,0,Ceasing to be a substantial holder from CGF,7,02994816,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02994816
+TLX,2025-09-23,09:37,1,CMS Grants Transitional Pass-Through Status for Gozellix,3,02998742,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=02998742
+TLX,2025-09-25,16:26,0,Becoming a substantial holder from CGF,6,03000290,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03000290
+TLX,2025-10-08,16:40,0,Change in substantial holding,120,03007147,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007147
+TLX,2025-10-10,08:31,0,Application for quotation of securities - TLX,8,03007909,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007909
+TLX,2025-10-10,08:33,0,Notification regarding unquoted securities - TLX,5,03007918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007918
+TLX,2025-10-10,08:33,0,Notification of cessation of securities - TLX,6,03007919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03007919
+TLX,2025-10-14,16:31,1,"Telix Reports US$206M Revenue, FY 2025 Guidance Upgraded",5,03009734,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03009734
+TLX,2025-10-24,08:26,0,Pending Release of Shares from Voluntary Escrow,2,03014719,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03014719
+TLX,2025-10-29,08:22,0,Application for quotation of securities - TLX,6,03017162,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03017162
+TLX,2025-10-29,08:22,0,Cleansing Notice,1,03017167,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03017167
+TLX,2025-10-29,08:23,0,Pending Release of Shares from Voluntary Escrow,2,03017173,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03017173
+TLX,2025-11-07,08:25,0,Application for quotation of securities - TLX,8,03022125,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03022125
+TLX,2025-11-07,08:25,0,Appendix 3Y Change in Director Interests - C Behrenbruch,3,03022128,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03022128
+TLX,2025-11-17,08:17,0,Becoming a substantial holder,62,03026869,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03026869
+TLX,2025-12-08,08:32,1,1st Patient Dosed in ProstACT Global Randomized Tx Expansion,3,03038051,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03038051
+TLX,2025-12-15,08:29,0,Securities Dealing Policy - Updated,12,03040977,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03040977
+TLX,2025-12-17,19:17,1,ProstACT Global Study Status,3,03042546,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03042546
+TLX,2025-12-22,08:31,1,Precision Medicine Portfolio Update,4,03043958,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03043958
+TLX,2025-12-24,08:24,0,Application for quotation of securities - TLX,8,03045171,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03045171
+TLX,2025-12-24,08:24,0,Notification regarding unquoted securities - TLX,7,03045172,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03045172
+TLX,2026-01-12,17:52,0,Telix JP Morgan Healthcare Conference 2026 Presentation,27,03049160,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049160
+TLX,2026-01-13,08:23,0,Notification of cessation of securities - TLX,6,03049217,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049217
+TLX,2026-01-14,08:35,0,Appendix 2A updated,20,03049620,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03049620
+TLX,2026-01-20,08:25,1,Chinese NMPA Accepts New Drug Application for Illuccix,3,03051163,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03051163
+TLX,2026-01-20,17:07,1,"Telix Achieves FY25 Guidance - US$804M, Q4 Growth",6,03051383,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03051383
+TLX,2026-01-23,08:24,0,Ceasing to be a substantial holder,49,03052208,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052208
+TLX,2026-01-23,08:25,0,Pending Release of Shares from Voluntary Escrow,2,03052211,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052211
+TLX,2026-01-23,16:08,0,Ceasing to be a substantial holder from CGF,12,03052484,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052484
+TLX,2026-01-27,08:11,0,Becoming a substantial holder,63,03052615,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03052615
+TLX,2026-02-02,20:20,0,Change in substantial holding,92,03055963,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03055963
+TLX,2026-02-03,09:07,0,"Chair Resignation, Dr Mark Nelson appointed Interim Chair",2,03056066,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03056066
+TLX,2026-02-04,08:27,0,Telix Full Year Results 2025 Investor Webcast Notification,2,03056505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03056505
+TLX,2026-02-04,08:27,0,App 3Z Final Director Interests - T Olson,2,03056508,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03056508
+TLX,2026-02-09,08:11,0,Change in substantial holding,38,03057910,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03057910
+TLX,2026-02-18,08:16,1,Telix Submits EU MAA for TLX101-Px Brain Cancer Imaging,3,03061422,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03061422
+TLX,2026-02-20,08:18,0,Change in substantial holding,37,03062505,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062505
+TLX,2026-02-20,08:52,1,Appendix 4E and 2025 Annual Report,374,03062607,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062607
+TLX,2026-02-20,08:53,1,2025 Full Year Results Announcement,5,03062608,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062608
+TLX,2026-02-20,08:53,1,2025 Full Year Results Presentation,32,03062609,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062609
+TLX,2026-02-20,08:54,0,Appendix 4G and 2025 Corporate Governance Statement,35,03062610,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03062610
+TLX,2026-03-05,08:56,0,Application for quotation of securities - TLX,8,03068594,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03068594
+TLX,2026-03-06,19:30,0,Change in substantial holding,32,03069506,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03069506
+TLX,2026-03-09,08:19,0,Pending Release of Shares from Voluntary Escrow,2,03069583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03069583
+TLX,2026-03-10,08:24,1,ProstACT Global Phase 3 (Part 1) Achieves Primary Objectives,4,03070037,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03070037
+TLX,2026-03-10,08:24,1,ProstACT Global Phase 3 (Part 1) Results Presentation,24,03070039,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03070039
+TLX,2026-03-12,08:30,0,Application for quotation of securities - TLX,7,03071095,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071095
+TLX,2026-03-12,08:30,0,Notification of cessation of securities - TLX,5,03071096,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071096
+TLX,2026-03-12,16:23,0,Becoming a substantial holder from CGF,6,03071390,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03071390
+TLX,2026-03-16,08:19,1,Telix Resubmits NDA to FDA for Pixclara Brain Cancer Imaging,3,03072282,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072282
+TLX,2026-03-17,17:32,0,Becoming a substantial holder,5,03073186,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073186
+TLX,2026-03-18,08:24,0,Notification of cessation of securities - TLX,4,03073310,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073310
+TLX,2026-03-18,08:24,0,Appendix 3Y Change in Director Interests - C Behrenbruch,3,03073313,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03073313
+TLX,2026-03-20,08:23,0,Notification regarding unquoted securities - TLX,7,03074173,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074173
+TLX,2026-03-20,15:15,0,Change in substantial holding,5,03074425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03074425
+TLX,2026-04-02,09:52,0,Telix Appoints David Gill as Non-Executive Director,2,03078991,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03078991
+TLX,2026-04-02,16:18,0,Ceasing to be a substantial holder,4,03079239,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079239
+TLX,2026-04-07,08:28,1,Q1 2026 Strong Revenue Growth and Tx Pipeline Advancement,5,03079580,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079580
+TLX,2026-04-07,16:35,0,Ceasing to be a substantial holder from CGF,7,03079918,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079918
+TLX,2026-04-09,08:23,0,Telix Strengthens Board with Further Director Appointments,2,03080671,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03080671
+TLX,2026-04-09,09:57,0,Application for quotation of securities - TLX,8,03080821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03080821
+TLX,2026-04-09,10:00,0,Notification regarding unquoted securities - TLX,5,03080826,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03080826
+TLX,2026-04-09,16:12,0,Becoming a substantial holder,5,03081005,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081005
+TLX,2026-04-10,08:26,1,FDA Accepts NDA for TLX101-Px (Pixclara),3,03081242,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081242
+TLX,2026-04-10,17:01,0,Ceasing to be a substantial holder,4,03081560,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081560
+TLX,2026-04-13,08:27,1,Telix and Regeneron Announce Radiopharma Collaboration,3,03081723,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03081723
+TLX,2026-04-14,16:54,1,Telix Refinances Convertible Bonds,4,03082510,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082510
+TLX,2026-04-14,17:08,1,Telix Investor Presentation April 2026,20,03082520,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082520
+TLX,2026-04-15,08:14,1,Telix Successfully Prices Upsized US$600M Convertible Bonds,3,03082617,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082617
+TLX,2026-04-15,09:34,0,Appendix 3B,56,03082773,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03082773
+TLX,2026-04-16,16:51,0,Notification of cessation of securities - TLX,5,03083438,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083438
+TLX,2026-04-16,16:55,0,Notification regarding unquoted securities - TLX,7,03083441,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083441
+TLX,2026-04-17,08:24,0,Change in substantial holding,52,03083548,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083548
+TLX,2026-04-17,16:26,0,Becoming a substantial holder from CGF,8,03083886,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03083886
+TLX,2026-04-20,16:47,1,Convertible Bond Cleansing Notice,144,03084360,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084360
+TLX,2026-04-21,08:17,0,"Telix Notice of AGM, Proxy Form and Online Guide",44,03084479,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03084479
+TLX,2026-04-23,09:41,0,Telix Announces Settlement of US$600M Convertible Bonds,3,03085558,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085558
+TLX,2026-04-23,11:05,0,Notification regarding unquoted securities - TLX,8,03085619,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03085619
+TLX,2026-04-28,08:20,0,Webinar - A Next-Gen Portfolio Approach to PSMA Therapy,2,03086690,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03086690
+TLX,2026-04-29,08:18,0,Change in substantial holding,45,03087297,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03087297
+TLX,2026-04-29,17:56,0,Pending Release of Shares from Voluntary Escrow,2,03087904,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03087904
+TLX,2026-04-30,08:14,0,Appendix 3Y Change in Director Interests - C Behrenbruch,3,03088055,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03088055
+TLX,2026-05-06,16:28,0,Ceasing to be a substantial holder from CGF,6,03091191,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091191
+TLX,2026-05-08,09:04,0,Notification regarding unquoted securities - TLX,8,03091948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091948
+TLX,2026-05-08,09:10,0,Application for quotation of securities - TLX,7,03091963,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03091963
+TLX,2026-05-08,10:14,0,Cleansing Notice,1,03092044,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092044
+TLX,2026-05-11,18:01,0,Change in substantial holding,62,03092758,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03092758
+TLX,2026-05-14,09:20,0,App 3X Initial Director Interests - D Gill,2,03093820,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093820
+TLX,2026-05-14,09:21,0,App 3X Initial Director Interests - M Rivas,2,03093822,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093822
+TLX,2026-05-14,09:27,0,App 3X Initial Director Interests - W Jellison,2,03093833,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03093833
+TLX,2026-05-21,09:38,0,Telix Annual General Meeting Chairman and CEO Addresses,10,03096233,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096233
+TLX,2026-05-21,09:39,0,Telix Annual General Meeting Presentation,46,03096234,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096234
+TLX,2026-05-21,13:00,0,Results of Annual General Meeting,5,03096319,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03096319
+TLX,2026-05-26,16:50,0,Becoming a substantial holder,8,03097720,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03097720
+TLX,2026-06-01,15:11,0,Appendix 3Y Change in Director Interest - David Gill,3,03099736,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099736
+TLX,2026-06-01,15:12,0,Appendix 3Y Change in Director Interest - Maria Rivas,3,03099737,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099737
+TLX,2026-06-01,15:15,0,Appendix 3Y Change in Director Interest - W Jellison,3,03099738,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099738
+TLX,2026-06-01,15:16,0,Appendix 3Y Change in Director Interest - M McDonald,3,03099740,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099740
+TLX,2026-06-01,15:20,0,Appendix 3Y Change in Director Interest - C Behrenbruch,4,03099742,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099742
+TLX,2026-06-01,15:26,0,Notification regarding unquoted securities - TLX,8,03099745,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03099745
+TLX,2026-06-09,08:13,0,Change in substantial holding,48,03101885,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03101885
+TLX,2026-06-17,08:24,0,Appendix 3Y Change in Director Interest D Gill,2,03104818,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03104818
+TLX,2026-06-23,17:32,0,Ceasing to be a substantial holder,6,03106948,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03106948
+TLX,2026-06-25,08:16,0,Becoming a substantial holder,12,03107540,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03107540
+TLX,2026-06-30,17:24,0,Becoming a substantial holder,8,03109673,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109673
+TLX,2026-07-01,08:17,0,Change in substantial holding,37,03109867,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03109867
+TLX,2026-07-01,12:38,0,Change in substantial holding,8,03110280,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110280
+TLX,2026-07-02,10:07,1,FDA Alignment to Advance ProstACT Global Phase 3 Trial,3,03110821,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03110821
+TLX,2026-07-03,13:36,0,Ceasing to be a substantial holder,6,03111480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03111480
+TLX,2026-07-08,17:49,0,Change in substantial holding,60,03113285,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113285
+TLX,2026-07-10,08:24,0,Application for quotation of securities - TLX,11,03113763,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113763
+TLX,2026-07-10,08:24,0,Notification regarding unquoted securities - TLX,6,03113765,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113765
+TLX,2026-07-10,08:24,0,Notification of cessation of securities - TLX,6,03113768,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03113768
+TLX,2026-07-21,08:26,1,Q2 2026 Revenue US$247M Strong Momentum Pipeline Progress,6,03116533,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03116533
+TLX,2026-07-24,08:21,0,Change in substantial holding,37,03117744,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03117744
+TLX,2026-07-31,08:30,0,Telix H1 2026 Results - Investor Webcast Notification,2,03120248,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03120248
+TLX,2026-08-20,08:40,1,Telix HY26 Appendix 4D and Interim Report,48,03127367,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127367
+TLX,2026-08-20,08:41,1,Telix HY26 Results Announcement,6,03127374,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127374
+TLX,2026-08-20,08:42,1,Telix HY26 Results Presentation,27,03127376,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03127376
+TLX,2026-09-01,08:18,0,Telix Appoints David Gill as Chair,3,03133899,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03133899
+TLX,2026-09-02,08:16,0,Telix Completes Enrollment in Phase 3 BiPASS Study,3,03134454,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03134454
+TLX,2026-09-14,08:21,1,FDA Approves Telix Brain Cancer Imaging Drug Pixclara,3,03138919,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03138919
+TLX,2026-09-14,16:41,0,Application for quotation of securities - TLX,7,03139319,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03139319
+TLX,2026-09-21,08:37,1,Telix and ITM Join Forces to Create Radiopharma Powerhouse,5,03141478,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141478
+TLX,2026-09-21,08:38,1,Telix and ITM Join Forces to Create Radiopharma Powerhouse,36,03141480,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141480
+TLX,2026-09-22,08:24,0,Grant of waivers of Listing Rule 7.3.4,4,03141968,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03141968
+TLX,2026-09-25,15:17,0,Application for quotation of securities - TLX,6,03144084,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144084
+TLX,2026-09-25,15:31,0,Appendix 3Y Change in Director Interest-D Gill,2,03144093,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144093
+TLX,2026-09-25,18:06,0,Change in substantial holding,56,03144277,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03144277
+TLX,2026-09-30,08:20,1,FDA Fast Track for BiPASS Pre Biopsy Prostate Imaging,3,03145746,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03145746
+TLX,2026-10-05,08:22,0,Application for quotation of securities - TLX,6,03148218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148218
+TLX,2026-10-05,08:22,0,Notification regarding unquoted securities - TLX,5,03148219,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148219
+TLX,2026-10-05,08:23,0,Notification of cessation of securities - TLX,6,03148221,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03148221
+TLX,2026-10-21,08:36,1,Telix Reports Third Quarter 2026 Financial Performance,6,03154959,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03154959
+TLX,2026-10-26,09:47,0,Appendix 3Y Change in Director Interest - D Gill,2,03157003,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157003
+TLX,2026-10-26,09:50,0,Appendix 3Y William Jellison,3,03157013,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157013
+TLX,2026-10-27,09:07,0,Appendix 3Y Dr Christian Behrenbruch,4,03157544,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03157544
+TLX,2026-10-28,17:25,0,Application for quotation of securities - TLX,6,03158663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03158663
+TLX,2026-10-30,08:15,0,"Telix Notice of General Meeting, Proxy Form and Online Guide",74,03159700,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159700
+TLX,2026-11-03,08:40,0,Cancellation of Appendix 2A,21,03161380,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161380
+TLX,2026-11-03,18:33,0,Notification regarding unquoted securities - TLX,7,03161646,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161646
+TLX,2026-11-03,19:04,0,Change of Director's Interest Notice - Marie McDonald,3,03161652,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161652
+TLX,2026-11-04,08:23,0,Telix Capital Markets Day Presentation November 2026,94,03161750,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03161750
+TLX,2026-11-05,08:22,0,Appendix 3Y Maria Rivas,2,03162218,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03162218
+TLX,2026-11-30,08:13,0,Change in substantial holding,59,03172257,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172257
+TLX,2026-12-01,08:23,0,Change in substantial holding,33,03173155,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173155
+TLX,2026-12-01,09:30,0,Telix General Meeting Chair and CEO Addresses,9,03173308,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173308
+TLX,2026-12-01,09:31,0,Telix General Meeting Presentation,17,03173309,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173309
+TLX,2026-12-01,11:38,0,Results of General Meeting,3,03173425,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173425
+TLX,2026-12-09,08:22,0,Change in substantial holding,39,03176669,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176669
+TLX,2026-12-10,19:42,0,Change in substantial holding,109,03177583,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177583
+TLX,2026-12-11,08:24,0,Application for quotation of securities - TLX,7,03177641,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177641
+TLX,2026-12-11,08:26,0,Appendix 3Y Dr Christian Behrenbruch,4,03177663,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177663
+TLX,2026-12-16,08:22,1,Telix Files TLX250-Px - Zircaix - BLA with U.S. FDA,3,03179198,https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179198

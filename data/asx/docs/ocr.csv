@@ -1,0 +1,9 @@
+ids_id,ticker,pages_total,pages_ocr,selection,engine,date
+02207506,360,65,65,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+02857947,AMC,143,140,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+02999203,AMC,161,144,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+03145683,AMC,162,160,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+02850219,ARG,88,80,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+02991819,ARG,89,80,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+03135429,ARG,105,87,unreadable_pages,tesseract-psm4-200dpi,2026-12-16
+01089835,ASB,87,87,unreadable_pages,tesseract-psm4-200dpi,2026-12-16

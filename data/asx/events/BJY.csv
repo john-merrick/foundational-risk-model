@@ -1,0 +1,10 @@
+ticker,code,date,event_type,headline,ids_id,method
+BJY,MFG,2019-08-13,capital_raise,FY19 Results and Institutional Placement,02132963,rule
+BJY,MFG,2019-08-14,capital_raise,Completion of Institutional Placement,02133341,rule
+BJY,MFG,2019-08-20,capital_raise,Institutional Placement Cleansing Statement,02135320,rule
+BJY,MFG,2022-02-18,dividend_suspension,Suspension of Dividend Reinvestment Plan,02488280,rule
+BJY,MFG,2026-03-03,capital_raise,Placement completion announcement,03063857,rule
+BJY,MFG,2026-03-05,capital_raise,Appendix 2A for Upfront Placement,03064794,rule
+BJY,MFG,2026-03-11,capital_raise,Notice of EGM and Share Purchase Plan Booklet,03066839,rule
+BJY,MFG,2026-03-31,capital_raise,Completion of Share Purchase Plan,03073801,rule
+BJY,MFG,2026-04-01,capital_raise,Appendix 2A for Share Purchase Plan,03074637,rule

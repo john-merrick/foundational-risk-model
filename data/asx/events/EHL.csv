@@ -1,0 +1,44 @@
+ticker,code,date,event_type,headline,ids_id,method
+EHL,EHL,2008-08-18,refinancing,Senior debt refinancing,00870161,rule
+EHL,EHL,2010-11-03,refinancing,Emeco completes debt refinancing,01117267,rule
+EHL,EHL,2012-10-05,refinancing,Emeco Debt Refinancing,01340439,rule
+EHL,EHL,2015-01-02,refinancing,Emeco successfully refinances syndicated debt facility,01588991,rule
+EHL,EHL,2016-09-23,suspension,Suspension from official quotation,01781759,rule
+EHL,EHL,2016-09-23,capital_raise,Recapitalisation and merger with Orionstone and Andy's,01782223,rule
+EHL,EHL,2016-09-26,capital_raise,Recapitalisation and merger presentation,01782452,rule
+EHL,EHL,2016-11-08,administration,Emeco Creditors' Scheme Meeting,01799671,rule
+EHL,EHL,2016-12-01,capital_raise,Recapitalisation and Merger Update,01808803,rule
+EHL,EHL,2016-12-13,administration,Creditors Scheme Meeting Supplemental Disclosure,01812337,rule
+EHL,EHL,2016-12-14,suspension,Suspension from Official Quotation,01812754,rule
+EHL,EHL,2016-12-14,administration,Results of Creditors' Scheme Meeting,01813099,rule
+EHL,EHL,2016-12-15,capital_raise,Recapitalisation and Merger Transaction Update,01813235,rule
+EHL,EHL,2016-12-16,capital_raise,Creditor Support for Recapitalisation and Merger,01813653,rule
+EHL,EHL,2017-02-07,administration,Emeco Creditors' Scheme Meeting,01826270,rule
+EHL,EHL,2017-02-23,administration,CREDITORS SCHEME MEETING SUPPLEMENTAL DISCLOSURE,01831276,rule
+EHL,EHL,2017-03-13,administration,Creditor scheme meeting results,01838107,judge
+EHL,EHL,2017-03-15,administration,Emeco receives creditors scheme court approval,01839214,rule
+EHL,EHL,2017-03-21,capital_raise,Recapitalisation and merger equity allocations,01840826,rule
+EHL,EHL,2017-03-22,capital_raise,Entitlement offer notification to eligible shareholders,01840964,rule
+EHL,EHL,2017-03-31,capital_raise,Completion of Recapitalisation and Mergers,01843734,rule
+EHL,EHL,2017-04-13,capital_raise,Completion of Entitlement Offer,01847753,rule
+EHL,EHL,2017-10-31,capital_raise,Acquisition and equity raising investor presentation,01915415,rule
+EHL,EHL,2017-11-01,capital_raise,Successful Completion of Institutional Entitlement Offer,01917068,rule
+EHL,EHL,2017-11-07,capital_raise,EHL Retail Entitlement Offer 2017,01918775,rule
+EHL,EHL,2017-11-22,capital_raise,Successful Completion of Retail Entitlement Offer,01924292,rule
+EHL,EHL,2018-04-30,capital_raise,Acquisition of Matilda Equipment and equity raising,01975875,rule
+EHL,EHL,2018-05-01,capital_raise,Successful Completion of Institutional Entitlement Offer,01977605,rule
+EHL,EHL,2018-05-07,capital_raise,EHL retail entitlement offer,01979123,rule
+EHL,EHL,2018-05-22,capital_raise,Successful completion of retail entitlement offer,01983621,rule
+EHL,EHL,2018-09-10,refinancing,Refinanced debt facility and expanded hedging program,02020428,rule
+EHL,EHL,2020-01-29,capital_raise,"Pit N Portal Acquisition, equity raising and 1H20 update",02196193,rule
+EHL,EHL,2020-01-31,capital_raise,Successful Completion of Institutional Entitlement Offer,02197440,rule
+EHL,EHL,2020-02-05,capital_raise,Retail entitlement offer,02199341,rule
+EHL,EHL,2020-02-19,capital_raise,Successful Completion of Retail Entitlement Offer,02203963,rule
+EHL,EHL,2020-08-24,capital_raise,"Equity raising, debt reduction and extension",02270455,rule
+EHL,EHL,2020-08-25,capital_raise,Successful completion of Institutional Entitlement Offer,02271165,rule
+EHL,EHL,2020-08-31,capital_raise,Retail entitlement offer,02274475,rule
+EHL,EHL,2020-09-16,refinancing,Completion of refinance of US$180 million of Notes,02281322,rule
+EHL,EHL,2020-09-18,capital_raise,Successful completion of Retail Entitlement Offer,02282350,rule
+EHL,EHL,2021-09-21,capital_raise,Performance rights issue under employee incentive plans,02424254,rule
+EHL,EHL,2022-12-06,refinancing,Refinance of Revolving Credit Facility,02608616,rule
+EHL,EHL,2025-11-28,refinancing,Long Term Debt Facilities Refinanced with Improved Pricing,03033575,rule

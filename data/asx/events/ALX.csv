@@ -1,0 +1,16 @@
+ticker,code,date,event_type,headline,ids_id,method
+ALX,ALX,2018-06-01,refinancing,MIBL Facility refinancing and DG Facility repayment,01986974,rule
+ALX,ALX,2019-11-21,capital_raise,APRR Acquisition and Capital Raising,02175473,rule
+ALX,ALX,2019-11-25,capital_raise,Atlas Arteria successfully completes institutional offer,02176738,rule
+ALX,ALX,2020-02-21,refinancing,Eiffarie and APRR Debt Refinanced,02204937,rule
+ALX,ALX,2020-05-28,capital_raise,Equity Raising - Investor Presentation,02239202,rule
+ALX,ALX,2020-05-29,capital_raise,Successful Completion of Atlas Arteria A$420m Placement,02239635,rule
+ALX,ALX,2022-09-16,capital_raise,Completion of Institutional Component of Entitlement Offer,02568914,rule
+ALX,ALX,2022-09-21,capital_raise,Retail Entitlement Offer - Retail Offer Booklet,02570733,rule
+ALX,ALX,2022-10-11,capital_raise,Completion of Retail Component of Entitlement Offer,02580397,rule
+ALX,ALX,2023-10-12,refinancing,Chicago Skyway refinancing update,02724596,rule
+ALX,ALX,2023-10-20,refinancing,Completion of Chicago Skyway refinancing,02727987,rule
+ALX,ALX,2024-07-11,refinancing,Completion of Chicago Skyway Refinancing,02827629,rule
+ALX,ALX,2025-02-26,refinancing,Financiere Eiffarie and APRR Debt Refinancing,02918998,rule
+ALX,ALX,2026-07-29,refinancing,Q2 2026 Toll Revenue & Traffic Update & New Debt Facility,03119154,rule
+ALX,ALX,2026-08-21,refinancing,Chicago Skyway Bank Debt Refinancing,03128005,rule

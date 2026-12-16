@@ -1,0 +1,18 @@
+ticker,code,date,event_type,headline,ids_id,method
+ORG,ORG,2007-01-09,capital_raise,Share Purchase Plan,00683820,rule
+ORG,ORG,2007-01-29,capital_raise,Letter to Shareholders re Share Purchase Plan,00688020,rule
+ORG,ORG,2007-02-26,capital_raise,Update on Share Purchase Plan,00697009,rule
+ORG,ORG,2011-03-15,capital_raise,Origin announces pro rata renounceable entitlement offer,01161532,rule
+ORG,ORG,2011-03-17,capital_raise,ASX Circular - Pro-Rata Acc. Renounceable Entitlements Offer,01162989,rule
+ORG,ORG,2011-03-18,capital_raise,Successfully completes institutional entitlement offer,01163072,rule
+ORG,ORG,2011-03-21,capital_raise,Retail Entitlement Offer Information Booklet,01163524,rule
+ORG,ORG,2011-04-18,capital_raise,Origin successfully completes Retail Entitlement Offer,01172316,rule
+ORG,ORG,2011-04-28,capital_raise,Shares issued under retail component of Entitlement Offer,01174794,rule
+ORG,ORG,2011-06-02,capital_raise,Contact Energy shareholder entitlement offer closes,01186192,rule
+ORG,ORG,2011-06-09,capital_raise,Contact issues shares under Entitlement Offer,01187991,rule
+ORG,ORG,2015-06-23,capital_raise,CEN returns to US Private Placement market,01635291,rule
+ORG,ORG,2015-09-30,capital_raise,Announcement - ORG launches $2.5 billion entitlement offer,01666808,rule
+ORG,ORG,2015-10-02,capital_raise,ORG successfully completes Institutional Entitlement Offer,01668765,rule
+ORG,ORG,2015-10-07,capital_raise,Retail Entitlement Offer Booklet,01669525,rule
+ORG,ORG,2015-10-27,capital_raise,Origin successfully completes Retail Entitlement Offer,01677228,rule
+ORG,ORG,2016-12-12,suspension,Suspension from Official Quotation - ORGHA,01812010,rule

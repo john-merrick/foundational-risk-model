@@ -1,0 +1,15 @@
+ticker,code,date,event_type,headline,ids_id,method
+BNB,BNB,2007-09-27,capital_raise,Successfully Completes First US Public Equity Raising,00763368,rule
+BNB,BNB,2007-10-24,capital_raise,Capital Raising - North American Infrastructure Investments,00773347,rule
+BNB,BNB,2007-11-26,capital_raise,Capital Raising for Asian Infrastructure,00787044,rule
+BNB,BNB,2008-04-08,capital_raise,Tricom Recapitalisation,00830369,rule
+BNB,BNB,2008-04-18,capital_raise,Completion of Capital Raising by BBPP,00833520,rule
+BNB,BNB,2008-10-01,capital_raise,Supports Recapitalisation of BBC,00886669,rule
+BNB,BNB,2008-11-24,suspension,Suspension from Official Quotation,00906011,rule
+BNB,BNB,2008-12-04,refinancing,New facility and suspension of banking covenants,00910731,rule
+BNB,BNB,2009-01-12,suspension,Suspension from Official Quotation,00918692,rule
+BNB,BNB,2009-02-11,delisting,Update Subordinated Notes Delisting Event,00926208,rule
+BNB,BNB,2009-03-13,administration,Appointment of Voluntary Administrator,00936167,rule
+BNB,BNB,2009-03-20,administration,First Statutory Meeting of Creditors,00938345,judge
+BNB,BNB,2009-06-11,delisting,Anticipated Removal from Official List of ASX,00959960,rule
+BNB,BNB,2009-06-18,delisting,Removal from Official List at close 18/06/09,00961528,rule

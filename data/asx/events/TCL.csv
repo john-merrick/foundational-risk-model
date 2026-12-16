@@ -1,0 +1,77 @@
+ticker,code,date,event_type,headline,ids_id,method
+TCL,TCL,2007-09-11,capital_raise,Transurban completes first capital raising for DRIVe,00757955,rule
+TCL,TCL,2008-06-20,capital_raise,Completion of $659 million placement,00852655,rule
+TCL,TCL,2008-08-27,capital_raise,Transurban Security Purchase Plan (SPP),00873822,rule
+TCL,TCL,2010-05-10,capital_raise,Announcement of Acquisition of LCT and Entitlement Offer,01062567,rule
+TCL,TCL,2010-05-12,capital_raise,Successful Completion of Institutional Entitlement Offer,01063480,rule
+TCL,TCL,2010-05-13,capital_raise,ASX Circular - Accelerated Pro-Rata Renounceable Offer,01063622,rule
+TCL,TCL,2010-05-17,capital_raise,Retail Entitlement Offer Information Booklet,01064423,rule
+TCL,TCL,2010-06-10,capital_raise,Transurban announces completion of Entitlement Offer,01070731,rule
+TCL,TCL,2011-07-07,refinancing,Refinancing of Eastern Distributor Project,01195985,rule
+TCL,TCL,2014-04-24,capital_raise,Acquisition of Queensland Motorways and Equity Raising,01511412,rule
+TCL,TCL,2014-05-01,capital_raise,Successful completion of Institutional Entitlement Offer,01514205,rule
+TCL,TCL,2014-05-06,capital_raise,Retail Entitlement Offer Information Booklet,01515289,rule
+TCL,TCL,2014-05-28,capital_raise,Transurban announces close of Retail Entitlement Offer,01521289,rule
+TCL,TCL,2014-05-29,capital_raise,Transurban successfully completes entitlement offer,01521426,rule
+TCL,TCL,2014-08-11,refinancing,Westlink M7 Refinancing,01541538,rule
+TCL,TCL,2014-11-27,refinancing,Refinancing of Queensland Motorways,01579292,rule
+TCL,TCL,2014-12-05,refinancing,Refinancing of Queensland Motorways,01582411,rule
+TCL,TCL,2015-03-17,refinancing,Financial Close of the Hills M2 Motorway Refinancing,01609225,rule
+TCL,TCL,2015-04-02,refinancing,15 Year Debt Refinancing achieved for Transurban Queensland,01613846,rule
+TCL,TCL,2015-07-02,capital_raise,Transurban Queensland inaugural US Private Placement,01638244,rule
+TCL,TCL,2015-07-09,refinancing,Financial Close of the M5 Refinancing,01640259,rule
+TCL,TCL,2015-11-24,capital_raise,Acquisition of AirportlinkM7 and Equity Raising,01688220,rule
+TCL,TCL,2015-11-26,capital_raise,Entitlement Offer - Letter to Security Holders,01689489,rule
+TCL,TCL,2015-11-27,capital_raise,Successful Completion of Institutional Entitlement Offer,01690138,rule
+TCL,TCL,2015-12-17,capital_raise,Close of Retail Entitlement Offer,01697467,rule
+TCL,TCL,2015-12-18,capital_raise,Transurban Successfully Completes Entitlement Offer,01697645,rule
+TCL,TCL,2016-05-03,refinancing,Financial Close of the 495 Express Lanes Refinancing,01737221,rule
+TCL,TCL,2016-05-20,refinancing,Financial Close of Lane Cove Tunnel Refinancing,01742576,rule
+TCL,TCL,2016-10-20,capital_raise,Transurban Queensland US Private Placement,01791557,rule
+TCL,TCL,2016-12-08,refinancing,Financial Close of Cross City Tunnel Refinancing,01811216,rule
+TCL,TCL,2017-05-26,capital_raise,Westlink M7 US Private Placement,01860460,rule
+TCL,TCL,2017-11-29,refinancing,Financial Close of the Hills M2 Motorway Refinancing,01927887,rule
+TCL,TCL,2017-12-12,capital_raise,Contractual Close on West Gate Tunnel and Equity Raising,01932698,rule
+TCL,TCL,2017-12-13,capital_raise,Entitlement Offer - Letter to Security Holders,01933355,rule
+TCL,TCL,2017-12-15,capital_raise,Successful Completion of Institutional Entitlement Offer,01934274,rule
+TCL,TCL,2018-01-29,capital_raise,Close of Retail Entitlement Offer,01944578,rule
+TCL,TCL,2018-01-30,capital_raise,Transurban Successfully Completes Entitlement Offer,01944815,rule
+TCL,TCL,2018-04-11,refinancing,Transurban Queensland- AirportlinkM7 Refinancing,01970219,rule
+TCL,TCL,2018-05-14,refinancing,FINANCIAL CLOSE OF THE ED MOTORWAY REFINANCING,01981204,rule
+TCL,TCL,2018-08-31,capital_raise,WestConnex Acquisition and Equity Raising,02016927,rule
+TCL,TCL,2018-09-03,capital_raise,Entitlement Offer - Letter to Security Holders,02018080,rule
+TCL,TCL,2018-09-05,capital_raise,Successful Completion of Institutional Entitlement Offer,02019030,rule
+TCL,TCL,2018-09-20,capital_raise,Close of Retail Entitlement Offer,02024556,rule
+TCL,TCL,2018-09-21,capital_raise,Transurban Successfully Completes Entitlement Offer,02024823,rule
+TCL,TCL,2018-11-29,capital_raise,Westlink M7 US Private Placement,02054077,rule
+TCL,TCL,2019-03-28,capital_raise,Transurban Queensland Prices US Private Placement,02090585,rule
+TCL,TCL,2019-06-27,capital_raise,Transurban Prices EURO350 Million Private Placement,02117831,rule
+TCL,TCL,2019-08-06,refinancing,Financial Close of the Transurban Queensland Refinancing,02130894,rule
+TCL,TCL,2019-08-07,capital_raise,"FY19 Result, M5 West Acquisition, $500M Placement and SPP",02131171,rule
+TCL,TCL,2019-08-08,capital_raise,Transurban Completes $500m Institutional Placement,02131597,rule
+TCL,TCL,2019-10-21,refinancing,Financial Close of Lane Cove Tunnel Refinancing,02161673,rule
+TCL,TCL,2019-12-10,refinancing,Financial Close of the Hills M2 Motorway Refinancing,02183967,rule
+TCL,TCL,2020-10-15,refinancing,Financial Close of Eastern Distributor Motorway Refinancing,02294332,rule
+TCL,TCL,2020-12-14,refinancing,WestConnex Successfully Closes A$4.2 Billion Refinancing,02321598,rule
+TCL,TCL,2020-12-18,refinancing,Financial Close on WestConnex Refinancing,02324425,rule
+TCL,TCL,2021-04-01,refinancing,Financial Close of CCT Refinancing,02360136,rule
+TCL,TCL,2021-05-12,capital_raise,WestConnex Prices A$1.8 Billion US Private Placement,02373957,rule
+TCL,TCL,2021-09-20,capital_raise,Entitlement Offer Letter to Security Holders,02423660,rule
+TCL,TCL,2021-09-23,capital_raise,Successful Completion of Institutional Entitlement Offer,02425090,rule
+TCL,TCL,2021-10-12,capital_raise,Close of Retail Entitlement Offer,02434572,rule
+TCL,TCL,2021-10-13,capital_raise,Transurban successfully completes entitlement offer,02434753,rule
+TCL,TCL,2022-02-11,refinancing,Financial close of 95 Express Lanes refinancing,02485642,rule
+TCL,TCL,2022-02-23,refinancing,Financial close of Eastern Distributor refinancing,02490549,rule
+TCL,TCL,2022-04-22,refinancing,Transurban closes A$825 million refinancing,02512803,rule
+TCL,TCL,2022-05-05,refinancing,Financial close of the Transurban Queensland refinancing,02518718,rule
+TCL,TCL,2022-05-23,refinancing,Financial close of M5 West refinancing,02524019,rule
+TCL,TCL,2022-11-29,refinancing,Contractual close of Westlink M7 refinancing,02605311,rule
+TCL,TCL,2022-12-09,refinancing,Contractual Close of Transurban Queensland refinancing,02610875,rule
+TCL,TCL,2023-01-20,refinancing,Financial Close of A25 refinancing,02622702,rule
+TCL,TCL,2023-06-01,refinancing,Transurban closes A$1.0 billion refinancing,02672180,rule
+TCL,TCL,2023-10-09,refinancing,Financial Close of WestConnex A$550 million refinancing,02723148,rule
+TCL,TCL,2023-12-21,capital_raise,Financial Close of WCX A$0.8 billion US Private Placement,02757205,rule
+TCL,TCL,2024-06-18,refinancing,Transurban closes A$825 million refinancing,02819180,rule
+TCL,TCL,2024-08-28,refinancing,Financial Close of Transurban QLD's A$250m refinancing,02845548,rule
+TCL,TCL,2024-12-05,refinancing,Financial Close of Transurban Queensland A$340m refinancing,02892148,rule
+TCL,TCL,2026-12-11,refinancing,Financial close of A$825 million refinancing,03178035,rule

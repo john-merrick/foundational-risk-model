@@ -1,0 +1,15 @@
+ticker,code,date,event_type,headline,ids_id,method
+IFT,IFT,2019-05-17,capital_raise,Infratil announces NZ$400 million equity raising,02106396,rule
+IFT,IFT,2019-05-22,capital_raise,Completion of Placement and Institutional Entitlement Offer,02107668,rule
+IFT,IFT,2019-06-13,capital_raise,Completion of Retail Entitlement Offer,02113982,rule
+IFT,IFT,2019-06-14,capital_raise,Infratil successfully concludes the Equity Raising,02114167,rule
+IFT,IFT,2020-06-09,capital_raise,Infratil announces NZ$300 million equity raising,02242537,rule
+IFT,IFT,2020-06-10,capital_raise,Infratil successfully completes Institutional Placement,02243021,rule
+IFT,IFT,2020-06-12,capital_raise,Infratil announces opening of Share Purchase Plan,02243826,rule
+IFT,IFT,2020-06-30,capital_raise,Completion of NZ$50 million Share Purchase Plan,02249331,rule
+IFT,IFT,2023-06-07,capital_raise,Infratil announces NZ$850 million equity raising,02673751,rule
+IFT,IFT,2023-06-08,capital_raise,Infratil successfully completes NZ$750 million placement,02674324,rule
+IFT,IFT,2024-06-17,capital_raise,"Infratil announces NZ$1,150 million equity raising",02818334,rule
+IFT,IFT,2024-06-18,capital_raise,"Infratil successfully completes NZ$1,000 million placement",02818937,rule
+IFT,IFT,2024-06-20,capital_raise,ASX Appendix 2A (Placement),02820032,rule
+IFT,IFT,2024-06-21,capital_raise,Capital Change Notice for Placement,02820421,rule

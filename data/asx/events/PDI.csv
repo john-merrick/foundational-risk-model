@@ -1,0 +1,60 @@
+ticker,code,date,event_type,headline,ids_id,method
+PDI,PDI,2011-08-17,capital_raise,Cornerstone Investor Secured and Rights Issue,01207810,rule
+PDI,PDI,2011-08-22,capital_raise,Rights Issue Letter to Shareholders,01209041,rule
+PDI,PDI,2011-08-30,capital_raise,Predictive Secures Underwriter for Rights Issue,01212600,rule
+PDI,PDI,2011-09-02,capital_raise,Rights Issue Offer Document,01214351,rule
+PDI,PDI,2011-09-21,capital_raise,Rights Issue Closed,01219957,rule
+PDI,PDI,2012-05-28,capital_raise,Non Renounceable Rights Issue,01300766,rule
+PDI,PDI,2012-06-07,capital_raise,Entitlement Offer Prospectus,01303794,rule
+PDI,PDI,2012-07-05,capital_raise,Extension of Closing Date for Rights issue,01311824,rule
+PDI,PDI,2012-07-25,capital_raise,Non-Renounceable Rights Issue Notification,01316435,rule
+PDI,PDI,2012-10-23,suspension,Suspension from Official Quotation,01346218,rule
+PDI,PDI,2012-10-30,capital_raise,Placement to Raise $3.277m,01349546,rule
+PDI,PDI,2013-09-05,capital_raise,Placement to Raise Up To $1.2m,01441230,rule
+PDI,PDI,2014-01-29,suspension,Suspension from Official Quotation,01486076,rule
+PDI,PDI,2014-02-03,capital_raise,Share Purchase Plan,01488241,rule
+PDI,PDI,2014-02-28,capital_raise,Results of Share Purchase Plan,01497020,rule
+PDI,PDI,2014-10-01,capital_raise,Underwritten Rights Issue & Placement to Raise up to $1.85m,01558260,rule
+PDI,PDI,2014-10-13,capital_raise,Rights Issue - Notice to Optionholders,01561389,rule
+PDI,PDI,2014-11-11,capital_raise,Rights Issue Closed,01572762,rule
+PDI,PDI,2015-10-27,going_concern,"Going concern material uncertainty, FY2015 report p.58",01677094,report_text
+PDI,PDI,2015-11-09,suspension,Suspension from official quotation,01682924,rule
+PDI,PDI,2015-11-12,capital_raise,Renounceable Rights Issue,01684095,rule
+PDI,PDI,2015-11-13,capital_raise,Renounceable Rights Issue - Amended Timetable,01684711,rule
+PDI,PDI,2015-11-23,capital_raise,Rights Issue Prospectus and Application Form Despatched,01687976,rule
+PDI,PDI,2015-12-08,capital_raise,Renounceable Rights Issue Closure,01694187,rule
+PDI,PDI,2015-12-14,capital_raise,Rights Issue Fully Subscribed,01695843,rule
+PDI,PDI,2016-08-22,capital_raise,Placement and Share Purchase Plan to Raise up to $4 Million,01769477,rule
+PDI,PDI,2016-08-25,capital_raise,Share Purchase Plan,01771082,rule
+PDI,PDI,2016-09-20,capital_raise,Share Purchase Plan Extended,01780292,rule
+PDI,PDI,2016-09-30,capital_raise,Results of Share Purchase Plan,01784339,rule
+PDI,PDI,2016-10-06,capital_raise,Capital Raising Completed,01786907,rule
+PDI,PDI,2016-10-28,going_concern,"Going concern material uncertainty, FY2016 report p.60",01795497,report_text
+PDI,PDI,2017-10-23,going_concern,"Going concern material uncertainty, FY2017 report p.64",01910723,report_text
+PDI,PDI,2017-10-26,capital_raise,Predictive Discovery -$2.6 Million Renounceable Rights Issue,01912863,rule
+PDI,PDI,2017-10-27,capital_raise,Rights Issue Prospectus,01913995,rule
+PDI,PDI,2017-10-31,capital_raise,Rights Issue- Letter to Eligible Shareholders,01915109,rule
+PDI,PDI,2017-11-27,capital_raise,Renounceable Rights Issue Closes Heavily Oversubscribed,01926141,rule
+PDI,PDI,2017-12-01,capital_raise,Capital Raising Completed,01929537,rule
+PDI,PDI,2018-10-22,going_concern,"Going concern material uncertainty, FY2018 report p.59",02037371,report_text
+PDI,PDI,2019-04-16,capital_raise,"$531,000 PLACEMENT BACKED BY CAPITAL DRILLING",02096706,rule
+PDI,PDI,2019-10-17,capital_raise,Share Purchase Plan Clarification,02160311,rule
+PDI,PDI,2019-10-24,going_concern,"Going concern material uncertainty, FY2019 report p.56",02163220,report_text
+PDI,PDI,2019-10-28,capital_raise,Share Purchase Plan Offer Booklet,02164421,rule
+PDI,PDI,2019-11-13,capital_raise,Extension to Share Purchase Plan Closing Date,02172077,rule
+PDI,PDI,2019-11-29,capital_raise,Predictive Completes $1.95 Million Capital Raising,02179878,rule
+PDI,PDI,2020-04-09,capital_raise,$0.6 Million Placement Advances Predictive's Guinea Strategy,02223975,rule
+PDI,PDI,2020-04-17,capital_raise,"Placement Completion, Cleansing Statement and Appendix 2A",02225775,rule
+PDI,PDI,2020-05-05,capital_raise,Transformational Capital Raising to Advance Kaninko Guinea,02232319,rule
+PDI,PDI,2020-05-11,capital_raise,Appendix 2A - Rights Issue,02234100,rule
+PDI,PDI,2020-05-26,suspension,Suspension from Official Quotation,02238441,rule
+PDI,PDI,2020-10-23,capital_raise,$10.6M INSTITUTIONAL PLACEMENT,02297850,rule
+PDI,PDI,2021-05-17,capital_raise,"A$26.5M INSTITUTIONAL PLACEMENT TO FUEL 110,000m DRILLING",02375143,rule
+PDI,PDI,2022-05-30,capital_raise,PDI Receives Firm Commitments for $55M Placement,02526234,rule
+PDI,PDI,2022-06-07,capital_raise,Share Purchase Plan Offer Document,02529292,rule
+PDI,PDI,2022-07-01,capital_raise,Results of Share Purchase Plan,02537283,rule
+PDI,PDI,2023-05-29,capital_raise,PDI Secures Firm Commitments for $40m Placement,02670539,rule
+PDI,PDI,2023-06-16,suspension,Suspension from Quotation,02676856,rule
+PDI,PDI,2024-05-02,capital_raise,A$50M Placement to Advance the Bankan Gold Project,02803180,rule
+PDI,PDI,2025-02-04,capital_raise,A$69M Strategic Placement to Lundin Family and Zijin Mining,02910571,rule
+PDI,PDI,2025-02-12,capital_raise,A$69M Strategic Placement Completed,02913291,rule

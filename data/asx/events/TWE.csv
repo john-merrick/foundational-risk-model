@@ -1,0 +1,13 @@
+ticker,code,date,event_type,headline,ids_id,method
+TWE,TWE,2015-04-17,refinancing,TWE Refinances Debt Facility,01616798,rule
+TWE,TWE,2015-10-14,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01672077,rule
+TWE,TWE,2015-10-19,capital_raise,TWE Intitutional Completion of Entitlement Offer,01673288,rule
+TWE,TWE,2015-10-23,capital_raise,Retail Entitlement Offer Booklet,01675297,rule
+TWE,TWE,2015-10-27,capital_raise,Issue of Shares under Institutional Entitlement Offer,01676716,rule
+TWE,TWE,2015-11-10,capital_raise,TWE successfully completes Retail Entitlement Offer,01683378,rule
+TWE,TWE,2015-11-16,capital_raise,Issue of shares under Retail Entitlement Offer,01685015,rule
+TWE,TWE,2023-10-31,capital_raise,Acquisition of DAOU Vineyards and Entitlement Offer,02733447,rule
+TWE,TWE,2023-11-01,capital_raise,Letter to Shareholders regarding Entitlement Offer,02734948,rule
+TWE,TWE,2023-11-03,capital_raise,Completion of Institutional Component of Entitlement Offer,02735954,rule
+TWE,TWE,2023-11-08,capital_raise,Retail Entitlement Offer- Retail Booklet and Opening Letter,02737370,rule
+TWE,TWE,2023-11-28,capital_raise,TWE completes retail component of entitlement offer,02746950,rule

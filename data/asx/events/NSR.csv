@@ -1,0 +1,31 @@
+ticker,code,date,event_type,headline,ids_id,method
+NSR,NSR,2014-08-25,capital_raise,NSR Announces Capital Raising,01545568,rule
+NSR,NSR,2014-08-26,capital_raise,NSR Announces Successful Completion of Placement,01546128,rule
+NSR,NSR,2014-10-02,capital_raise,NSR Announces Successful Completion of SPP,01558962,rule
+NSR,NSR,2014-11-21,capital_raise,NSR Completes Placement,01576813,rule
+NSR,NSR,2014-12-18,refinancing,NSR Debt Refinancing Agreed,01586391,rule
+NSR,NSR,2015-03-26,capital_raise,NSR Announces Capital Raising,01611496,rule
+NSR,NSR,2015-03-27,capital_raise,NSR Completes Successful Placement,01611894,rule
+NSR,NSR,2016-06-28,capital_raise,NSR Portfolio Acquisition and Equity Raising,01752479,rule
+NSR,NSR,2016-06-30,capital_raise,NSR Completes Institutional Offer and Placement,01753198,rule
+NSR,NSR,2016-07-05,capital_raise,NSR Retail Entitlement Offer,01754870,rule
+NSR,NSR,2016-07-19,capital_raise,NSR Successfully Completes Retail Entitlement Offer,01758404,rule
+NSR,NSR,2017-12-13,capital_raise,Acquisition of Additional Storage Centres and Equity Raising,01933274,rule
+NSR,NSR,2017-12-14,capital_raise,NSR Completes Placement,01933753,rule
+NSR,NSR,2018-06-22,refinancing,NSR Completes Debt Refinance,01992996,rule
+NSR,NSR,2018-08-24,capital_raise,NSR Completes Placement and Institutional Offer,02013500,rule
+NSR,NSR,2018-08-29,capital_raise,NSR Retail Entitlement Offer,02015556,rule
+NSR,NSR,2018-09-12,capital_raise,NSR Successfully Completes Retail Entitlement Offer,02021466,rule
+NSR,NSR,2019-06-25,capital_raise,NSR Announcement - Business Update and Equity Raising,02117039,rule
+NSR,NSR,2019-06-26,capital_raise,NSR Announces Successful Completion of Placement,02117430,rule
+NSR,NSR,2020-05-05,capital_raise,Equity Raising Announcement,02232240,rule
+NSR,NSR,2020-05-06,capital_raise,NSR Announces Successful Completion of Placement,02232650,rule
+NSR,NSR,2020-05-11,capital_raise,Institutional Placement Allocations,02234089,rule
+NSR,NSR,2021-06-08,capital_raise,NSR Business Update and Equity Raising Announcement,02382666,rule
+NSR,NSR,2021-06-09,capital_raise,NSR Completes Institutional Entitlement Offer,02383115,rule
+NSR,NSR,2021-06-15,capital_raise,NSR Retail Entitlement Offer,02384356,rule
+NSR,NSR,2021-06-28,capital_raise,NSR Successfully Completes Retail Entitlement Offer,02388421,rule
+NSR,NSR,2023-03-22,capital_raise,Equity Raising Announcement,02646503,rule
+NSR,NSR,2023-03-23,capital_raise,NSR Completion of Placement,02646896,rule
+NSR,NSR,2026-04-21,suspension,Suspension from Quotation,03084853,rule
+NSR,NSR,2026-05-12,delisting,Removal from Official List,03092999,rule

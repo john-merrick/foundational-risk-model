@@ -1,0 +1,26 @@
+ticker,code,date,event_type,headline,ids_id,method
+NAB,NAB,2008-11-10,capital_raise,NAB Placement increased to A$3bn following strong mkt respon,00901518,rule
+NAB,NAB,2008-11-17,capital_raise,Shares Issued Under Placement - Notice 708A(5),00903362,rule
+NAB,NAB,2008-11-20,capital_raise,NAB announces Share Purchase Plan details,00905114,rule
+NAB,NAB,2008-12-18,capital_raise,Update on NAB Share Purchase Plan,00914440,rule
+NAB,NAB,2009-07-23,capital_raise,NAB $2 billion share placement complete,00970737,rule
+NAB,NAB,2009-07-24,capital_raise,NAB Share Purchase Plan - Update,00971304,rule
+NAB,NAB,2009-07-30,capital_raise,Shares issued under placement,00972741,rule
+NAB,NAB,2009-08-03,capital_raise,NAB Share Purchase Plan - Offer Documents,00974366,rule
+NAB,NAB,2009-08-25,capital_raise,Update on NAB Share Purchase Plan,00980732,rule
+NAB,NAB,2009-09-01,capital_raise,Letter to shareholders from Chairman re SPP,00984288,rule
+NAB,NAB,2015-05-08,capital_raise,Chairman's Letter - Pro rata Renounceable Entitlement Offer,01623645,rule
+NAB,NAB,2015-05-12,capital_raise,NAB completes institutional component of entitlement offer,01624423,rule
+NAB,NAB,2015-05-18,capital_raise,Despatch of Retail Entitlement Offer Booklet,01626206,rule
+NAB,NAB,2015-05-27,capital_raise,Entitlement Offer - Communication to NZ shareholders,01628489,rule
+NAB,NAB,2015-06-04,capital_raise,NAB successfully completes Retail Entitlement Offer,01631003,rule
+NAB,NAB,2017-06-07,suspension,NABHB - Suspension from Official Quotation,01863684,rule
+NAB,NAB,2019-03-01,suspension,NABPA - Suspension from Official Quotation,02082588,rule
+NAB,NAB,2020-03-11,suspension,NABPC - Suspension from Official Quotation,02213132,rule
+NAB,NAB,2020-04-27,capital_raise,NAB launches capital raising,02228305,rule
+NAB,NAB,2020-04-28,capital_raise,NAB completes A$3 billion institutional placement,02228896,rule
+NAB,NAB,2020-05-04,capital_raise,NAB Share Purchase Plan offer opens,02231751,rule
+NAB,NAB,2020-05-27,capital_raise,NAB announces results of Share Purchase Plan Offer,02238809,rule
+NAB,NAB,2020-11-30,suspension,NABPB - Suspension from Official Quotation,02316274,rule
+NAB,NAB,2021-01-27,suspension,NABHA - Suspension from Official Quotation,02334108,rule
+NAB,NAB,2022-06-27,suspension,NABPD - Suspension from Official Quotation,02535663,rule

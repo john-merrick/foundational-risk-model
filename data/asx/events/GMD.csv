@@ -1,0 +1,58 @@
+ticker,code,date,event_type,headline,ids_id,method
+GMD,GMD,2008-01-31,suspension,Suspension from Official Quotation,00808498,rule
+GMD,GMD,2009-07-24,capital_raise,Placement,00971145,rule
+GMD,GMD,2010-02-24,capital_raise,Genesis Capital Raising,01040759,rule
+GMD,GMD,2010-08-27,capital_raise,Placement and Entitlement Issue to Fund New Projects,01092363,rule
+GMD,GMD,2010-09-01,capital_raise,Non-Renounceable Entitlement Issue Booklet,01094085,rule
+GMD,GMD,2010-09-10,capital_raise,S708 Notice re Share Placement,01097178,rule
+GMD,GMD,2010-10-05,capital_raise,Non Renounceable Entitlement Issue Update,01104975,rule
+GMD,GMD,2010-10-06,capital_raise,Non Renounceable Entitlement Issue Update Final Allotment,01105460,rule
+GMD,GMD,2011-03-24,capital_raise,Genesis Raises $1.8 million in Placement,01164738,rule
+GMD,GMD,2011-11-23,capital_raise,Placement and Non-renounceable Rights Issue,01244159,rule
+GMD,GMD,2012-02-29,capital_raise,Genesis Capital Raising,01273829,rule
+GMD,GMD,2012-03-02,capital_raise,Placement App 3B and Cleansing Statement,01275032,rule
+GMD,GMD,2012-03-30,capital_raise,Announcement of Non Renounceable Rights Issue,01284014,rule
+GMD,GMD,2012-04-03,capital_raise,Rights Issue Letter to Shareholders,01285011,rule
+GMD,GMD,2012-04-17,capital_raise,Rights Issue Prospectus sent to Shareholders,01288174,rule
+GMD,GMD,2012-05-07,capital_raise,Non-Renounceable Issue Shortfall Notification,01295257,rule
+GMD,GMD,2012-09-25,going_concern,"Going concern material uncertainty, FY2012 report p.53",01336776,report_text
+GMD,GMD,2013-02-21,capital_raise,Capital Raising,01384226,rule
+GMD,GMD,2013-03-06,capital_raise,Rights Issue Prospectus,01389017,rule
+GMD,GMD,2013-09-27,going_concern,"Going concern material uncertainty, FY2013 report p.33",01447701,report_text
+GMD,GMD,2014-03-20,suspension,Suspension from Official Quotation,01502639,rule
+GMD,GMD,2014-03-21,capital_raise,Capital Raising to Advance Exploration,01503017,rule
+GMD,GMD,2014-10-01,going_concern,"Going concern material uncertainty, FY2014 report p.53",01558102,report_text
+GMD,GMD,2014-10-23,capital_raise,Genesis Completes Placement for Viking Drilling,01565349,rule
+GMD,GMD,2015-07-16,suspension,Suspension from Official Quotation,01641789,rule
+GMD,GMD,2015-09-30,going_concern,"Going concern material uncertainty, FY2015 report p.34",01667562,report_text
+GMD,GMD,2016-08-05,suspension,Suspension from Official Quotation,01764598,rule
+GMD,GMD,2016-08-05,capital_raise,Capital Raising,01764666,rule
+GMD,GMD,2018-04-11,capital_raise,Equity Raising Investor Presentation,01970095,rule
+GMD,GMD,2018-12-06,capital_raise,Successful $5M Capital Raising,02057096,rule
+GMD,GMD,2019-08-12,capital_raise,Offer Document Non-Renounceable Rights Issue,02132607,rule
+GMD,GMD,2019-08-19,capital_raise,Despatch of Offer Document for Non-Renounceable Rights Issue,02135030,rule
+GMD,GMD,2019-09-02,capital_raise,Closure & Notice of Shortfall Non-Renounceable Rights Issue,02142452,rule
+GMD,GMD,2020-06-24,capital_raise,Landmark $19.5M Capital Raising,02247523,rule
+GMD,GMD,2020-06-25,capital_raise,Letter to Ineligible Shareholders Entitlement Offer,02248021,rule
+GMD,GMD,2020-07-02,capital_raise,Despatch of Offer Document for Non-Renounceable Rights Issue,02251032,rule
+GMD,GMD,2020-07-08,capital_raise,Rights Issue - How to Download Your Entitlement Form,02253089,rule
+GMD,GMD,2020-07-16,capital_raise,$9.5M Rights Issue Closes With Strong Support,02255643,rule
+GMD,GMD,2020-07-20,capital_raise,Appendix 2A - Rights Issue,02256528,rule
+GMD,GMD,2020-09-08,capital_raise,Appendix 2A - Placement,02278648,rule
+GMD,GMD,2021-04-22,capital_raise,$11M Capital Raising to Underpin Next Phase of Growth,02365993,rule
+GMD,GMD,2021-04-30,capital_raise,Appendix 2A - Placement,02369450,rule
+GMD,GMD,2021-05-10,capital_raise,Share Purchase Plan - Closing Date Reminder,02373313,rule
+GMD,GMD,2021-05-13,capital_raise,Share Purchase Plan Closes Early Oversubscribed,02374161,rule
+GMD,GMD,2021-05-17,capital_raise,Successful Completion of Share Purchase Plan,02375069,rule
+GMD,GMD,2021-05-19,capital_raise,Appendix 2A - Share Purchase Plan,02375907,rule
+GMD,GMD,2021-11-23,capital_raise,Entitlement Offer Prospectus,02455890,rule
+GMD,GMD,2021-11-25,capital_raise,Share Placement Funds Received,02457774,rule
+GMD,GMD,2021-12-01,capital_raise,Letter to Ineligible Shareholders - Entitlement Offer,02460453,rule
+GMD,GMD,2021-12-15,capital_raise,Entitlement Offer Raises A$4.8M,02467159,rule
+GMD,GMD,2021-12-17,capital_raise,Appendix 3G - Entitlement Offer,02468329,rule
+GMD,GMD,2022-07-05,capital_raise,Acquisition of Dacian Gold and Capital Raising,02538766,rule
+GMD,GMD,2022-07-11,capital_raise,Placement Funds Received,02540652,rule
+GMD,GMD,2022-08-31,capital_raise,Completion of Capital Raising,02561749,rule
+GMD,GMD,2022-12-14,capital_raise,A$275 million Conditional Placement Fully Subscribed,02612275,rule
+GMD,GMD,2023-04-06,suspension,Suspension from Official Quotation,02652288,rule
+GMD,GMD,2026-10-27,capital_raise,BTR:Genesis Leads $82m Placement to Accelerate Sandstone Gro,03157623,rule

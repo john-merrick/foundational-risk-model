@@ -1,0 +1,16 @@
+ticker,code,date,event_type,headline,ids_id,method
+RRL,RRL,2007-04-17,capital_raise,Placement of Shares,00712026,rule
+RRL,RRL,2007-07-31,capital_raise,Placement to raise $3.6 million,00743925,rule
+RRL,RRL,2007-09-27,capital_raise,Placement,00763803,rule
+RRL,RRL,2008-02-14,suspension,Suspension from Official Quotation,00811996,rule
+RRL,RRL,2008-02-18,capital_raise,Placement,00812844,rule
+RRL,RRL,2008-05-20,capital_raise,Proposed Private Placement,00843615,rule
+RRL,RRL,2008-07-08,capital_raise,Private Placement Offering,00858353,rule
+RRL,RRL,2008-07-22,capital_raise,Completion of Private Placement,00862033,rule
+RRL,RRL,2009-11-11,capital_raise,Regis to Raise $50m from Placement and Entitlement Issue,01009623,rule
+RRL,RRL,2014-02-17,suspension,Suspension from Official Quotation,01491807,rule
+RRL,RRL,2021-04-13,capital_raise,Binding Offer for 30% in Tropicana and $650m Capital Raising,02362920,rule
+RRL,RRL,2021-04-15,capital_raise,Completion of Placement and Institutional Entitlement Offer,02363847,rule
+RRL,RRL,2021-04-20,capital_raise,Ineligible Shareholder Notification re Entitlement Offer,02365105,rule
+RRL,RRL,2021-05-10,capital_raise,Completion of Retail Entitlement Offer,02372907,rule
+RRL,RRL,2022-08-25,dividend_suspension,Suspension of Dividend Reinvestment Plan,02557805,rule

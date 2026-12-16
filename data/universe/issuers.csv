@@ -1,0 +1,8 @@
+ticker,code,issuer_id,file,name_on_asx,delisted,evidence
+ARI,ARI,7756,ARI,A.C.N. 004 410 833 LIMITED,2019-04-08,"ASX code ARI now held by Arika Resources; Arrium's announcements listed under issuerId=7756 (linked from announcements.do?by=asxCode&asxCode=ARI&year=2016, accessed 2026-12-16)"
+TEN,TEN,3889,TEN,TEN NETWORK HOLDINGS LIMITED,2017-11-24,"issuerId=3889 linked from announcements.do?by=asxCode&asxCode=TEN&year=2017 (accessed 2026-12-16)"
+RCR,RCR,3371,RCR,RCR TOMLINSON LIMITED,2019-07-05,"ASX code RCR now held by Rincon Resources; issuerId=3371 linked from asxCode=RCR&year=2018 (accessed 2026-12-16)"
+SGH_6353,SGH,6353,SGH_6353,SLATER & GORDON LIMITED,2023-04-28,"ASX code SGH now held by SGH Limited (universe member); Slater & Gordon under issuerId=6353 linked from asxCode=SGH&year=2017 (accessed 2026-12-16)"
+AGO,AGO,5556,AGO,ATLAS IRON LIMITED,2018-11-23,"issuerId=5556 linked from asxCode=AGO&year=2015 (accessed 2026-12-16)"
+DML,DML,6242,DML,DISCOVERY METALS LIMITED,2015-09-01,"issuerId=6242 linked from asxCode=DML&year=2014 (accessed 2026-12-16)"
+AFG,AFG,6057,AFG,ALLCO FINANCE GROUP LIMITED,2009-09-01,"ASX code AFG now held by Australian Finance Group; Allco under issuerId=6057 linked from asxCode=AFG&year=2008 (accessed 2026-12-16)"

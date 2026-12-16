@@ -1,0 +1,5 @@
+ticker,code,date,event_type,headline,ids_id,method
+BHP,BHP,2007-07-02,capital_raise,APG ann: BHP Placement 29th June 2007,00734899,rule
+BHP,BHP,2009-06-05,capital_raise,BHP: Rio Tinto Boards ann. fully underwritten Rights Issues,00958715,rule
+BHP,BHP,2009-06-09,capital_raise,Rights Issues Announcements- 5 June 2009 - Consolidated Form,00959215,rule
+BHP,BHP,2009-12-08,capital_raise,Cancellation of Non-Renounceable Rights Issue,01020450,rule

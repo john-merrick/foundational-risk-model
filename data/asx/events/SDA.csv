@@ -1,0 +1,25 @@
+ticker,code,date,event_type,headline,ids_id,method
+SDA,SDA,2016-08-08,capital_raise,Acquisition of WINS Ltd and Equity Raising,01764980,rule
+SDA,SDA,2016-08-09,capital_raise,SDA completes AUD61M equity raising,01765395,rule
+SDA,SDA,2016-09-13,capital_raise,SpeedCast completes share purchase plan,01778267,rule
+SDA,SDA,2016-11-01,capital_raise,SDA to acquire Harris CapRock and complete equity raising,01797829,rule
+SDA,SDA,2016-11-03,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01798597,rule
+SDA,SDA,2016-11-04,capital_raise,SDA successfully completes Institutional Entitlement Offer,01798785,rule
+SDA,SDA,2016-11-08,capital_raise,Retail Offer Booklet for entitlement offer,01800064,rule
+SDA,SDA,2016-11-09,capital_raise,Entitlement Offer - Notification to Ineligible Shareholders,01800417,rule
+SDA,SDA,2016-11-23,capital_raise,SpeedCast successfully completes Retail Entitlement Offer,01805263,rule
+SDA,SDA,2018-04-19,refinancing,New debt refinancing to improve operational flexibility,01972711,rule
+SDA,SDA,2018-05-07,refinancing,Completion of 7 year US term loan refinancing,01979029,rule
+SDA,SDA,2018-05-16,refinancing,US$425M TLB Refinancing arrangements completed,01982155,rule
+SDA,SDA,2020-02-05,suspension,Voluntary Suspension from Official Quotation,02199388,rule
+SDA,SDA,2020-02-27,suspension,Request for Extension of Suspension from Official Quotation,02207752,rule
+SDA,SDA,2020-03-13,suspension,Request for Extension of Suspension from Official Quotation,02213798,rule
+SDA,SDA,2020-03-30,suspension,Request for Extension of Suspension from Official Quotation,02219637,rule
+SDA,SDA,2020-03-30,going_concern,"Going concern material uncertainty, FY2019 report p.10",02219631,report_text
+SDA,SDA,2020-04-02,covenant,Speedcast Signs Forbearance Agreement with Lender Group,02221499,judge
+SDA,SDA,2020-04-20,covenant,Speedcast extends Forbearance Agreement with Lender Group,02226187,judge
+SDA,SDA,2020-04-23,administration,Speedcast to recapitalise through chapter 11,02227836,rule
+SDA,SDA,2020-04-24,suspension,Request for Extension of Suspension from Official Quotation,02227925,rule
+SDA,SDA,2020-09-01,covenant,Speedcast receives revised offers from lenders,02275841,judge
+SDA,SDA,2020-09-15,refinancing,Speedcast Files Motion Related to Refinanced DIP Facility,02281063,rule
+SDA,SDA,2021-03-16,delisting,Removal from Official List,02354312,rule

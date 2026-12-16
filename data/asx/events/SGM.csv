@@ -1,0 +1,4 @@
+ticker,code,date,event_type,headline,ids_id,method
+SGM,SGM,2009-11-20,capital_raise,Capital Raising,01013147,rule
+SGM,SGM,2009-11-30,capital_raise,SPP Offer Document,01017391,rule
+SGM,SGM,2013-09-19,delisting,Delisting ADRs from the NYSE,01445152,rule

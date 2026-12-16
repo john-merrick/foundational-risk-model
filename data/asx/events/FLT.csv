@@ -1,0 +1,14 @@
+ticker,code,date,event_type,headline,ids_id,method
+FLT,FLT,2007-11-14,capital_raise,FLT Completes Share Placement,00782686,rule
+FLT,FLT,2007-11-16,capital_raise,FLT Share Placement Plan Offer Letter,00784134,rule
+FLT,FLT,2007-12-17,capital_raise,FLT Share Purchase Plan Take-up Result,00796402,rule
+FLT,FLT,2020-03-23,suspension,Suspension from Official Quotation,02216971,rule
+FLT,FLT,2020-04-06,capital_raise,Equity Capital Raising,02222418,rule
+FLT,FLT,2020-04-07,capital_raise,Completion of Placement and Institutional Entitlements Offer,02222919,rule
+FLT,FLT,2020-04-15,capital_raise,FLT Despatch Retail Entitlement Offer Booklet,02224863,rule
+FLT,FLT,2020-04-30,capital_raise,Reminder to Eligible Shareholders - Retail Entitlement Offer,02230349,rule
+FLT,FLT,2020-05-06,capital_raise,Successful Completion of Retail Entitlement Offer,02232595,rule
+FLT,FLT,2020-11-10,refinancing,A$400M CONVERTIBLE NOTES OFFERING AND BANK DEBT REFINANCING,02307019,rule
+FLT,FLT,2023-02-01,capital_raise,Flight Centre Completes A$180m Placement,02626818,rule
+FLT,FLT,2023-02-09,capital_raise,FLT Share Purchase Plan Offer Now Available,02629576,rule
+FLT,FLT,2023-03-13,capital_raise,Flight Centre Completes Share Purchase Plan Offer,02642514,rule

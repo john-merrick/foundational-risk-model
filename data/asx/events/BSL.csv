@@ -1,0 +1,17 @@
+ticker,code,date,event_type,headline,ids_id,method
+BSL,BSL,2008-12-10,capital_raise,Announcement of Trading Update and Equity Capital Raising,00912411,rule
+BSL,BSL,2008-12-11,capital_raise,Completion of $300 Million Institutional Placement,00912599,rule
+BSL,BSL,2008-12-19,capital_raise,Further Details of 2009 Share Purchase Plan,00915243,rule
+BSL,BSL,2009-01-16,capital_raise,2009 Share Purchase Plan Offer to Open 19 January,00919716,rule
+BSL,BSL,2009-02-13,capital_raise,BlueScope Steel Successfully Completes Share Purchase Plan,00927163,rule
+BSL,BSL,2009-05-11,capital_raise,ASX Circular: Non-renounceable Accelerated Entitlement Offer,00951753,rule
+BSL,BSL,2009-06-05,capital_raise,BlueScope Completes $614.6m Retail Component Equity Raising,00958645,rule
+BSL,BSL,2011-11-22,capital_raise,Capital Raising Announcement,01243559,rule
+BSL,BSL,2011-11-23,capital_raise,Entitlement Offer Timetable Amendment,01244385,rule
+BSL,BSL,2011-11-24,capital_raise,ASX Circular - Renounceable Entitlement Offer,01245015,rule
+BSL,BSL,2011-11-25,capital_raise,Retail Entitlement Offer,01246019,rule
+BSL,BSL,2011-12-02,capital_raise,Cleansing Statement (Institutional Placement),01249036,rule
+BSL,BSL,2011-12-15,capital_raise,Completion of Retail Entitlement Offer,01253190,rule
+BSL,BSL,2012-05-09,capital_raise,Repurchase of US Private Placement Notes,01295779,rule
+BSL,BSL,2013-04-02,capital_raise,Repurchase of Outstanding U.S. Private Placement Notes,01396145,rule
+BSL,BSL,2018-05-17,refinancing,BSL Prices New US$300M Bond Issue to Refinance US Notes,01982346,rule

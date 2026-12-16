@@ -1,0 +1,22 @@
+ticker,code,date,event_type,headline,ids_id,method
+NWH,NWH,2009-04-09,suspension,Suspension from Official Quotation,00943351,rule
+NWH,NWH,2011-04-14,capital_raise,Equity Capital Raising,01171153,rule
+NWH,NWH,2011-04-15,capital_raise,Completion of Placement,01171549,rule
+NWH,NWH,2011-05-05,capital_raise,NRW Share Purchase Plan Documents dispatched,01178002,rule
+NWH,NWH,2011-05-10,capital_raise,NRW SPP Terms and Conditions,01179220,rule
+NWH,NWH,2011-06-03,capital_raise,Results - Share Purchase Plan,01186379,rule
+NWH,NWH,2015-10-08,suspension,Suspension from Official Quotation,01669989,rule
+NWH,NWH,2016-09-20,capital_raise,Placement,01780524,rule
+NWH,NWH,2016-09-21,capital_raise,Completion of Share Placement,01780871,rule
+NWH,NWH,2017-08-14,capital_raise,NRW Acquisition & Placement,01883444,rule
+NWH,NWH,2017-08-15,capital_raise,Institutional Placement Completed & SPP Details,01883771,rule
+NWH,NWH,2017-09-01,capital_raise,Golding Acquisition Completed/SPP Update,01891697,rule
+NWH,NWH,2017-09-13,capital_raise,Share Purchase Plan,01895420,rule
+NWH,NWH,2017-09-14,capital_raise,NRW Share Purchase Plan Scaleback,01896256,rule
+NWH,NWH,2019-01-24,suspension,Suspension from Official Quotation,02068812,rule
+NWH,NWH,2019-04-01,capital_raise,NRW - Gascoyne Resources Capital Raising,02091881,rule
+NWH,NWH,2019-11-28,capital_raise,NRW - BGC Contracting Acquisition & Placement,02178827,rule
+NWH,NWH,2019-11-29,capital_raise,NRW successfully completes $120M Placement,02179656,rule
+NWH,NWH,2019-12-06,capital_raise,NRW Share Purchase Plan,02183159,rule
+NWH,NWH,2020-01-07,capital_raise,Results of SPP,02191036,rule
+NWH,NWH,2025-02-21,suspension,Suspension from Quotation,02917192,rule

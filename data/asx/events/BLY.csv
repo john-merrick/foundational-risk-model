@@ -1,0 +1,53 @@
+ticker,code,date,event_type,headline,ids_id,method
+BLY,BLY,2009-07-10,refinancing,Refinancing Update,00967816,rule
+BLY,BLY,2009-08-17,capital_raise,2009 First Half Results and Capital Raising Announcement,00977759,rule
+BLY,BLY,2009-08-19,capital_raise,Completion of Institutional Equity Raising,00978594,rule
+BLY,BLY,2009-09-14,capital_raise,Capital Raising Program Update,00987901,rule
+BLY,BLY,2009-09-25,capital_raise,Share Purchase Plan Announcement,00991835,rule
+BLY,BLY,2009-09-29,capital_raise,Cleansing Statement - Conditional Placement,00992507,rule
+BLY,BLY,2009-09-30,capital_raise,Share Purchase Plan - Despatch of Documents,00993207,rule
+BLY,BLY,2009-11-03,capital_raise,Share Purchase Plan - Completion of Capital Raising,01007196,rule
+BLY,BLY,2011-08-01,refinancing,Bank Debt Refinancing,01203062,rule
+BLY,BLY,2013-10-01,refinancing,Refinancing Presentation,01449167,rule
+BLY,BLY,2014-04-17,going_concern,"Going concern material uncertainty, FY2013 report p.98",01510070,report_text
+BLY,BLY,2014-10-23,capital_raise,Recapitalisation Announcement,01565189,rule
+BLY,BLY,2014-12-18,capital_raise,Rights Issue and Share Buy Back Announcement,01586027,rule
+BLY,BLY,2014-12-30,capital_raise,Letter to Shareholders - Rights Issue Booklet,01588798,rule
+BLY,BLY,2015-01-27,capital_raise,Completion of Recapitalisation,01593189,rule
+BLY,BLY,2017-04-03,capital_raise,Recapitalisation Announcement,01844308,rule
+BLY,BLY,2017-05-05,capital_raise,Recapitalisation - First court hearing,01854707,rule
+BLY,BLY,2017-05-10,administration,Court Approves Convening Meeting of Creditors,01856297,judge
+BLY,BLY,2017-05-16,capital_raise,Recapitalisation Update & ASX Waivers,01857583,rule
+BLY,BLY,2017-05-24,capital_raise,Recapitalisation Update - Court of Appeal,01859691,rule
+BLY,BLY,2017-05-29,capital_raise,Recapitalisation - Court of Appeal - Appeal Unsuccessful,01860815,rule
+BLY,BLY,2017-05-30,capital_raise,Creditors Approve Recapitalisation,01861455,rule
+BLY,BLY,2017-06-02,capital_raise,Boart Longyear Recapitalisation - Board update,01862791,rule
+BLY,BLY,2017-06-08,capital_raise,BLY Recapitalisation - Filing of Injunction Application,01864032,rule
+BLY,BLY,2017-06-13,capital_raise,Recapitalisation Application for injunction dismissed,01865020,rule
+BLY,BLY,2017-06-26,capital_raise,Recapitalisation - Application to Appeal,01868248,rule
+BLY,BLY,2017-07-03,capital_raise,Recapitalisation Implementation Update,01870635,rule
+BLY,BLY,2017-07-17,capital_raise,Recapitalisation Implementation Update,01874477,rule
+BLY,BLY,2017-07-24,capital_raise,Recapitalisation - New ABL Facilities & ASX Waivers,01876221,rule
+BLY,BLY,2017-08-09,capital_raise,Recapitalisation - Settlement with First Pacific Advisors,01882202,rule
+BLY,BLY,2017-08-10,capital_raise,Recapitalisation Update,01882581,rule
+BLY,BLY,2017-08-22,administration,Recapitalisation Update - Creditors Schemes Approved,01886226,rule
+BLY,BLY,2017-08-22,capital_raise,Recapitalisation Update - Creditors Schemes Approved,01886226,rule
+BLY,BLY,2017-08-24,administration,Recapitalisation Update - Creditors Schemes Effective,01887262,rule
+BLY,BLY,2017-08-24,capital_raise,Recapitalisation Update - Creditors Schemes Effective,01887262,rule
+BLY,BLY,2017-08-31,capital_raise,US Court Approval to Implement Recapitalisation,01890653,rule
+BLY,BLY,2017-09-01,capital_raise,Implementation of the Recapitalisation,01891680,rule
+BLY,BLY,2017-09-04,capital_raise,Recapitalisation - SPP Offer Booklet and Prospectus,01892543,rule
+BLY,BLY,2017-09-25,capital_raise,Completion of the Recapitalisation and New Securities Issued,01899519,rule
+BLY,BLY,2021-04-15,going_concern,"Going concern material uncertainty, FY2020 report p.53",02363764,report_text
+BLY,BLY,2021-05-13,capital_raise,Proposed Substantial Recapitalisation,02374307,rule
+BLY,BLY,2021-07-29,capital_raise,Recapitalisation and Redomiciliation Update,02400923,rule
+BLY,BLY,2021-08-27,administration,Shareholder & Creditor Meetings to be held Virtually only,02413296,judge
+BLY,BLY,2021-08-31,administration,Secured and Unsecured Creditors' Schemes Meetings Results,02415484,rule
+BLY,BLY,2021-09-07,capital_raise,Recapitalisation and Re-domiciliation Update,02418696,rule
+BLY,BLY,2021-09-16,administration,Supreme Court approves Creditors' Schemes,02422236,rule
+BLY,BLY,2021-09-17,administration,Creditors' Schemes become Effective,02422967,rule
+BLY,BLY,2021-09-24,capital_raise,Recapitalisation Update - Completion of Recapitalisation,02425898,rule
+BLY,BLY,2021-10-01,capital_raise,Completion of Recapitalisation - Debt Update,02429917,rule
+BLY,BLY,2022-08-01,suspension,Suspension from Official Quotation,02548472,rule
+BLY,BLY,2024-04-05,suspension,Suspension from Quotation,02793290,rule
+BLY,BLY,2024-04-11,delisting,Removal from Official List,02795028,rule

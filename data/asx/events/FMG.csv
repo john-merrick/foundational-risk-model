@@ -1,0 +1,12 @@
+ticker,code,date,event_type,headline,ids_id,method
+FMG,FMG,2007-07-13,capital_raise,Institutional Equity Capital Raising Presentation,00738698,rule
+FMG,FMG,2007-07-17,suspension,Suspension from Official Quotation,00739474,rule
+FMG,FMG,2007-07-18,capital_raise,Placement Results,00739862,rule
+FMG,FMG,2009-02-25,suspension,Suspension from Official Quotation,00930545,rule
+FMG,FMG,2010-10-11,refinancing,Fortescue Refinances for Rapid Growth,01106454,rule
+FMG,FMG,2014-01-16,capital_raise,DUE:Fortescue River Gas Pipeline Project and $100m Placement,01483544,rule
+FMG,FMG,2015-03-05,refinancing,Fortescue announces multi-billion dollar refinancing,01605588,rule
+FMG,FMG,2015-03-17,refinancing,Refinancing Update - Launch of Senior Secured Note Offering,01608970,rule
+FMG,FMG,2015-03-19,refinancing,Refinance Update - Termination of Tender Offer,01609661,rule
+FMG,FMG,2019-09-06,refinancing,Fortescue Debt Refinancing,02144119,rule
+FMG,FMG,2019-09-26,refinancing,Completion of Term Loan Refinancing and Repayment,02151553,rule

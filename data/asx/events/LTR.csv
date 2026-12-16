@@ -1,0 +1,56 @@
+ticker,code,date,event_type,headline,ids_id,method
+LTR,LTR,2008-05-02,capital_raise,Sale of Cowan Nickel and Share Placement,00839043,rule
+LTR,LTR,2009-03-16,capital_raise,Notice of Non-renounceable Rights Issue,00937047,rule
+LTR,LTR,2009-04-22,capital_raise,Non-renounceable Rights Issue - Shortfall,00945961,rule
+LTR,LTR,2009-04-24,capital_raise,Non-renounceable Rights Issue Allotment,00946820,rule
+LTR,LTR,2009-12-03,capital_raise,Placement,01019099,rule
+LTR,LTR,2011-10-11,capital_raise,Liontown Resources Limited - Non-reounceable Rights Issue,01227227,rule
+LTR,LTR,2011-10-14,capital_raise,Non-renounceable Rights Issue - Letter to Shareholders,01228575,rule
+LTR,LTR,2011-11-17,capital_raise,Non-renounceable Rights Issue Shortfall,01242242,rule
+LTR,LTR,2012-03-13,capital_raise,Share Placement to Raise $1.1 million,01278030,rule
+LTR,LTR,2012-08-20,capital_raise,Liontown Resources Limited - Rights Issue,01324489,rule
+LTR,LTR,2012-08-28,capital_raise,Non-Renounceable Rights Issue Notice to Shareholders,01327310,rule
+LTR,LTR,2012-09-24,capital_raise,Non-renounceable Rights Issue Shortfall,01336229,rule
+LTR,LTR,2012-10-04,capital_raise,Non-renounceable rights issue shortfall allotment,01340290,rule
+LTR,LTR,2014-05-19,capital_raise,Liontown to undertake $1.5 million Capital Raising,01518604,rule
+LTR,LTR,2014-05-22,capital_raise,Completion of Placement and Cleansing Prospectus,01519666,rule
+LTR,LTR,2014-10-17,going_concern,"Going concern material uncertainty, FY2014 report p.20",01563527,report_text
+LTR,LTR,2015-05-28,capital_raise,Prospectus for Non-renounceable Rights Issue,01628818,rule
+LTR,LTR,2015-06-02,capital_raise,Non-Renounceable Rights Issue - Notice to Shareholders,01630199,rule
+LTR,LTR,2015-06-17,capital_raise,Extension of Closing Date of Rights Issue,01633980,rule
+LTR,LTR,2015-06-29,capital_raise,Non-Renounceable Rights Issue Shortfall,01636972,rule
+LTR,LTR,2015-10-15,going_concern,"Going concern material uncertainty, FY2015 report p.13",01672537,report_text
+LTR,LTR,2016-03-29,capital_raise,Liontown Raises $1.3M in Placement to Fund Lithium Projects,01726006,rule
+LTR,LTR,2016-09-06,capital_raise,Liontown announces $1.4m rights issue to fast track drilling,01776225,rule
+LTR,LTR,2016-09-12,capital_raise,Liontown Lodges Prospectus for $1.4M Rights Issue,01778135,rule
+LTR,LTR,2016-09-14,capital_raise,Notice to Eligible Shareholders - Entitlement Offer,01778793,rule
+LTR,LTR,2016-10-11,capital_raise,$1.4M Rights Issue Closes Heavily Oversubscribed,01788071,rule
+LTR,LTR,2016-10-14,capital_raise,Completion of Entitlement Offer,01789823,rule
+LTR,LTR,2016-10-24,going_concern,"Going concern material uncertainty, FY2016 report p.22",01793098,report_text
+LTR,LTR,2017-01-24,capital_raise,$2.5m Raised in Oversubscribed Placement,01821829,rule
+LTR,LTR,2019-02-14,capital_raise,Landmark $7.9m capital raising to fund WA lithium projects,02075413,rule
+LTR,LTR,2019-02-18,capital_raise,Prospectus for Non-Renounceable Issue,02076572,rule
+LTR,LTR,2019-02-20,capital_raise,Notice to Ineligible Shareholders - Entitlement Offer,02077508,rule
+LTR,LTR,2019-03-20,capital_raise,Notification of Entitlement Offer Shortfall,02088324,rule
+LTR,LTR,2019-08-02,capital_raise,$18m capital raising to fast track lithium projects,02129833,rule
+LTR,LTR,2020-10-29,capital_raise,KV fully funded through to DFS after $12.5m capital raising,02301107,rule
+LTR,LTR,2021-07-14,capital_raise,$52m Capital Raising to Accelerate Kathleen Valley Project,02395187,rule
+LTR,LTR,2021-12-01,capital_raise,$450m fully underwritten placement to fund Kathleen Valley,02460742,rule
+LTR,LTR,2021-12-02,capital_raise,Liontown successfully completes $450m placement,02461366,rule
+LTR,LTR,2021-12-07,capital_raise,Settlement of $450m placement / Section 708A Notice,02463325,rule
+LTR,LTR,2021-12-10,capital_raise,Share Purchase Plan Opens,02465098,rule
+LTR,LTR,2022-01-13,capital_raise,Extension to Share Purchase Plan Closing Date,02475270,rule
+LTR,LTR,2022-02-03,capital_raise,Completion of Share Purchase Plan,02483050,rule
+LTR,LTR,2023-09-29,going_concern,"Going concern material uncertainty, FY2023 report p.76",02718800,report_text
+LTR,LTR,2023-10-18,suspension,Suspension from Quotation,02727001,rule
+LTR,LTR,2023-10-19,capital_raise,Capital Raising Presentation,02727824,rule
+LTR,LTR,2023-10-20,capital_raise,Liontown successfully completes Institutional Placement,02728139,rule
+LTR,LTR,2023-10-30,capital_raise,Share Purchase Plan Opens / Share Purchase Plan Booklet,02732515,rule
+LTR,LTR,2023-11-20,capital_raise,Share Purchase Plan to close,02742334,rule
+LTR,LTR,2023-11-27,capital_raise,Completion of Share Purchase Plan,02745854,rule
+LTR,LTR,2024-09-27,going_concern,"Going concern material uncertainty, FY2024 report p.43",02859805,report_text
+LTR,LTR,2025-08-07,capital_raise,A$266m fully underwritten placement to fortify balance sheet,02977884,rule
+LTR,LTR,2025-08-08,capital_raise,Liontown raises A$316 million in two tranche placement,02978445,rule
+LTR,LTR,2025-08-14,capital_raise,Share Purchase Plan Opens / Share Purchase Plan Booklet,02980239,rule
+LTR,LTR,2025-08-20,capital_raise,Oversubscribed Share Purchase Plan to close early,02982724,rule
+LTR,LTR,2025-08-28,capital_raise,Completion of Share Purchase Plan,02987166,rule

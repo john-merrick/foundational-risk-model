@@ -1,0 +1,38 @@
+ticker,code,date,event_type,headline,ids_id,method
+WBC,WBC,2007-04-23,capital_raise,Instalments over Lihir Gold Ltd - Entitlement Offer,00713635,rule
+WBC,WBC,2007-06-05,delisting,Tokyo Stock Exchange Delisting,00727274,rule
+WBC,WBC,2008-03-11,refinancing,AIA:Auckland Airport completes $550 million debt refinancing,00821730,rule
+WBC,WBC,2008-07-25,capital_raise,Westpac Instalments over Orica Limited - Entitlement offer,00863178,rule
+WBC,WBC,2008-12-09,capital_raise,Underwritten Share Placement,00911866,rule
+WBC,WBC,2008-12-16,suspension,Suspension from Official Quotation - WBCHD and WBCHE,00913981,rule
+WBC,WBC,2009-01-05,capital_raise,Westpac Share Purchase Plan,00917438,rule
+WBC,WBC,2009-02-03,capital_raise,Westpac Share Purchase Plan Results,00924295,rule
+WBC,WBC,2010-09-09,suspension,WBCHR and WBCHS - Suspension from Official Quotation,01096628,rule
+WBC,WBC,2010-11-01,suspension,WBCHJ and WBCHK - Suspension from official quotation,01116188,rule
+WBC,WBC,2012-06-25,suspension,Suspension from Official Quotation,01308413,rule
+WBC,WBC,2013-09-03,suspension,Westpac Stapled Preferred Securities-Suspension of Quotation,01440380,rule
+WBC,WBC,2013-09-11,suspension,Suspension from Official Quotation (WBCPA),01442746,rule
+WBC,WBC,2013-09-26,delisting,Removal From Official List (WBCPA),01447368,rule
+WBC,WBC,2014-09-01,suspension,Westpac SPS II - Suspension of Quotation,01548701,rule
+WBC,WBC,2014-09-30,delisting,Removal from Official List (WBCPB) COB 30/9/14,01557578,rule
+WBC,WBC,2015-10-14,capital_raise,$3.5bn Share Entitlement Offer and Preliminary FY15 Result,01671678,rule
+WBC,WBC,2015-10-15,capital_raise,ASX Notice - Accelerated Renounceable Entitlement Offer,01672592,rule
+WBC,WBC,2015-10-16,capital_raise,Institutional Entitlement Offer Completion,01673165,rule
+WBC,WBC,2015-10-19,capital_raise,Retail Entitlement Offer Booklet,01673332,rule
+WBC,WBC,2015-10-26,capital_raise,Despatch of retail entitlement offer booklet,01676331,rule
+WBC,WBC,2015-11-16,capital_raise,Westpac successfully completes Retail Entitlement Offer,01685360,rule
+WBC,WBC,2017-05-24,capital_raise,Westpac Group Announces BTIM Institutional Offer,01859943,rule
+WBC,WBC,2017-05-25,capital_raise,Westpac Group Completes BTIM Institutional Offer,01860015,rule
+WBC,WBC,2017-08-11,suspension,WBCHA - Suspension from Official Quotation at close 11/08/17,01882879,rule
+WBC,WBC,2018-03-14,suspension,WBCPC - Suspension from Official Quotation at close 14/03/18,01961517,rule
+WBC,WBC,2018-08-10,suspension,WBCHB - Suspension from Official Quotation,02008487,rule
+WBC,WBC,2019-02-28,suspension,WBCPD - Suspension from Official Quotation at close 28/02/19,02081929,rule
+WBC,WBC,2019-11-04,capital_raise,Westpac launches capital raising,02168666,rule
+WBC,WBC,2019-11-05,capital_raise,Westpac completes $2 billion institutional placement,02169149,rule
+WBC,WBC,2019-11-12,capital_raise,Westpac Share Purchase Plan Offer Opens,02171622,rule
+WBC,WBC,2019-11-28,capital_raise,Westpac Share Purchase Plan Withdrawal Option,02178678,rule
+WBC,WBC,2019-12-10,capital_raise,Westpac Completes Share Purchase Plan,02184118,rule
+WBC,WBC,2020-06-17,capital_raise,Westpac Announces Pendal Group Limited Institutional Offer,02245552,rule
+WBC,WBC,2020-06-18,capital_raise,Westpac Completes Pendal Group Limited Institutional Offer,02245670,rule
+WBC,WBC,2020-10-22,capital_raise,Westpac Group completes Zip Co Limited Institutional Offer,02297084,rule
+WBC,WBC,2021-03-12,suspension,WBCPF - Suspension from Official Quotation,02353251,rule

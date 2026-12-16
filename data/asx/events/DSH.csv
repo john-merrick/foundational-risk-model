@@ -1,0 +1,8 @@
+ticker,code,date,event_type,headline,ids_id,method
+DSH,DSH,2016-01-05,administration,Voluntary Administration,01701190,rule
+DSH,DSH,2016-01-05,suspension,ASX Market Release - Suspension from Official Quotation,01701194,rule
+DSH,DSH,2016-01-08,administration,Notice of First Meeting of Creditors,01702101,judge
+DSH,DSH,2016-07-13,administration,Notice of Second Meeting of Creditors,01757184,rule
+DSH,DSH,2016-07-26,administration,Outcome of Second Meeting of Creditors,01760232,rule
+DSH,DSH,2016-08-23,suspension,Suspension from Official Quotation - Annual Listing Fees,01770025,rule
+DSH,DSH,2016-08-30,delisting,Removal from Official List - Annual Listing Fees,01773346,rule

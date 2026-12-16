@@ -1,0 +1,9 @@
+ticker,code,date,event_type,headline,ids_id,method
+CWY,CWY,2016-05-18,delisting,Delisting from the NZX,01741907,rule
+CWY,CWY,2017-12-11,capital_raise,Acquisition of Tox Free Solutions and Equity Raising,01932245,rule
+CWY,CWY,2017-12-13,capital_raise,Institutional Entitlement Offer Completed,01933302,rule
+CWY,CWY,2018-01-24,capital_raise,Successful completion of $590m Entitlement Offer,01943666,rule
+CWY,CWY,2022-08-19,capital_raise,ASX Announcement Equity Raising,02555260,rule
+CWY,CWY,2022-08-22,capital_raise,ASX Announcement Placement Completion,02555979,rule
+CWY,CWY,2022-08-25,capital_raise,Notice Issue Of Placement Shares,02557980,rule
+CWY,CWY,2022-09-16,capital_raise,Completion of Share Purchase Plan,02568907,rule

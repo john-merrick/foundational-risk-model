@@ -1,0 +1,22 @@
+ticker,code,date,event_type,headline,ids_id,method
+AUB,AUB,2016-08-25,dividend_suspension,Suspension of Dividend Reinvestment Plan,01771326,rule
+AUB,AUB,2017-12-07,refinancing,Refinance of Debt Facility,01931219,rule
+AUB,AUB,2018-11-12,capital_raise,AUB Announces $116m Fully Underwritten Capital Raising,02046499,rule
+AUB,AUB,2018-11-14,capital_raise,AUB Successfully Completes Institutional Entitlement Offer,02047439,rule
+AUB,AUB,2018-11-19,capital_raise,Retail Entitlement Offer Booklet,02049268,rule
+AUB,AUB,2018-12-04,capital_raise,Completion of Capital Raising,02056042,rule
+AUB,AUB,2022-05-09,capital_raise,Acquisition of Tysers and Capital Raising,02519459,rule
+AUB,AUB,2023-05-18,capital_raise,"FY23 Guidance Upgrade, Tysers UK Retail JV, Equity Raising",02667270,rule
+AUB,AUB,2023-05-19,capital_raise,AUB Group successfully completes A$150 million placement,02667671,rule
+AUB,AUB,2023-05-26,capital_raise,Share Purchase Plan - Offer Booklet,02669926,rule
+AUB,AUB,2023-06-15,capital_raise,AUB Group successfully completes Share Purchase Plan,02676622,rule
+AUB,AUB,2024-01-24,refinancing,AUB Group successfully completes debt refinancing,02765481,rule
+AUB,AUB,2024-05-22,capital_raise,Equity Raising and Acquisition of Pacific Indemnity,02809838,rule
+AUB,AUB,2024-05-23,capital_raise,AUB Group successfully completes A$200 million placement,02810409,rule
+AUB,AUB,2024-06-13,capital_raise,Share Purchase Plan,02817474,rule
+AUB,AUB,2024-06-17,capital_raise,Share Purchase Plan - Offer Booklet,02818451,rule
+AUB,AUB,2024-07-04,capital_raise,AUB Group successfully completes Share Purchase Plan,02825552,rule
+AUB,AUB,2026-01-27,capital_raise,Acquisition of Prestige and Equity Raising,03052883,rule
+AUB,AUB,2026-01-28,capital_raise,AUB Group successfully completes AUD 400mn placement,03053303,rule
+AUB,AUB,2026-02-04,capital_raise,Share Purchase Plan - Offer Booklet,03056556,rule
+AUB,AUB,2026-03-04,capital_raise,AUB Group successfully completes Share Purchase Plan,03068053,rule
