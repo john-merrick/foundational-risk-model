@@ -1,0 +1,5 @@
+method,n,mae_pts,bias_pts
+headline: observed downturns + cost-structure prior,47,2.6151476228120685,-0.23439922393917478
+cost structure alone,47,2.5743527961945514,-0.2456005958402058
+sector / all-company downturns alone,47,4.026096456289515,1.5123937470737319
+constant margin (all costs variable),47,3.5373111591641915,2.647573800119398

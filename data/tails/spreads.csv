@@ -1,0 +1,6 @@
+spread_id,numerator,num_dir,denominator,den_dir,label
+gasoline_crack,gasoline_usgc,macro,brent,macro,US Gulf Coast gasoline vs Brent crude (refining margin)
+diesel_crack,diesel_usgc,macro,brent,macro,US Gulf Coast diesel vs Brent crude (refining margin)
+jet_crack,jet_fuel_usgc,macro,brent,macro,US Gulf Coast jet fuel vs Brent crude (refining margin)
+steel_vs_ore,us_ppi_steel_mill,macro,us_ppi_iron_ore,macro,US PPI steel mill products vs iron ore (steelmaking margin)
+urea_vs_gas,wb_urea,tails,wb_gas_us,tails,Urea vs US natural gas (nitrogen chemicals margin)

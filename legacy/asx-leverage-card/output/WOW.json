@@ -1,0 +1,581 @@
+{
+  "ticker": "WOW",
+  "name": "Woolworths Group Limited",
+  "snapshot": {
+    "fiscal_year": 2026,
+    "label": "FY2026",
+    "period_end": "2026-06-28",
+    "revenue": 71539.0,
+    "ebitda": 6089.0,
+    "ebit": 3105.0,
+    "ebit_margin": 0.04340289911796363,
+    "interest": 829.0,
+    "net_debt_excl_leases": 3664.0,
+    "lease_liabilities": 11316.0,
+    "fcf": 2513.0,
+    "fcf_after_dividends": 1413.0,
+    "payout": 0.9666080843585237,
+    "share_change": 0.0
+  },
+  "operating": {
+    "eps_up": [
+      0.8209723541804761,
+      0.9184660242860228,
+      1.015904808255998
+    ],
+    "eps_down": [
+      0.4868923415425743,
+      0.8119734835624074,
+      1.1290409150896272
+    ],
+    "stickiness": [
+      -0.20605424958307686,
+      0.10630245154682916,
+      0.4245649369608985
+    ],
+    "prob_sticky": 0.67225,
+    "dol_up": [
+      0.6494590505021043,
+      2.7970035729501825,
+      4.945757782290916
+    ],
+    "dol_down": [
+      -1.844053456761211,
+      5.144092311075753,
+      12.308859741988877
+    ],
+    "fixed_cost_share_down": [
+      -0.12904091508962734,
+      0.1880265164375926,
+      0.5131076584574257
+    ],
+    "cost_drift_b0": [
+      -0.0013226053419384625,
+      0.003077802276838607,
+      0.0075489019206432416
+    ],
+    "residual_sigma": [
+      0.006235115801591706,
+      0.007583584711254193,
+      0.009442158308507802
+    ],
+    "creep_last3": 0.0014951015341891315,
+    "n_obs": 17,
+    "n_half": 14,
+    "n_down": 2,
+    "labels": [
+      "FY2013",
+      "FY2014",
+      "FY2015",
+      "H1 FY2017",
+      "H2 FY2017",
+      "H1 FY2018",
+      "H2 FY2018",
+      "H1 FY2019",
+      "H2 FY2019",
+      "H1 FY2023",
+      "H2 FY2023",
+      "H1 FY2024",
+      "H2 FY2024",
+      "H1 FY2025",
+      "H2 FY2025",
+      "H1 FY2026",
+      "H2 FY2026"
+    ],
+    "cost_base": "total operating costs",
+    "ex_episode": {
+      "n_obs": 15,
+      "n_down": 2,
+      "eps_up": 0.9179776141430817,
+      "eps_down": 0.814389459475849,
+      "dol_down": 5.090844357561918
+    }
+  },
+  "financial": {
+    "dfl": 1.3642355008787346,
+    "dtl_down": [
+      -2.5157231912317926,
+      7.017753350566878,
+      16.792183435358286
+    ],
+    "nd_ebitda": 2.460174084414518,
+    "icr": 3.7454764776839564,
+    "ebitdaal": 4205.0,
+    "lease_cash": 1884.0,
+    "lease_cash_estimated": false,
+    "lease_interest_missing": false,
+    "nd_ebitdaal": 0.8713436385255648,
+    "icr_bank": 10.366255144032921,
+    "floating_share": 0.5,
+    "floating_share_assumed": true,
+    "gross_debt": 5161.0,
+    "rate_shock_interest_delta": 51.610000000000014,
+    "icr_after_rate_shock": 3.525964956109969,
+    "icr_bank_after_rate_shock": 8.550286819863548,
+    "maturing_12m": 401,
+    "maturing_24m": null,
+    "undrawn": 3069.0,
+    "cash": 1497.0,
+    "liquidity": 4566.0,
+    "liquidity_to_24m_maturities": null
+  },
+  "cycle": {
+    "margin": 0.04340289911796363,
+    "margin_pct_rank": 0.2,
+    "margin_median": 0.0474514884720709,
+    "margin_min": 0.03986855248490814,
+    "margin_max": 0.062262565595381944,
+    "capex_to_da": 0.8160187667560321,
+    "capex_to_da_median": 1.6292962356792144,
+    "dol_down_pct_rank": 0.8666666666666667,
+    "breakeven_latest": 0.211,
+    "breakeven_median": 0.228,
+    "roic_pre_tax": 0.15610859728506787
+  },
+  "flags": [
+    "Proxy leverage covenant (reported basis, incl. leases) breached on a revenue fall of 7% or less (median).",
+    "25% of simulated paths breach 3.0x ND/EBITDA (reported) within 2 years without a management response.",
+    "Floating-rate share not disclosed; 50% assumed."
+  ],
+  "inputs": null,
+  "breakevens": [
+    {
+      "threshold": "EBIT = 0",
+      "rates": "base",
+      "p10": 0.083,
+      "p50": 0.211,
+      "p90": "inf"
+    },
+    {
+      "threshold": "EBIT = 0",
+      "rates": "+200bp",
+      "p10": 0.083,
+      "p50": 0.211,
+      "p90": "inf"
+    },
+    {
+      "threshold": "Interest cover = 1.0x",
+      "rates": "base",
+      "p10": 0.061,
+      "p50": 0.151,
+      "p90": "inf"
+    },
+    {
+      "threshold": "Interest cover = 1.0x",
+      "rates": "+200bp",
+      "p10": 0.05990000000000003,
+      "p50": 0.147,
+      "p90": "inf"
+    },
+    {
+      "threshold": "Interest cover = 3.0x (proxy, reported)",
+      "rates": "base",
+      "p10": 0.017,
+      "p50": 0.04,
+      "p90": 0.8680999999999999
+    },
+    {
+      "threshold": "Interest cover = 3.0x (proxy, reported)",
+      "rates": "+200bp",
+      "p10": 0.013000000000000001,
+      "p50": 0.03,
+      "p90": 0.8550999999999999
+    },
+    {
+      "threshold": "Net debt incl. leases / EBITDA = 3.0x (proxy, reported)",
+      "rates": "base",
+      "p10": 0.029,
+      "p50": 0.07100000000000001,
+      "p90": 0.905
+    },
+    {
+      "threshold": "Net debt incl. leases / EBITDA = 3.0x (proxy, reported)",
+      "rates": "+200bp",
+      "p10": 0.029,
+      "p50": 0.07100000000000001,
+      "p90": 0.905
+    },
+    {
+      "threshold": "Interest cover excl. leases = 3.0x (proxy, bank basis)",
+      "rates": "base",
+      "p10": 0.048,
+      "p50": 0.117,
+      "p90": 0.9470000000000001
+    },
+    {
+      "threshold": "Interest cover excl. leases = 3.0x (proxy, bank basis)",
+      "rates": "+200bp",
+      "p10": 0.044,
+      "p50": 0.107,
+      "p90": 0.9390000000000001
+    },
+    {
+      "threshold": "Net debt excl. leases / EBITDAaL = 3.0x (proxy, bank basis)",
+      "rates": "base",
+      "p10": 0.08,
+      "p50": 0.202,
+      "p90": "inf"
+    },
+    {
+      "threshold": "Net debt excl. leases / EBITDAaL = 3.0x (proxy, bank basis)",
+      "rates": "+200bp",
+      "p10": 0.08,
+      "p50": 0.202,
+      "p90": "inf"
+    }
+  ],
+  "stress": [
+    {
+      "scenario": "0%",
+      "revenue_shock": 0.0,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": 3105.0,
+      "ebit_change": 0.0,
+      "ebitda": 6089.0,
+      "nd_ebitda": 2.460174084414518,
+      "icr": 3.7454764776839564,
+      "nd_ebitdaal": 0.8713436385255648,
+      "icr_bank": 10.366255144032921,
+      "breach_nd": false,
+      "breach_nd_bank": false,
+      "breach_icr": false,
+      "breach_icr_bank": false
+    },
+    {
+      "scenario": "-5%",
+      "revenue_shock": -0.05,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": 2319.7055598017905,
+      "ebit_change": -0.25291286318782913,
+      "ebitda": 5303.7055598017905,
+      "nd_ebitda": 2.8244403523335544,
+      "icr": 2.798197297710242,
+      "nd_ebitdaal": 1.0714372731587947,
+      "icr_bank": 7.1345907810773275,
+      "breach_nd": false,
+      "breach_nd_bank": false,
+      "breach_icr": true,
+      "breach_icr_bank": false
+    },
+    {
+      "scenario": "-10%",
+      "revenue_shock": -0.1,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": 1562.18897239551,
+      "ebit_change": -0.49687955800466665,
+      "ebitda": 4546.18897239551,
+      "nd_ebitda": 3.2950676029876145,
+      "icr": 1.8844257809354765,
+      "nd_ebitdaal": 1.37631101247596,
+      "icr_bank": 4.017238569528848,
+      "breach_nd": true,
+      "breach_nd_bank": false,
+      "breach_icr": true,
+      "breach_icr_bank": false
+    },
+    {
+      "scenario": "-15%",
+      "revenue_shock": -0.15,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": 834.2950860077544,
+      "ebit_change": -0.7313059304322852,
+      "ebitda": 3818.2950860077544,
+      "nd_ebitda": 3.923216949599997,
+      "icr": 1.0063873172590525,
+      "nd_ebitdaal": 1.894230113339238,
+      "icr_bank": 1.0217904773981663,
+      "breach_nd": true,
+      "breach_nd_bank": false,
+      "breach_icr": true,
+      "breach_icr_bank": true
+    },
+    {
+      "scenario": "-20%",
+      "revenue_shock": -0.2,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": 138.10789450363518,
+      "ebit_change": -0.9555208069231449,
+      "ebitda": 3122.107894503635,
+      "nd_ebitda": 4.798040460540067,
+      "icr": 0.166595771415724,
+      "nd_ebitdaal": 2.959354363432857,
+      "icr_bank": -1.8431773888739293,
+      "breach_nd": true,
+      "breach_nd_bank": false,
+      "breach_icr": true,
+      "breach_icr_bank": true
+    },
+    {
+      "scenario": "-30%",
+      "revenue_shock": -0.3,
+      "input_shock": 0.0,
+      "pass_through": 0.0,
+      "ebit": -1149.3129109156434,
+      "ebit_change": -1.370149085641109,
+      "ebitda": 1834.6870890843566,
+      "nd_ebitda": 8.164880043646091,
+      "icr": -1.3863846935049982,
+      "nd_ebitdaal": "inf",
+      "icr_bank": -7.141205394714582,
+      "breach_nd": true,
+      "breach_nd_bank": true,
+      "breach_icr": true,
+      "breach_icr_bank": true
+    }
+  ],
+  "simulation": {
+    "no_response": {
+      "probabilities": {
+        "ebit_negative": 0.0005,
+        "nd_ebitda_breach": 0.25125,
+        "icr_breach": 0.257,
+        "nd_ebitdaal_breach": 0.0025,
+        "icr_bank_breach": 0.025,
+        "net_debt_rises": 1.0
+      },
+      "quantiles": [
+        {
+          "horizon": "+1y",
+          "variable": "revenue",
+          "p10": 72755.50636023674,
+          "p50": 74316.59685960246,
+          "p90": 76434.67186065989
+        },
+        {
+          "horizon": "+1y",
+          "variable": "ebit",
+          "p10": 2498.802864981935,
+          "p50": 3236.5668442800306,
+          "p90": 3995.514816563335
+        },
+        {
+          "horizon": "+1y",
+          "variable": "ebitda",
+          "p10": 5482.802864981934,
+          "p50": 6220.566844280031,
+          "p90": 6979.5148165633345
+        },
+        {
+          "horizon": "+1y",
+          "variable": "net_debt",
+          "p10": 15907.66748256627,
+          "p50": 15954.466954490945,
+          "p90": 16024.223169970523
+        },
+        {
+          "horizon": "+1y",
+          "variable": "nd_ebitda",
+          "p10": 2.286181960355327,
+          "p50": 2.565373035926723,
+          "p90": 2.9103574273343233
+        },
+        {
+          "horizon": "+1y",
+          "variable": "icr",
+          "p10": 3.0142374728370744,
+          "p50": 3.904181959324524,
+          "p90": 4.819680116481707
+        },
+        {
+          "horizon": "+1y",
+          "variable": "nd_ebitdaal",
+          "p10": 0.9102036947047321,
+          "p50": 1.0709764078577328,
+          "p90": 1.2925916864337972
+        },
+        {
+          "horizon": "+1y",
+          "variable": "icr_bank",
+          "p10": 7.871616728320719,
+          "p50": 10.907682486749097,
+          "p90": 14.03092517104253
+        },
+        {
+          "horizon": "+2y",
+          "variable": "revenue",
+          "p10": 74214.42284755962,
+          "p50": 76860.97463215857,
+          "p90": 79402.3496940782
+        },
+        {
+          "horizon": "+2y",
+          "variable": "ebit",
+          "p10": 2154.111853938682,
+          "p50": 3291.78362641282,
+          "p90": 4419.07049299161
+        },
+        {
+          "horizon": "+2y",
+          "variable": "ebitda",
+          "p10": 5138.1118539386825,
+          "p50": 6275.78362641282,
+          "p90": 7403.07049299161
+        },
+        {
+          "horizon": "+2y",
+          "variable": "net_debt",
+          "p10": 16915.46936798121,
+          "p50": 17023.169774759073,
+          "p90": 17180.5300536948
+        },
+        {
+          "horizon": "+2y",
+          "variable": "nd_ebitda",
+          "p10": 2.2979929862760535,
+          "p50": 2.7143899845732182,
+          "p90": 3.317440503162575
+        },
+        {
+          "horizon": "+2y",
+          "variable": "icr",
+          "p10": 2.414548839880624,
+          "p50": 3.682548458059748,
+          "p90": 4.951167248862642
+        },
+        {
+          "horizon": "+2y",
+          "variable": "nd_ebitdaal",
+          "p10": 1.0327059705070523,
+          "p50": 1.3038063625711214,
+          "p90": 1.7581189365186742
+        },
+        {
+          "horizon": "+2y",
+          "variable": "icr_bank",
+          "p10": 5.112096544472608,
+          "p50": 8.804475504489961,
+          "p90": 12.507070745636572
+        }
+      ]
+    },
+    "with_response": {
+      "probabilities": {
+        "ebit_negative": 0.0005,
+        "nd_ebitda_breach": 0.25125,
+        "icr_breach": 0.257,
+        "nd_ebitdaal_breach": 0.00175,
+        "icr_bank_breach": 0.024,
+        "net_debt_rises": 1.0
+      },
+      "quantiles": [
+        {
+          "horizon": "+1y",
+          "variable": "revenue",
+          "p10": 72755.50636023674,
+          "p50": 74316.59685960246,
+          "p90": 76434.67186065989
+        },
+        {
+          "horizon": "+1y",
+          "variable": "ebit",
+          "p10": 2498.802864981935,
+          "p50": 3236.5668442800306,
+          "p90": 3995.514816563335
+        },
+        {
+          "horizon": "+1y",
+          "variable": "ebitda",
+          "p10": 5482.802864981934,
+          "p50": 6220.566844280031,
+          "p90": 6979.5148165633345
+        },
+        {
+          "horizon": "+1y",
+          "variable": "net_debt",
+          "p10": 15905.297123193495,
+          "p50": 15953.387503087293,
+          "p90": 16023.584611072116
+        },
+        {
+          "horizon": "+1y",
+          "variable": "nd_ebitda",
+          "p10": 2.286181960355327,
+          "p50": 2.565373035926723,
+          "p90": 2.9103574273343233
+        },
+        {
+          "horizon": "+1y",
+          "variable": "icr",
+          "p10": 3.0142374728370744,
+          "p50": 3.904181959324524,
+          "p90": 4.819680116481707
+        },
+        {
+          "horizon": "+1y",
+          "variable": "nd_ebitdaal",
+          "p10": 0.9102036947047321,
+          "p50": 1.0709764078577328,
+          "p90": 1.2866923466112412
+        },
+        {
+          "horizon": "+1y",
+          "variable": "icr_bank",
+          "p10": 7.871616728320719,
+          "p50": 10.907682486749097,
+          "p90": 14.03092517104253
+        },
+        {
+          "horizon": "+2y",
+          "variable": "revenue",
+          "p10": 74214.42284755962,
+          "p50": 76860.97463215857,
+          "p90": 79402.3496940782
+        },
+        {
+          "horizon": "+2y",
+          "variable": "ebit",
+          "p10": 2154.111853938682,
+          "p50": 3291.78362641282,
+          "p90": 4419.07049299161
+        },
+        {
+          "horizon": "+2y",
+          "variable": "ebitda",
+          "p10": 5138.1118539386825,
+          "p50": 6275.78362641282,
+          "p90": 7403.07049299161
+        },
+        {
+          "horizon": "+2y",
+          "variable": "net_debt",
+          "p10": 16469.773907153103,
+          "p50": 16981.15786148201,
+          "p90": 17174.689197757478
+        },
+        {
+          "horizon": "+2y",
+          "variable": "nd_ebitda",
+          "p10": 2.2979929862760535,
+          "p50": 2.713921521053329,
+          "p90": 3.179077015350098
+        },
+        {
+          "horizon": "+2y",
+          "variable": "icr",
+          "p10": 2.4163197840057755,
+          "p50": 3.6830761273438783,
+          "p90": 4.951167248862642
+        },
+        {
+          "horizon": "+2y",
+          "variable": "nd_ebitdaal",
+          "p10": 1.0327059705070523,
+          "p50": 1.3035905989733272,
+          "p90": 1.6112410687461878
+        },
+        {
+          "horizon": "+2y",
+          "variable": "icr_bank",
+          "p10": 5.158346351150594,
+          "p50": 8.813851180553478,
+          "p90": 12.507070745636572
+        }
+      ]
+    }
+  }
+}
