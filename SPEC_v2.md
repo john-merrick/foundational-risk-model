@@ -122,3 +122,12 @@ pages ≈ US$100, fair-value field ≈ US$25), tracked in the extraction logs.
   47 rows) — all identified in the extraction audit. Each annual report counts once per metric and basis (its
   tightest threshold). Class defaults derived and frozen in `data/universe/covenant_defaults.csv` (11 class × metric
   defaults; utility has too few disclosures and uses the v1 generic thresholds).
+- 2026-12-23 (post-hoc, after reviewing v2 label shares; user decision): (a) criterion 5 is **failing on labels
+  alone** under the frozen rules — infrastructure/utility stress share 34.2% vs v1 44.6% (ratio 0.77 > 0.50). The
+  infrastructure leverage default (4.8x) rests on one company's disclosures (Chorus) yet meets the frozen
+  "≥5 disclosures" rule; APA, TCL and DBI operate at 6–8x by design. The frozen rules are **kept unchanged**;
+  criterion 5 will be reported as failed and infrastructure covenant treatment is deferred to v3. (b) ALX (Atlas
+  Arteria) is exempt from ratio tests (events only; `data/universe/ratio_exclusions.csv`) because it equity-accounts
+  its toll roads and its statutory EBITDA/interest ratios are not meaningful — a logged accounting limitation.
+  With the ALX exemption applied: infrastructure/utility FY stress share 29.7% vs v1 44.6% (ratio 0.67) — criterion
+  5 still fails on labels.

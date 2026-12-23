@@ -35,6 +35,10 @@ BASIS_COLUMN = {
 REIT_COVER = "ebitda_interest_ex_fv"
 DIRECTION = {"interest_cover": "min", "leverage": "max", "gearing": "max"}  # threshold is a floor / ceiling
 GENERIC = {"interest_cover": ("ebitda_interest", 1.5), "leverage": ("nd_ebitda", 4.0), "gearing": ("gearing", 0.45)}
+# v1 generic tests by class (SPEC_v2 §4.2 fallback): non-REITs had cover + leverage, REITs gearing only (their v1
+# cover test was removed; v2 REIT cover comes from disclosures/defaults, measured ex fair value).
+GENERIC_METRICS = {"reit": ("gearing",)}
+GENERIC_METRICS_DEFAULT = ("interest_cover", "leverage")
 
 
 def normalise_threshold(metric: str, threshold: float) -> float:
@@ -74,6 +78,15 @@ def load_defaults(root: Path = ROOT) -> pd.DataFrame:
     return pd.read_csv(p) if p.exists() else pd.DataFrame(columns=["covenant_class", "metric", "basis", "threshold"])
 
 
+def load_ratio_exclusions(root: Path = ROOT) -> frozenset[str]:
+    """Companies whose statutory ratios do not measure covenant capacity (`data/universe/ratio_exclusions.csv`)."""
+    p = root / "data/universe/ratio_exclusions.csv"
+    return frozenset(pd.read_csv(p, dtype={"ticker": str})["ticker"]) if p.exists() else frozenset()
+
+
+RATIO_EXCLUDED = load_ratio_exclusions()
+
+
 def tests_for(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFrame) -> pd.DataFrame:
     """Long table of applicable tests: one row per (frame index, metric) with ratio column, threshold, source."""
     rows = []
@@ -81,7 +94,7 @@ def tests_for(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFr
     dflt = {(r.covenant_class, r.metric): (r.basis, float(r.threshold)) for r in defaults.itertuples()}
     avail = pd.to_datetime(frames["available_date"])
     for i, co, cls, grp, av in zip(frames.index, frames["company"], frames["covenant_class"], frames["group"], avail):
-        if grp in ("bank", "insurer", "divfin"):
+        if grp in ("bank", "insurer", "divfin") or co in RATIO_EXCLUDED:
             continue
         own = {}
         g = cov_by.get(co)
@@ -98,7 +111,7 @@ def tests_for(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFr
             elif (cls, m) in dflt:
                 basis, thr = dflt[(cls, m)]
                 rows.append((i, m, ratio_column(m, basis, cls), thr, "class_default"))
-            elif m != "gearing" or cls == "reit":  # v1 generic: cover and leverage for all, gearing for REITs
+            elif m in GENERIC_METRICS.get(cls, GENERIC_METRICS_DEFAULT):
                 col, thr = GENERIC[m]
                 rows.append((i, m, ratio_column(m, None, cls) if m == "interest_cover" else col, thr, "generic"))
     return pd.DataFrame(rows, columns=["frame", "metric", "column", "threshold", "source"])
@@ -122,6 +135,7 @@ def rule_flags(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataF
             out.at[f, f"cov_{m}"] = bool(b)
     nonfin_like = ~frames["group"].isin(("bank", "insurer", "divfin"))
     out["ebitda_nonpositive"] = (nonfin_like & frames["covenant_class"].ne("reit") & has_debt
+                                 & ~frames["company"].isin(RATIO_EXCLUDED)
                                  & (frames["ebitda_margin"] <= 0).fillna(False))
     fin = v1.rule_flags(frames.assign(group=frames["group"].where(~nonfin_like, "_none")), prev)
     out["loss"] = fin["loss"]

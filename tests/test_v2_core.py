@@ -49,9 +49,10 @@ def test_company_covenant_overrides_default_point_in_time():
 def test_reit_cover_ex_fair_value_and_net_cash():
     f = pd.DataFrame([_frame(covenant_class="reit", group="reit", ebitda_interest=5.0, ebitda_interest_ex_fv=1.2),
                       _frame(ebitda_interest=0.5, has_net_debt=0.0)])
-    flags = E.rule_flags(f, E.load_covenants().iloc[0:0], pd.DataFrame(
-        columns=["covenant_class", "metric", "basis", "threshold"]))
-    assert flags.loc[0, "cov_interest_cover"]  # 1.2x ex-revaluations < generic 1.5x
+    dflt = pd.DataFrame({"covenant_class": ["reit"], "metric": ["interest_cover"], "basis": ["ebitda_interest"],
+                         "threshold": [2.0]})
+    flags = E.rule_flags(f, E.load_covenants().iloc[0:0], dflt)
+    assert flags.loc[0, "cov_interest_cover"]  # 1.2x ex-revaluations < REIT class default 2.0x (5.0x incl. FV)
     assert not flags.loc[1, "cov_interest_cover"]  # net cash: cover test does not bite
 
 
@@ -86,3 +87,18 @@ def test_class_defaults_median_of_most_common_basis():
     r = d.iloc[0]
     assert (r.covenant_class, r.metric, r.basis, r.n_disclosures) == ("infrastructure", "leverage", "net_debt_ebitda", 6)
     assert r.threshold == round(pd.Series([2.5, 3.5, 4.0, 4.5, 5.0, 5.5]).median(), 1)
+
+
+def test_reit_generic_has_no_leverage_test():
+    empty = pd.DataFrame(columns=["covenant_class", "metric", "basis", "threshold"])
+    f = pd.DataFrame([_frame(covenant_class="reit", group="reit", nd_ebitda=9.0, gearing=0.3)])
+    t = E.tests_for(f, E.load_covenants().iloc[0:0], empty)
+    assert set(t["metric"]) == {"gearing"}
+
+
+def test_ratio_excluded_company_has_events_only():
+    empty = pd.DataFrame(columns=["covenant_class", "metric", "basis", "threshold"])
+    f = pd.DataFrame([_frame(company="ALX", covenant_class="infrastructure", nd_ebitda=13.0, ebitda_margin=-0.1,
+                             ebitda_interest=-0.02)])
+    flags = E.rule_flags(f, E.load_covenants().iloc[0:0], empty)
+    assert not flags.any(axis=1).iloc[0]
