@@ -1,0 +1,962 @@
+{
+ "n_cutoffs": 24,
+ "n_origins": 4186,
+ "n_evaluable": 3522,
+ "onsets": 641,
+ "base_rate": 0.18199886428165815,
+ "base_brier": 0.14887527768184472,
+ "metrics": [
+  {
+   "scorer": "model",
+   "n": 3522,
+   "onsets": 641,
+   "auc": 0.6377463081862392,
+   "auc_within_cutoff": 0.683080089045351,
+   "top_decile_capture": 0.2059282371294852,
+   "brier": 0.14746166982637154,
+   "mean_predicted": 0.1851800085803758
+  },
+  {
+   "scorer": "model_raw",
+   "n": 3522,
+   "onsets": 641,
+   "auc": 0.6756331898538003,
+   "auc_within_cutoff": 0.683080089045351,
+   "top_decile_capture": 0.2059282371294852,
+   "brier": 0.14978212606473595,
+   "mean_predicted": 0.19994207836456557
+  },
+  {
+   "scorer": "scorecard",
+   "n": 3522,
+   "onsets": 641,
+   "auc": 0.6554834216971595,
+   "auc_within_cutoff": 0.6595956719817767,
+   "top_decile_capture": 0.187207488299532,
+   "brier": 0.14430276771346756,
+   "mean_predicted": 0.19139632625337274
+  },
+  {
+   "scorer": "leverage_rank",
+   "n": 3383,
+   "onsets": 620,
+   "auc": 0.5173093762039859,
+   "auc_within_cutoff": 0.5164958360025624,
+   "top_decile_capture": 0.037096774193548385
+  },
+  {
+   "scorer": "altman_z2",
+   "n": 2275,
+   "onsets": 446,
+   "auc": 0.6277916575746506,
+   "auc_within_cutoff": 0.6250513588073018,
+   "top_decile_capture": 0.16591928251121077
+  }
+ ],
+ "bootstrap": [
+  {
+   "a": "model_p_2y",
+   "b": "scorecard_2y",
+   "n": 3522,
+   "diff": -0.018,
+   "ci95": [
+    -0.067,
+    0.034
+   ],
+   "share_positive": 0.255
+  },
+  {
+   "a": "model_p_2y",
+   "b": "leverage_rank",
+   "n": 3383,
+   "diff": 0.114,
+   "ci95": [
+    0.058,
+    0.175
+   ],
+   "share_positive": 1.0
+  },
+  {
+   "a": "model_p_2y",
+   "b": "altman_z2",
+   "n": 2275,
+   "diff": 0.032,
+   "ci95": [
+    -0.027,
+    0.095
+   ],
+   "share_positive": 0.86
+  }
+ ],
+ "criteria": {
+  "1_brier": {
+   "model": 0.14746166982637154,
+   "base": 0.14887527768184472,
+   "scorecard": 0.14430276771346756,
+   "passed": false
+  },
+  "2_auc": {
+   "model": 0.6377463081862392,
+   "scorecard": 0.6554834216971595,
+   "diff": -0.018,
+   "ci95": [
+    -0.067,
+    0.034
+   ],
+   "passed": false
+  },
+  "3_intervals": {
+   "cov80": 0.7820123801432213,
+   "cov95": 0.9353076829712343,
+   "n": 16478,
+   "passed": true
+  },
+  "4_severe": {
+   "eligible": 4,
+   "top_fifth": 1,
+   "passed": false
+  },
+  "5_infra": {
+   "v1_share": 0.44594594594594594,
+   "v2_share": 0.2972972972972973,
+   "ratio": 0.6666666666666667,
+   "passed": false
+  }
+ },
+ "passed": false,
+ "cases": [
+  {
+   "company": "OCV",
+   "event_date": "2008-09-15",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "AFG",
+   "event_date": "2008-11-04",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "ABS",
+   "event_date": "2008-11-06",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "BNB",
+   "event_date": "2009-03-13",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "TIM",
+   "event_date": "2009-04-23",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "GTP",
+   "event_date": "2009-05-18",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "CNP",
+   "event_date": "2011-11-22",
+   "event_type": "creditor_scheme",
+   "scored": false
+  },
+  {
+   "company": "KZL",
+   "event_date": "2012-04-30",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "HST",
+   "event_date": "2012-05-28",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "GNS",
+   "event_date": "2012-09-25",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "BBG",
+   "event_date": "2013-09-19",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2013-04-30",
+   "period": "H1",
+   "in_stress": false,
+   "p2y": 0.05426061423382523,
+   "covenant_class": "corporate",
+   "rank": 86,
+   "n": 119,
+   "rank_pct": 0.726890756302521,
+   "top_fifth": false
+  },
+  {
+   "company": "MBN",
+   "event_date": "2014-02-26",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2013-10-31",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.5701607798318409,
+   "covenant_class": "resources"
+  },
+  {
+   "company": "DML",
+   "event_date": "2015-02-27",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2014-10-31",
+   "period": "FY",
+   "in_stress": true,
+   "p2y": 0.7957366730834248,
+   "covenant_class": "resources"
+  },
+  {
+   "company": "DSH",
+   "event_date": "2016-01-05",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2015-10-31",
+   "period": "FY",
+   "in_stress": false,
+   "p2y": 0.22726141212271536,
+   "covenant_class": "corporate",
+   "rank": 92,
+   "n": 130,
+   "rank_pct": 0.7076923076923077,
+   "top_fifth": false
+  },
+  {
+   "company": "ARI",
+   "event_date": "2016-04-07",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2015-10-31",
+   "period": "FY",
+   "in_stress": true,
+   "p2y": 0.3682902023815742,
+   "covenant_class": "resources"
+  },
+  {
+   "company": "AGO",
+   "event_date": "2016-04-22",
+   "event_type": "creditor_scheme",
+   "scored": true,
+   "cutoff": "2015-10-31",
+   "period": "FY",
+   "in_stress": true,
+   "p2y": 0.28720249585375957,
+   "covenant_class": "resources"
+  },
+  {
+   "company": "EHL",
+   "event_date": "2016-09-23",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2016-04-30",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.29310889559554115,
+   "covenant_class": "corporate"
+  },
+  {
+   "company": "BLY",
+   "event_date": "2017-04-03",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2016-10-31",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.33328446673595086,
+   "covenant_class": "corporate"
+  },
+  {
+   "company": "TEN",
+   "event_date": "2017-06-14",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2017-04-30",
+   "period": "H1",
+   "in_stress": false,
+   "p2y": 0.26935007960054713,
+   "covenant_class": "corporate",
+   "rank": 4,
+   "n": 147,
+   "rank_pct": 0.030612244897959183,
+   "top_fifth": true
+  },
+  {
+   "company": "SGH_6353",
+   "event_date": "2017-06-29",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2017-04-30",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.42674476505020664,
+   "covenant_class": "corporate"
+  },
+  {
+   "company": "PDN",
+   "event_date": "2017-07-03",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2017-04-30",
+   "period": "FY",
+   "in_stress": true,
+   "p2y": 0.3849298949558212,
+   "covenant_class": "resources"
+  },
+  {
+   "company": "QIN",
+   "event_date": "2018-01-22",
+   "event_type": "administration",
+   "scored": false
+  },
+  {
+   "company": "RCR",
+   "event_date": "2018-11-22",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2018-10-31",
+   "period": "FY",
+   "in_stress": false,
+   "p2y": 0.17245189767941202,
+   "covenant_class": "corporate",
+   "rank": 74,
+   "n": 151,
+   "rank_pct": 0.4900662251655629,
+   "top_fifth": false
+  },
+  {
+   "company": "RFG",
+   "event_date": "2019-10-11",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2019-04-30",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.3822400866916474,
+   "covenant_class": "corporate"
+  },
+  {
+   "company": "VAH",
+   "event_date": "2020-04-21",
+   "event_type": "administration",
+   "scored": true,
+   "cutoff": "2019-10-31",
+   "period": "FY",
+   "in_stress": true,
+   "p2y": 0.3841182942605875,
+   "covenant_class": "corporate"
+  },
+  {
+   "company": "SDA",
+   "event_date": "2020-04-23",
+   "event_type": "recapitalisation",
+   "scored": true,
+   "cutoff": "2019-10-31",
+   "period": "H1",
+   "in_stress": true,
+   "p2y": 0.5428070849779079,
+   "covenant_class": "corporate"
+  }
+ ],
+ "by_period": [
+  {
+   "key": "FY",
+   "n": 1783,
+   "onsets": 320,
+   "rate": 0.17947279865395402,
+   "mean_model": 0.18763340400955783,
+   "auc_model": 0.6436015464798359,
+   "auc_scorecard": 0.6521210697197539,
+   "brier_model": 0.1457265337273768,
+   "brier_scorecard": 0.14398382289464903
+  },
+  {
+   "key": "H1",
+   "n": 1739,
+   "onsets": 321,
+   "rate": 0.18458884416331225,
+   "mean_model": 0.1826645375911685,
+   "auc_model": 0.6321197421668007,
+   "auc_scorecard": 0.6593816045590956,
+   "brier_model": 0.14924070816133855,
+   "brier_scorecard": 0.14462978244144542
+  }
+ ],
+ "by_class": [
+  {
+   "key": "corporate",
+   "n": 1547,
+   "onsets": 317,
+   "rate": 0.20491273432449902,
+   "mean_model": 0.186651793745973,
+   "auc_model": 0.6949001051524711,
+   "auc_scorecard": 0.7245800312892718,
+   "brier_model": 0.1579622776332754,
+   "brier_scorecard": 0.15096501403205165
+  },
+  {
+   "key": "financial",
+   "n": 697,
+   "onsets": 85,
+   "rate": 0.12195121951219512,
+   "mean_model": 0.20070708534505774,
+   "auc_model": 0.6068723567858516,
+   "auc_scorecard": 0.5785274894271434,
+   "brier_model": 0.11769817164089233,
+   "brier_scorecard": 0.10768011821771707
+  },
+  {
+   "key": "infrastructure",
+   "n": 121,
+   "onsets": 39,
+   "rate": 0.32231404958677684,
+   "mean_model": 0.2361595573209861,
+   "auc_model": 0.7090368980612883,
+   "auc_scorecard": 0.35522201375859913,
+   "brier_model": 0.21035877024442157,
+   "brier_scorecard": 0.2521892086778391
+  },
+  {
+   "key": "reit",
+   "n": 301,
+   "onsets": 33,
+   "rate": 0.10963455149501661,
+   "mean_model": 0.10266497237280771,
+   "auc_model": 0.3715513342379014,
+   "auc_scorecard": 0.4393939393939394,
+   "brier_model": 0.10399854653671377,
+   "brier_scorecard": 0.11129805535079411
+  },
+  {
+   "key": "resources",
+   "n": 747,
+   "onsets": 137,
+   "rate": 0.18340026773761714,
+   "mean_model": 0.19314434811695688,
+   "auc_model": 0.5626061983965538,
+   "auc_scorecard": 0.6033265525906426,
+   "brier_model": 0.15194752228134734,
+   "brier_scorecard": 0.15290481939728448
+  },
+  {
+   "key": "utility",
+   "n": 109,
+   "onsets": 30,
+   "rate": 0.27522935779816515,
+   "mean_model": 0.18169298757923855,
+   "auc_model": 0.5772151898734177,
+   "auc_scorecard": 0.5818565400843881,
+   "brier_model": 0.2082106343560482,
+   "brier_scorecard": 0.19635706221211977
+  }
+ ],
+ "by_year": [
+  {
+   "key": "2013",
+   "n": 242,
+   "onsets": 48,
+   "rate": 0.19834710743801653,
+   "mean_model": 0.19196137584485906,
+   "auc_model": 0.524645618556701,
+   "auc_scorecard": 0.5912800687285223,
+   "brier_model": 0.19101690864687182,
+   "brier_scorecard": 0.15684900260424178
+  },
+  {
+   "key": "2014",
+   "n": 248,
+   "onsets": 51,
+   "rate": 0.2056451612903226,
+   "mean_model": 0.1887101871951026,
+   "auc_model": 0.5882850602169802,
+   "auc_scorecard": 0.6198865332935205,
+   "brier_model": 0.19760747891453115,
+   "brier_scorecard": 0.15556694351872585
+  },
+  {
+   "key": "2015",
+   "n": 258,
+   "onsets": 51,
+   "rate": 0.19767441860465115,
+   "mean_model": 0.21159819494560206,
+   "auc_model": 0.5974235104669887,
+   "auc_scorecard": 0.6639196741498532,
+   "brier_model": 0.1615767894430429,
+   "brier_scorecard": 0.14873816772603768
+  },
+  {
+   "key": "2016",
+   "n": 260,
+   "onsets": 36,
+   "rate": 0.13846153846153847,
+   "mean_model": 0.21831645698277843,
+   "auc_model": 0.6662946428571429,
+   "auc_scorecard": 0.6702628968253969,
+   "brier_model": 0.12318985044475461,
+   "brier_scorecard": 0.12106193023476824
+  },
+  {
+   "key": "2017",
+   "n": 290,
+   "onsets": 43,
+   "rate": 0.1482758620689655,
+   "mean_model": 0.20665240203819638,
+   "auc_model": 0.719000094153093,
+   "auc_scorecard": 0.6473025138875812,
+   "brier_model": 0.12433658963573925,
+   "brier_scorecard": 0.1223081744773865
+  },
+  {
+   "key": "2018",
+   "n": 295,
+   "onsets": 56,
+   "rate": 0.18983050847457628,
+   "mean_model": 0.1846054734017031,
+   "auc_model": 0.697511954572624,
+   "auc_scorecard": 0.6827555289898386,
+   "brier_model": 0.1461317582961286,
+   "brier_scorecard": 0.14654738240969617
+  },
+  {
+   "key": "2019",
+   "n": 300,
+   "onsets": 73,
+   "rate": 0.24333333333333335,
+   "mean_model": 0.16912432254425178,
+   "auc_model": 0.7264498219781546,
+   "auc_scorecard": 0.707440709673526,
+   "brier_model": 0.17696367586032122,
+   "brier_scorecard": 0.18469151006536927
+  },
+  {
+   "key": "2020",
+   "n": 299,
+   "onsets": 57,
+   "rate": 0.19063545150501673,
+   "mean_model": 0.16937467651451968,
+   "auc_model": 0.7377120487168334,
+   "auc_scorecard": 0.7103813252138611,
+   "brier_model": 0.14234629212968175,
+   "brier_scorecard": 0.1499031636025249
+  },
+  {
+   "key": "2021",
+   "n": 321,
+   "onsets": 51,
+   "rate": 0.1588785046728972,
+   "mean_model": 0.17971457554840942,
+   "auc_model": 0.7736383442265795,
+   "auc_scorecard": 0.7335511982570806,
+   "brier_model": 0.12088732549819882,
+   "brier_scorecard": 0.12485355429644418
+  },
+  {
+   "key": "2022",
+   "n": 343,
+   "onsets": 63,
+   "rate": 0.1836734693877551,
+   "mean_model": 0.1792366845906865,
+   "auc_model": 0.6767857142857143,
+   "auc_scorecard": 0.6162698412698413,
+   "brier_model": 0.1401454111451232,
+   "brier_scorecard": 0.15170045516570335
+  },
+  {
+   "key": "2023",
+   "n": 336,
+   "onsets": 63,
+   "rate": 0.1875,
+   "mean_model": 0.169584964788783,
+   "auc_model": 0.6381475667189953,
+   "auc_scorecard": 0.6167800453514739,
+   "brier_model": 0.1473715455196874,
+   "brier_scorecard": 0.147530633395359
+  },
+  {
+   "key": "2024",
+   "n": 330,
+   "onsets": 49,
+   "rate": 0.1484848484848485,
+   "mean_model": 0.16872530821024945,
+   "auc_model": 0.7010313022005955,
+   "auc_scorecard": 0.6420219333284916,
+   "brier_model": 0.118795185073591,
+   "brier_scorecard": 0.1249540936718218
+  }
+ ],
+ "calibration": [
+  {
+   "scorer": "model",
+   "bin": 0,
+   "pred": 0.05566520025223153,
+   "obs": 0.14730878186968838,
+   "n": 353
+  },
+  {
+   "scorer": "model",
+   "bin": 1,
+   "pred": 0.09738342996418337,
+   "obs": 0.09659090909090909,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 2,
+   "pred": 0.1214142211955306,
+   "obs": 0.07102272727272728,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 3,
+   "pred": 0.14491458069099758,
+   "obs": 0.125,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 4,
+   "pred": 0.16670043776511942,
+   "obs": 0.14488636363636365,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 5,
+   "pred": 0.18802362553631397,
+   "obs": 0.17329545454545456,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 6,
+   "pred": 0.20773508674326455,
+   "obs": 0.19318181818181818,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 7,
+   "pred": 0.22839626548190092,
+   "obs": 0.2585227272727273,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 8,
+   "pred": 0.2536900424021833,
+   "obs": 0.2840909090909091,
+   "n": 352
+  },
+  {
+   "scorer": "model",
+   "bin": 9,
+   "pred": 0.38766988025117327,
+   "obs": 0.32577903682719545,
+   "n": 353
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 0,
+   "pred": 0.026912181303116147,
+   "obs": 0.09631728045325778,
+   "n": 353
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 1,
+   "pred": 0.04567045454545455,
+   "obs": 0.07102272727272728,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 2,
+   "pred": 0.06730681818181818,
+   "obs": 0.07386363636363637,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 3,
+   "pred": 0.09255681818181817,
+   "obs": 0.10795454545454546,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 4,
+   "pred": 0.12335795454545453,
+   "obs": 0.13352272727272727,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 5,
+   "pred": 0.1623465909090909,
+   "obs": 0.20454545454545456,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 6,
+   "pred": 0.21483522727272727,
+   "obs": 0.23011363636363635,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 7,
+   "pred": 0.2847613636363637,
+   "obs": 0.2727272727272727,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 8,
+   "pred": 0.38826704545454543,
+   "obs": 0.29261363636363635,
+   "n": 352
+  },
+  {
+   "scorer": "model_raw",
+   "bin": 9,
+   "pred": 0.5927818696883853,
+   "obs": 0.3371104815864023,
+   "n": 353
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 0,
+   "pred": 0.06065942627471133,
+   "obs": 0.07932011331444759,
+   "n": 353
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 1,
+   "pred": 0.11154372380901735,
+   "obs": 0.10795454545454546,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 2,
+   "pred": 0.13496879463782704,
+   "obs": 0.11079545454545454,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 3,
+   "pred": 0.1523089319771121,
+   "obs": 0.09943181818181818,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 4,
+   "pred": 0.17129784245724802,
+   "obs": 0.15056818181818182,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 5,
+   "pred": 0.19319725877093125,
+   "obs": 0.19318181818181818,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 6,
+   "pred": 0.21175647600447564,
+   "obs": 0.2215909090909091,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 7,
+   "pred": 0.2318451254269422,
+   "obs": 0.21022727272727273,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 8,
+   "pred": 0.2637550493666581,
+   "obs": 0.3125,
+   "n": 352
+  },
+  {
+   "scorer": "scorecard",
+   "bin": 9,
+   "pred": 0.3824592530507966,
+   "obs": 0.3342776203966006,
+   "n": 353
+  }
+ ],
+ "cal_modes": [
+  {
+   "cutoff": "2013-04-30",
+   "cal_mode": "intercept"
+  },
+  {
+   "cutoff": "2013-10-31",
+   "cal_mode": "intercept"
+  },
+  {
+   "cutoff": "2014-04-30",
+   "cal_mode": "intercept"
+  },
+  {
+   "cutoff": "2014-10-31",
+   "cal_mode": "intercept"
+  },
+  {
+   "cutoff": "2015-04-30",
+   "cal_mode": "intercept"
+  },
+  {
+   "cutoff": "2015-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2016-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2016-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2017-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2017-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2018-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2018-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2019-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2019-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2020-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2020-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2021-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2021-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2022-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2022-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2023-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2023-10-31",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2024-04-30",
+   "cal_mode": "logistic"
+  },
+  {
+   "cutoff": "2024-10-31",
+   "cal_mode": "logistic"
+  }
+ ],
+ "generative": [
+  {
+   "feature": "ebitda_margin",
+   "step": 1,
+   "n": 2400,
+   "crps": 15.5003,
+   "cov80": 0.795,
+   "cov95": 0.9438
+  },
+  {
+   "feature": "ebitda_margin",
+   "step": 2,
+   "n": 2374,
+   "crps": 15.8016,
+   "cov80": 0.7898,
+   "cov95": 0.9465
+  },
+  {
+   "feature": "nd_ebitda",
+   "step": 1,
+   "n": 2018,
+   "crps": 1.8606,
+   "cov80": 0.7686,
+   "cov95": 0.9227
+  },
+  {
+   "feature": "nd_ebitda",
+   "step": 2,
+   "n": 1993,
+   "crps": 1.9117,
+   "cov80": 0.7705,
+   "cov95": 0.9257
+  },
+  {
+   "feature": "rev_growth",
+   "step": 1,
+   "n": 3873,
+   "crps": 0.1778,
+   "cov80": 0.7723,
+   "cov95": 0.9294
+  },
+  {
+   "feature": "rev_growth",
+   "step": 2,
+   "n": 3856,
+   "crps": 0.1727,
+   "cov80": 0.7918,
+   "cov95": 0.9406
+  }
+ ]
+}
