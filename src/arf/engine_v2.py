@@ -118,21 +118,30 @@ def tests_for(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFr
 
 
 def rule_flags(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFrame,
-               prev: pd.DataFrame | None = None) -> pd.DataFrame:
-    """Per-frame breach flags: `cov_<metric>` (covenant tests), `ebitda_nonpositive`, financial rules, events."""
+               prev: pd.DataFrame | None = None, tests: pd.DataFrame | None = None) -> pd.DataFrame:
+    """Per-frame breach flags: `cov_<metric>` (covenant tests), `ebitda_nonpositive`, financial rules, events.
+    `tests` (from `tests_for`, `frame` = index label of `frames`) may be supplied precomputed."""
     out = pd.DataFrame(False, index=frames.index, columns=[f"cov_{m}" for m in METRICS])
-    t = tests_for(frames, covenants, defaults)
+    t = tests_for(frames, covenants, defaults) if tests is None else tests
     has_debt = frames.get("has_net_debt", (frames["gearing"] > 0).astype(float)).fillna(0).astype(bool)
     if len(t):
-        vals = np.array([frames.at[f, c] if c in frames else np.nan for f, c in zip(t["frame"], t["column"])], float)
+        pos = frames.index.get_indexer(t["frame"])
+        vals = np.full(len(t), np.nan)
+        cols = t["column"].to_numpy()
+        for c in np.unique(cols):
+            if c in frames:
+                m = cols == c
+                vals[m] = frames[c].to_numpy(float)[pos[m]]
         lo = t["metric"].map(DIRECTION).eq("min").to_numpy()
-        breach = np.where(lo, vals < t["threshold"].to_numpy(), vals > t["threshold"].to_numpy())
-        breach &= ~np.isnan(vals)
+        thr = t["threshold"].to_numpy(float)
+        breach = np.where(lo, vals < thr, vals > thr) & ~np.isnan(vals)
         # cover tests only bite with net debt (v1 rule)
-        breach &= ~(t["metric"].eq("interest_cover").to_numpy() & ~has_debt.reindex(t["frame"]).to_numpy())
-        hit = pd.DataFrame({"frame": t["frame"], "metric": t["metric"], "b": breach}).groupby(["frame", "metric"])["b"].any()
-        for (f, m), b in hit.items():
-            out.at[f, f"cov_{m}"] = bool(b)
+        breach &= ~(t["metric"].eq("interest_cover").to_numpy() & ~has_debt.to_numpy()[pos])
+        metric = t["metric"].to_numpy()
+        for m in METRICS:
+            hit = np.zeros(len(frames), bool)
+            np.logical_or.at(hit, pos[metric == m], breach[metric == m])
+            out[f"cov_{m}"] = hit
     nonfin_like = ~frames["group"].isin(("bank", "insurer", "divfin"))
     out["ebitda_nonpositive"] = (nonfin_like & frames["covenant_class"].ne("reit") & has_debt
                                  & ~frames["company"].isin(RATIO_EXCLUDED)
@@ -152,3 +161,48 @@ def rule_flags(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataF
 def breach(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFrame,
            prev: pd.DataFrame | None = None) -> pd.Series:
     return rule_flags(frames, covenants, defaults, prev).any(axis=1)
+
+
+def derive_path_ratios(paths: pd.DataFrame) -> pd.DataFrame:
+    """Covenant ratios the generative model does not emit, derived from generated features (SPEC_v2 §9)."""
+    p = paths.copy()
+    ebit_m = p["ebit_margin"].where(p["ebit_margin"].abs() > 1e-9)
+    p["ebitda_interest"] = p["interest_cover"] * p["ebitda_margin"] / ebit_m
+    p["gross_debt_assets"] = p["gearing"] + p["cash_assets"]
+    ebitda_assets = p["ebitda_margin"] * p["rev_assets"]
+    p["gross_debt_ebitda"] = (p["gross_debt_assets"] / ebitda_assets).where(ebitda_assets > 0)
+    p["nd_nd_equity"] = p["gearing"] / (p["gearing"] + p["equity_assets"])
+    p["gross_debt_debt_equity"] = p["gross_debt_assets"] / (p["gross_debt_assets"] + p["equity_assets"])
+    p["has_net_debt"] = (p["gearing"] > 0).astype(float)
+    p["ebitda_interest_ex_fv"] = np.nan  # not generated: REIT paths are tested on gearing and events only
+    return p
+
+
+def path_breach_probability(paths: pd.DataFrame, horizon: int, classes: pd.Series, cutoff,
+                            covenants: pd.DataFrame, defaults: pd.DataFrame) -> pd.DataFrame:
+    """P(v2 stress within 1..horizon years) per company from sampled paths (`company, path, step, group`, features,
+    events; step 0 = origin). Covenants are those disclosed by `cutoff`; `classes` maps company → covenant class."""
+    p = paths.sort_values(["company", "path", "step"]).reset_index(drop=True)
+    p["covenant_class"] = p["company"].map(classes)
+    p["available_date"] = pd.Timestamp(cutoff)
+    p = derive_path_ratios(p)
+    prev = p.groupby(["company", "path"]).shift(1)
+    heads = p.drop_duplicates("company")
+    t_co = tests_for(heads, covenants, defaults)
+    t_co["company"] = heads.loc[t_co["frame"], "company"].to_numpy()
+    t = (p[["company"]].reset_index().merge(t_co.drop(columns="frame"), on="company")
+         .rename(columns={"index": "frame"}).drop(columns="company"))
+    flags = rule_flags(p, covenants, defaults, prev, tests=t)
+    hit = flags.any(axis=1).to_numpy()
+    out = {}
+    for h in range(1, horizon + 1):
+        m = p["step"].between(1, h).to_numpy()
+        out[f"p_breach_{h}y"] = pd.Series(hit[m], index=pd.MultiIndex.from_arrays(
+            [p["company"][m], p["path"][m]])).groupby(level=[0, 1]).any().groupby(level=0).mean()
+    fwd = p["step"].between(1, horizon).to_numpy()
+    per_path = flags[fwd].groupby([p["company"][fwd], p["path"][fwd]]).any()
+    for r in per_path.columns:
+        out[f"p_rule_{r}"] = per_path[r].groupby(level=0).mean()
+    out = pd.DataFrame(out)
+    out.index.name = "company"
+    return out

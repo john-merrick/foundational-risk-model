@@ -37,7 +37,8 @@ VAL_SHARE = 10  # 1 in VAL_SHARE companies
 
 # ---- data ---------------------------------------------------------------------------------------------------------
 def is_val(company: str) -> bool:
-    return zlib.crc32(str(company).encode()) % VAL_SHARE == 0
+    """Validation split by company; v2 chain ids (`TICKER|FY`, `TICKER|H1`) split on the ticker."""
+    return zlib.crc32(str(company).split("|")[0].encode()) % VAL_SHARE == 0
 
 
 def cutoff_frames(frames: pd.DataFrame, cutoff) -> pd.DataFrame:
@@ -87,9 +88,14 @@ def sec_excluded_ciks() -> set[int]:
 
 
 def load_frames(kind: str, cutoff, synthetic: bool = False, facts_path=None):
-    """(frames, macro) for `kind` in {pretrain, finetune}, restricted to the cutoff. `facts_path` overrides the SEC
-    facts file (pretrain)."""
+    """(frames, macro) for `kind` in {pretrain, finetune, finetune_v2}, restricted to the cutoff. `facts_path`
+    overrides the SEC facts file (pretrain). `finetune_v2`: v2 frames (FY + H1 TTM) as two annual chains per company,
+    company id `TICKER|FY` / `TICKER|H1` (SPEC_v2 §9)."""
     macro = F_.load_macro(ROOT / "data")
+    if kind == "finetune_v2":
+        from .halfyear import frames_v2_at
+        fr = frames_v2_at(cutoff, ROOT / "data")
+        return fr.assign(company=fr["company"] + "|" + fr["period"]), macro
     if synthetic:
         facts, groups, events, country = synthetic_facts(), None, None, "US" if kind == "pretrain" else "AU"
     elif kind == "pretrain":
