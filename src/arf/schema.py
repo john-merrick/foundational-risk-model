@@ -42,6 +42,9 @@ FIELDS: tuple[Field, ...] = (
           "pos", groups=("nonfin", "reit")),
     Field("lease_interest", "income", "Interest on lease liabilities, if disclosed.", "pos",
           groups=("nonfin", "reit")),
+    Field("fair_value_gain", "income", "Net fair-value gain/(loss) recognised in profit on investment property and "
+          "financial instruments (negative = loss). Blank if not presented.", "signed",
+          groups=("reit", "nonfin", "divfin")),
     Field("share_of_associates", "income", "Share of net profit of associates and joint ventures.", "signed"),
     Field("profit_before_tax", "income", "Profit before income tax.", "signed"),
     Field("income_tax_expense", "income", "Income tax expense (positive = expense, negative = benefit).", "signed"),

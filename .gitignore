@@ -12,3 +12,4 @@ deck/node_modules/
 deck/render/
 deck/slides/
 deck/package-lock.json
+.DS_Store
