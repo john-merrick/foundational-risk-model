@@ -113,6 +113,38 @@ walk-forward.
 Language-model extraction for these workstreams is capped at **US$500** (expected: interim reports ≈ US$275, covenant
 pages ≈ US$100, fair-value field ≈ US$25), tracked in the extraction logs.
 
+## 9. v2 model and backtest protocol (fixed 2026-12-24, before any v2 model was trained)
+
+- **Cutoffs:** 30 April and 31 October each year, from 2013-04-30 to 2024-10-31 (24 cutoffs). The first is v1's first
+  cutoff and the first SEC pretraining checkpoint; §6's "H1 FY2012" is read as that first origin, since no
+  point-in-time pretraining checkpoint exists earlier. 2024-10-31 is the last cutoff whose origins can have a complete
+  2-year window (the data end with FY2026 reports).
+- **Origins:** at each cutoff, each company's latest v2 frame (FY or H1) with `available_date` ≤ cutoff and
+  `period_end` ≥ cutoff − 15 months. At risk = not in v2 stress on that frame as known at the cutoff.
+- **Model:** the v1 architecture and token vocabulary; the latest SEC pretraining checkpoint ≤ cutoff, fine-tuned at
+  each cutoff (v1 hyperparameters) on v2 frames known at the cutoff, arranged as two annual chains per company — FY
+  frames, and H1 frames with TTM flows — each step one year. The validation split is by company (both chains).
+- **Sampling:** 500 paths of 2 annual steps from the origin frame's chain; macro scenarios as v1. Each path frame is
+  tested with engine v2 using the covenants and class defaults known at the cutoff. Ratios the model does not
+  generate are derived from generated features: EBITDA cover = interest cover × EBITDA margin / EBIT margin; gross
+  debt/assets = gearing + cash/assets; gross debt/EBITDA = gross debt/assets ÷ (EBITDA margin × revenue/assets);
+  net debt/(net debt + equity) = gearing / (gearing + equity/assets), and the gross-debt analogue; net debt > 0 ⇔
+  gearing > 0. REIT cover excluding fair value is not generated, so REIT paths are tested on gearing and events only.
+  Raw p₁, p₂ = share of paths in stress within 1 / 2 years.
+- **Calibration layer (the v2 model's probability):** p = σ(a + b·logit p₂ᵣₐ𝓌). At each cutoff, (a, b) are fit by
+  logistic regression on earlier cutoffs' at-risk origins whose 2-year outcome is known at this cutoff (labels
+  recomputed from frames and events known at the cutoff), when there are ≥ 30 such onsets from ≥ 3 earlier cutoffs.
+  Otherwise b = 1 and a is set so that the mean calibrated probability over this cutoff's at-risk origins equals the
+  historical at-risk 2-year onset rate known at the cutoff (raw if no history).
+- **Benchmarks:** accounting scorecard (v1 design) refit at each cutoff on at-risk origins with 2-year outcomes known at
+  the cutoff (all FY and H1 frames); leverage rank; Altman Z''; the v1 model's FY-origin scores (exploratory).
+- **Evaluation sample:** at-risk origins with a complete 2-year outcome on the final v2 labels. Base-rate Brier =
+  ȳ(1 − ȳ) on that sample (as v1).
+- **Criterion 2:** company-cluster bootstrap, 2,000 resamples. **Criterion 3:** realised value = the same chain's frame
+  1 and 2 years after the origin; features revenue growth, EBITDA margin, net debt/EBITDA. **Criterion 4:** for each
+  verified case's first event, the company's last origin with cutoff before the event; if not in stress there, its
+  rank by calibrated p₂ among that cutoff's at-risk origins.
+
 ## 8. Change log
 - 2026-12-23: workstreams 1–2 and §6 frozen.
 - 2026-12-23 (data cleaning, before any v2 label or model output was computed): disclosed covenants used by the
