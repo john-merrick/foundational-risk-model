@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TEN,2008,2008-11-17,,,,,,,00903573,75,llm:anthropic/claude-sonnet-5,mention_only
+TEN,2009,2009-11-09,,,,,,,01008849,9,llm:anthropic/claude-sonnet-5,mention_only
+TEN,2010,2010-11-08,,,,,,,01118453,,locate,no_disclosure
+TEN,2011,2011-10-27,,,,,,,01233775,86,llm:anthropic/claude-sonnet-5,mention_only
+TEN,2012,2012-10-18,,,,,,,01344606,,locate,no_disclosure
+TEN,2013,2013-10-17,other,,,The consolidated entity is currently operating under financial banking covenants attached to the existing $150m Senior Unsecured Notes and the $80m Revolving Cash Advance Facility.,unspecified,$150m Senior Unsecured Notes and $80m Revolving Cash Advance Facility,01454263,73,llm:anthropic/claude-sonnet-5,no_threshold
+TEN,2014,2014-10-16,,,,,,,01562808,71,llm:anthropic/claude-sonnet-5,states_none
+TEN,2015,2015-10-26,,,,,,,01676135,66,llm:anthropic/claude-sonnet-5,states_none
+TEN,2016,2016-11-07,,,,,,,01799432,59,llm:anthropic/claude-sonnet-5,states_none

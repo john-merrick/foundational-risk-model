@@ -1,0 +1,8 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+360,2019,2020-02-27,,,,,,,02207506,44,llm:anthropic/claude-sonnet-5,mention_only
+360,2020,2021-03-31,,,,,,,02359535,,locate,no_disclosure
+360,2021,2022-03-30,,,,,,,02504207,,locate,no_disclosure
+360,2022,2023-03-31,,,,,,,02649808,,locate,no_disclosure
+360,2023,2024-03-28,,,,,,,02790491,,locate,no_disclosure
+360,2024,2025-04-17,,,,,,,02939314,,llm:anthropic/claude-sonnet-5,no_disclosure
+360,2025,2026-04-17,,,,,,,03083717,,locate,no_disclosure

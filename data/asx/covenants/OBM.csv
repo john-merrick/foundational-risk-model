@@ -1,0 +1,9 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+OBM,2019,2019-09-30,,,,,,,02152686,,locate,no_disclosure
+OBM,2020,2020-09-25,,,,,,,02285839,,locate,no_disclosure
+OBM,2021,2021-10-22,,,,,,,02440036,,locate,no_disclosure
+OBM,2022,2022-10-21,,,,,,,02586211,,locate,no_disclosure
+OBM,2023,2023-10-27,,,,,,,02731811,,locate,no_disclosure
+OBM,2024,2024-09-26,,,,,,,02858682,,locate,no_disclosure
+OBM,2025,2025-09-25,,,,,,,03000487,,locate,no_disclosure
+OBM,2026,2026-08-26,,,,,,,03130398,71,llm:anthropic/claude-sonnet-5,mention_only

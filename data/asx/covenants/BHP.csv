@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+BHP,2008,2008-09-24,leverage,,,,unspecified,US$55 billion multicurrency term and revolving facility,00883063,61,llm:anthropic/claude-sonnet-5,no_threshold
+BHP,2009,2009-09-23,,,,,,,00990602,121,llm:anthropic/claude-sonnet-5,mention_only
+BHP,2010,2010-09-22,other,,,Facility agreement also contains a net borrowing to EBITDA financial covenant,net_debt_ebitda,PotashCorp acquisition credit facility,01100158,64,llm:anthropic/claude-sonnet-5,no_threshold
+BHP,2011,2011-09-21,,,,,,,01219932,104,llm:anthropic/claude-sonnet-5,mention_only
+BHP,2012,2012-09-18,,,,,,,01334209,106,llm:anthropic/claude-sonnet-5,states_none
+BHP,2013,2013-09-25,,,,,,,01446756,123,llm:anthropic/claude-sonnet-5,mention_only
+BHP,2014,2014-09-25,,,,,,,01555872,69,llm:anthropic/claude-sonnet-5,states_none
+BHP,2015,2015-09-23,,,,,,,01664218,71,llm:anthropic/claude-sonnet-5,states_none
+BHP,2016,2016-09-21,,,,,,,01780698,78,llm:anthropic/claude-sonnet-5,states_none
+BHP,2017,2017-09-20,,,,,,,01897697,75,llm:anthropic/claude-sonnet-5,states_none
+BHP,2018,2018-09-18,,,,,,,02023368,76,llm:anthropic/claude-sonnet-5,states_none
+BHP,2019,2019-09-17,,,,,,,02147548,88,llm:anthropic/claude-sonnet-5,states_none
+BHP,2020,2020-09-15,,,,,,,02280834,101,llm:anthropic/claude-sonnet-5,states_none
+BHP,2021,2021-09-14,,,,,,,02420992,20,llm:anthropic/claude-sonnet-5,states_none
+BHP,2022,2022-09-06,,,,,,,02564379,,llm:anthropic/claude-sonnet-5,no_disclosure
+BHP,2023,2023-08-22,,,,,,,02700150,27,llm:anthropic/claude-sonnet-5,states_none
+BHP,2024,2024-08-27,,,,,,,02844437,25,llm:anthropic/claude-sonnet-5,states_none
+BHP,2025,2025-08-19,,,,,,,02981829,22,llm:anthropic/claude-sonnet-5,mention_only
+BHP,2026,2026-08-18,,,,,,,03126193,24,llm:anthropic/claude-sonnet-5,mention_only

@@ -1,0 +1,59 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RHC,2008,2008-10-17,leverage,,,Net Debt/EBITDA,net_debt_ebitda,senior debt facility,00891397,88,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2008,2008-10-17,interest_cover,,,EBITDA/Net Interest,ebitda_interest,senior debt facility,00891397,88,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2008,2008-10-17,other,,,,unspecified,senior debt facility,00891397,88,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2009,2009-10-20,leverage,,,Net Debt/EBITDA,net_debt_ebitda,senior debt facility,01000110,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2009,2009-10-20,interest_cover,,,EBITDA/Net Interest,ebitda_interest,senior debt facility,01000110,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2009,2009-10-20,other,,,,unspecified,senior debt facility,01000110,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2010,2010-10-08,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01106078,92,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2010,2010-10-08,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01106078,92,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2010,2010-10-08,other,,,,unspecified,Senior Debt Facility Agreement,01106078,92,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2011,2011-10-07,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01226189,95,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2011,2011-10-07,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01226189,95,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2011,2011-10-07,other,,,,unspecified,Senior Debt Facility Agreement,01226189,95,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2012,2012-10-08,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01340962,143,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2012,2012-10-08,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01340962,143,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2012,2012-10-08,other,,,,unspecified,Senior Debt Facility Agreement,01340962,143,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2013,2013-10-09,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01451839,133,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2013,2013-10-09,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01451839,133,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2013,2013-10-09,other,,,,unspecified,Senior Debt Facility Agreement,01451839,133,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2014,2014-10-10,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01560981,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2014,2014-10-10,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01560981,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2014,2014-10-10,other,,,,unspecified,Senior Debt Facility Agreement,01560981,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2015,2015-10-09,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01670297,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2015,2015-10-09,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01670297,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2015,2015-10-09,other,,,,unspecified,Senior Debt Facility Agreement,01670297,140,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2016,2016-10-06,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01786695,103,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2016,2016-10-06,interest_cover,,,EBITDA/ Net Interest,ebitda_interest,Senior Debt Facility Agreement,01786695,103,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2016,2016-10-06,other,,,,unspecified,Senior Debt Facility Agreement,01786695,103,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2017,2017-10-12,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,01907026,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2017,2017-10-12,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,01907026,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2017,2017-10-12,other,,,,unspecified,Senior Debt Facility Agreement,01907026,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2018,2018-10-10,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,02032432,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2018,2018-10-10,interest_cover,,,EBITDA/ Net Interest,ebitda_interest,Senior Debt Facility Agreement,02032432,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2018,2018-10-10,other,,,,unspecified,Senior Debt Facility Agreement,02032432,96,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2019,2019-10-14,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility Agreement,02158429,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2019,2019-10-14,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility Agreement,02158429,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2019,2019-10-14,other,,,,unspecified,Senior Debt Facility Agreement,02158429,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2020,2020-10-21,leverage,,,Net Debt/EBITDA,net_debt_ebitda,Senior Debt Facility,02296619,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2020,2020-10-21,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Senior Debt Facility,02296619,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2020,2020-10-21,other,,,,unspecified,Senior Debt Facility,02296619,84,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2021,2021-09-27,leverage,,,Net Debt/EBITDA,net_debt_ebitda,senior debt funding (Wholly Owned Funding Group),02426491,81,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2021,2021-09-27,interest_cover,,,EBITDA/Net Interest,ebitda_interest,senior debt funding (Wholly Owned Funding Group),02426491,81,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2021,2021-09-27,other,,,,unspecified,senior debt funding (Wholly Owned Funding Group),02426491,81,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2022,2022-09-28,leverage,,,Net Debt/EBITDA,net_debt_ebitda,senior debt facilities,02573542,86,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2022,2022-09-28,interest_cover,,,EBITDA / Net Interest,ebitda_interest,senior debt facilities,02573542,86,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2022,2022-09-28,other,,,,unspecified,senior debt facilities,02573542,86,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2023,2023-09-29,leverage,<=,4.0,Net Debt/EBITDA; maximum allowable leverage ratio within banking covenants increased from 3.5x to 4x,net_debt_ebitda,Funding Group bank facilities,02718562,32,llm:anthropic/claude-sonnet-5,ok
+RHC,2023,2023-09-29,interest_cover,,,EBITDA/Net Interest,ebitda_interest,Funding Group bank facilities,02718562,93,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2023,2023-09-29,other,,,,unspecified,Funding Group bank facilities,02718562,93,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2024,2024-09-20,leverage,,,Net Debt/EBITDA,net_debt_ebitda,committed senior debt funding,02855942,92,llm:anthropic/claude-opus-5-5,no_threshold
+RHC,2024,2024-09-20,interest_cover,,,EBITDA/ Net Interest,ebitda_interest,committed senior debt funding,02855942,92,llm:anthropic/claude-opus-5-5,no_threshold
+RHC,2024,2024-09-20,other,>=,,,unspecified,committed senior debt funding,02855942,92,llm:anthropic/claude-opus-5-5,no_threshold
+RHC,2025,2025-09-19,leverage,,,Adjusted Net Debt/Adjusted EBITDA,net_debt_ebitda,Funding Group CTDP facilities,02997232,99,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2025,2025-09-19,interest_cover,,,Adjusted EBITDA/Net Interest,ebitda_interest,Funding Group CTDP facilities,02997232,99,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2025,2025-09-19,other,,,Adjusted EBITDA coverage by guarantors,unspecified,Funding Group CTDP facilities,02997232,99,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2026,2026-09-25,leverage,,,Adjusted Net Debt/Adjusted EBITDA,net_debt_ebitda,Funding Group facilities (CTDP),03143741,118,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2026,2026-09-25,interest_cover,,,Adjusted EBITDA/Net Interest,ebitda_interest,Funding Group facilities (CTDP),03143741,118,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2026,2026-09-25,other,,,,unspecified,Funding Group facilities (CTDP),03143741,118,llm:anthropic/claude-sonnet-5,no_threshold
+RHC,2026,2026-09-25,other,,,,unspecified,Funding Group facilities,03143741,112,llm:anthropic/claude-sonnet-5,no_threshold

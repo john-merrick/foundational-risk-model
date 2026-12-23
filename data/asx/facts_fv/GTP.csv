@@ -1,0 +1,3 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+GTP,2008,2008-09-30,2008-12-29,current,fair_value_gain,3.333,AUD,00916865,93,llm:anthropic/claude-opus-5-5,ok
+GTP,2007,2007-09-30,2008-12-29,comparative,fair_value_gain,37.592,AUD,00916865,93,llm:anthropic/claude-opus-5-5,ok

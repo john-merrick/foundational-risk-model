@@ -161,6 +161,18 @@ def compute_features(w: pd.DataFrame, prev: pd.DataFrame, country: pd.Series) ->
     out["re_assets"] = _ratio(g("retained_earnings"), ta)
     out["ebit_assets"] = _ratio(ebit, ta)
     out["equity_liab"] = _ratio(g("total_equity"), g("total_liabilities"))
+    # v2 covenant ratios (SPEC_v2 §4; not tokenised). Cover ratios: EBITDA or EBIT over net finance costs, capped,
+    # = COVER_CAP when net finance costs ≤ 0. Ex-fair-value: EBIT/EBITDA less net fair-value gains in profit.
+    capped = lambda num: (num / net_fin.where(net_fin > 0)).where(~(net_fin <= 0), COVER_CAP).clip(upper=COVER_CAP)  # noqa: E731
+    fv = g("fair_value_gain")
+    out["ebitda_interest"] = capped(ebitda)
+    out["ebit_interest_ex_fv"] = capped(ebit - fv).where(fv.notna())
+    out["ebitda_interest_ex_fv"] = capped(ebitda - fv).where(fv.notna())
+    out["gross_debt_ebitda"] = _ratio(borrowings, ebitda_bank)
+    out["gross_debt_assets"] = _ratio(borrowings, ta)
+    out["nd_nd_equity"] = _ratio(net_debt, net_debt + g("total_equity"))
+    out["gross_debt_debt_equity"] = _ratio(borrowings, borrowings + g("total_equity"))
+    out["has_net_debt"] = (net_debt > 0).astype(float).where(net_debt.notna())
     return out.replace([np.inf, -np.inf], np.nan)
 
 
@@ -235,12 +247,13 @@ def drop_unreliable(facts: pd.DataFrame) -> pd.DataFrame:
     return facts[~bad.to_numpy(bool)]
 
 
-def load_asx_facts(root="data") -> pd.DataFrame:
-    """All ASX fact CSVs concatenated, minus rows flagged unreliable (`DROP_CHECKS`)."""
+def load_asx_facts(root="data", dirs: tuple[str, ...] = ("facts",)) -> pd.DataFrame:
+    """ASX fact CSVs from `data/asx/<dir>/` for each dir, concatenated, minus rows flagged unreliable
+    (`DROP_CHECKS`)."""
     from pathlib import Path
-    files = sorted(Path(root, "asx", "facts").glob("*.csv"))
-    facts = pd.concat([pd.read_csv(f, dtype={"ticker": str, "doc_ids_id": str, "page": str, "check": str}) for f in files],
-                      ignore_index=True)
+    files = [f for d in dirs for f in sorted(Path(root, "asx", d).glob("*.csv"))]
+    facts = pd.concat([pd.read_csv(f, dtype={"ticker": str, "doc_ids_id": str, "page": str, "check": str})
+                       for f in files], ignore_index=True)
     return drop_unreliable(facts).reset_index(drop=True)
 
 

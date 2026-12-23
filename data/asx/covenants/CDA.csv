@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CDA,2008,2008-09-19,,,,,,,00881844,48,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2009,2009-09-25,other,,,,unspecified,Bank facilities,00991882,53,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2010,2010-10-13,,,,,,,01107383,,locate,no_disclosure
+CDA,2011,2011-09-14,,,,,,,01217810,66,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2012,2012-09-13,,,,,,,01332897,,locate,no_disclosure
+CDA,2013,2013-09-23,,,,,,,01445970,83,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2014,2014-09-25,,,,,,,01555904,83,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2015,2015-09-24,,,,,,,01664757,78,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2016,2016-09-23,,,,,,,01781662,80,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2017,2017-09-21,,,,,,,01898259,76,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2018,2018-09-26,,,,,,,02026312,72,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2019,2019-09-25,other,,,Multi-option facility is subject to compliance with certain financial covenants,unspecified,Multi-option facility,02150628,72,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2020,2020-09-23,,,,,,,02284101,74,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2021,2021-09-22,other,,,The multi-option facility of $80 million has a term of three years expiring in April 2024 and is subject to compliance with certain financial covenants over that term,unspecified,Multi-option facility,02424460,43,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2022,2022-09-21,other,,,,unspecified,Multi-option facility,02570657,44,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2023,2023-09-20,,,,,,,02714282,52,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2024,2024-09-20,,,,,,,02855948,53,llm:anthropic/claude-sonnet-5,mention_only
+CDA,2025,2025-09-19,interest_cover,,,,unspecified,multi-option facility,02997340,52,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2025,2025-09-19,leverage,,,,unspecified,multi-option facility,02997340,52,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2026,2026-09-17,interest_cover,,,,unspecified,Multi-option facility,03140631,69,llm:anthropic/claude-sonnet-5,no_threshold
+CDA,2026,2026-09-17,leverage,,,,unspecified,Multi-option facility,03140631,69,llm:anthropic/claude-sonnet-5,no_threshold

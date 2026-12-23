@@ -1,0 +1,10 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+SHL,2008,2008-06-30,2008-10-21,current,fair_value_gain,,AUD,00892464,,llm:anthropic/claude-opus-5-5,not_presented
+SHL,2009,2009-06-30,2009-09-30,current,fair_value_gain,0.0,AUD,00993725,35,llm:anthropic/claude-opus-5-5,ok
+SHL,2008,2008-06-30,2009-09-30,comparative,fair_value_gain,0.0,AUD,00993725,35,llm:anthropic/claude-opus-5-5,ok
+SHL,2010,2010-06-30,2010-09-30,current,fair_value_gain,4.004,AUD,01103214,66,llm:anthropic/claude-opus-5-5,ok
+SHL,2009,2009-06-30,2010-09-30,comparative,fair_value_gain,0.01,AUD,01103214,66,llm:anthropic/claude-opus-5-5,ok
+SHL,2011,2011-06-30,2011-09-29,current,fair_value_gain,0.003,AUD,01223332,67,llm:anthropic/claude-opus-5-5,ok
+SHL,2010,2010-06-30,2011-09-29,comparative,fair_value_gain,4.004,AUD,01223332,67,llm:anthropic/claude-opus-5-5,ok
+SHL,2012,2012-06-30,2012-09-26,current,fair_value_gain,,AUD,01337263,,llm:anthropic/claude-opus-5-5,not_presented
+SHL,2013,2013-06-30,2013-09-25,current,fair_value_gain,,AUD,01447116,,llm:anthropic/claude-opus-5-5,not_presented

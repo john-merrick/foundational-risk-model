@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TLX,2017,2018-02-26,,,,,,,01954825,,locate,no_disclosure
+TLX,2018,2019-02-28,,,,,,,02081618,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLX,2019,2020-02-24,,,,,,,02205794,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLX,2020,2021-02-26,,,,,,,02347270,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLX,2021,2022-02-24,,,,,,,02490832,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLX,2022,2023-02-27,,,,,,,02636995,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLX,2023,2024-02-22,other,<=,25.0,Cumulative losses of Telix Pharmaceuticals (Belgium) SPRL do not exceed 25% of its capital and reserves,unspecified,BNP Paribas / IMBC Group loan agreements,02776569,140,llm:anthropic/claude-sonnet-5,ok
+TLX,2024,2025-02-20,other,<=,25.0,Cumulative losses of Telix Pharmaceuticals (Belgium) SPRL do not exceed 25% of its capital and reserves,unspecified,BNP Paribas and IMBC Group bank loans,02916910,134,llm:anthropic/claude-sonnet-5,ok
+TLX,2025,2026-02-20,other,<=,25.0,Cumulative losses of Telix Pharmaceuticals (Belgium) SPRL do not exceed 25% of its capital and reserves,unspecified,BNP Paribas and IMBC Group loan agreements,03062607,334,llm:anthropic/claude-sonnet-5,ok

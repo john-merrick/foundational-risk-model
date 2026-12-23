@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CAR,2015,2015-09-22,,,,,,,01664019,,locate,no_disclosure
+CAR,2016,2016-08-09,,,,,,,01765321,,locate,no_disclosure
+CAR,2017,2017-08-09,,,,,,,01881986,,llm:anthropic/claude-sonnet-5,no_disclosure
+CAR,2018,2018-08-22,,,,,,,02011978,,locate,no_disclosure
+CAR,2019,2019-08-21,,,,,,,02135834,,locate,no_disclosure
+CAR,2020,2020-08-19,other,,,The Group has complied with all debt covenants throughout the reporting period.,unspecified,syndicated revolving loan facility,02268303,95,llm:anthropic/claude-sonnet-5,no_threshold
+CAR,2021,2021-08-16,leverage,,,Margin based on a net leverage ratio of the Group,net_debt_ebitda,syndicated revolving loan facility,02406963,90,llm:anthropic/claude-sonnet-5,no_threshold
+CAR,2022,2022-08-15,leverage,,,,net_debt_ebitda,syndicated revolving loan facility,02552893,87,llm:anthropic/claude-sonnet-5,no_threshold
+CAR,2023,2023-08-14,leverage,,,Margin based on a net leverage ratio of the Group,net_debt_ebitda,syndicated revolving loan facility (CTD),02696942,108,llm:anthropic/claude-sonnet-5,no_threshold
+CAR,2024,2024-08-12,leverage,,,Margin based on the net leverage ratio of the Group,net_debt_ebitda,syndicated revolving loan facility,02838196,94,llm:anthropic/claude-sonnet-5,no_threshold
+CAR,2025,2025-08-11,,,,,,,02978725,91,llm:anthropic/claude-sonnet-5,mention_only
+CAR,2026,2026-08-10,leverage,<=,3.5,Net Leverage Ratio must not exceed 3.5 times,net_debt_ebitda,Bank debt and Asian Term Loan,03123323,97,llm:anthropic/claude-sonnet-5,ok
+CAR,2026,2026-08-10,interest_cover,>,3.0,Interest Cover Ratio must exceed 3.0 times,ebitda_interest,Bank debt and Asian Term Loan,03123323,97,llm:anthropic/claude-sonnet-5,ok
+CAR,2026,2026-08-10,other,>,85.0,Guarantor Group EBITDA must be greater than 85% of Total Group EBITDA,unspecified,Bank debt and Asian Term Loan,03123323,97,llm:anthropic/claude-sonnet-5,ok
+CAR,2026,2026-08-10,leverage,<=,3.5,Net Leverage Ratio must not exceed 3.5 times,net_debt_ebitda,USPP,03123323,97,llm:anthropic/claude-sonnet-5,ok
+CAR,2026,2026-08-10,interest_cover,>,3.0,Interest Cover Ratio must exceed 3.0 times,ebitda_interest,USPP,03123323,97,llm:anthropic/claude-sonnet-5,ok

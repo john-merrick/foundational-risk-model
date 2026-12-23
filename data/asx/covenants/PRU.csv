@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PRU,2008,2008-10-29,,,,,,,00896399,,locate,no_disclosure
+PRU,2009,2009-10-26,,,,,,,01003023,,locate,no_disclosure
+PRU,2010,2010-10-26,,,,,,,01112787,,locate,no_disclosure
+PRU,2011,2011-10-24,,,,,,,01232082,,locate,no_disclosure
+PRU,2012,2012-10-10,,,,,,,01342181,,locate,no_disclosure
+PRU,2013,2013-10-14,,,,,,,01453182,,locate,no_disclosure
+PRU,2014,2014-10-17,,,,,,,01563157,,locate,no_disclosure
+PRU,2015,2015-10-19,,,,,,,01673440,,locate,no_disclosure
+PRU,2016,2016-10-18,,,,,,,01790632,,locate,no_disclosure
+PRU,2017,2017-10-19,,,,,,,01909803,,locate,no_disclosure
+PRU,2018,2018-10-16,,,,,,,02034526,,locate,no_disclosure
+PRU,2019,2019-10-22,,,,,,,02161808,,locate,no_disclosure
+PRU,2020,2020-10-19,,,,,,,02295393,,locate,no_disclosure
+PRU,2021,2021-10-18,,,,,,,02436649,,locate,no_disclosure
+PRU,2022,2022-10-14,,,,,,,02582089,,locate,no_disclosure
+PRU,2023,2023-08-31,,,,,,,02705493,,locate,no_disclosure
+PRU,2024,2024-08-28,,,,,,,02845147,,locate,no_disclosure
+PRU,2025,2025-08-28,,,,,,,02986841,,locate,no_disclosure
+PRU,2026,2026-08-26,interest_cover,>=,3.5,the interest cover ratio of EBITDA to Net Finance Charges for 12 months to the reporting date,ebitda_interest,$400 million revolving corporate cash advance facility,03129960,65,llm:anthropic/claude-opus-5-5,no_context
+PRU,2026,2026-08-26,leverage,<=,3.0,the leverage ratio of Net Debt to EBITDA,net_debt_ebitda,$400 million revolving corporate cash advance facility,03129960,65,llm:anthropic/claude-opus-5-5,ok

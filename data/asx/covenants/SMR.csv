@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SMR,2009,2009-12-04,,,,,,,01019817,,locate,no_text
+SMR,2010,2010-09-24,,,,,,,01101371,,locate,no_disclosure
+SMR,2011,2011-09-14,,,,,,,01217875,,locate,no_disclosure
+SMR,2012,2012-10-31,,,,,,,01351505,,locate,no_disclosure
+SMR,2013,2013-10-25,,,,,,,01457845,,locate,no_disclosure
+SMR,2014,2014-10-24,,,,,,,01566037,,locate,no_disclosure
+SMR,2015,2015-10-23,,,,,,,01675776,,locate,no_disclosure
+SMR,2016,2016-09-30,,,,,,,01784621,,locate,no_disclosure
+SMR,2017,2017-09-26,,,,,,,01899918,,locate,no_disclosure
+SMR,2018,2018-09-21,,,,,,,02024777,,locate,no_disclosure
+SMR,2019,2019-10-09,,,,,,,02156989,32,llm:anthropic/claude-sonnet-5,states_none
+SMR,2020,2021-02-26,,,,,,,02348066,,locate,no_disclosure
+SMR,2021,2022-02-16,,,,,,,02487568,,locate,no_disclosure
+SMR,2022,2023-04-06,,,,,,,02652241,27,llm:anthropic/claude-sonnet-5,mention_only
+SMR,2023,2024-04-12,,,,,,,02795314,24,llm:anthropic/claude-sonnet-5,mention_only
+SMR,2024,2025-04-15,gearing,<,40.0,Calculated as net debt (total borrowings less cash and cash equivalents) divided by net debt plus total equity,net_debt_net_debt_equity,Term Loan Facility,02938364,80,llm:anthropic/claude-sonnet-5,ok
+SMR,2024,2025-04-15,other,>,1.25,Calculated as cash flow available for debt servicing (CFADS) divided by debt service,unspecified,Term Loan Facility,02938364,80,llm:anthropic/claude-sonnet-5,ok
+SMR,2025,2026-04-20,gearing,<,40.0,Net debt (total borrowings less cash and cash equivalents) divided by net debt plus total equity,net_debt_net_debt_equity,Term Loan Facility,03084283,109,llm:anthropic/claude-sonnet-5,ok
+SMR,2025,2026-04-20,other,>,1.25,Cash flow available for debt servicing (CFADS) divided by debt service,unspecified,Term Loan Facility,03084283,109,llm:anthropic/claude-sonnet-5,ok

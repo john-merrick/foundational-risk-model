@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+AGL,2015,2015-08-26,,,,,,,01654610,,locate,no_disclosure
+AGL,2016,2016-08-26,,,,,,,01772045,,locate,no_disclosure
+AGL,2017,2017-08-25,,,,,,,01888225,,locate,no_disclosure
+AGL,2018,2018-08-09,,,,,,,02007739,,llm:anthropic/claude-sonnet-5,no_disclosure
+AGL,2019,2019-08-08,,,,,,,02131555,,locate,no_disclosure
+AGL,2020,2020-08-13,,,,,,,02266148,12,llm:anthropic/claude-sonnet-5,mention_only
+AGL,2021,2021-08-12,,,,,,,02406105,,locate,no_disclosure
+AGL,2022,2022-08-19,,,,,,,02555204,,locate,no_disclosure
+AGL,2023,2023-08-10,,,,,,,02696142,,locate,no_disclosure
+AGL,2024,2024-08-14,,,,,,,02839198,,llm:anthropic/claude-sonnet-5,no_disclosure
+AGL,2025,2025-08-13,gearing,,,,unspecified,bank loans and USD senior notes,02979709,162,llm:anthropic/claude-sonnet-5,no_threshold
+AGL,2025,2025-08-13,interest_cover,,,,unspecified,bank loans and USD senior notes,02979709,162,llm:anthropic/claude-sonnet-5,no_threshold
+AGL,2025,2025-08-13,other,,,,unspecified,bank loans and USD senior notes,02979709,162,llm:anthropic/claude-sonnet-5,no_threshold
+AGL,2026,2026-08-12,gearing,,,Net debt divided by adjusted total capital,net_debt_net_debt_equity,bank loans and USD senior notes,03124145,197,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+AGL,2026,2026-08-12,interest_cover,,,Funds from operations to interest expense cover,unspecified,bank loans and USD senior notes,03124145,197,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+AGL,2026,2026-08-12,other,,,,unspecified,bank loans and USD senior notes,03124145,197,llm:anthropic/claude-sonnet-5,no_threshold

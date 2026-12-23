@@ -1,0 +1,4 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+NEM,2022,2023-10-26,gearing,<=,62.5,Net debt (total debt net of Cash and cash equivalents) to total capitalization ratio,net_debt_net_debt_equity,corporate revolving credit facility,02730963,99,llm:anthropic/claude-sonnet-5,ok
+NEM,2024,2025-03-17,gearing,<=,62.5,Net debt (total debt net of Cash and cash equivalents) to total capitalization ratio,net_debt_net_debt_equity,corporate revolving credit facility,02927012,119,llm:anthropic/claude-sonnet-5,ok
+NEM,2025,2026-03-27,gearing,<=,62.5,Net debt (total debt net of Cash and cash equivalents) to total capitalization ratio,net_debt_net_debt_equity,corporate revolving credit facility,03076546,112,llm:anthropic/claude-sonnet-5,ok

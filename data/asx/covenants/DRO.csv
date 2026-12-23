@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DRO,2015,2016-06-20,,,,,,,01750228,,locate,no_disclosure
+DRO,2016,2017-02-27,,,,,,,01832982,,locate,no_disclosure
+DRO,2017,2018-02-22,,,,,,,01954031,,locate,no_disclosure
+DRO,2018,2019-02-20,,,,,,,02077364,,locate,no_disclosure
+DRO,2019,2020-02-27,,,,,,,02207530,,locate,no_disclosure
+DRO,2020,2021-02-25,,,,,,,02346760,,locate,no_disclosure
+DRO,2021,2022-02-22,,,,,,,02489566,,locate,no_disclosure
+DRO,2022,2023-02-27,,,,,,,02636738,,locate,no_disclosure
+DRO,2023,2024-02-28,,,,,,,02778797,,locate,no_disclosure
+DRO,2024,2025-02-25,,,,,,,02918451,,locate,no_disclosure
+DRO,2025,2026-02-25,,,,,,,03064514,,locate,no_disclosure

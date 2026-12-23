@@ -1,0 +1,58 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DOW,2008,2008-09-29,,,,,,,00884877,23,llm:anthropic/claude-sonnet-5,mention_only
+DOW,2009,2009-09-14,,,,,,,00987716,32,llm:anthropic/claude-sonnet-5,mention_only
+DOW,2010,2010-09-27,other,,,"The Group's financing facilities contain covenants requiring the Group to meet certain financial ratios and reporting requirements, as well as minimum levels of subsidiaries that are guarantors",unspecified,"Syndicated and bilateral bank loans, USD notes, MTNs, bonds",01101591,86,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2011,2011-08-24,other,,,,unspecified,financing facilities,01210084,82,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2011,2011-08-24,interest_cover,,,,unspecified,financing facilities,01210084,82,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2011,2011-08-24,gearing,,,,unspecified,financing facilities,01210084,82,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2012,2012-08-13,other,,,,unspecified,Group financing facilities,01322189,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2012,2012-08-13,interest_cover,,,,unspecified,Group financing facilities,01322189,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2012,2012-08-13,gearing,,,,unspecified,Group financing facilities,01322189,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2013,2013-08-06,other,,,,unspecified,Group financing facilities,01431501,91,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2013,2013-08-06,interest_cover,,,,unspecified,Group financing facilities,01431501,91,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2013,2013-08-06,gearing,,,,unspecified,Group financing facilities,01431501,91,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2014,2014-08-05,interest_cover,,,Calculated as rolling 12 month EBIT to Net Interest Expense,ebit_interest,Group financing facilities,01539911,87,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2014,2014-08-05,leverage,,,Calculated as Net Debt to Total Capitalisation,net_debt_net_debt_equity,Group financing facilities,01539911,87,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2014,2014-08-05,other,,,Net Worth covenant under Group financing facilities,unspecified,Group financing facilities,01539911,87,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2015,2015-08-06,other,,,Net Worth covenant,unspecified,various financing facilities,01648196,85,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2015,2015-08-06,interest_cover,,,calculated as rolling 12 month EBIT to Net Interest Expense,ebit_interest,various financing facilities,01648196,85,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2015,2015-08-06,leverage,,,calculated as Net Debt to Total Capitalisation,net_debt_net_debt_equity,various financing facilities,01648196,85,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2016,2016-08-04,interest_cover,,,Calculated as rolling 12 month EBIT to Net Interest Expense,ebit_interest,bank loan and bonding facilities,01764231,79,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2016,2016-08-04,leverage,,,Calculated as Net Debt to Total Capitalisation,net_debt_net_debt_equity,bank loan and bonding facilities,01764231,79,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2016,2016-08-04,other,,,Net Worth covenant,unspecified,bank loan and bonding facilities,01764231,79,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2017,2017-08-29,other,,,Net Worth covenant,unspecified,Group financing facilities,01889237,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2017,2017-08-29,interest_cover,,,Calculated as rolling 12-month EBIT to Net Interest Expense,ebit_interest,Group financing facilities,01889237,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2017,2017-08-29,leverage,,,Calculated as Net Debt to Total Capitalisation,unspecified,Group financing facilities,01889237,84,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2017,2017-08-29,leverage,,3.5,Leverage ratio includes allowance adjustments to EBITDA for the purpose of debt covenant metrics,net_debt_ebitda,Spotless facilities,01889237,150,llm:anthropic/claude-sonnet-5,ok
+DOW,2017,2017-08-29,interest_cover,,3.0,Covenant threshold for interest cover for Spotless facilities,ebitda_interest,Spotless facilities,01889237,150,llm:anthropic/claude-sonnet-5,ok
+DOW,2018,2018-08-16,leverage,,,Net Debt to Total Capitalisation,unspecified,Downer Group financing facilities,02010057,95,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2018,2018-08-16,interest_cover,,,rolling 12-month EBIT to Net Interest Expense,ebit_interest,Downer Group financing facilities,02010057,95,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2018,2018-08-16,other,,,Minimum threshold amounts of Group EBIT and Group Total Tangible Assets,unspecified,Downer Group financing facilities,02010057,95,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2018,2018-08-16,leverage,<,3.5,Net Debt to EBITDA,net_debt_ebitda,Spotless financing facilities,02010057,174,llm:anthropic/claude-sonnet-5,ok
+DOW,2018,2018-08-16,interest_cover,>,3.0,rolling 12-month EBITDA to Net Total Cash Interest,ebitda_interest,Spotless financing facilities,02010057,174,llm:anthropic/claude-sonnet-5,def_not_on_page
+DOW,2019,2019-08-22,leverage,<,3.5,Net debt / EBITDA covenant,net_debt_ebitda,Spotless debt facilities,02136676,178,llm:anthropic/claude-sonnet-5,def_not_on_page
+DOW,2019,2019-08-22,interest_cover,>,3.0,Interest cover covenant,ebitda_interest,Spotless debt facilities,02136676,178,llm:anthropic/claude-sonnet-5,ok
+DOW,2019,2019-08-22,other,,,Minimum threshold amounts of Group EBIT and Group Total Tangible Assets (Downer) and Group EBITDA and Group Total Assets (Spotless),unspecified,Downer Group financing facilities,02136676,98,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2019,2019-08-22,interest_cover,,,Financial covenant relating to interest service coverage,unspecified,Downer Group financing facilities,02136676,98,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2019,2019-08-22,leverage,,,Financial covenant relating to leverage,unspecified,Downer Group financing facilities,02136676,98,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+DOW,2020,2020-08-12,other,,,Group guarantors collectively meet certain minimum threshold amounts,unspecified,financing facilities,02265617,100,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2020,2020-08-12,interest_cover,,,Group guarantors collectively meet certain minimum threshold amounts of Group EBIT/EBITDA,unspecified,financing facilities,02265617,100,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2020,2020-08-12,leverage,,,Group guarantors collectively meet certain minimum threshold amounts of Group Total Tangible Assets/Total Assets,unspecified,financing facilities,02265617,100,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2021,2021-08-12,other,,,Group guarantors collectively meet certain minimum threshold amounts of Group EBITA and Group Total Tangible Assets.,unspecified,Group financing facilities,02406150,106,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2021,2021-08-12,interest_cover,,,,unspecified,Group financing facilities,02406150,106,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2021,2021-08-12,leverage,,,,unspecified,Group financing facilities,02406150,106,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2022,2022-08-17,other,,,Minimum threshold amounts of Group EBITA and Group Total Tangible Assets,unspecified,Group financing facilities,02553986,102,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2022,2022-08-17,interest_cover,,,,unspecified,Group financing facilities,02553986,102,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2022,2022-08-17,leverage,,,,unspecified,Group financing facilities,02553986,102,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2023,2023-08-10,other,,,Minimum threshold amounts of Group Total Tangible Assets,unspecified,Group financing facilities,02696176,114,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2023,2023-08-10,interest_cover,,,Minimum threshold amounts of Group EBITA relative to interest,unspecified,Group financing facilities,02696176,114,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2023,2023-08-10,leverage,,,Leverage covenant based on Group EBITA,unspecified,Group financing facilities,02696176,114,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2024,2024-08-30,other,,,Group guarantors collectively meet certain minimum threshold amounts of Group EBITA and Group Total Tangible Assets,unspecified,Group financing facilities,02847040,136,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2024,2024-08-30,interest_cover,,,,unspecified,Group financing facilities,02847040,136,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2024,2024-08-30,leverage,,,,unspecified,Group financing facilities,02847040,136,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2025,2025-08-21,other,,,Group guarantors collectively meet certain minimum threshold amounts of Group EBITA and Group Total Tangible Assets,unspecified,Group financing facilities,02983157,173,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2025,2025-08-21,interest_cover,,,,unspecified,Group financing facilities,02983157,173,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2025,2025-08-21,leverage,,,,unspecified,Group financing facilities,02983157,173,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2026,2026-08-20,other,,,Group guarantors collectively meet certain minimum threshold amounts of Group EBITA and Group Total Tangible Assets,unspecified,Bilateral/Syndicated Loan Facilities and Medium Term Notes,03127454,188,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2026,2026-08-20,interest_cover,,,,unspecified,Bilateral/Syndicated Loan Facilities and Medium Term Notes,03127454,188,llm:anthropic/claude-sonnet-5,no_threshold
+DOW,2026,2026-08-20,leverage,,,,unspecified,Bilateral/Syndicated Loan Facilities and Medium Term Notes,03127454,188,llm:anthropic/claude-sonnet-5,no_threshold

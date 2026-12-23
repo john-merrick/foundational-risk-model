@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+RYM,2024,2024-03-31,2025-09-29,current,fair_value_gain,179.545,NZD,03002076,38,llm:anthropic/claude-opus-5-5,cmp_diff
+RYM,2023,2023-03-31,2025-09-29,comparative,fair_value_gain,431.503,NZD,03002076,38,llm:anthropic/claude-opus-5-5,ok
+RYM,2025,2025-03-31,2025-09-29,current,fair_value_gain,169.173,NZD,03002077,38,llm:anthropic/claude-opus-5-5,cmp_diff
+RYM,2024,2024-03-31,2025-09-29,comparative,fair_value_gain,-39.149,NZD,03002077,38,llm:anthropic/claude-opus-5-5,cmp_diff
+RYM,2026,2026-03-31,2026-06-05,current,fair_value_gain,-104.304,NZD,03101333,44,llm:anthropic/claude-opus-5-5,ok
+RYM,2025,2025-03-31,2026-06-05,comparative,fair_value_gain,92.257,NZD,03101333,44,llm:anthropic/claude-opus-5-5,cmp_diff

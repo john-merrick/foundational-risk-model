@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WTC,2015,2016-04-11,,,,,,,01730145,,locate,no_text
+WTC,2016,2016-09-30,,,,,,,01784540,,locate,no_disclosure
+WTC,2017,2017-09-25,,,,,,,01899440,,locate,no_disclosure
+WTC,2018,2018-09-28,,,,,,,02028261,,locate,no_disclosure
+WTC,2019,2019-09-25,,,,,,,02150604,110,llm:anthropic/claude-sonnet-5,mention_only
+WTC,2020,2020-10-15,,,,,,,02294004,,locate,no_disclosure
+WTC,2021,2021-10-13,,,,,,,02435180,,locate,no_disclosure
+WTC,2022,2022-10-18,,,,,,,02584069,,locate,no_disclosure
+WTC,2023,2023-10-12,,,,,,,02724866,,locate,no_disclosure
+WTC,2024,2024-10-10,,,,,,,02865996,122,llm:anthropic/claude-sonnet-5,mention_only
+WTC,2025,2025-10-08,interest_cover,>=,3.0,adjusted EBTIDA to net interest expense,ebitda_interest,AUD 500m bilateral bank debt facilities,03007222,158,llm:anthropic/claude-sonnet-5,ok
+WTC,2025,2025-10-08,leverage,<=,3.0,net debt to adjusted EBITDA,net_debt_ebitda,AUD 500m bilateral bank debt facilities,03007222,158,llm:anthropic/claude-sonnet-5,ok
+WTC,2025,2025-10-08,interest_cover,>=,3.0,adjusted EBTIDA to net interest expense,ebitda_interest,$3 billion syndicated bank debt facility,03007222,159,llm:anthropic/claude-sonnet-5,ok
+WTC,2025,2025-10-08,leverage,<=,4.0,"net debt to adjusted EBITDA, applicable to and including 30 June 2026",net_debt_ebitda,$3 billion syndicated bank debt facility,03007222,159,llm:anthropic/claude-sonnet-5,ok
+WTC,2025,2025-10-08,leverage,<=,3.5,"net debt to adjusted EBITDA, applicable 1 July 2026 to 30 June 2027",net_debt_ebitda,$3 billion syndicated bank debt facility,03007222,159,llm:anthropic/claude-sonnet-5,ok
+WTC,2025,2025-10-08,leverage,<=,3.0,"net debt to adjusted EBITDA, applicable from 1 July 2027 and thereafter",net_debt_ebitda,$3 billion syndicated bank debt facility,03007222,159,llm:anthropic/claude-sonnet-5,ok
+WTC,2026,2026-10-13,interest_cover,>=,3.0,Adjusted EBITDA to net interest expense,ebitda_interest,SFA (2025) syndicated bank facility,03151512,163,llm:anthropic/claude-sonnet-5,ok
+WTC,2026,2026-10-13,leverage,<=,4.0,"Net debt to adjusted EBITDA, to and including 30 June 2026",net_debt_ebitda,SFA (2025) syndicated bank facility,03151512,163,llm:anthropic/claude-sonnet-5,ok
+WTC,2026,2026-10-13,leverage,<=,3.5,"Net debt to adjusted EBITDA, from 1 July 2026 to 30 June 2027",net_debt_ebitda,SFA (2025) syndicated bank facility,03151512,163,llm:anthropic/claude-sonnet-5,ok
+WTC,2026,2026-10-13,leverage,<=,3.0,"Net debt to adjusted EBITDA, from 1 July 2027 and thereafter",net_debt_ebitda,SFA (2025) syndicated bank facility,03151512,163,llm:anthropic/claude-sonnet-5,ok

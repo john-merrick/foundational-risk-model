@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CYL,2008,2008-10-31,,,,,,,00898442,,locate,no_disclosure
+CYL,2009,2009-09-30,,,,,,,00993077,,locate,no_disclosure
+CYL,2010,2010-09-29,,,,,,,01102926,,locate,no_disclosure
+CYL,2011,2011-09-29,,,,,,,01223358,,locate,no_disclosure
+CYL,2012,2012-09-21,,,,,,,01335786,,locate,no_disclosure
+CYL,2013,2013-09-26,,,,,,,01447342,,locate,no_disclosure
+CYL,2014,2014-09-30,,,,,,,01557737,,locate,no_disclosure
+CYL,2015,2015-09-30,,,,,,,01666728,,locate,no_disclosure
+CYL,2016,2016-09-30,,,,,,,01785280,,locate,no_disclosure
+CYL,2017,2017-09-29,,,,,,,01902841,,locate,no_disclosure
+CYL,2018,2018-09-28,,,,,,,02028610,,locate,no_disclosure
+CYL,2019,2019-09-30,,,,,,,02152789,,locate,no_disclosure
+CYL,2020,2020-09-30,,,,,,,02287629,,locate,no_disclosure
+CYL,2021,2021-09-30,,,,,,,02429339,,locate,no_disclosure
+CYL,2022,2022-10-03,,,,,,,02576519,,locate,no_disclosure
+CYL,2023,2023-10-13,other,>=,5.0,"Total minimum balance of cash, cash equivalents and undrawn lines of credit",unspecified,Gold Loan (Auramet),02725315,55,llm:anthropic/claude-sonnet-5,ok
+CYL,2023,2023-10-13,other,>=,5.0,Financial covenant test requiring the Company maintain a minimum liquidity,unspecified,Credit Facility,02725315,66,llm:anthropic/claude-sonnet-5,ok
+CYL,2024,2024-10-11,other,>=,5.0,"Total minimum balance of cash, cash equivalents and undrawn lines of credit",unspecified,Gold Loan (Auramet),02866502,58,llm:anthropic/claude-sonnet-5,ok
+CYL,2025,2025-10-14,,,,,,,03009884,23,llm:anthropic/claude-sonnet-5,mention_only
+CYL,2026,2026-10-21,,,,,,,03155401,16,llm:anthropic/claude-sonnet-5,mention_only

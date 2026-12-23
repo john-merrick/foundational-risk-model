@@ -1,0 +1,32 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PDN,2008,2008-10-24,other,,,,unspecified,project finance facility,00894734,155,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2009,2009-09-24,other,,,,unspecified,project finance facility,00991431,153,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2010,2010-09-23,other,,,,unspecified,Project finance facility,01100565,158,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2011,2011-10-12,other,,,,unspecified,project finance facility,01227614,144,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2012,2012-10-29,other,,,,unspecified,project finance facility,01349083,149,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2013,2013-10-01,other,,,,unspecified,project finance facility,01449477,124,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2014,2014-08-28,other,,,,unspecified,project finance facility,01547781,137,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2015,2015-08-27,other,,,,unspecified,project finance facility,01655823,127,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2016,2016-08-24,other,,,,unspecified,project finance facility,01771056,123,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2017,2018-01-31,other,,,,unspecified,project finance facility,01945784,110,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2018,2018-08-28,other,,,,unspecified,US$115M senior secured notes,02015302,98,llm:anthropic/claude-sonnet-5,no_threshold
+PDN,2019,2019-08-27,,,,,,,02139201,,llm:anthropic/claude-sonnet-5,no_disclosure
+PDN,2020,2020-08-28,,,,,,,02274013,,llm:anthropic/claude-sonnet-5,no_disclosure
+PDN,2021,2021-08-27,,,,,,,02413654,,llm:anthropic/claude-sonnet-5,no_disclosure
+PDN,2022,2022-08-26,,,,,,,02558672,,locate,no_disclosure
+PDN,2023,2023-08-25,,,,,,,02702870,,locate,no_disclosure
+PDN,2024,2024-08-29,other,>,1.3,,unspecified,Syndicated Debt Facility,02846668,109,llm:anthropic/claude-sonnet-5,ok
+PDN,2024,2024-08-29,other,>,1.5,,unspecified,Syndicated Debt Facility,02846668,109,llm:anthropic/claude-sonnet-5,ok
+PDN,2024,2024-08-29,other,>,30.0,,unspecified,Syndicated Debt Facility,02846668,109,llm:anthropic/claude-sonnet-5,ok
+PDN,2024,2024-08-29,other,>,25.0,,unspecified,Syndicated Debt Facility,02846668,109,llm:anthropic/claude-sonnet-5,ok
+PDN,2024,2024-08-29,other,>,15.0,,unspecified,Syndicated Debt Facility,02846668,109,llm:anthropic/claude-sonnet-5,ok
+PDN,2025,2025-08-28,other,>,1.3,,unspecified,Debt Facility (Term Facility and Revolving Credit Facility),02986928,104,llm:anthropic/claude-sonnet-5,ok
+PDN,2025,2025-08-28,other,>,1.5,,unspecified,Debt Facility (Term Facility and Revolving Credit Facility),02986928,104,llm:anthropic/claude-sonnet-5,ok
+PDN,2025,2025-08-28,other,>,30.0,,unspecified,Debt Facility (Term Facility and Revolving Credit Facility),02986928,104,llm:anthropic/claude-sonnet-5,ok
+PDN,2025,2025-08-28,other,>,25.0,,unspecified,Debt Facility (Term Facility and Revolving Credit Facility),02986928,104,llm:anthropic/claude-sonnet-5,ok
+PDN,2025,2025-08-28,other,>,15.0,,unspecified,Debt Facility (Term Facility and Revolving Credit Facility),02986928,104,llm:anthropic/claude-sonnet-5,ok
+PDN,2026,2026-08-26,other,>,1.3,,unspecified,Debt Facility,03130131,178,llm:anthropic/claude-sonnet-5,ok
+PDN,2026,2026-08-26,leverage,<,2.5,,net_debt_ebitda,Debt Facility,03130131,178,llm:anthropic/claude-sonnet-5,ok
+PDN,2026,2026-08-26,other,>,30.0,,unspecified,Debt Facility,03130131,178,llm:anthropic/claude-sonnet-5,ok
+PDN,2026,2026-08-26,other,,50.0,,unspecified,Debt Facility,03130131,178,llm:anthropic/claude-sonnet-5,ok
+PDN,2026,2026-08-26,other,>=,25.0,,unspecified,Debt Facility,03130131,178,llm:anthropic/claude-sonnet-5,ok

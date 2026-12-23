@@ -1,0 +1,15 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TPG,2020,2021-04-22,leverage,,,,unspecified,bank loan facilities,02366102,106,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2020,2021-04-22,interest_cover,,,,unspecified,bank loan facilities,02366102,106,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2021,2022-02-24,leverage,,,,unspecified,bank loan facility,02490945,126,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2021,2022-02-24,interest_cover,,,,unspecified,bank loan facility,02490945,126,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2022,2023-02-27,leverage,,,,unspecified,bank loan facilities,02636489,114,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2022,2023-02-27,interest_cover,,,,unspecified,bank loan facilities,02636489,114,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2023,2024-02-26,leverage,,,,unspecified,bank loan facilities,02777363,109,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2023,2024-02-26,interest_cover,,,,unspecified,bank loan facilities,02777363,109,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2024,2025-02-28,leverage,<=,3.75,"Net debt (excluding leases) to EBITDA, calculated on a pre-AASB16 basis, with lease liabilities excluded from debt and lease expense treated as an operating expense within EBITDA",net_debt_ebitda,bank loan facilities,02920585,16,llm:anthropic/claude-sonnet-5,ok
+TPG,2024,2025-02-28,interest_cover,,,,unspecified,bank loan facilities,02920585,122,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2024,2025-02-28,other,,,Guarantors required to meet minimum threshold amounts of Total Assets and consolidated EBITDA of the Group,unspecified,bank loan facilities,02920585,122,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2025,2026-02-27,leverage,<=,3.75,Net debt (excluding leases) to EBITDA; bank covenant limits of 3.75 times,net_debt_ebitda,bank loan facilities,03066069,21,llm:anthropic/claude-sonnet-5,ok
+TPG,2025,2026-02-27,interest_cover,,,,unspecified,bank loan facilities,03066069,129,llm:anthropic/claude-sonnet-5,no_threshold
+TPG,2025,2026-02-27,other,,,Guarantors required to meet minimum threshold amounts of Total Assets and consolidated EBITDA of the Group,unspecified,bank loan facilities,03066069,129,llm:anthropic/claude-sonnet-5,no_threshold

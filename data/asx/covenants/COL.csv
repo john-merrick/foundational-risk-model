@@ -1,0 +1,9 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+COL,2019,2019-09-20,,,,,,,02149119,88,llm:anthropic/claude-sonnet-5,mention_only
+COL,2020,2020-09-24,,,,,,,02284766,135,llm:anthropic/claude-sonnet-5,mention_only
+COL,2021,2021-09-17,,,,,,,02422617,109,llm:anthropic/claude-sonnet-5,mention_only
+COL,2022,2022-09-21,,,,,,,02570891,118,llm:anthropic/claude-sonnet-5,mention_only
+COL,2023,2023-09-14,,,,,,,02711823,,llm:anthropic/claude-sonnet-5,no_disclosure
+COL,2024,2024-08-27,,,,,,,02844488,,llm:anthropic/claude-sonnet-5,no_disclosure
+COL,2025,2025-08-26,,,,,,,02985233,,llm:anthropic/claude-sonnet-5,no_disclosure
+COL,2026,2026-08-25,,,,,,,03129459,,llm:anthropic/claude-sonnet-5,no_disclosure

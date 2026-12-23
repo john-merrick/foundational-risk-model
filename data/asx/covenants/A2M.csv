@@ -1,0 +1,15 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+A2M,2012,2015-03-30,,,,,,,01612307,,locate,no_disclosure
+A2M,2013,2015-03-30,,,,,,,01612308,,locate,no_disclosure
+A2M,2015,2015-09-29,,,,,,,01666348,,locate,no_disclosure
+A2M,2016,2016-09-23,,,,,,,01782038,,locate,no_disclosure
+A2M,2017,2017-08-23,,,,,,,01886511,,locate,no_disclosure
+A2M,2018,2018-08-22,,,,,,,02011940,,locate,no_disclosure
+A2M,2019,2019-08-21,,,,,,,02135825,,locate,no_disclosure
+A2M,2020,2020-08-19,,,,,,,02268260,,locate,no_disclosure
+A2M,2021,2021-08-26,,,,,,,02412181,,locate,no_disclosure
+A2M,2022,2022-08-29,other,,,"Subject to compliance with financial covenants requiring the maintenance of specified financial ratios, related solely to MVM",unspecified,MVM bank loans,02559423,109,llm:anthropic/claude-sonnet-5,no_threshold
+A2M,2023,2023-08-21,other,,,"Subject to compliance with financial covenants requiring the maintenance of specified financial ratios, related solely to MVM",unspecified,MVM bank loans,02699483,124,llm:anthropic/claude-sonnet-5,no_threshold
+A2M,2024,2024-08-19,other,,,"Subject to compliance with financial covenants requiring the maintenance of specified financial ratios, related solely to MVM.",unspecified,MVM bank loans,02840562,131,llm:anthropic/claude-sonnet-5,no_threshold
+A2M,2025,2025-08-18,other,,,"Subject to compliance with financial covenants requiring the maintenance of specified financial ratios, related solely to MVM",unspecified,MVM bank loans,02981123,133,llm:anthropic/claude-sonnet-5,no_threshold
+A2M,2026,2026-08-17,,,,,,,03125479,,locate,no_disclosure

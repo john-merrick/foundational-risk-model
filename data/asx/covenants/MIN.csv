@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MIN,2008,2008-10-16,,,,,,,00891210,46,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2009,2009-10-20,,,,,,,01000250,43,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2010,2010-10-20,,,,,,,01110174,63,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2011,2011-10-19,,,,,,,01230356,54,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2012,2012-10-23,,,,,,,01346159,57,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2013,2013-10-31,,,,,,,01460684,70,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2014,2014-10-17,other,,,,unspecified,Bank overdraft and loans,01563663,81,llm:anthropic/claude-sonnet-5,no_threshold
+MIN,2015,2015-10-16,,,,,,,01672882,90,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2016,2016-10-14,,,,,,,01789360,81,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2017,2017-10-18,,,,,,,01909505,52,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2018,2018-10-18,,,,,,,02035862,99,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2019,2019-10-09,,,,,,,02156834,89,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2020,2020-10-16,,,,,,,02294479,61,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2021,2021-10-08,,,,,,,02433338,74,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2022,2022-10-14,,,,,,,02582374,,llm:anthropic/claude-sonnet-5,no_disclosure
+MIN,2023,2023-10-16,,,,,,,02725805,199,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2024,2024-10-21,,,,,,,02869850,177,llm:anthropic/claude-sonnet-5,mention_only
+MIN,2025,2025-10-17,leverage,,,Senior secured debt of the borrower group/EBITDA of the borrower group,gross_debt_ebitda,RCF,03011258,96,llm:anthropic/claude-sonnet-5,no_threshold
+MIN,2025,2025-10-17,interest_cover,,,EBITDA of the borrower group/Interest expense of the borrower group,ebitda_interest,RCF,03011258,96,llm:anthropic/claude-sonnet-5,no_threshold
+MIN,2026,2026-08-27,leverage,,,senior secured debt of the borrower group / EBITDA of the borrower group,gross_debt_ebitda,RCF,03130767,143,llm:anthropic/claude-sonnet-5,no_threshold
+MIN,2026,2026-08-27,interest_cover,,,EBITDA of the borrower group / interest expense of the borrower group,ebitda_interest,RCF,03130767,143,llm:anthropic/claude-sonnet-5,no_threshold

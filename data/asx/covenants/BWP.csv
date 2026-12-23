@@ -1,0 +1,30 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+BWP,2008,2008-08-29,,,,,,,00874677,,llm:anthropic/claude-sonnet-5,no_disclosure
+BWP,2009,2009-08-28,gearing,,,Covenant gearing (debt and non-current liabilities to total assets),gross_debt_assets,bank facilities,00982463,9,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2009,2009-08-28,interest_cover,,,Earnings before interest and tax to interest expense,ebit_interest,bank facilities,00982463,9,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2010,2010-08-12,gearing,<=,,Covenant gearing (debt and non-current liabilities to total assets),gross_debt_assets,bank facilities,01087581,6,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2010,2010-08-12,interest_cover,>=,,Interest cover ratio (earnings before interest and tax to interest expense),ebit_interest,bank facilities,01087581,9,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2011,2011-08-11,gearing,<=,,Debt and non-current liabilities to total assets,gross_debt_assets,bank facility,01206327,8,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2011,2011-08-11,interest_cover,>=,,Earnings before interest and tax/interest expense,ebit_interest,bank facility,01206327,8,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2012,2012-08-09,gearing,,,Debt and non-current liabilities to total assets,gross_debt_assets,bank facilities,01321716,9,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2012,2012-08-09,interest_cover,,,Earnings before interest and tax/interest expense,ebit_interest,bank facilities,01321716,9,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2013,2013-08-08,gearing,<=,,Covenant gearing (debt and non-current liabilities to total assets),gross_debt_assets,,01432098,11,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2013,2013-08-08,interest_cover,>=,,Earnings before interest and tax/interest expense,ebit_interest,,01432098,11,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2014,2014-08-07,gearing,<=,,Debt and non-current liabilities to total assets,gross_debt_assets,bank facilities/corporate bonds,01540722,11,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2014,2014-08-07,interest_cover,>=,,Earnings before interest and tax/interest expense,ebit_interest,bank facilities/corporate bonds,01540722,11,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2015,2015-08-05,gearing,<=,,Debt and non-current liabilities to total assets,gross_debt_assets,,01647984,10,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2015,2015-08-05,interest_cover,>=,,Earnings before interest and tax/interest expense,ebit_interest,,01647984,10,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2016,2016-08-04,,,,,,,01764198,12,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2017,2017-08-02,,,,,,,01879937,36,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2018,2018-08-01,gearing,,,Gearing ratio (debt to total assets),gross_debt_assets,,02005158,20,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2018,2018-08-01,interest_cover,,,Earnings before interest / interest expense,ebit_interest,,02005158,20,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2019,2019-08-06,,,,,,,02130708,40,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2020,2020-08-04,,,,,,,02262623,38,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2021,2021-08-04,,,,,,,02403355,40,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2022,2022-08-03,,,,,,,02549222,40,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2023,2023-08-02,,,,,,,02693404,44,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2024,2024-08-14,,,,,,,02839139,46,llm:anthropic/claude-sonnet-5,mention_only
+BWP,2025,2025-08-06,gearing,<=,,Continuous maximum debt gearing ratio,gross_debt_assets,bank debt facilities and corporate bonds,02977273,53,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2025,2025-08-06,interest_cover,>=,,Minimum interest cover ratio for each financial half-year,ebit_interest,bank debt facilities and corporate bonds,02977273,53,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2026,2026-08-19,gearing,<=,,Continuous maximum debt gearing ratio covenant for each financial half-year,unspecified,Bank debt facilities and corporate bonds,03126607,65,llm:anthropic/claude-sonnet-5,no_threshold
+BWP,2026,2026-08-19,interest_cover,>=,,Minimum interest cover ratio for each financial half-year,unspecified,Bank debt facilities and corporate bonds,03126607,65,llm:anthropic/claude-sonnet-5,no_threshold

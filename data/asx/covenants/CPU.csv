@@ -1,0 +1,24 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CPU,2008,2008-09-26,,,,,,,00884017,,locate,no_disclosure
+CPU,2009,2009-09-25,,,,,,,00991526,,locate,no_disclosure
+CPU,2010,2010-09-24,,,,,,,01101087,,llm:anthropic/claude-sonnet-5,no_disclosure
+CPU,2011,2011-09-23,,,,,,,01220873,,locate,no_disclosure
+CPU,2012,2012-09-28,,,,,,,01337874,,locate,no_disclosure
+CPU,2013,2013-09-24,,,,,,,01446372,,locate,no_disclosure
+CPU,2014,2014-09-23,,,,,,,01555132,,locate,no_disclosure
+CPU,2015,2015-09-23,,,,,,,01664270,,llm:anthropic/claude-sonnet-5,no_disclosure
+CPU,2016,2016-09-21,,,,,,,01780758,,llm:anthropic/claude-sonnet-5,no_disclosure
+CPU,2017,2017-09-20,,,,,,,01897783,,llm:anthropic/claude-sonnet-5,no_disclosure
+CPU,2018,2018-09-19,,,,,,,02023791,,llm:anthropic/claude-sonnet-5,no_disclosure
+CPU,2019,2019-09-25,,,,,,,02150637,28,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2020,2020-09-23,,,,,,,02284017,26,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2021,2021-09-21,,,,,,,02423941,27,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2022,2022-09-21,,,,,,,02570704,27,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2023,2023-09-29,,,,,,,02718933,25,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2024,2024-09-26,,,,,,,02858470,25,llm:anthropic/claude-sonnet-5,mention_only
+CPU,2025,2025-09-23,leverage,<=,3.5,Net debt to EBITDA ratio,net_debt_ebitda,USD Senior Notes and Revolving syndicated bank facilities,02998575,85,llm:anthropic/claude-sonnet-5,ok
+CPU,2025,2025-09-23,interest_cover,>=,3.5,EBITDA to net interest ratio,ebitda_interest,USD Senior Notes and Revolving syndicated bank facilities,02998575,85,llm:anthropic/claude-sonnet-5,ok
+CPU,2025,2025-09-23,other,<,10.0,Proportion of total assets subject to a security,unspecified,USD Senior Notes and Revolving syndicated bank facilities,02998575,85,llm:anthropic/claude-sonnet-5,ok
+CPU,2026,2026-09-01,leverage,<=,3.5,Net debt to EBITDA ratio,net_debt_ebitda,USD Senior Notes and Revolving syndicated bank facilities,03133935,83,llm:anthropic/claude-sonnet-5,ok
+CPU,2026,2026-09-01,interest_cover,>=,3.5,EBITDA to net interest ratio,ebitda_interest,USD Senior Notes and Revolving syndicated bank facilities,03133935,83,llm:anthropic/claude-sonnet-5,ok
+CPU,2026,2026-09-01,other,<,10.0,Proportion of total assets subject to a security,unspecified,USD Senior Notes and Revolving syndicated bank facilities,03133935,83,llm:anthropic/claude-sonnet-5,ok

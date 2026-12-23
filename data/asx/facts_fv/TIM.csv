@@ -1,0 +1,3 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+TIM,2008,2008-09-30,2009-01-23,current,fair_value_gain,0.0,AUD,00921071,47,llm:anthropic/claude-sonnet-5,ok
+TIM,2007,2007-09-30,2009-01-23,comparative,fair_value_gain,5.116,AUD,00921071,47,llm:anthropic/claude-sonnet-5,ok

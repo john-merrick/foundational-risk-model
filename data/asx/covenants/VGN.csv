@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+VGN,2022,2025-06-23,,,,,,,02961171,228,llm:anthropic/claude-sonnet-5,mention_only
+VGN,2025,2025-09-12,leverage,,,,unspecified,corporate revolving cash facility,02994341,125,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2025,2025-09-12,interest_cover,,,,unspecified,corporate revolving cash facility,02994341,125,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2025,2025-09-12,other,<=,70.0,Specified loan-to-security value ratio tested each time a letter of credit is issued under the facility,unspecified,secured aircraft finance facility,02994341,125,llm:anthropic/claude-sonnet-5,ok
+VGN,2025,2025-09-12,leverage,,,,unspecified,secured loan (Velocity Frequent Flyer Holdco),02994341,125,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2025,2025-09-12,interest_cover,,,,unspecified,secured loan (Velocity Frequent Flyer Holdco),02994341,125,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2025,2025-09-12,other,,,Substantially all of the net assets of the Group entities guaranteeing the facility shall at all times represent substantially all of the net assets of the Group,unspecified,unsecured loan,02994341,125,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2026,2026-08-28,leverage,,,,unspecified,Secured loan - VBNC5,03131827,161,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2026,2026-08-28,interest_cover,,,,unspecified,Secured loan - VBNC5,03131827,161,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2026,2026-08-28,leverage,,,,unspecified,Secured loan - VFFH,03131827,161,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2026,2026-08-28,interest_cover,,,,unspecified,Secured loan - VFFH,03131827,161,llm:anthropic/claude-sonnet-5,no_threshold
+VGN,2026,2026-08-28,other,,,Loan-to-security value ratio tested each time a letter of credit is issued under the facility,unspecified,Secured aircraft finance facility,03131827,161,llm:anthropic/claude-sonnet-5,no_threshold

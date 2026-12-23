@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+IMD,2008,2008-09-17,,,,,,,00880815,,locate,no_disclosure
+IMD,2009,2009-09-11,,,,,,,00987321,17,llm:anthropic/claude-sonnet-5,mention_only
+IMD,2010,2010-09-13,,,,,,,01097238,,locate,no_disclosure
+IMD,2011,2011-09-15,,,,,,,01218471,,locate,no_disclosure
+IMD,2012,2012-09-17,,,,,,,01333931,,locate,no_disclosure
+IMD,2013,2013-09-13,,,,,,,01443812,,locate,no_disclosure
+IMD,2014,2014-09-12,,,,,,,01552575,,locate,no_disclosure
+IMD,2015,2015-10-19,,,,,,,01673648,56,llm:anthropic/claude-sonnet-5,mention_only
+IMD,2016,2016-09-15,other,,,Certain covenants are required to be met under the facility and the Company is in compliance with those covenants as at 30 June 2016,unspecified,Loan facility,01779304,56,llm:anthropic/claude-sonnet-5,no_threshold
+IMD,2017,2017-09-15,,,,,,,01896710,,locate,no_disclosure
+IMD,2018,2018-08-20,,,,,,,02010924,,locate,no_disclosure
+IMD,2019,2019-08-19,,,,,,,02134674,,locate,no_disclosure
+IMD,2020,2020-08-17,,,,,,,02267128,,locate,no_disclosure
+IMD,2021,2021-08-16,,,,,,,02406970,,locate,no_disclosure
+IMD,2022,2022-08-15,,,,,,,02552919,,locate,no_disclosure
+IMD,2023,2023-08-28,other,,,Subject to typical financial covenants,unspecified,CBA and JP Morgan Australia facilities,02703093,157,llm:anthropic/claude-sonnet-5,no_threshold
+IMD,2024,2024-08-21,other,,,The facilities are secured against the assets of key entities across the IMDEX group...and subject to typical financial covenants.,unspecified,JP Morgan Australia facilities,02842045,92,llm:anthropic/claude-sonnet-5,no_threshold
+IMD,2025,2025-08-25,,,,,,,02984324,90,llm:anthropic/claude-sonnet-5,mention_only
+IMD,2026,2026-08-17,other,,,,unspecified,"Westpac, JP Morgan, HSBC, NAB revolving working capital facilities",03125551,92,llm:anthropic/claude-sonnet-5,no_threshold

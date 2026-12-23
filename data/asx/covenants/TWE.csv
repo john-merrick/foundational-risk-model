@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TWE,2011,2011-09-21,,,,,,,01220214,,locate,no_disclosure
+TWE,2012,2012-09-19,,,,,,,01334614,,locate,no_disclosure
+TWE,2013,2013-09-25,,,,,,,01446906,,locate,no_disclosure
+TWE,2014,2014-09-19,,,,,,,01554247,,locate,no_disclosure
+TWE,2015,2015-09-01,,,,,,,01657488,109,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2016,2016-09-01,,,,,,,01774757,98,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2017,2017-08-30,interest_cover,,,"Interest cover is calculated as the ratio of earnings to net interest expense, where earnings is the consolidated pre-tax profit (pre material items and SGARA) plus net interest expense adjusted for amortised interest costs, per financial covenants.",ebit_interest,,01889902,18,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2018,2018-08-29,leverage,,,"Net debt/EBITDAS, adjusted for operating leases",net_debt_ebitda,,02015536,22,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2018,2018-08-29,interest_cover,,,"Ratio of earnings to net interest expense, where earnings is consolidated pre-tax profit (pre material items and SGARA) plus net interest expense adjusted for amortised interest costs, per financial covenants",ebit_interest,,02015536,22,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2019,2019-08-28,,,,,,,02139368,99,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2020,2020-08-25,,,,,,,02270975,104,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2021,2021-08-19,leverage,,,"For financial covenant reporting purposes, which excludes the capitalisation of leases, Net debt to EBITDAS was 0.9x",net_debt_ebitda,bank facilities / USPP notes,02408705,29,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2021,2021-08-19,interest_cover,,,Interest cover was 11.9x,ebitda_interest,bank facilities / USPP notes,02408705,29,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2022,2022-08-18,,,,,,,02554509,114,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2023,2023-08-15,,,,,,,02697495,118,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2024,2024-08-15,,,,,,,02839608,72,llm:anthropic/claude-sonnet-5,mention_only
+TWE,2025,2025-08-13,leverage,,,"Net indebtedness to earnings before finance costs, tax, depreciation, amortisation, SGARA and material items (EBITDAS) ratio (adjusted for certain agreed items)",net_debt_ebitda,USPP notes and Debt Facilities,02979652,120,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2025,2025-08-13,interest_cover,,,Interest coverage ratio tested each 12 month period ending 30 June or 31 December,ebitda_interest,USPP notes and Debt Facilities,02979652,120,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2026,2026-08-13,leverage,,,"Net indebtedness to earnings before finance costs, tax, depreciation, amortisation, SGARA and material items (EBITDAS) ratio (adjusted for certain agreed items)",net_debt_ebitda,USPP Notes and Debt Facilities,03124706,115,llm:anthropic/claude-sonnet-5,no_threshold
+TWE,2026,2026-08-13,interest_cover,,,Interest coverage ratio tested on net indebtedness and earnings basis excluding lease liabilities under AASB16,unspecified,USPP Notes and Debt Facilities,03124706,115,llm:anthropic/claude-sonnet-5,no_threshold

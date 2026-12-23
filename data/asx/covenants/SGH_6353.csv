@@ -1,0 +1,16 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SGH_6353,2008,2008-10-13,,,,,,,00889802,,locate,no_disclosure
+SGH_6353,2009,2009-10-12,,,,,,,00997359,,locate,no_disclosure
+SGH_6353,2010,2010-09-24,,,,,,,01101415,,locate,no_disclosure
+SGH_6353,2011,2011-09-21,,,,,,,01219974,,locate,no_disclosure
+SGH_6353,2012,2012-10-03,,,,,,,01339785,,locate,no_disclosure
+SGH_6353,2013,2013-09-24,,,,,,,01446559,,locate,no_disclosure
+SGH_6353,2014,2014-09-19,,,,,,,01554358,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGH_6353,2015,2015-10-19,,,,,,,01673493,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGH_6353,2016,2016-10-04,,,,,,,01786101,,locate,no_disclosure
+SGH_6353,2017,2017-10-30,,,,,,,01914671,,locate,no_disclosure
+SGH_6353,2018,2018-10-09,,,,,,,02032047,39,llm:anthropic/claude-sonnet-5,mention_only
+SGH_6353,2019,2019-10-11,other,,,,unspecified,Disbursement asset backed facility,02157916,57,llm:anthropic/claude-sonnet-5,no_threshold
+SGH_6353,2020,2020-10-08,,,,,,,02291247,54,llm:anthropic/claude-sonnet-5,mention_only
+SGH_6353,2021,2021-10-08,,,,,,,02433012,58,llm:anthropic/claude-sonnet-5,mention_only
+SGH_6353,2022,2022-10-07,,,,,,,02579135,39,llm:anthropic/claude-sonnet-5,mention_only

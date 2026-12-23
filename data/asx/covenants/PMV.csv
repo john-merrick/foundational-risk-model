@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PMV,2008,2008-10-24,,,,,,,00894585,109,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2009,2009-10-23,,,,,,,01002121,66,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2010,2010-10-27,,,,,,,01113334,,locate,no_disclosure
+PMV,2011,2011-10-26,,,,,,,01233002,,locate,no_disclosure
+PMV,2012,2012-10-26,,,,,,,01348090,,locate,no_disclosure
+PMV,2013,2013-10-18,,,,,,,01454970,,locate,no_disclosure
+PMV,2014,2014-10-24,,,,,,,01566306,90,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2015,2015-10-23,,,,,,,01675883,103,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2016,2016-10-26,,,,,,,01793823,106,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2017,2017-10-27,,,,,,,01914037,87,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2018,2018-10-26,,,,,,,02039917,90,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2019,2019-10-25,,,,,,,02164233,89,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2020,2020-10-23,,,,,,,02298353,92,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2021,2021-10-29,,,,,,,02444984,91,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2022,2022-10-28,other,,,,unspecified,Just Group financing facility agreement,02590510,88,llm:anthropic/claude-sonnet-5,no_threshold
+PMV,2023,2023-10-27,,,,,,,02732132,90,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2024,2024-10-25,,,,,,,02872934,91,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2025,2025-10-24,,,,,,,03015227,87,llm:anthropic/claude-sonnet-5,mention_only
+PMV,2026,2026-10-23,,,,,,,03156577,80,llm:anthropic/claude-sonnet-5,mention_only

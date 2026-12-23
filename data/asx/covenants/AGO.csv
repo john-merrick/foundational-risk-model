@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+AGO,2008,2008-10-22,,,,,,,00893436,,locate,no_disclosure
+AGO,2009,2009-10-08,,,,,,,00996682,,locate,no_disclosure
+AGO,2010,2010-09-30,,,,,,,01103070,,locate,no_disclosure
+AGO,2011,2011-10-07,,,,,,,01226550,,locate,no_disclosure
+AGO,2012,2012-09-28,,,,,,,01338627,,locate,no_disclosure
+AGO,2013,2013-09-27,other,,,"The facility has no earnings or net asset based maintenance covenants, but has an asset coverage covenant.",unspecified,Term Loan B facility,01448027,109,llm:anthropic/claude-sonnet-5,no_threshold
+AGO,2014,2014-08-28,other,,,"The facility has no earnings or net asset based maintenance covenants, but has an asset coverage covenant.",unspecified,Term Loan B facility,01547261,101,llm:anthropic/claude-sonnet-5,no_threshold
+AGO,2015,2015-09-28,other,>,2.0,Total asset to secured debt covenant ratio measured semi-annually by reference to the financial position of the Group,gross_debt_assets,Term Loan B facility,01665735,36,llm:anthropic/claude-sonnet-5,ok
+AGO,2016,2016-10-20,other,>=,35.0,requiring Atlas to have a minimum of AU$35 million at the end of each month,unspecified,Term Loan B,01791865,36,llm:anthropic/claude-opus-5-5,ok
+AGO,2016,2016-10-20,other,>=,2.0,Total Assets to Total Liabilities,unspecified,Term Loan B facility,01791865,79,llm:anthropic/claude-opus-5-5,ok
+AGO,2017,2017-09-21,other,>=,35.0,Minimum cash balance of AU$35 million required at the end of each month under Term Loan B Agreement,unspecified,Term Loan B,01898595,27,llm:anthropic/claude-sonnet-5,ok
+AGO,2018,2018-10-02,other,>=,15.0,Minimum cash balance covenant requiring Atlas to have a minimum of AU$15 million at the end of each month,unspecified,Term Loan B,02029505,27,llm:anthropic/claude-sonnet-5,ok

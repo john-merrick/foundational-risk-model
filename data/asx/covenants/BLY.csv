@@ -1,0 +1,43 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+BLY,2008,2009-04-09,leverage,<=,3.75,Debt to EBITDA ratio of not more than 3.75:1,gross_debt_ebitda,Bank loans (consortium),00943412,92,llm:anthropic/claude-sonnet-5,ok
+BLY,2008,2009-04-09,interest_cover,>=,3.0,EBITDA to Interest ratio of not less than 3.0:1,ebitda_interest,Bank loans (consortium),00943412,92,llm:anthropic/claude-sonnet-5,ok
+BLY,2009,2010-04-09,leverage,<=,3.75,Debt to EBITDA ratio of not more than 3.75:1,gross_debt_ebitda,Term and Revolver Bank Loans,01053776,103,llm:anthropic/claude-sonnet-5,ok
+BLY,2009,2010-04-09,interest_cover,>=,3.0,EBITDA to Interest ratio of not less than 3.0:1,ebitda_interest,Term and Revolver Bank Loans,01053776,103,llm:anthropic/claude-sonnet-5,ok
+BLY,2010,2011-04-11,leverage,<=,3.75,"Debt to EBITDA ratio of not more than 3.75:1 for the facility that comprises the $200,000,000 revolver and $65,000,000 term bank loan",gross_debt_ebitda,"$200,000,000 revolver and $65,000,000 term bank loan",01169980,106,llm:anthropic/claude-sonnet-5,ok
+BLY,2010,2011-04-11,leverage,<=,3.5,"Debt to EBITDA ratio of not more than 3.50:1 for the $85,000,000 revolver facility",gross_debt_ebitda,"$85,000,000 revolver facility",01169980,106,llm:anthropic/claude-sonnet-5,ok
+BLY,2010,2011-04-11,interest_cover,>=,3.0,An EBITDA to interest ratio of not less than 3.0:1 is required for both facilities,ebitda_interest,"$200,000,000 revolver, $65,000,000 term bank loan and $85,000,000 revolver facility",01169980,106,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,leverage,<=,3.5,maintaining a gross debt to EBITDA ratio of not more than 3.5:1,gross_debt_ebitda,"$250,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,interest_cover,>=,3.0,an EBITDA to interest ratio of not less than 3.0:1,ebitda_interest,"$250,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,leverage,<=,3.75,maintaining a debt (offset by cash) to EBITDA ratio of not more than 3.75:1,net_debt_ebitda,"$200,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,interest_cover,>=,3.0,an EBITDA to interest ratio of not less than 3.0:1,ebitda_interest,"$200,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,leverage,<=,3.5,maintaining a debt (offset by cash) to EBITDA ratio of not more than 3.5:1,net_debt_ebitda,"$85,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2011,2012-04-16,interest_cover,>=,3.0,an EBITDA to interest ratio of not less than 3.0:1,ebitda_interest,"$85,000,000 revolver bank loan facility",01287675,102,llm:anthropic/claude-sonnet-5,ok
+BLY,2012,2013-04-19,leverage,<=,3.5,Gross debt to EBITDA ratio of not more than 3.5:1,gross_debt_ebitda,revolver bank loan,01401257,104,llm:anthropic/claude-sonnet-5,ok
+BLY,2012,2013-04-19,interest_cover,>=,3.0,EBITDA to interest ratio of not less than 3.0:1,ebitda_interest,revolver bank loan,01401257,104,llm:anthropic/claude-sonnet-5,ok
+BLY,2013,2014-04-17,interest_cover,>=,1.55,,unspecified,bank credit facility (revolver),01510070,139,llm:anthropic/claude-opus-5-5,ok
+BLY,2013,2014-04-17,other,>=,30000000.0,,unspecified,bank credit facility (revolver),01510070,139,llm:anthropic/claude-opus-5-5,ok
+BLY,2013,2014-04-17,other,>=,1.25,,unspecified,bank credit facility (revolver),01510070,139,llm:anthropic/claude-opus-5-5,ok
+BLY,2013,2014-04-17,leverage,<=,4.75,gross-debt-to-EBITDA,gross_debt_ebitda,bank credit facility,01510070,138,llm:anthropic/claude-opus-5-5,ok
+BLY,2013,2014-04-17,other,>=,45000000.0,,unspecified,Credit Agreement,01510070,162,llm:anthropic/claude-opus-5-5,ok
+BLY,2013,2014-04-17,other,<=,725000000.0,"""Total Debt"" means, as of any date, the Total Revolving Outstandings and any other Finance Debt of the Group outstanding (whether actually or contingently) on that date",unspecified,Credit Agreement,01510070,162,llm:anthropic/claude-opus-5-5,ok
+BLY,2014,2015-04-23,other,,,The Company's revolver contained covenants and restrictions requiring the Company to meet certain financial ratios and reporting requirements,unspecified,"bank credit facility (revolver, repaid 22 October 2014)",01618185,142,llm:anthropic/claude-sonnet-5,no_threshold
+BLY,2015,2016-04-12,,,,,,,01730437,95,llm:anthropic/claude-sonnet-5,states_none
+BLY,2016,2017-04-26,other,>=,1.1,Triggered following release of restricted cash if less than $7.5 million of excess availability exists under the facility; unadjusted fixed charge coverage ratio required,unspecified,ABL facility,01850142,117,llm:anthropic/claude-sonnet-5,ok
+BLY,2017,2018-04-16,other,>=,1.1,Springing Fixed Charge Coverage Ratio applies if excess availability is less than $7.5 million,unspecified,ABL facility,01971716,117,llm:anthropic/claude-sonnet-5,ok
+BLY,2017,2018-04-16,other,>=,10.0,Minimum liquidity to be maintained in the ABL facility through 30 June 2018,unspecified,ABL facility,01971716,117,llm:anthropic/claude-sonnet-5,ok
+BLY,2018,2019-04-16,,,,,,,02096643,90,llm:anthropic/claude-sonnet-5,states_none
+BLY,2019,2020-04-15,other,>=,60.0,"Term Loans, ABL, and Backstop ABL require that obligors under the term loans account for at least 60% of consolidated Group EBITDA and total Tangible Assets",unspecified,"Term Loans, ABL and Backstop ABL",02224830,91,llm:anthropic/claude-sonnet-5,ok
+BLY,2020,2021-04-15,other,>=,15.0,"Requires the Company to maintain on the last day of any month 15% of the lesser of ""borrowing base"" or ""facility capacity"" less the ""availability block""",unspecified,ABL revolver bank loan,02363764,96,llm:anthropic/claude-sonnet-5,ok
+BLY,2021,2022-04-20,other,>=,5.6,Requires maintaining on the last day of any month a certain percent of the lesser of the borrowing base or facility capacity,unspecified,Asset Based Loan (ABL),02511576,96,llm:anthropic/claude-sonnet-5,ok
+BLY,2021,2022-04-20,other,>=,25.0,Month end minimum liquidity covenant,unspecified,Exit Term Loan,02511576,96,llm:anthropic/claude-sonnet-5,ok
+BLY,2021,2022-04-20,other,>=,1.25,Fixed Charge Coverage ratio tested on the last day of each fiscal quarter,unspecified,Exit Term Loan,02511576,96,llm:anthropic/claude-sonnet-5,ok
+BLY,2021,2022-04-20,other,>=,60.0,Obligors under the term loans must account for at least 60% of consolidated Group EBITDA and total Tangible Assets,unspecified,Exit Term Loan and ABL,02511576,96,llm:anthropic/claude-sonnet-5,ok
+BLY,2022,2023-04-26,leverage,<=,4.0,"Sum of outstanding advances under the ABL, capital leases and term loan outstanding minus up to $20.0 million in unrestricted cash",gross_debt_ebitda,Exit Term Loan,02657701,109,llm:anthropic/claude-sonnet-5,ok
+BLY,2022,2023-04-26,other,>=,25.0,Month end minimum liquidity covenant,unspecified,Exit Term Loan,02657701,109,llm:anthropic/claude-sonnet-5,ok
+BLY,2022,2023-04-26,other,>=,1.25,Fixed Charge Coverage ratio tested on the last day of each fiscal quarter,unspecified,Exit Term Loan,02657701,109,llm:anthropic/claude-sonnet-5,ok
+BLY,2022,2023-04-26,other,>=,60.0,Guarantors under the term loans must account for at least 60% of consolidated Group EBITDA and total Tangible Assets,unspecified,Exit Term Loan and ABL,02657701,109,llm:anthropic/claude-sonnet-5,ok
+BLY,2023,2024-02-23,other,>=,9.6,Springing Dominion/minimum liquidity covenant requiring maintenance of certain percent of lesser of borrowing base or facility capacity ($9.6 million at 31 Dec 2023),unspecified,Asset-Based Loan,02776800,89,llm:anthropic/claude-sonnet-5,ok
+BLY,2023,2024-02-23,leverage,<=,4.0,"Sum of outstanding advances under the ABL, capital leases and term loan outstanding minus up to $20.0 million in unrestricted cash, over EBITDA",gross_debt_ebitda,Exit Term Loan,02776800,90,llm:anthropic/claude-sonnet-5,ok
+BLY,2023,2024-02-23,other,>=,25.0,Month end Minimum Liquidity covenant,unspecified,Exit Term Loan,02776800,90,llm:anthropic/claude-sonnet-5,ok
+BLY,2023,2024-02-23,other,>=,1.25,Fixed Charge Coverage ratio tested on the last day of each fiscal quarter,unspecified,Exit Term Loan,02776800,90,llm:anthropic/claude-sonnet-5,ok
+BLY,2023,2024-02-23,other,>=,60.0,Guarantors under the term loans must account for at least 60% of consolidated Group EBITDA and total Tangible Assets,unspecified,Exit Term Loan and ABL,02776800,90,llm:anthropic/claude-sonnet-5,ok

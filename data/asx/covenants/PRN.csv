@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PRN,2020,2020-08-24,,,,,,,02270804,96,llm:anthropic/claude-sonnet-5,mention_only
+PRN,2021,2021-08-24,,,,,,,02410533,108,llm:anthropic/claude-sonnet-5,mention_only
+PRN,2022,2022-08-23,,,,,,,02556325,112,llm:anthropic/claude-sonnet-5,mention_only
+PRN,2023,2023-08-22,,,,,,,02700047,119,llm:anthropic/claude-sonnet-5,mention_only
+PRN,2024,2024-08-20,,,,,,,02841106,117,llm:anthropic/claude-opus-5-5,mention_only
+PRN,2025,2025-08-25,leverage,,,,unspecified,syndicated debt facility,02984334,125,llm:anthropic/claude-sonnet-5,no_threshold
+PRN,2025,2025-08-25,interest_cover,,,,unspecified,syndicated debt facility,02984334,125,llm:anthropic/claude-sonnet-5,no_threshold
+PRN,2025,2025-08-25,gearing,,,,unspecified,syndicated debt facility,02984334,125,llm:anthropic/claude-sonnet-5,no_threshold
+PRN,2026,2026-08-24,leverage,,,,unspecified,syndicated debt facility,03128524,146,llm:anthropic/claude-sonnet-5,no_threshold
+PRN,2026,2026-08-24,interest_cover,,,,unspecified,syndicated debt facility,03128524,146,llm:anthropic/claude-sonnet-5,no_threshold
+PRN,2026,2026-08-24,gearing,,,,unspecified,syndicated debt facility,03128524,146,llm:anthropic/claude-sonnet-5,no_threshold

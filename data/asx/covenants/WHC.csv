@@ -1,0 +1,25 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WHC,2008,2008-09-26,,,,,,,00884503,,locate,no_disclosure
+WHC,2009,2009-10-16,,,,,,,00999230,,locate,no_disclosure
+WHC,2010,2010-09-30,,,,,,,01103508,,locate,no_disclosure
+WHC,2011,2011-10-05,,,,,,,01225553,,locate,no_disclosure
+WHC,2012,2012-09-26,,,,,,,01337228,,locate,no_disclosure
+WHC,2013,2013-10-02,,,,,,,01449893,,llm:anthropic/claude-sonnet-5,no_disclosure
+WHC,2014,2014-09-12,interest_cover,,,Interest coverage ratio test realigned with revised Maules Creek production timeline; first test date earlier of December 2015 or achievement of 3.5Mtpa annualised production at Maules Creek,ebitda_interest,A$1.2 billion corporate debt facility,01552438,99,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2015,2015-09-25,,,,,,,01665380,,llm:anthropic/claude-sonnet-5,no_disclosure
+WHC,2016,2016-09-23,gearing,,,Net Debt/(Net Debt plus Equity),net_debt_net_debt_equity,syndicated facility,01781786,67,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2016,2016-09-23,leverage,,,Net Debt/EBITDA,net_debt_ebitda,syndicated facility,01781786,67,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2017,2017-09-22,,,,,,,01899071,114,llm:anthropic/claude-sonnet-5,mention_only
+WHC,2018,2018-09-24,,,,,,,02025710,,llm:anthropic/claude-sonnet-5,no_disclosure
+WHC,2019,2019-09-11,gearing,,,"Net Debt/(Net Debt plus Equity), calculated in accordance with senior facility covenant requirements, excludes lease liabilities",net_debt_net_debt_equity,senior syndicated facility,02145692,30,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2020,2020-09-18,gearing,,,"Group is subject to compliance with gearing, net worth and interest coverage financial covenants",unspecified,senior bank facility and ECA facilities,02282572,92,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2020,2020-09-18,other,,,"Group is subject to compliance with gearing, net worth and interest coverage financial covenants",unspecified,senior bank facility and ECA facilities,02282572,92,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2020,2020-09-18,interest_cover,,,"Group is subject to compliance with gearing, net worth and interest coverage financial covenants",unspecified,senior bank facility and ECA facilities,02282572,92,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2021,2021-09-24,gearing,,,Net debt divided by total equity plus net debt,net_debt_net_debt_equity,senior bank facility / ECA facility,02425608,84,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+WHC,2021,2021-09-24,other,,,,unspecified,senior bank facility / ECA facility,02425608,84,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2021,2021-09-24,interest_cover,,,,unspecified,senior bank facility / ECA facility,02425608,84,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2022,2022-09-21,,,,,,,02570943,,locate,no_disclosure
+WHC,2023,2023-09-20,,,,,,,02714391,84,llm:anthropic/claude-sonnet-5,mention_only
+WHC,2024,2024-09-25,gearing,,,Net debt is calculated in accordance with covenant requirements; gearing ratio is net debt/(net debt plus equity),net_debt_net_debt_equity,Credit facility,02857980,22,llm:anthropic/claude-sonnet-5,no_threshold
+WHC,2025,2025-09-25,,,,,,,03000204,91,llm:anthropic/claude-sonnet-5,mention_only
+WHC,2026,2026-08-19,,,,,,,03126736,129,llm:anthropic/claude-sonnet-5,mention_only

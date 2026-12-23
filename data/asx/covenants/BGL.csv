@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+BGL,2009,2009-10-23,,,,,,,01002141,,locate,no_disclosure
+BGL,2010,2010-10-22,,,,,,,01111410,,locate,no_disclosure
+BGL,2011,2011-10-21,,,,,,,01231124,,locate,no_disclosure
+BGL,2012,2012-09-24,,,,,,,01336085,,locate,no_disclosure
+BGL,2013,2013-10-25,,,,,,,01457792,,locate,no_disclosure
+BGL,2014,2014-10-22,,,,,,,01565092,,locate,no_disclosure
+BGL,2015,2015-10-23,,,,,,,01675280,,locate,no_text
+BGL,2018,2018-09-19,,,,,,,02023994,,locate,no_disclosure
+BGL,2019,2019-09-27,,,,,,,02152603,,locate,no_disclosure
+BGL,2020,2020-09-24,,,,,,,02284716,,locate,no_disclosure
+BGL,2021,2021-09-23,,,,,,,02424923,,locate,no_disclosure
+BGL,2022,2022-09-29,,,,,,,02574064,88,llm:anthropic/claude-sonnet-5,mention_only
+BGL,2023,2023-09-21,,,,,,,02714537,99,llm:anthropic/claude-sonnet-5,mention_only
+BGL,2024,2024-09-02,,,,,,,02848139,93,llm:anthropic/claude-sonnet-5,mention_only
+BGL,2025,2025-08-28,other,,,"One of the key financial ratios (debt service cover) now only applies to the calendar year 2027 period, being the period when the remaining mandatory debt repayments are scheduled.",unspecified,Project Loan Facility,02986858,45,llm:anthropic/claude-sonnet-5,no_threshold
+BGL,2026,2026-09-22,other,,,Financial ratios and performance covenants are tested prospectively and for each quarter as they occur.,unspecified,Project Loan Facility,03141906,43,llm:anthropic/claude-sonnet-5,no_threshold

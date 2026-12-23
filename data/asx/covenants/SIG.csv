@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SIG,2018,2018-04-13,interest_cover,,,,unspecified,Westpac receivables purchase facility,01970840,44,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2018,2018-04-13,gearing,,,,unspecified,Westpac receivables purchase facility,01970840,44,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2019,2019-04-12,interest_cover,,,,unspecified,Westpac debt facility,02095794,62,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2019,2019-04-12,gearing,,,,unspecified,Westpac debt facility,02095794,62,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2019,2019-04-12,other,,,,unspecified,Westpac debt facility,02095794,62,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2020,2020-04-09,interest_cover,,,,unspecified,Westpac Receivables Purchase Facility,02224004,75,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2020,2020-04-09,gearing,,,,unspecified,Westpac Receivables Purchase Facility,02224004,75,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2020,2020-04-09,other,,,,unspecified,Westpac Receivables Purchase Facility,02224004,75,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2021,2021-04-09,other,,,,unspecified,Westpac debt facility,02362200,69,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2021,2021-04-09,gearing,,,,unspecified,Westpac debt facility,02362200,69,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2022,2022-04-08,other,,,,unspecified,Westpac debt facility (Receivables Purchase Facility and Revolving Debt Facility),02508647,54,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2022,2022-04-08,gearing,,,,unspecified,Westpac debt facility (Receivables Purchase Facility and Revolving Debt Facility),02508647,54,llm:anthropic/claude-sonnet-5,no_threshold
+SIG,2023,2023-04-17,,,,,,,02654804,,locate,no_disclosure
+SIG,2024,2024-04-29,,,,,,,02800877,,locate,no_disclosure
+SIG,2025,2025-09-17,other,>=,2.0,A measure of how the Group's earnings can be used to cover its interest and other financing costs and certain other charges,unspecified,Senior Secured Syndicated Facility Agreement,02996403,112,llm:anthropic/claude-sonnet-5,ok
+SIG,2026,2026-08-27,other,>=,2.0,A measure of how the Group's earnings can be used to cover its interest and other financing costs and certain other charges,unspecified,Senior Secured Syndicated Facility Agreement,03131056,125,llm:anthropic/claude-sonnet-5,ok

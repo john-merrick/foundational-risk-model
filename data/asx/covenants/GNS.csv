@@ -1,0 +1,6 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+GNS,2008,2008-09-30,,,,,,,00885508,89,llm:anthropic/claude-sonnet-5,mention_only
+GNS,2009,2009-10-13,,,,,,,00997950,87,llm:anthropic/claude-sonnet-5,mention_only
+GNS,2010,2010-10-26,,,,,,,01112335,105,llm:anthropic/claude-sonnet-5,mention_only
+GNS,2011,2011-10-24,,,,,,,01231996,101,llm:anthropic/claude-sonnet-5,mention_only
+GNS,2012,2012-08-31,,,,,,,01329308,,locate,no_disclosure

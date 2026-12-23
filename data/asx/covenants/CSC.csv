@@ -1,0 +1,6 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CSC,2023,2024-02-23,other,,,"Interest coverage ratios, leverage ratios, other financial ratios",unspecified,RCF and MVDP debt facility,02776648,57,llm:anthropic/claude-sonnet-5,no_threshold
+CSC,2024,2025-02-20,interest_cover,,,,unspecified,Revolving Credit Facility,02916648,43,llm:anthropic/claude-sonnet-5,no_threshold
+CSC,2024,2025-02-20,leverage,,,,unspecified,Revolving Credit Facility,02916648,58,llm:anthropic/claude-sonnet-5,no_threshold
+CSC,2024,2025-02-20,other,,,,unspecified,MVDP Facility,02916648,43,llm:anthropic/claude-sonnet-5,no_threshold
+CSC,2025,2026-03-03,other,,,The RCF requires Capstone Copper to maintain certain financial ratios relating to debt and interest coverage.,unspecified,Revolving Credit Facility,03067553,45,llm:anthropic/claude-sonnet-5,no_threshold

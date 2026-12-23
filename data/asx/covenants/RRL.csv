@@ -1,0 +1,29 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RRL,2008,2008-08-25,,,,,,,00872527,,locate,no_disclosure
+RRL,2009,2009-10-12,,,,,,,00997638,,locate,no_disclosure
+RRL,2010,2010-10-25,,,,,,,01111847,,locate,no_disclosure
+RRL,2011,2011-10-26,,,,,,,01233365,,locate,no_disclosure
+RRL,2012,2012-10-08,,,,,,,01341126,,locate,no_disclosure
+RRL,2013,2013-10-21,,,,,,,01455349,,locate,no_disclosure
+RRL,2014,2014-10-27,,,,,,,01566698,,locate,no_disclosure
+RRL,2015,2015-10-09,,,,,,,01670626,,locate,no_disclosure
+RRL,2016,2016-10-21,,,,,,,01792294,,locate,no_disclosure
+RRL,2017,2017-10-23,,,,,,,01911020,,locate,no_disclosure
+RRL,2018,2018-10-25,,,,,,,02038839,,locate,no_disclosure
+RRL,2019,2019-10-24,,,,,,,02163571,,locate,no_disclosure
+RRL,2020,2020-10-23,,,,,,,02298100,,locate,no_disclosure
+RRL,2021,2021-10-25,interest_cover,,,,unspecified,Syndicated Facility Agreement,02440739,79,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2021,2021-10-25,leverage,,,,net_debt_ebitda,Syndicated Facility Agreement,02440739,79,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2022,2022-10-25,interest_cover,,,,unspecified,Syndicated Debt Facility,02587656,42,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2022,2022-10-25,leverage,,,,net_debt_ebitda,Syndicated Debt Facility,02587656,42,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2023,2023-10-24,interest_cover,,,,unspecified,Syndicated Facility Agreement,02729329,41,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2023,2023-10-24,leverage,,,,unspecified,Syndicated Facility Agreement,02729329,41,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2024,2024-10-22,interest_cover,,,,unspecified,Secured Syndicated Facility Agreement,02870901,46,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2024,2024-10-22,leverage,,,,net_debt_ebitda,Secured Syndicated Facility Agreement,02870901,46,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2024,2024-10-22,other,>=,50.0,Requirement to maintain a minimum cash and bullion (at market value) balance,unspecified,Secured Syndicated Facility Agreement,02870901,46,llm:anthropic/claude-sonnet-5,ok
+RRL,2025,2025-08-22,interest_cover,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),02983680,113,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2025,2025-08-22,leverage,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),02983680,113,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2025,2025-08-22,other,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),02983680,113,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2026,2026-08-21,interest_cover,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),03127918,119,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2026,2026-08-21,leverage,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),03127918,119,llm:anthropic/claude-sonnet-5,no_threshold
+RRL,2026,2026-08-21,other,,,,unspecified,Syndicated Debt Facility (Revolving Credit Facility),03127918,119,llm:anthropic/claude-sonnet-5,no_threshold

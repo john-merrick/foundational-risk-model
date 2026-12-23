@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WES,2008,2008-09-26,leverage,,,Senior credit facility subject to certain leverage ratio thresholds,unspecified,senior credit facility,00884278,109,llm:anthropic/claude-sonnet-5,no_threshold
+WES,2008,2008-09-26,interest_cover,,,Senior credit facility subject to certain interest cover ratio thresholds,unspecified,senior credit facility,00884278,109,llm:anthropic/claude-sonnet-5,no_threshold
+WES,2009,2009-09-25,,,,,,,00991613,114,llm:anthropic/claude-sonnet-5,mention_only
+WES,2010,2010-09-24,,,,,,,01101227,110,llm:anthropic/claude-sonnet-5,mention_only
+WES,2011,2011-09-22,other,,,Requires guarantors representing at least 90% of Group's total assets and 90% of EBITDA of the Group,unspecified,syndicated bank facility,01220787,132,llm:anthropic/claude-sonnet-5,no_threshold
+WES,2012,2012-09-27,other,,,The syndicated facility contains financial covenants that are required to be met.,unspecified,syndicated bank facility,01337500,131,llm:anthropic/claude-sonnet-5,no_threshold
+WES,2013,2013-09-26,other,,,The syndicated facility contains financial covenants that are required to be met.,unspecified,syndicated facility,01447537,135,llm:anthropic/claude-sonnet-5,no_threshold
+WES,2014,2014-09-09,,,,,,,01551499,129,llm:anthropic/claude-sonnet-5,mention_only
+WES,2015,2015-09-17,,,,,,,01662739,113,llm:anthropic/claude-sonnet-5,mention_only
+WES,2016,2016-09-21,,,,,,,01780932,112,llm:anthropic/claude-sonnet-5,mention_only
+WES,2017,2017-09-20,,,,,,,01897718,120,llm:anthropic/claude-sonnet-5,mention_only
+WES,2018,2018-09-17,,,,,,,02022873,124,llm:anthropic/claude-sonnet-5,mention_only
+WES,2019,2019-09-25,,,,,,,02150860,,llm:anthropic/claude-sonnet-5,no_disclosure
+WES,2020,2020-09-23,,,,,,,02284296,84,llm:anthropic/claude-sonnet-5,mention_only
+WES,2021,2021-08-27,,,,,,,02413181,87,llm:anthropic/claude-sonnet-5,mention_only
+WES,2022,2022-08-26,,,,,,,02558661,91,llm:anthropic/claude-sonnet-5,mention_only
+WES,2023,2023-08-25,,,,,,,02702294,93,llm:anthropic/claude-sonnet-5,mention_only
+WES,2024,2024-08-29,,,,,,,02845947,91,llm:anthropic/claude-sonnet-5,mention_only
+WES,2025,2025-08-28,,,,,,,02986758,88,llm:anthropic/claude-sonnet-5,mention_only
+WES,2026,2026-08-27,,,,,,,03130819,107,llm:anthropic/claude-sonnet-5,mention_only

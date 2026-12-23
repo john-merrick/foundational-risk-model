@@ -1,0 +1,63 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+YAL,2011,2012-06-28,,,,,,,01309415,,locate,no_text
+YAL,2012,2013-03-27,,,,,,,01395226,99,llm:anthropic/claude-sonnet-5,mention_only
+YAL,2013,2014-04-11,gearing,<=,90.0,,unspecified,Syndicated Facility and Bi-lateral Facility,01508682,112,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,gearing,<=,80.0,,unspecified,Syndicated Facility and Bi-lateral Facility,01508682,112,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,interest_cover,>=,1.5,,unspecified,Syndicated Facility and Bi-lateral Facility,01508682,112,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,interest_cover,>=,2.0,,unspecified,Syndicated Facility and Bi-lateral Facility,01508682,112,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,other,>=,1600000000.0,,unspecified,Syndicated Facility and Bi-lateral Facility,01508682,112,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,leverage,<=,3.0,,gross_debt_ebitda,Chattel Mortgage Facility,01508682,113,llm:anthropic/claude-opus-5-5,ok
+YAL,2013,2014-04-11,interest_cover,>=,3.0,,unspecified,Chattel Mortgage Facility,01508682,113,llm:anthropic/claude-opus-5-5,ok
+YAL,2014,2015-04-27,gearing,<=,80.0,,unspecified,Syndicated Facility,01619278,107,llm:anthropic/claude-opus-5-5,ok
+YAL,2014,2015-04-27,interest_cover,>=,1.15,,unspecified,Syndicated Facility,01619278,107,llm:anthropic/claude-opus-5-5,ok
+YAL,2014,2015-04-27,other,>=,1600000000.0,,unspecified,Syndicated Facility,01619278,107,llm:anthropic/claude-opus-5-5,ok
+YAL,2015,2016-04-27,gearing,<=,80.0,Gearing ratio of the Group not to exceed 0.90 on 30 June 2014 and 0.80 on 31 December 2014 and thereafter,unspecified,Syndicated Facility and Bilateral Facility,01734610,101,llm:anthropic/claude-sonnet-5,ok
+YAL,2015,2016-04-27,interest_cover,>=,1.15,Interest cover ratio not less than 1.15 for the twelve month period ended on 30 June 2017,unspecified,Syndicated Facility and Bilateral Facility,01734610,101,llm:anthropic/claude-sonnet-5,ok
+YAL,2015,2016-04-27,other,>=,1600.0,"Consolidated net worth of the Group not less than AUD1,600 million on 31 December 2014 and thereafter",unspecified,Syndicated Facility and Bilateral Facility,01734610,101,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,gearing,<=,80.0,The gearing ratio of the Group will not exceed 0.80,gross_debt_debt_equity,Syndicated facility and Bi-lateral facility,01850682,122,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,interest_cover,>=,1.15,The interest cover ratio will not be less than 1.15 for the twelve month period ended on 30 June 2017; and thereafter,unspecified,Syndicated facility and Bi-lateral facility,01850682,122,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,other,>=,1600.0,"The consolidated net worth of the Group is not less than AUD1,600 million",unspecified,Syndicated facility and Bi-lateral facility,01850682,122,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,interest_cover,>=,5.0,The interest cover ratio will not be less than 5.0,unspecified,CBA Guarantee Facility,01850682,123,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,leverage,<=,3.0,The finance debt to EBITDA ratio is not less than 3.0,gross_debt_ebitda,CBA Guarantee Facility,01850682,123,llm:anthropic/claude-sonnet-5,ok
+YAL,2016,2017-04-26,other,>=,600.0,The net tangible assets is not less than AU$600 million,unspecified,CBA Guarantee Facility,01850682,123,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,interest_cover,>=,1.4,"The interest cover ratio will not be less than 1.40 for period from 1 September 2017 to 31 December 2017, and thereafter",ebitda_interest,Syndicated facility,01976882,114,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,gearing,<=,75.0,The gearing ratio of the Group will not exceed 0.75,gross_debt_debt_equity,Syndicated facility,01976882,114,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,other,>=,3000.0,"The consolidated net worth of the Group is not less than AU$3,000 million",unspecified,Syndicated facility,01976882,114,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,interest_cover,>,5.0,The interest cover ratio is greater than 5.0 times,ebitda_interest,Guarantee Facility,01976882,115,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,leverage,<,3.0,The finance debt to EBITDA ratio is less than 3.0 times,gross_debt_ebitda,Guarantee Facility,01976882,115,llm:anthropic/claude-sonnet-5,ok
+YAL,2017,2018-04-30,other,>,1500.0,"The net tangible assets are greater than AU$1,500 million",unspecified,Guarantee Facility,01976882,115,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,interest_cover,>,1.4,The interest cover ratio is greater than 1.40,unspecified,Syndicated Facility,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,gearing,<=,75.0,The gearing ratio of the Group will not exceed 0.75,unspecified,Syndicated Facility,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,other,>,3000.0,"The consolidated net worth of the Group are greater than AU$3,000 million",unspecified,Syndicated Facility,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,interest_cover,>,5.0,The interest cover ratio is greater than 5.0 times,unspecified,Syndicated Term Loan,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,leverage,<,3.0,The finance debt to EBITDA ratio is less than 3.0 times,gross_debt_ebitda,Syndicated Term Loan,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,other,>,1500.0,"The net tangible assets is greater AU$1,500 million",unspecified,Syndicated Term Loan,02099855,151,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,interest_cover,>,5.0,The interest cover ratio is greater than 5.0 times,unspecified,Syndicated Bank Guarantee Facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,leverage,<,3.0,The finance debt to EBITDA ratio is less than 3.0 times,gross_debt_ebitda,Syndicated Bank Guarantee Facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,other,>,1500.0,"The net tangible assets are greater than AU$1,500 million",unspecified,Syndicated Bank Guarantee Facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,interest_cover,>=,1.4,The interest cover ratio will not be less than 1.40,unspecified,Bank of China bank guarantee facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,gearing,<=,75.0,The gearing ratio of the Group will not exceed 0.75,unspecified,Bank of China bank guarantee facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2018,2019-04-29,other,>=,3000.0,"The consolidated net worth of the Group is not less than AU$3,000 million",unspecified,Bank of China bank guarantee facility,02099855,152,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,interest_cover,>,1.4,,unspecified,Syndicated Facility,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,gearing,<=,75.0,,unspecified,Syndicated Facility,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,other,>,3000.0,,unspecified,Syndicated Facility,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,interest_cover,>,5.0,,unspecified,Syndicated Term Loan,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,leverage,<,3.0,,gross_debt_ebitda,Syndicated Term Loan,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2019,2020-04-27,other,>,1500.0,,unspecified,Syndicated Term Loan,02228683,139,llm:anthropic/claude-sonnet-5,ok
+YAL,2020,2021-04-27,interest_cover,>,1.4,"Interest cover ratio tested half-yearly, excluding unrealised gains and losses including foreign exchange gains and losses",ebitda_interest,Syndicated Facility / Syndicated Term Loan,02367646,53,llm:anthropic/claude-sonnet-5,ok
+YAL,2020,2021-04-27,gearing,<=,75.0,"Gearing ratio of the Group not to exceed 0.75, tested half-yearly",unspecified,Syndicated Facility / Syndicated Term Loan,02367646,53,llm:anthropic/claude-sonnet-5,ok
+YAL,2020,2021-04-27,other,>,3000.0,"The consolidated net worth of the Group must be greater than AU$3,000 million",unspecified,Syndicated Facility / Syndicated Term Loan,02367646,53,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,interest_cover,>,1.4,The interest cover ratio is greater than 1.40,unspecified,Syndicated Facility,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,gearing,<=,75.0,The gearing ratio of the Group will not exceed 0.75,unspecified,Syndicated Facility,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,other,>,3000.0,"The consolidated net worth of the Group must be greater than AU$3,000 million",unspecified,Syndicated Facility,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,interest_cover,>,5.0,The interest cover ratio is greater than 5.0 times,unspecified,Syndicated Term Loan,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,leverage,<,3.0,The finance debt to EBITDA ratio is less than 3.0 times,gross_debt_ebitda,Syndicated Term Loan,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2021,2022-04-28,other,>,1500.0,"The net tangible assets is greater than AU$1,500 million",unspecified,Syndicated Term Loan,02515170,87,llm:anthropic/claude-sonnet-5,ok
+YAL,2022,2023-04-26,interest_cover,>,5.0,Interest cover ratio based on aggregated results of Yancoal Resources Ltd Group and Coal & Allied Group,ebitda_interest,Syndicated Term Loan,02658170,95,llm:anthropic/claude-sonnet-5,ok
+YAL,2022,2023-04-26,leverage,<,3.0,Finance debt to EBITDA ratio based on aggregated results of Yancoal Resources Ltd Group and Coal & Allied Group,gross_debt_ebitda,Syndicated Term Loan,02658170,95,llm:anthropic/claude-sonnet-5,ok
+YAL,2022,2023-04-26,other,>,1500.0,Net tangible assets based on aggregated results of Yancoal Resources Ltd Group and Coal & Allied Group,unspecified,Syndicated Term Loan,02658170,95,llm:anthropic/claude-sonnet-5,ok
+YAL,2023,2024-04-29,,,,,,,02801083,90,llm:anthropic/claude-sonnet-5,mention_only
+YAL,2024,2025-04-24,,,,,,,02940947,81,llm:anthropic/claude-sonnet-5,mention_only
+YAL,2025,2026-04-23,gearing,<=,45.0,The gearing ratio of the group must not exceed 45%,gross_debt_debt_equity,Guarantee facilities (Common Terms Deed Poll),03085791,79,llm:anthropic/claude-sonnet-5,ok
+YAL,2025,2026-04-23,interest_cover,>=,5.0,Interest cover ratio must not be less than 5.0,unspecified,Guarantee facilities (Common Terms Deed Poll),03085791,79,llm:anthropic/claude-sonnet-5,ok
+YAL,2025,2026-04-23,other,>=,6.5,The consolidated net worth must not be less than A$6.5 billion,unspecified,Guarantee facilities (Common Terms Deed Poll),03085791,79,llm:anthropic/claude-sonnet-5,ok

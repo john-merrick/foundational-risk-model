@@ -1,0 +1,10 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+FBU,2022,2022-06-30,2022-08-17,current,fair_value_gain,13.0,NZD,02553888,91,llm:anthropic/claude-sonnet-5,cmp_diff
+FBU,2021,2021-06-30,2022-08-17,comparative,fair_value_gain,9.0,NZD,02553888,91,llm:anthropic/claude-sonnet-5,ok
+FBU,2023,2023-06-30,2023-08-16,current,fair_value_gain,16.0,NZD,02697897,101,llm:anthropic/claude-opus-5-5,ok
+FBU,2022,2022-06-30,2023-08-16,comparative,fair_value_gain,9.0,NZD,02697897,101,llm:anthropic/claude-opus-5-5,cmp_diff
+FBU,2024,2024-06-30,2024-08-21,current,fair_value_gain,2.0,NZD,02841644,88,llm:anthropic/claude-sonnet-5,ok
+FBU,2023,2023-06-30,2024-08-21,comparative,fair_value_gain,16.0,NZD,02841644,88,llm:anthropic/claude-sonnet-5,ok
+FBU,2025,2025-06-30,2025-08-20,current,fair_value_gain,6.0,NZD,02982263,5,llm:anthropic/claude-sonnet-5,ok
+FBU,2024,2024-06-30,2025-08-20,comparative,fair_value_gain,2.0,NZD,02982263,5,llm:anthropic/claude-sonnet-5,ok
+FBU,2026,2026-06-30,2026-08-19,current,fair_value_gain,,NZD,03126564,,llm:anthropic/claude-opus-5-5,not_presented

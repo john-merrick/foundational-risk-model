@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ALX,2009,2009-10-16,,,,,,,00999471,,locate,no_disclosure
+ALX,2018,2019-03-15,,,,,,,02086704,,locate,no_disclosure
+ALX,2019,2020-04-16,,,,,,,02225527,,locate,no_disclosure
+ALX,2020,2021-02-25,other,,,"Dulles Greenway failed to pass the lock-up tests as defined under the debt covenants, restricting distribution of cash reserves",unspecified,Dulles Greenway debt,02346135,14,llm:anthropic/claude-sonnet-5,no_threshold
+ALX,2021,2022-02-24,other,,,Dulles Greenway failed to pass the lock-up tests as defined under the debt covenants,unspecified,Dulles Greenway debt,02490847,13,llm:anthropic/claude-sonnet-5,no_threshold
+ALX,2022,2023-02-23,other,,,Failure to pass the lock-up tests as defined under the debt covenants for this business means cash remains included as part of cash reserves,unspecified,Dulles Greenway debt,02634939,49,llm:anthropic/claude-sonnet-5,no_threshold
+ALX,2023,2024-02-29,,,,,,,02779541,,locate,no_disclosure
+ALX,2024,2025-02-27,,,,,,,02919748,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALX,2025,2026-02-26,,,,,,,03065288,,locate,no_disclosure

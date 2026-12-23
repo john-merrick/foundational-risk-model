@@ -1,0 +1,11 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+HDN,2021,2021-09-30,,,,,,,02428346,41,llm:anthropic/claude-sonnet-5,mention_only
+HDN,2022,2022-09-30,,,,,,,02574889,50,llm:anthropic/claude-sonnet-5,mention_only
+HDN,2023,2023-09-27,,,,,,,02716990,45,llm:anthropic/claude-sonnet-5,mention_only
+HDN,2024,2024-09-27,,,,,,,02859352,42,llm:anthropic/claude-sonnet-5,mention_only
+HDN,2025,2025-09-29,gearing,,,,unspecified,secured debt facility,03001523,41,llm:anthropic/claude-sonnet-5,no_threshold
+HDN,2025,2025-09-29,gearing,,,,gross_debt_assets,secured debt facility,03001523,41,llm:anthropic/claude-sonnet-5,no_threshold
+HDN,2025,2025-09-29,interest_cover,,,,unspecified,secured debt facility,03001523,41,llm:anthropic/claude-sonnet-5,no_threshold
+HDN,2026,2026-09-25,gearing,,,,unspecified,unsecured debt facility,03143776,42,llm:anthropic/claude-sonnet-5,no_threshold
+HDN,2026,2026-09-25,interest_cover,,,,unspecified,unsecured debt facility,03143776,42,llm:anthropic/claude-sonnet-5,no_threshold
+HDN,2026,2026-09-25,other,,,,unspecified,unsecured debt facility,03143776,42,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,44 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+REH,2008,2008-08-28,,,,,,,00874578,,locate,no_disclosure
+REH,2009,2009-08-27,,,,,,,00982058,,locate,no_disclosure
+REH,2010,2010-08-30,interest_cover,,,,unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01093041,31,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2010,2010-08-30,gearing,,,,unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01093041,31,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2010,2010-08-30,other,,,,unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01093041,31,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2011,2011-08-25,gearing,<,40.0,"Secured by Deed of Negative Pledge which includes financial covenants; shareholder equity, interest cover ratio and gearing ratio (less than 40%)",unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01211043,31,llm:anthropic/claude-sonnet-5,ok
+REH,2011,2011-08-25,interest_cover,,,"Secured by Deed of Negative Pledge which includes financial covenants; shareholder equity, interest cover ratio and gearing ratio",unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01211043,31,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2011,2011-08-25,other,,,"Secured by Deed of Negative Pledge which includes financial covenants; shareholder equity, interest cover ratio and gearing ratio",unspecified,Multi Currency Multi Jurisdictional Cash Advance - National Australia Bank,01211043,31,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2012,2012-08-30,other,,,,unspecified,Bank facilities secured by Deed of Negative Pledge,01328292,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2012,2012-08-30,interest_cover,,,,unspecified,Bank facilities secured by Deed of Negative Pledge,01328292,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2012,2012-08-30,gearing,,,,unspecified,Bank facilities secured by Deed of Negative Pledge,01328292,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2013,2013-08-29,other,,,Financial covenant under Deed of Negative Pledge: shareholder equity,unspecified,Bank Loans and Overdraft,01438994,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2013,2013-08-29,interest_cover,,,Financial covenant under Deed of Negative Pledge: interest cover ratio,unspecified,Bank Loans and Overdraft,01438994,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2013,2013-08-29,gearing,,,Financial covenant under Deed of Negative Pledge: gearing ratio,unspecified,Bank Loans and Overdraft,01438994,33,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2014,2014-08-28,other,,,,unspecified,Bank Loans and Overdraft,01547749,38,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2014,2014-08-28,interest_cover,,,,unspecified,Bank Loans and Overdraft,01547749,38,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2014,2014-08-28,gearing,,,,unspecified,Bank Loans and Overdraft,01547749,38,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2015,2015-08-27,other,,,,unspecified,Bank facilities,01655695,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2015,2015-08-27,interest_cover,,,,unspecified,Bank facilities,01655695,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2015,2015-08-27,gearing,,,,unspecified,Bank facilities,01655695,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2016,2016-08-25,interest_cover,,,,unspecified,Bank Loans and Overdraft,01771635,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2016,2016-08-25,gearing,,,,unspecified,Bank Loans and Overdraft,01771635,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2016,2016-08-25,other,,,,unspecified,Bank Loans and Overdraft,01771635,42,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2017,2017-08-31,other,,,"Bank facilities are secured by Deed of Negative Pledge which includes the following financial covenants; shareholder equity, interest cover ratio and gearing ratio.",unspecified,Bank Loans and Overdraft,01891006,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2017,2017-08-31,interest_cover,,,"Bank facilities are secured by Deed of Negative Pledge which includes the following financial covenants; shareholder equity, interest cover ratio and gearing ratio.",unspecified,Bank Loans and Overdraft,01891006,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2017,2017-08-31,gearing,,,"Bank facilities are secured by Deed of Negative Pledge which includes the following financial covenants; shareholder equity, interest cover ratio and gearing ratio.",unspecified,Bank Loans and Overdraft,01891006,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2018,2018-08-31,interest_cover,,,,unspecified,Bank facilities,02016810,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2018,2018-08-31,gearing,,,,unspecified,Bank facilities,02016810,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2018,2018-08-31,other,,,,unspecified,Bank facilities,02016810,64,llm:anthropic/claude-sonnet-5,no_threshold
+REH,2019,2019-08-28,leverage,<=,3.75,"This revolver facility covenant requires that the net leverage ratio must not exceed 3.75x until 30 June 2021, after which it must not exceed 3.50x",net_debt_ebitda,Syndicated revolver facility,02139883,81,llm:anthropic/claude-sonnet-5,ok
+REH,2020,2020-08-26,leverage,<=,3.75,"Net leverage ratio must not exceed 3.75x until 30 June 2021, after which it must not exceed 3.50x",net_debt_ebitda,syndicated revolver facility,02272295,79,llm:anthropic/claude-sonnet-5,ok
+REH,2021,2021-08-24,leverage,<=,3.75,"Net leverage ratio must not exceed 3.75x until 30 June 2021, after which it must not exceed 3.50x",net_debt_ebitda,syndicated revolver facility,02411119,91,llm:anthropic/claude-sonnet-5,ok
+REH,2021,2021-08-24,leverage,<=,3.5,Net leverage ratio must not exceed 3.50x after 30 June 2021,net_debt_ebitda,syndicated revolver facility,02411119,91,llm:anthropic/claude-sonnet-5,ok
+REH,2022,2022-08-23,leverage,<=,3.5,Net leverage ratios calculated pre-AASB 16 Leases in accordance with banking covenants,net_debt_ebitda,syndicated multi-currency revolving facility,02556880,78,llm:anthropic/claude-sonnet-5,def_not_on_page
+REH,2022,2022-08-23,interest_cover,>=,2.5,,unspecified,syndicated multi-currency revolving facility,02556880,78,llm:anthropic/claude-sonnet-5,ok
+REH,2023,2023-08-23,leverage,<=,3.5,,net_debt_ebitda,syndicated debt facility,02700807,76,llm:anthropic/claude-sonnet-5,ok
+REH,2023,2023-08-23,interest_cover,>=,2.5,,ebitda_interest,syndicated debt facility,02700807,76,llm:anthropic/claude-sonnet-5,ok
+REH,2024,2024-08-22,leverage,<=,3.5,Net Leverage Ratio maintenance covenant assessed and reported at each reporting date,net_debt_ebitda,Syndicated facility agreement (SFA) and USPP notes,02842357,74,llm:anthropic/claude-sonnet-5,ok
+REH,2024,2024-08-22,interest_cover,>=,2.5,Interest Coverage Ratio maintenance covenant assessed and reported at each reporting date,ebitda_interest,Syndicated facility agreement (SFA) and USPP notes,02842357,74,llm:anthropic/claude-sonnet-5,ok
+REH,2025,2025-08-25,leverage,<=,3.5,Net Leverage Ratio maintenance covenant assessed and reported at each reporting date,net_debt_ebitda,all debt facilities,02984318,90,llm:anthropic/claude-sonnet-5,ok
+REH,2025,2025-08-25,interest_cover,>=,2.5,Interest Coverage Ratio maintenance covenant assessed and reported at each reporting date,ebitda_interest,all debt facilities,02984318,90,llm:anthropic/claude-sonnet-5,ok
+REH,2026,2026-08-24,leverage,<=,3.5,,net_debt_ebitda,Syndicated Facility Agreement,03128585,106,llm:anthropic/claude-sonnet-5,ok
+REH,2026,2026-08-24,interest_cover,>=,2.5,,ebitda_interest,Syndicated Facility Agreement,03128585,106,llm:anthropic/claude-sonnet-5,ok

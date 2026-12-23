@@ -1,0 +1,24 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CIP,2017,2017-09-26,gearing,,,,unspecified,secured bank loan facility,01900025,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2017,2017-09-26,interest_cover,,,,unspecified,secured bank loan facility,01900025,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2018,2018-09-27,gearing,,,,unspecified,secured bank loans,02027265,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2018,2018-09-27,interest_cover,,,,unspecified,secured bank loans,02027265,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2019,2019-09-04,gearing,,,,unspecified,secured loan,02143443,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2019,2019-09-04,interest_cover,,,,unspecified,secured loan,02143443,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2020,2020-09-15,gearing,<=,55.0,,gross_debt_assets,secured loan facilities,02281140,6,llm:anthropic/claude-sonnet-5,ok
+CIP,2020,2020-09-15,interest_cover,>=,2.0,,unspecified,secured loan facilities,02281140,6,llm:anthropic/claude-sonnet-5,ok
+CIP,2021,2021-09-21,interest_cover,>=,2.0,,unspecified,secured loan facilities,02423989,9,llm:anthropic/claude-sonnet-5,ok
+CIP,2021,2021-09-21,other,<=,55.0,,unspecified,secured loan facilities,02423989,9,llm:anthropic/claude-sonnet-5,ok
+CIP,2022,2022-09-29,interest_cover,,,,unspecified,unsecured debt platform,02574554,35,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2022,2022-09-29,gearing,,,,unspecified,unsecured debt platform,02574554,35,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2022,2022-09-29,other,,,,unspecified,unsecured debt platform,02574554,35,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2023,2023-09-28,other,,,The Trust's loan has covenants in re...,unspecified,Unsecured loan facility,02718182,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2024,2024-09-26,gearing,<=,50.0,Proforma gearing covenant level referenced in chairman letter,unspecified,unsecured loan facilities,02858977,9,llm:anthropic/claude-sonnet-5,ok
+CIP,2024,2024-09-26,interest_cover,,,,unspecified,unsecured loan facilities,02858977,34,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2024,2024-09-26,other,,,,unspecified,unsecured loan facilities,02858977,34,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2025,2025-09-29,gearing,<=,50.0,,unspecified,Unsecured loan facility,03001920,10,llm:anthropic/claude-sonnet-5,ok
+CIP,2025,2025-09-29,interest_cover,,,,unspecified,Unsecured loan facility,03001920,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2025,2025-09-29,other,,,,unspecified,Unsecured loan facility,03001920,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2026,2026-09-23,interest_cover,,,,unspecified,unsecured loan facility,03142769,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2026,2026-09-23,gearing,,,,unspecified,unsecured loan facility,03142769,36,llm:anthropic/claude-sonnet-5,no_threshold
+CIP,2026,2026-09-23,other,,,,unspecified,unsecured loan facility,03142769,36,llm:anthropic/claude-sonnet-5,no_threshold

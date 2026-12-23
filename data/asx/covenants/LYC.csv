@@ -1,0 +1,25 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+LYC,2008,2008-10-27,other,>=,50.0,It is a requirement of the Senior Debt facility covenants that a minimum of 50% of the group's interest rate exposure on the senior debt be hedged.,unspecified,Senior Debt facility,00895448,57,llm:anthropic/claude-sonnet-5,ok
+LYC,2009,2009-10-23,,,,,,,01002284,,locate,no_disclosure
+LYC,2010,2010-10-22,,,,,,,01111400,,locate,no_disclosure
+LYC,2011,2011-10-28,,,,,,,01234474,,locate,no_disclosure
+LYC,2012,2012-10-19,other,,,covenants relating to the Group's debt service cover ratio (both forward-looking and backward-looking),unspecified,Sojitz loan facility,01345467,90,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2012,2012-10-19,gearing,,,covenants relating to the Group's gross debt to equity ratio,gross_debt_debt_equity,Sojitz loan facility,01345467,90,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2013,2013-10-31,other,,,,unspecified,Sojitz loan facility,01460344,92,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2013,2013-10-31,gearing,,,,gross_debt_debt_equity,Sojitz loan facility,01460344,92,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2014,2014-10-28,other,,,,unspecified,Sojitz loan facility,01567103,71,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2014,2014-10-28,gearing,,,,gross_debt_debt_equity,Sojitz loan facility,01567103,71,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2015,2015-10-05,,,,,,,01668857,18,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2016,2016-10-26,,,,,,,01794319,83,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2017,2017-10-03,,,,,,,01903408,89,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2018,2018-09-21,,,,,,,02024846,78,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2019,2019-10-02,,,,,,,02154458,66,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2020,2020-10-06,,,,,,,02290013,,llm:anthropic/claude-sonnet-5,no_disclosure
+LYC,2021,2021-10-12,,,,,,,02434182,28,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2022,2022-10-12,,,,,,,02581455,29,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2023,2023-10-12,,,,,,,02724906,28,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2024,2024-10-11,,,,,,,02866140,28,llm:anthropic/claude-sonnet-5,mention_only
+LYC,2025,2025-08-28,other,,,The total amount of shareholders' equity,unspecified,JARE loan facility,02987069,99,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2025,2025-08-28,gearing,,,Gross Debt to Equity Ratio,gross_debt_debt_equity,JARE loan facility,02987069,99,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2026,2026-08-26,other,,,Total amount of shareholders' equity,unspecified,JARE loan facility,03130363,115,llm:anthropic/claude-sonnet-5,no_threshold
+LYC,2026,2026-08-26,gearing,,,,gross_debt_debt_equity,JARE loan facility,03130363,115,llm:anthropic/claude-sonnet-5,no_threshold

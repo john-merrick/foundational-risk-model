@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RIO,2008,2008-03-17,,,,,,,00823767,,locate,no_disclosure
+RIO,2009,2009-03-17,,,,,,,00937187,,locate,no_disclosure
+RIO,2010,2011-02-10,,,,,,,01149904,,locate,no_disclosure
+RIO,2011,2012-02-09,,,,,,,01267185,,locate,no_disclosure
+RIO,2013,2014-02-13,,,,,,,01491206,,locate,no_disclosure
+RIO,2014,2015-02-12,,,,,,,01598559,,locate,no_disclosure
+RIO,2015,2016-02-11,,,,,,,01711012,,locate,no_disclosure
+RIO,2016,2017-02-08,,,,,,,01826695,,locate,no_disclosure
+RIO,2017,2018-02-07,,,,,,,01948574,,locate,no_disclosure
+RIO,2018,2019-02-27,,,,,,,02080830,,locate,no_disclosure
+RIO,2019,2020-02-26,,,,,,,02207298,,locate,no_disclosure
+RIO,2020,2021-02-17,,,,,,,02342569,,locate,no_disclosure
+RIO,2021,2022-02-23,,,,,,,02490537,,locate,no_disclosure
+RIO,2022,2023-02-22,,,,,,,02634628,,locate,no_disclosure
+RIO,2023,2024-02-21,,,,,,,02775778,,locate,no_disclosure
+RIO,2024,2025-02-20,other,,,OT maintains a certain level of debt-equity ratio,unspecified,Oyu Tolgoi LLC project finance facility,02916302,201,llm:anthropic/claude-sonnet-5,no_threshold

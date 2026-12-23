@@ -1,0 +1,39 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+GMG,2008,2008-09-26,,,,,,,00883976,,locate,no_disclosure
+GMG,2009,2009-09-30,,,,,,,00993174,56,llm:anthropic/claude-sonnet-5,mention_only
+GMG,2010,2010-09-28,interest_cover,>=,2.5,EBITDA to Interest Expense,ebitda_interest,Exchangeable Securities (China Hybrid),01102280,226,llm:anthropic/claude-sonnet-5,ok
+GMG,2010,2010-09-28,gearing,<=,55.0,Net Liabilities to Net Tangible Assets,net_debt_assets,Exchangeable Securities (China Hybrid),01102280,226,llm:anthropic/claude-sonnet-5,ok
+GMG,2011,2011-09-28,interest_cover,>=,2.5,Interest cover >= 2.5x (EBITDA to Interest Expense),ebitda_interest,Exchangeable Securities (Goodman PLUS),01222690,235,llm:anthropic/claude-sonnet-5,ok
+GMG,2011,2011-09-28,gearing,<=,55.0,Gearing <= 55% (Net Liabilities to Net Tangible Assets),net_debt_assets,Exchangeable Securities (Goodman PLUS),01222690,235,llm:anthropic/claude-sonnet-5,ok
+GMG,2012,2012-09-27,,,,,,,01337723,,llm:anthropic/claude-sonnet-5,no_disclosure
+GMG,2013,2013-09-27,,,,,,,01448184,,llm:anthropic/claude-sonnet-5,no_disclosure
+GMG,2014,2014-09-29,,,,,,,01557171,,llm:anthropic/claude-sonnet-5,no_disclosure
+GMG,2015,2015-09-28,,,,,,,01666131,,llm:anthropic/claude-sonnet-5,no_disclosure
+GMG,2016,2016-09-28,,,,,,,01783507,118,llm:anthropic/claude-sonnet-5,mention_only
+GMG,2017,2017-09-29,leverage,,,Tightening of leverage covenants on notes and other financing facilities,unspecified,US144A/Reg S notes and other financing facilities,01902309,150,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2018,2018-09-26,gearing,,,,unspecified,financing covenants,02026557,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2018,2018-09-26,interest_cover,,,,unspecified,financing covenants,02026557,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2019,2019-09-25,,,,,,,02150814,81,llm:anthropic/claude-sonnet-5,mention_only
+GMG,2020,2020-09-24,,,,,,,02284966,77,llm:anthropic/claude-sonnet-5,mention_only
+GMG,2021,2021-09-27,interest_cover,,,"Operating profit before net finance expense (operating) and income tax (operating) divided by net finance expense (operating), in accordance with financial covenants associated with the Group's unsecured bank loans",ebit_interest,unsecured bank loans,02426664,65,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2021,2021-09-27,gearing,,,"Total interest bearing liabilities over total assets, both net of cash and fair values of certain derivative financial instruments",gross_debt_assets,unsecured bank loans,02426664,65,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2022,2022-09-29,interest_cover,,,Interest cover is operating profit before net finance expense (operating) and income tax (operating) divided by net finance expense (operating). The calculation is in accordance with the financial covenants associated with the Group's unsecured bank ,ebit_interest,unsecured bank loans,02574374,139,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2023,2023-09-28,interest_cover,,,Interest cover is operating profit before net finance expense (operating) and income tax (operating) divided by net finance expense (operating). The calculation is in accordance with the financial covenants associated with the Group's unsecured bank ,ebit_interest,unsecured bank loans,02717826,128,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2023,2023-09-28,gearing,,,"Gearing is calculated as total interest bearing liabilities over total assets, both net of cash and the fair values of certain derivative financial instruments",net_debt_assets,unsecured bank loans,02717826,128,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2024,2024-08-15,interest_cover,,,"Operating profit before net finance expense (operating) and income tax (operating) divided by net finance expense (operating), in accordance with financial covenants associated with the Group's unsecured bank loans",ebit_interest,unsecured bank loans,02839618,14,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2024,2024-08-15,gearing,,,"Total interest bearing liabilities over total assets, both net of cash and fair values of certain derivative financial instruments",net_debt_assets,unsecured bank loans,02839618,14,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,gearing,,,,unspecified,unsecured bank facilities,02983033,151,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,other,,,,unspecified,unsecured bank facilities,02983033,151,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,interest_cover,,,calculated from the results of the preceding 12 months,unspecified,unsecured bank facilities,02983033,151,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,leverage,,,,unspecified,USD denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,interest_cover,,,calculated from the results of the preceding 12 months,unspecified,USD denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,other,,,,unspecified,USD denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,leverage,,,,unspecified,EUR denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,interest_cover,,,calculated from the results of the preceding 12 months,unspecified,EUR denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2025,2025-08-21,other,,,,unspecified,EUR denominated notes,02983033,152,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,gearing,,,,unspecified,unsecured bank facilities,03127333,177,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,other,,,,unspecified,unsecured bank facilities,03127333,177,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,interest_cover,,,Calculated based on the results for the preceding 12-month period,unspecified,unsecured bank facilities,03127333,177,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,leverage,,,,unspecified,US144A/Reg S notes and EUR notes,03127333,178,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,interest_cover,,,,unspecified,US144A/Reg S notes and EUR notes,03127333,178,llm:anthropic/claude-sonnet-5,no_threshold
+GMG,2026,2026-08-20,other,,,,unspecified,US144A/Reg S notes and EUR notes,03127333,178,llm:anthropic/claude-sonnet-5,no_threshold

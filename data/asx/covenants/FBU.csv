@@ -1,0 +1,52 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+FBU,2008,2008-09-25,gearing,,,Net debt as a percentage of net debt plus equity,net_debt_net_debt_equity,negative pledge bank facilities,00883503,76,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+FBU,2008,2008-09-25,interest_cover,,,"Ratio of earnings before interest, tax, depreciation and amortisation to total interest paid",ebitda_interest,negative pledge bank facilities,00883503,76,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+FBU,2009,2009-09-22,interest_cover,,,EBIT to total interest paid,ebit_interest,loans subject to negative pledge,00990374,31,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2009,2009-09-22,gearing,,,Principal borrowing covenants relate to gearing and interest cover,unspecified,loans subject to negative pledge,00990374,60,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2010,2010-09-24,gearing,,,The borrowing covenants relate to gearing and interest cover,unspecified,bank loans / US private placements,01101003,58,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2010,2010-09-24,interest_cover,,,The borrowing covenants relate to gearing and interest cover,unspecified,bank loans / US private placements,01101003,58,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2011,2011-09-28,gearing,,,The borrowing covenants relate to gearing and interest cover,unspecified,syndicated bank facility,01222343,71,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2011,2011-09-28,interest_cover,,,The borrowing covenants relate to gearing and interest cover,unspecified,syndicated bank facility,01222343,71,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2011,2011-09-28,gearing,,,The borrowing covenants relate to gearing and interest cover,unspecified,US private placements,01222343,71,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2011,2011-09-28,interest_cover,,,The borrowing covenants relate to gearing and interest cover,unspecified,US private placements,01222343,71,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2012,2012-09-24,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,syndicated revolving credit facility,01336121,72,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2012,2012-09-24,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,syndicated revolving credit facility,01336121,72,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2012,2012-09-24,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,private placements,01336121,72,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2012,2012-09-24,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,private placements,01336121,72,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2013,2013-09-18,leverage,,,The borrowing covenants relate to net debt to EBITDA,net_debt_ebitda,syndicated revolving credit facility and private placements,01444599,64,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2013,2013-09-18,interest_cover,,,The borrowing covenants relate to interest cover,unspecified,syndicated revolving credit facility and private placements,01444599,64,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2014,2014-10-23,leverage,,,The borrowing covenants relate to net debt to EBITDA,net_debt_ebitda,syndicated revolving credit facility,01565173,65,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2014,2014-10-23,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,syndicated revolving credit facility,01565173,65,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2014,2014-10-23,leverage,,,The borrowing covenants relate to net debt to EBITDA,net_debt_ebitda,private placements,01565173,65,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2014,2014-10-23,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,private placements,01565173,65,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2015,2015-08-19,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,syndicated revolving credit facility,01651717,79,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2015,2015-08-19,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,syndicated revolving credit facility,01651717,79,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2015,2015-08-19,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,private placements,01651717,79,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2015,2015-08-19,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,private placements,01651717,79,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2016,2016-08-18,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,syndicated revolving credit facility,01768503,84,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2016,2016-08-18,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,ebitda_interest,syndicated revolving credit facility,01768503,84,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2016,2016-08-18,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,private placements,01768503,84,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2016,2016-08-18,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,ebitda_interest,private placements,01768503,84,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2017,2017-08-16,leverage,,,The borrowing covenants relate to net debt to EBITDA and interest cover,net_debt_ebitda,syndicated revolving credit facility and private placements,01884037,150,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2017,2017-08-16,interest_cover,,,The borrowing covenants relate to net debt to EBITDA and interest cover,unspecified,syndicated revolving credit facility and private placements,01884037,150,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2018,2018-08-22,leverage,<=,3.25,Revised financial covenants: senior leverage ratio <3.25x,net_debt_ebitda,Syndicated bank facility / USPP notes,02011953,78,llm:anthropic/claude-sonnet-5,ok
+FBU,2018,2018-08-22,interest_cover,>=,3.0,Revised financial covenants: senior interest cover >3.00x,ebitda_interest,Syndicated bank facility / USPP notes,02011953,78,llm:anthropic/claude-sonnet-5,ok
+FBU,2018,2018-08-22,interest_cover,>=,2.0,Revised financial covenants: total interest cover >2.00x,ebitda_interest,Syndicated bank facility / USPP notes,02011953,78,llm:anthropic/claude-sonnet-5,ok
+FBU,2019,2019-08-21,leverage,,,A key measure is a through-the-cycle net debt to EBITDA ratio (leverage),net_debt_ebitda,debt facilities,02135857,76,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2020,2020-08-19,interest_cover,>=,1.5,Group may elect to rely on a level of Total Interest Cover ratio of 1.5 times (normally 2.0 times),ebitda_interest,syndicate and private placement borrowing arrangements,02268758,91,llm:anthropic/claude-sonnet-5,ok
+FBU,2020,2020-08-19,interest_cover,>=,2.25,Group may elect to rely on a level of Senior Interest Cover ratio of 2.25 times (normally 3.0 times),ebitda_interest,syndicate and private placement borrowing arrangements,02268758,91,llm:anthropic/claude-sonnet-5,ok
+FBU,2021,2021-08-18,interest_cover,>=,2.0,"Total Interest Cover ratio (normally 2.0 times, temporarily reduced to 1.5 times to Dec 2021)",ebitda_interest,syndicated revolving credit facility / private placements,02408061,99,llm:anthropic/claude-sonnet-5,ok
+FBU,2021,2021-08-18,interest_cover,>=,3.0,"Senior Interest Cover ratio (normally 3.0 times, temporarily reduced to 2.25 times to Dec 2021)",ebitda_interest,syndicated revolving credit facility / private placements,02408061,99,llm:anthropic/claude-sonnet-5,ok
+FBU,2022,2022-08-17,interest_cover,,,,unspecified,syndicated revolving credit facility,02553888,120,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2022,2022-08-17,leverage,,,,unspecified,senior borrowing arrangements,02553888,120,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2023,2023-08-16,interest_cover,,,,unspecified,senior borrowing arrangements,02697897,134,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2023,2023-08-16,leverage,,,,net_debt_ebitda,senior borrowing arrangements,02697897,134,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2024,2024-08-21,leverage,<,3.25,Net debt / EBITDA before significant items,net_debt_ebitda,"SFA, Club Loan, USPP",02841644,125,llm:anthropic/claude-sonnet-5,def_not_on_page
+FBU,2024,2024-08-21,interest_cover,>,3.0,Senior Interest Cover covenant level per USPP lending agreements (SFA and Club Loan >2.75x),ebitda_interest,USPP notes,02841644,125,llm:anthropic/claude-sonnet-5,ok
+FBU,2024,2024-08-21,interest_cover,>,2.75,Senior Interest Cover covenant as contained in the SFA and Club Loan agreements,ebitda_interest,SFA / Club Loan,02841644,125,llm:anthropic/claude-sonnet-5,ok
+FBU,2024,2024-08-21,interest_cover,>,2.0,"Total Interest Cover covenant, unchanged throughout amendment period",ebitda_interest,"SFA, Club Loan, USPP",02841644,125,llm:anthropic/claude-sonnet-5,ok
+FBU,2025,2025-08-20,leverage,<,3.5,Senior Leverage covenant level under senior borrowing arrangements,net_debt_ebitda,SFA and USPP,02982263,49,llm:anthropic/claude-sonnet-5,ok
+FBU,2025,2025-08-20,interest_cover,>,2.25,Senior Interest Cover covenant level under senior borrowing arrangements,ebitda_interest,SFA and USPP,02982263,49,llm:anthropic/claude-sonnet-5,ok
+FBU,2025,2025-08-20,interest_cover,>,2.0,Total Interest cover covenant level under senior borrowing arrangements,ebitda_interest,SFA and USPP,02982263,49,llm:anthropic/claude-sonnet-5,ok
+FBU,2026,2026-08-19,interest_cover,,,Measures the Group's EBIT relative to senior interest expense and is used to assess the Group's capacity to service interest obligations.,ebit_interest,senior borrowing arrangements,03126564,47,llm:anthropic/claude-sonnet-5,no_threshold
+FBU,2026,2026-08-19,leverage,,,Measures the Group's senior net debt relative to EBITDA and is used to assess the Group's financial leverage.,net_debt_ebitda,senior borrowing arrangements,03126564,47,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,5 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+HST,2008,2008-09-19,,,,,,,00881643,7,llm:anthropic/claude-sonnet-5,mention_only
+HST,2009,2009-09-24,,,,,,,00991023,10,llm:anthropic/claude-sonnet-5,mention_only
+HST,2010,2010-09-30,,,,,,,01103037,13,llm:anthropic/claude-sonnet-5,mention_only
+HST,2011,2011-09-30,,,,,,,01223525,51,llm:anthropic/claude-sonnet-5,mention_only

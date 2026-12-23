@@ -1,0 +1,27 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SCG,2014,2015-03-26,gearing,<=,65.0,Net debt to net assets,net_debt_assets,unsecured borrowings facilities and bond offerings,01611569,86,llm:anthropic/claude-sonnet-5,ok
+SCG,2014,2015-03-26,gearing,<=,40.0,Secured debt to total assets,gross_debt_assets,unsecured borrowings facilities and bond offerings,01611569,86,llm:anthropic/claude-sonnet-5,ok
+SCG,2014,2015-03-26,interest_cover,>=,1.5,EBITDA to interest expense excluding gains or losses from mark to market,ebitda_interest,unsecured borrowings facilities and bond offerings,01611569,86,llm:anthropic/claude-sonnet-5,ok
+SCG,2014,2015-03-26,other,>=,150.0,Unencumbered assets to unsecured debt,unspecified,unsecured borrowings facilities and bond offerings,01611569,86,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,gearing,<=,65.0,Net debt to net assets,net_debt_assets,unsecured borrowings facilities and bond offerings,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,gearing,<=,40.0,Secured debt to total assets,gross_debt_assets,unsecured borrowings facilities and bond offerings,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,gearing,<=,45.0,Secured debt to total assets,gross_debt_assets,certain facilities,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,interest_cover,>=,1.5,EBITDA to interest expense excluding gains or losses from mark to market,ebitda_interest,unsecured borrowings facilities and bond offerings,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,other,>=,150.0,Unencumbered assets to unsecured debt,unspecified,unsecured borrowings facilities and bond offerings,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2015,2016-03-24,other,>=,125.0,Unencumbered assets to unsecured debt,unspecified,certain facilities,01725714,80,llm:anthropic/claude-sonnet-5,ok
+SCG,2016,2017-03-21,gearing,<=,65.0,Net debt to net assets,net_debt_assets,unsecured borrowing facilities and bond offerings,01840876,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2016,2017-03-21,gearing,<=,40.0,Secured debt to total assets,gross_debt_assets,unsecured borrowing facilities and bond offerings,01840876,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2016,2017-03-21,interest_cover,>=,1.5,EBITDA to interest expense excluding gains or losses from mark to market,ebitda_interest,unsecured borrowing facilities and bond offerings,01840876,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2016,2017-03-21,other,>=,150.0,Unencumbered assets to unsecured debt,unspecified,unsecured borrowing facilities and bond offerings,01840876,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2017,2018-03-16,gearing,<=,65.0,net debt to net assets,net_debt_assets,unsecured borrowing facilities and bond offerings,01962797,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2017,2018-03-16,other,<=,40.0,secured debt to total assets (not exceed 45% on certain facilities),gross_debt_assets,unsecured borrowing facilities and bond offerings,01962797,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2017,2018-03-16,interest_cover,>=,1.5,EBITDA to interest expense excluding gains or losses from mark to market,ebitda_interest,unsecured borrowing facilities and bond offerings,01962797,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2017,2018-03-16,other,>=,150.0,unencumbered assets to unsecured debt (at least 125% on certain facilities),unspecified,unsecured borrowing facilities and bond offerings,01962797,30,llm:anthropic/claude-sonnet-5,ok
+SCG,2018,2019-03-15,,,,,,,02086808,24,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2019,2020-03-18,,,,,,,02215869,23,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2020,2021-03-12,,,,,,,02353044,29,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2021,2022-03-16,,,,,,,02499917,35,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2022,2023-03-14,,,,,,,02643318,32,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2023,2024-03-21,,,,,,,02788042,29,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2024,2025-03-18,,,,,,,02927797,32,llm:anthropic/claude-sonnet-5,mention_only
+SCG,2025,2026-03-19,,,,,,,03074004,32,llm:anthropic/claude-sonnet-5,mention_only

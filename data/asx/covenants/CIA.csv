@@ -1,0 +1,14 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CIA,2014,2014-07-30,,,,,,,01537612,,locate,no_disclosure
+CIA,2015,2015-06-29,,,,,,,01636982,,locate,no_disclosure
+CIA,2016,2016-06-28,,,,,,,01752389,,locate,no_disclosure
+CIA,2017,2017-06-29,,,,,,,01869797,,locate,no_disclosure
+CIA,2018,2018-06-29,,,,,,,01994987,64,llm:anthropic/claude-sonnet-5,mention_only
+CIA,2019,2019-06-21,,,,,,,02116032,,locate,no_disclosure
+CIA,2020,2020-05-20,,,,,,,02236989,,locate,no_text
+CIA,2021,2021-05-27,leverage,<=,4.25,Net debt to EBITDA ratio,net_debt_ebitda,Revolving Facility,02378810,175,llm:anthropic/claude-sonnet-5,ok
+CIA,2022,2022-05-26,,,,,,,02525297,,llm:anthropic/claude-sonnet-5,no_disclosure
+CIA,2023,2023-05-31,,,,,,,02671376,152,llm:anthropic/claude-sonnet-5,mention_only
+CIA,2024,2024-05-31,,,,,,,02813354,161,llm:anthropic/claude-sonnet-5,mention_only
+CIA,2025,2025-05-29,,,,,,,02953013,161,llm:anthropic/claude-sonnet-5,mention_only
+CIA,2026,2026-05-28,,,,,,,03098511,164,llm:anthropic/claude-sonnet-5,mention_only

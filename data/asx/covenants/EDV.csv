@@ -1,0 +1,9 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EDV,2021,2021-09-08,,,,,,,02419253,132,llm:anthropic/claude-sonnet-5,mention_only
+EDV,2022,2022-08-23,,,,,,,02556460,127,llm:anthropic/claude-sonnet-5,mention_only
+EDV,2023,2023-08-16,,,,,,,02698007,134,llm:anthropic/claude-sonnet-5,mention_only
+EDV,2024,2024-08-26,,,,,,,02843951,135,llm:anthropic/claude-sonnet-5,mention_only
+EDV,2025,2025-08-25,leverage,,,The covenants measure the Group's leverage ratio and the Group's fixed charge coverage ratio.,unspecified,unsecured bank loans,02984515,121,llm:anthropic/claude-sonnet-5,no_threshold
+EDV,2025,2025-08-25,other,,,The covenants measure the Group's leverage ratio and the Group's fixed charge coverage ratio.,unspecified,unsecured bank loans,02984515,121,llm:anthropic/claude-sonnet-5,no_threshold
+EDV,2026,2026-08-24,leverage,,,,unspecified,unsecured bank loans,03128577,129,llm:anthropic/claude-sonnet-5,no_threshold
+EDV,2026,2026-08-24,other,,,,unspecified,unsecured bank loans,03128577,129,llm:anthropic/claude-sonnet-5,no_threshold

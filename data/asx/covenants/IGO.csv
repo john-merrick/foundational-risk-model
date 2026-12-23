@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+IGO,2008,2008-10-14,,,,,,,00890302,,llm:anthropic/claude-sonnet-5,no_disclosure
+IGO,2009,2009-10-13,,,,,,,00997822,,llm:anthropic/claude-sonnet-5,no_disclosure
+IGO,2010,2010-10-19,,,,,,,01109467,,llm:anthropic/claude-sonnet-5,no_disclosure
+IGO,2011,2011-10-20,,,,,,,01230757,,llm:anthropic/claude-sonnet-5,no_disclosure
+IGO,2012,2012-10-19,,,,,,,01345317,,locate,no_disclosure
+IGO,2013,2013-10-28,,,,,,,01458658,117,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2014,2014-10-20,,,,,,,01564098,124,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2015,2015-10-29,,,,,,,01678251,144,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2016,2016-10-14,,,,,,,01789796,90,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2017,2017-10-23,,,,,,,01911324,93,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2018,2018-08-29,,,,,,,02015499,96,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2019,2019-08-29,,,,,,,02140091,96,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2020,2020-08-27,other,,,The Facility Agreement has certain financial covenants that the Company has to comply with.,unspecified,Syndicated Facility Agreement,02272489,103,llm:anthropic/claude-sonnet-5,no_threshold
+IGO,2021,2021-08-31,,,,,,,02415014,106,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2022,2022-08-30,,,,,,,02560455,121,llm:anthropic/claude-sonnet-5,mention_only
+IGO,2023,2023-08-31,other,,,The Facility Agreement has certain financial covenants that the Company has to comply with.,unspecified,Syndicated Facility Agreement,02705641,118,llm:anthropic/claude-sonnet-5,no_threshold
+IGO,2024,2024-08-29,other,,,The Facility Agreement has certain financial covenants that the Company has to comply with. All such financial covenants have been complied with in accordance with the Facility Agreement.,unspecified,Syndicated Facility Agreement,02846165,116,llm:anthropic/claude-sonnet-5,no_threshold
+IGO,2025,2025-08-28,other,,,The Facility Agreement has certain financial covenants that the Company has to comply with. All such financial covenants have been complied with.,unspecified,Syndicated Facility Agreement,02986747,59,llm:anthropic/claude-sonnet-5,no_threshold
+IGO,2026,2026-08-27,,,,,,,03130782,137,llm:anthropic/claude-sonnet-5,mention_only

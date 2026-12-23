@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+S32,2015,2015-09-25,,,,,,,01665123,95,llm:anthropic/claude-sonnet-5,mention_only
+S32,2016,2016-09-08,,,,,,,01776932,,locate,no_disclosure
+S32,2017,2017-09-14,,,,,,,01895847,40,llm:anthropic/claude-sonnet-5,mention_only
+S32,2018,2018-09-07,,,,,,,02019958,,locate,no_disclosure
+S32,2019,2019-09-06,other,,,Certain financing facilities in relation to specific operations are the subject of financial covenants that vary from facility to facility,unspecified,specific operation financing facilities,02144246,32,llm:anthropic/claude-sonnet-5,no_threshold
+S32,2020,2020-09-04,other,,,Certain financing facilities in relation to specific operations are the subject of financial covenants that vary from facility to facility,unspecified,specific operation financing facilities,02277369,43,llm:anthropic/claude-sonnet-5,no_threshold
+S32,2021,2021-09-03,other,,,"Certain financing facilities in relation to specific operations are the subject of financial covenants that vary from facility to facility; however, these are considered normal for such facilities.",unspecified,Specific operation financing facilities,02417479,45,llm:anthropic/claude-sonnet-5,no_threshold
+S32,2022,2022-09-09,,,,,,,02566341,47,llm:anthropic/claude-sonnet-5,mention_only
+S32,2023,2023-09-08,,,,,,,02709803,50,llm:anthropic/claude-sonnet-5,mention_only
+S32,2024,2024-08-29,,,,,,,02846053,,locate,no_disclosure
+S32,2025,2025-08-28,,,,,,,02987011,,locate,no_disclosure
+S32,2026,2026-08-27,,,,,,,03130846,,locate,no_disclosure

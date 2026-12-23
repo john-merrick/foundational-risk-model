@@ -1,0 +1,29 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MEZ,2011,2013-10-29,gearing,<,35.0,Debt to Debt Plus Equity ratio is calculated using Total Capital and Net Debt,net_debt_net_debt_equity,debt facilities,01458810,44,llm:anthropic/claude-sonnet-5,ok
+MEZ,2011,2013-10-29,interest_cover,>,2.5,EBITDAF Interest Cover (# of times),ebitda_interest,debt facilities,01458810,44,llm:anthropic/claude-sonnet-5,ok
+MEZ,2012,2013-10-29,gearing,<,55.0,"Net debt is calculated as total borrowings net of foreign exchange hedging less cash and cash equivalents, divided by net debt plus total capital (equity)",net_debt_net_debt_equity,debt facilities (Guaranteeing Group),01458811,44,llm:anthropic/claude-sonnet-5,ok
+MEZ,2012,2013-10-29,interest_cover,>,2.5,EBITDAF divided by interest and financing costs,ebitda_interest,debt facilities (Guaranteeing Group),01458811,44,llm:anthropic/claude-sonnet-5,ok
+MEZ,2013,2013-10-29,gearing,<,55.0,"Net Debt to Net Debt Plus Equity, calculated using Total Capital and Net Debt per trust deed definitions",net_debt_net_debt_equity,debt facilities,01458812,38,llm:anthropic/claude-sonnet-5,ok
+MEZ,2013,2013-10-29,interest_cover,>,2.5,EBITDAF Interest Cover ratio calculated using EBITDA and Interest and Financing Costs,ebitda_interest,debt facilities,01458812,38,llm:anthropic/claude-sonnet-5,ok
+MEZ,2014,2014-09-24,gearing,<,55.0,"Net Debt to Net Debt Plus Equity ratio calculated using Total Capital and Net Debt, meeting definitions in the trust deed covering the Guaranteeing Group externally imposed capital requirements.",net_debt_net_debt_equity,Guaranteeing Group debt facilities,01555468,92,llm:anthropic/claude-sonnet-5,ok
+MEZ,2014,2014-09-24,interest_cover,>,2.5,"EBITDAF Interest Cover ratio calculated using EBITDAF and Interest and Financing Costs, meeting definitions in the trust deed covering the Guaranteeing Group externally imposed capital requirements.",ebitda_interest,Guaranteeing Group debt facilities,01555468,92,llm:anthropic/claude-sonnet-5,ok
+MEZ,2015,2015-08-19,leverage,,,"Net debt (drawn borrowings, finance lease payable, operating lease commitments, less cash and restricted cash and cash buffer) divided by EBITDAF",net_debt_ebitda,debt facilities,01651718,65,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2015,2015-08-19,interest_cover,,,EBITDAF divided by interest on borrowings and finance leases,ebitda_interest,debt facilities,01651718,65,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2016,2016-08-24,leverage,,,"Net debt (drawn borrowings, finance lease payable, operating lease commitments less cash and restricted cash and cash buffer) to EBITDAF",net_debt_ebitda,debt facilities,01770352,79,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2016,2016-08-24,interest_cover,,,EBITDAF over interest on borrowings and finance lease,ebitda_interest,debt facilities,01770352,79,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2017,2017-08-24,leverage,,,Net debt (drawn borrowings + finance lease payable + operating lease commitments - cash + restricted cash + cash buffer) / EBITDAF,net_debt_ebitda,debt facilities,01887221,83,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2017,2017-08-24,interest_cover,,,EBITDAF / Interest on borrowings and finance lease,ebitda_interest,debt facilities,01887221,83,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2018,2018-08-22,leverage,,,Net debt (drawn borrowings + finance lease payable + operating lease commitments - cash - restricted cash - cash buffer) / EBITDAF,net_debt_ebitda,debt facilities,02011935,107,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2018,2018-08-22,interest_cover,,,EBITDAF / Interest on borrowings and finance lease,ebitda_interest,debt facilities,02011935,107,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2019,2019-08-26,,,,,,,02137806,126,llm:anthropic/claude-sonnet-5,mention_only
+MEZ,2020,2020-08-26,leverage,,,"Net debt (drawn borrowings plus lease liabilities less cash, adjusted for restricted cash and cash buffer) divided by EBITDAF",net_debt_ebitda,debt facilities,02271554,154,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2020,2020-08-26,interest_cover,,,EBITDAF divided by interest on borrowings and lease liabilities,ebitda_interest,debt facilities,02271554,154,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2021,2021-08-25,,,,,,,02411343,140,llm:anthropic/claude-sonnet-5,mention_only
+MEZ,2022,2022-08-24,,,,,,,02556969,171,llm:anthropic/claude-sonnet-5,mention_only
+MEZ,2023,2023-08-29,leverage,,,Net debt (drawn borrowings plus lease liabilities less cash and cash equivalents plus restricted cash) divided by EBITDAF,net_debt_ebitda,debt facilities,02703834,222,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2023,2023-08-29,interest_cover,,,EBITDAF divided by interest on borrowings and lease liabilities,ebitda_interest,debt facilities,02703834,222,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2024,2024-08-28,leverage,,,Net debt (drawn borrowings + lease liabilities - cash and cash equivalents + restricted cash) divided by EBITDAF,net_debt_ebitda,debt facilities,02845086,146,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2024,2024-08-28,interest_cover,,,EBITDAF divided by interest on borrowings and lease liabilities,ebitda_interest,debt facilities,02845086,146,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2025,2025-08-27,leverage,,,Net debt (drawn borrowings less cash and cash equivalents plus restricted cash) divided by EBITDAF,net_debt_ebitda,debt facilities,02985907,139,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2025,2025-08-27,interest_cover,,,EBITDAF divided by interest expense on borrowings,ebitda_interest,debt facilities,02985907,139,llm:anthropic/claude-sonnet-5,no_threshold
+MEZ,2026,2026-08-26,,,,,,,03129952,129,llm:anthropic/claude-sonnet-5,mention_only

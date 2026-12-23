@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+A2M,2021,2021-06-30,2021-08-26,current,fair_value_gain,,AUD,02412181,,llm:anthropic/claude-opus-5-5,not_presented
+A2M,2022,2022-06-30,2022-08-29,current,fair_value_gain,,NZD,02559423,,llm:anthropic/claude-opus-5-5,not_presented
+A2M,2023,2023-06-30,2023-08-21,current,fair_value_gain,,NZD,02699483,,llm:anthropic/claude-opus-5-5,not_presented
+A2M,2024,2024-06-30,2024-08-19,current,fair_value_gain,,NZD,02840562,,llm:anthropic/claude-opus-5-5,not_presented
+A2M,2025,2025-06-30,2025-08-18,current,fair_value_gain,,NZD,02981123,,llm:anthropic/claude-opus-5-5,not_presented
+A2M,2026,2026-06-30,2026-08-17,current,fair_value_gain,,NZD,03125479,,llm:anthropic/claude-opus-5-5,not_presented

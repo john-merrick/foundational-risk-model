@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CMM,2016,2016-09-30,,,,,,,01784803,,locate,no_disclosure
+CMM,2017,2017-09-29,,,,,,,01902076,,locate,no_disclosure
+CMM,2018,2018-10-01,,,,,,,02028926,,locate,no_disclosure
+CMM,2019,2019-09-30,,,,,,,02153711,,locate,no_disclosure
+CMM,2020,2020-10-19,other,,,,unspecified,Project Loan Facility / Bank Guarantee with Macquarie Bank Limited,02295641,7,llm:anthropic/claude-sonnet-5,no_threshold
+CMM,2021,2021-09-29,other,,,The facility includes customary liquidity and debt service covenants.,unspecified,Project Loan Facility with Macquarie Bank Limited,02428060,49,llm:anthropic/claude-sonnet-5,no_threshold
+CMM,2022,2022-10-28,other,,,The facility includes customary liquidity and debt service covenants.,unspecified,Project Loan Facility with Macquarie Bank Limited,02589795,53,llm:anthropic/claude-sonnet-5,no_threshold
+CMM,2023,2023-10-27,other,,,The facility includes customary liquidity and debt service covenants.,unspecified,Macquarie Bank corporate loan facility,02731587,69,llm:anthropic/claude-sonnet-5,no_threshold
+CMM,2024,2024-10-18,other,,,The facility includes customary liquidity and debt service covenants.,unspecified,Macquarie Bank Project Loan Facility,02869267,76,llm:anthropic/claude-sonnet-5,no_threshold
+CMM,2025,2025-10-23,,,,,,,03014060,,locate,no_disclosure
+CMM,2026,2026-08-27,,,,,,,03130825,,locate,no_disclosure

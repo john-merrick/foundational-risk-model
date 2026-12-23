@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+CNP,2008,2008-06-30,2008-09-25,current,fair_value_gain,-581.208,AUD,00883766,36,derived:sum_lines,cmp_diff
+CNP,2007,2007-06-30,2008-09-25,comparative,fair_value_gain,68.464,AUD,00883766,36,derived:sum_lines,ok
+CNP,2009,2009-06-30,2009-09-29,current,fair_value_gain,-4520.648,AUD,00992993,58,derived:sum_lines,ok
+CNP,2008,2008-06-30,2009-09-29,comparative,fair_value_gain,-936.337,AUD,00992993,58,derived:sum_lines,cmp_diff
+CNP,2010,2010-06-30,2010-08-31,current,fair_value_gain,-635.26,AUD,01093361,65,derived:sum_lines,ok
+CNP,2009,2009-06-30,2010-08-31,comparative,fair_value_gain,-4520.648,AUD,01093361,65,derived:sum_lines,ok

@@ -1,0 +1,18 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ORA,2014,2014-09-15,leverage,,,,unspecified,revolving multicurrency facility,01552797,118,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2014,2014-09-15,interest_cover,,,,unspecified,revolving multicurrency facility,01552797,118,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2015,2015-09-11,leverage,,,,unspecified,revolving multicurrency facility,01660835,103,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2015,2015-09-11,interest_cover,,,,unspecified,revolving multicurrency facility,01660835,103,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2016,2016-09-09,,,,,,,01777371,84,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2017,2017-09-15,,,,,,,01896457,77,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2018,2018-09-14,,,,,,,02022416,78,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2019,2019-09-13,,,,,,,02146495,78,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2020,2020-09-17,,,,,,,02281897,79,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2021,2021-08-19,,,,,,,02408828,90,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2022,2022-08-18,,,,,,,02554569,91,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2023,2023-08-17,,,,,,,02698523,97,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2024,2024-08-14,,,,,,,02839214,10,llm:anthropic/claude-sonnet-5,mention_only
+ORA,2025,2025-08-14,interest_cover,,,The Global Syndicated Multicurrency Facility is subject to financial covenants that require the Group to maintain specified interest cover and leverage ratios,ebitda_interest,Global Syndicated Multicurrency Facility,02980192,111,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2025,2025-08-14,leverage,,,The Global Syndicated Multicurrency Facility is subject to financial covenants that require the Group to maintain specified interest cover and leverage ratios,net_debt_ebitda,Global Syndicated Multicurrency Facility,02980192,111,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2026,2026-08-13,interest_cover,,,"Both the USPP notes and the GSFA are subject to financial covenants that require the Group to maintain specified interest cover and leverage ratios, as tested each 12-month period",unspecified,USPP notes and GSFA,03124691,160,llm:anthropic/claude-sonnet-5,no_threshold
+ORA,2026,2026-08-13,leverage,,,"Both the USPP notes and the GSFA are subject to financial covenants that require the Group to maintain specified interest cover and leverage ratios, as tested each 12-month period",unspecified,USPP notes and GSFA,03124691,160,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+BBG,2008,2008-09-26,other,,,Maximum advances under the factoring agreement are not to exceed 90% of eligible accounts receivable,unspecified,debtor factoring arrangement,00883982,112,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2009,2009-09-25,,,,,,,00991598,,llm:anthropic/claude-sonnet-5,no_disclosure
+BBG,2010,2010-08-20,,,,,,,01089871,,llm:anthropic/claude-sonnet-5,no_disclosure
+BBG,2011,2011-08-19,,,,,,,01208613,,llm:anthropic/claude-sonnet-5,no_disclosure
+BBG,2012,2012-09-21,,,,,,,01335667,167,llm:anthropic/claude-sonnet-5,mention_only
+BBG,2013,2013-11-07,other,,,Covenant relating to Consolidated Shareholders' Funds amended from 31 December 2012 following impairment charges,unspecified,Syndicated Revolving Multi-Currency Facility and Multi-Currency Drawdown Facility,01463586,77,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2013,2013-11-07,leverage,,,The Term Loan will have a single financial covenant (in respect of leverage) which will first be tested on 31 December 2014,unspecified,Term Loan,01463586,81,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2014,2014-10-16,leverage,,,Single financial covenant (in respect of leverage) which will first be tested on 31 December 2014,unspecified,C/O Consortium Term Loan facility,01562946,149,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2015,2015-10-16,other,,,The facility has a single financial covenant that is tested on a quarterly basis from 31 December 2014.,unspecified,C/O Consortium Term Loan facility,01672840,145,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2016,2016-10-17,other,,,The facility has a single financial covenant that is tested on a quarterly basis.,unspecified,Centerbridge/Oaktree Consortium senior secured term loan facility,01790069,90,llm:anthropic/claude-sonnet-5,no_threshold
+BBG,2017,2017-10-18,other,,,The facility has a single financial covenant that is tested on a quarterly basis.,unspecified,Term loan facility (C/O Consortium),01909169,85,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TLS,2008,2008-10-14,,,,,,,00890364,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2009,2009-09-11,,,,,,,00987399,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2010,2010-10-01,,,,,,,01104249,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2011,2011-09-01,,,,,,,01213784,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2012,2012-09-06,,,,,,,01330762,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2013,2013-08-08,,,,,,,01432144,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2014,2014-08-14,,,,,,,01542426,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2015,2015-08-13,,,,,,,01650035,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2016,2016-08-11,,,,,,,01766021,,llm:anthropic/claude-opus-5-5,no_disclosure
+TLS,2017,2017-09-01,,,,,,,01891649,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2018,2018-08-31,,,,,,,02016976,96,llm:anthropic/claude-sonnet-5,states_none
+TLS,2019,2019-08-30,other,,,"With the exception of a minor ($13 million) breach in our subsidiary that was subsequently remedied, we did not have any defaults or breaches under any of our agreements with our lenders during the financial year 2019.",unspecified,subsidiary lender agreements,02140913,127,llm:anthropic/claude-sonnet-5,no_threshold
+TLS,2020,2020-08-28,,,,,,,02273621,138,llm:anthropic/claude-sonnet-5,mention_only
+TLS,2021,2021-08-27,,,,,,,02413297,127,llm:anthropic/claude-sonnet-5,states_none
+TLS,2022,2022-08-26,,,,,,,02558763,,llm:anthropic/claude-sonnet-5,no_disclosure
+TLS,2023,2023-09-01,other,>=,,Covenant for Telstra PM Pty Ltd to maintain a minimum debt service cover ratio (subject to cure rights),unspecified,Export Finance Australia non-recourse borrowing facility,02706651,139,llm:anthropic/claude-sonnet-5,no_threshold
+TLS,2024,2024-08-28,other,,,A subset of the non-recourse borrowing facilities contains debt covenants to measure debt serviceability with which Telstra is compliant as at 30 June 2024.,unspecified,Non-recourse borrowing facility (Export Finance Australia),02845224,145,llm:anthropic/claude-sonnet-5,no_threshold
+TLS,2025,2025-08-25,other,,,A subset of the non-recourse borrowing facilities contains debt covenants to measure debt serviceability with which Telstra is compliant as at 30 June 2025.,unspecified,Non-recourse borrowing facilities (Export Finance Australia),02984280,155,llm:anthropic/claude-sonnet-5,no_threshold
+TLS,2026,2026-08-13,other,,,A subset of these facilities contains debt covenants to measure debt serviceability with which we are compliant as at 30 June 2026.,unspecified,Non-recourse borrowing facilities (Export Finance Australia),03124608,136,llm:anthropic/claude-sonnet-5,no_threshold

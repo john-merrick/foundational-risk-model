@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EBO,2011,2013-12-05,,,,,,,01474034,56,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2012,2013-12-05,,,,,,,01474038,60,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2013,2013-12-05,other,,,There have been no breaches of the banking covenants.,unspecified,Bank loans and revolving cash advance facilities,01474039,28,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2014,2014-09-24,other,>=,,"Capital risk management covenants under its negative pledge agreement with its bankers, such as retaining minimum shareholder funds",unspecified,negative pledge deed / bank facilities,01555516,46,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2015,2015-09-24,other,>=,,"Capital risk management covenants under its negative pledge agreement with its bankers, such as retaining minimum shareholder funds",unspecified,negative pledge agreement / bank facilities,01664786,59,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2016,2016-09-15,other,>=,,"Capital risk management covenants under its negative pledge agreement with its bankers, such as retaining minimum shareholder funds",unspecified,negative pledge agreement / syndicated bank facility,01779137,59,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2017,2017-08-24,,,,,,,01887227,64,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2018,2018-08-23,,,,,,,02012658,61,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2019,2019-08-22,,,,,,,02136490,77,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2020,2020-08-20,,,,,,,02268927,38,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2021,2021-08-18,,,,,,,02408052,77,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2022,2022-08-24,,,,,,,02556981,78,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2023,2023-08-23,,,,,,,02700689,72,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2024,2024-08-21,,,,,,,02841626,66,llm:anthropic/claude-sonnet-5,mention_only
+EBO,2025,2025-08-27,interest_cover,,,,unspecified,bank term loan facilities,02985903,74,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2025,2025-08-27,leverage,,,,unspecified,bank term loan facilities,02985903,74,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2025,2025-08-27,other,,,,unspecified,bank term loan facilities,02985903,74,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2026,2026-08-19,interest_cover,,,,unspecified,bank debt facilities,03126553,39,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2026,2026-08-19,leverage,,,,unspecified,bank debt facilities,03126553,39,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2026,2026-08-19,gearing,,,,unspecified,bank debt facilities,03126553,39,llm:anthropic/claude-sonnet-5,no_threshold
+EBO,2026,2026-08-19,other,,,,unspecified,bank debt facilities,03126553,39,llm:anthropic/claude-sonnet-5,no_threshold

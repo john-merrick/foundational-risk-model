@@ -1,0 +1,37 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CHC,2008,2008-10-17,gearing,,,"Interest bearing debt divided by tangible assets, net of cash and cash equivalents",net_debt_assets,bank loan facilities,00891559,116,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2009,2009-10-16,gearing,,,"Interest bearing debt divided by tangible assets, both net of cash and cash equivalents",net_debt_assets,bank loans,00999448,78,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2010,2010-09-30,,,,,,,01103239,93,llm:anthropic/claude-sonnet-5,mention_only
+CHC,2011,2011-10-14,gearing,,,Calculated as interest bearing debt divided by tangible assets with both net of cash and cash equivalents,net_debt_assets,Bank loans,01228442,104,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2012,2012-09-28,gearing,<=,55.0,The ratio of total liabilities to total assets to exceed 55%,gross_debt_assets,DRF NAB facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,other,<=,50.0,The ratio of debt to secured property values to exceed 50%,unspecified,DRF NAB facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,interest_cover,>=,1.75,The ratio of EBIT to interest expense to fall below 1.75 times,ebit_interest,DRF NAB facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,interest_cover,>=,1.65,The ratio of net rental income to interest to fall below 1.65 times,ebit_interest,DRF NAB facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,other,<=,60.0,The ratio of debt to secured property assets to exceed 60%,unspecified,DRF JV Westpac facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,interest_cover,>=,1.6,The ratio of net rental income to interest to fall below 1.6 times,ebit_interest,DRF JV Westpac facility,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,gearing,<=,35.0,The ratio of debt to total tangible assets to exceed 35%,gross_debt_assets,Charter Hall Property Trust loan,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,leverage,<=,4.0,The ratio of debt to EBITDA to exceed 4 times,gross_debt_ebitda,Charter Hall Property Trust loan,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,interest_cover,>=,3.0,The ratio of EBIT to gross interest to fall below 3 times,ebit_interest,Charter Hall Property Trust loan,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,interest_cover,>=,4.25,"The ratio of net cash inflow to gross interest to be a minimum of 4.25 times, replacing the ratio of EBIT to gross interest",unspecified,Charter Hall Property Trust loan,01337892,109,llm:anthropic/claude-sonnet-5,ok
+CHC,2012,2012-09-28,other,<=,60.0,"Loans are not to exceed an LVR of 60%, at bi-annual testing dates",unspecified,KMP related party loans,01337892,122,llm:anthropic/claude-sonnet-5,ok
+CHC,2013,2013-09-30,gearing,<=,60.0,The ratio of debt to secured property assets to exceed 60%,gross_debt_assets,DRF JV facility,01448490,88,llm:anthropic/claude-sonnet-5,ok
+CHC,2013,2013-09-30,interest_cover,>=,1.6,The ratio of net rental income to interest to fall below 1.6 times,ebit_interest,DRF JV facility,01448490,88,llm:anthropic/claude-sonnet-5,ok
+CHC,2014,2014-09-30,gearing,,,Calculated as interest-bearing debt divided by tangible assets with both net of cash and cash equivalents,net_debt_assets,finance facility,01557290,86,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2015,2015-09-30,,,,,,,01666814,72,llm:anthropic/claude-sonnet-5,mention_only
+CHC,2016,2016-09-30,gearing,,,Calculated as interest-bearing debt divided by total assets with both net of cash and cash equivalents,net_debt_assets,finance facility,01784380,81,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2017,2017-09-29,gearing,,,Gearing ratio is calculated as interest bearing debt divided by total assets with both net of cash and cash equivalents.,net_debt_assets,Charter Hall Property Trust loan,01901945,80,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2018,2018-09-28,,,,,,,02028230,77,llm:anthropic/claude-sonnet-5,mention_only
+CHC,2019,2019-09-30,gearing,,,"Interest bearing debt drawn net of cash, divided by total assets net of cash, derivative assets and DCSF",net_debt_assets,Group debt facilities,02153137,82,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2020,2020-09-23,,,,,,,02284401,51,llm:anthropic/claude-sonnet-5,mention_only
+CHC,2021,2021-09-22,gearing,,,"Interest bearing debt drawn (excluding hedged FX movements and DLWF) net of cash, divided by total assets net of cash, derivative assets and DLWF",net_debt_assets,Group debt facilities,02424428,55,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2022,2022-08-25,gearing,,,"Interest bearing debt drawn net of cash, divided by total assets net of cash and derivative assets",net_debt_assets,Group debt facilities,02557976,108,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2023,2023-08-21,gearing,,,"Interest-bearing debt drawn (excluding hedged FX and interest rate movements subsequent to related debt drawing date) net of cash, divided by total assets net of cash and derivative assets",net_debt_assets,Group debt facilities,02699681,53,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2024,2024-08-21,gearing,,,"Interest-bearing debt drawn (excluding hedged foreign exchange and interest rate movements subsequent to the related debt drawing date) net of cash, divided by total assets net of cash and derivative assets.",net_debt_assets,Group debt facilities,02841895,55,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2025,2025-08-21,interest_cover,,,,unspecified,financing arrangements,02983097,49,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2025,2025-08-21,gearing,,,"Interest-bearing debt drawn net of cash, divided by total assets net of cash and derivative assets",net_debt_assets,financing arrangements,02983097,49,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2025,2025-08-21,other,,,,unspecified,financing arrangements,02983097,49,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2025,2025-08-21,leverage,,,,unspecified,financing arrangements,02983097,49,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2026,2026-08-21,interest_cover,,,,unspecified,financing arrangements,03128143,40,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2026,2026-08-21,gearing,,,"Interest-bearing debt drawn (excluding hedged FX and interest rate movements subsequent to drawing) net of cash, divided by total assets net of cash and derivative assets.",net_debt_assets,financing arrangements,03128143,40,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2026,2026-08-21,other,,,,unspecified,financing arrangements,03128143,40,llm:anthropic/claude-sonnet-5,no_threshold
+CHC,2026,2026-08-21,leverage,,,,unspecified,financing arrangements,03128143,40,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+SKG,2021,2021-06-30,2023-07-31,current,fair_value_gain,-17.788,AUD,02692325,11,derived:sum_lines,ok
+SKG,2020,2020-06-30,2023-07-31,comparative,fair_value_gain,-26.718,AUD,02692325,11,derived:sum_lines,ok
+SKG,2022,2022-06-30,2023-07-31,current,fair_value_gain,-28.908,AUD,02692318,13,llm:anthropic/claude-sonnet-5,ok
+SKG,2021,2021-06-30,2023-07-31,comparative,fair_value_gain,-17.788,AUD,02692318,13,derived:sum_lines,ok
+SKG,2026,2026-06-30,2026-08-14,current,fair_value_gain,80.097,AUD,03125132,29,derived:sum_lines,ok
+SKG,2025,2025-06-30,2026-08-14,comparative,fair_value_gain,213.004,AUD,03125132,29,derived:sum_lines,ok

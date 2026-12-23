@@ -1,0 +1,2 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+QIN,2017,2017-11-14,other,,,The Company was in compliance with other covenants of its debt facilities as at 30 June 2017,unspecified,Notes,01921389,44,llm:anthropic/claude-sonnet-5,no_threshold

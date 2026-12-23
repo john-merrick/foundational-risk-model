@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WAF,2010,2010-09-30,,,,,,,01102961,,locate,no_disclosure
+WAF,2011,2011-09-28,,,,,,,01222327,,locate,no_disclosure
+WAF,2012,2012-09-27,,,,,,,01337754,,locate,no_disclosure
+WAF,2013,2013-10-22,,,,,,,01455842,,locate,no_disclosure
+WAF,2014,2014-09-29,,,,,,,01556851,,locate,no_disclosure
+WAF,2015,2015-09-30,,,,,,,01666744,,locate,no_disclosure
+WAF,2016,2016-09-30,,,,,,,01785197,,locate,no_disclosure
+WAF,2017,2017-09-29,,,,,,,01902353,,locate,no_disclosure
+WAF,2018,2019-03-28,,,,,,,02090995,,locate,no_disclosure
+WAF,2019,2020-03-26,,,,,,,02218962,,locate,no_disclosure
+WAF,2020,2021-03-26,,,,,,,02357851,,locate,no_disclosure
+WAF,2021,2022-03-31,,,,,,,02504670,,locate,no_disclosure
+WAF,2022,2023-03-20,,,,,,,02645399,,locate,no_disclosure
+WAF,2023,2024-03-14,,,,,,,02785128,,locate,no_disclosure
+WAF,2024,2025-03-06,,,,,,,02923047,,locate,no_disclosure
+WAF,2025,2026-03-17,,,,,,,03072810,,locate,no_disclosure

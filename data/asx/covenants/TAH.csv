@@ -1,0 +1,24 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TAH,2008,2008-09-15,,,,,,,00880008,,locate,no_disclosure
+TAH,2009,2009-09-18,,,,,,,00989365,,locate,no_disclosure
+TAH,2010,2010-09-16,,,,,,,01098793,,locate,no_disclosure
+TAH,2011,2011-09-14,,,,,,,01218061,,locate,no_disclosure
+TAH,2012,2012-09-10,,,,,,,01331978,,locate,no_disclosure
+TAH,2013,2013-09-10,,,,,,,01442560,,locate,no_disclosure
+TAH,2014,2014-09-15,,,,,,,01552964,,locate,no_disclosure
+TAH,2015,2015-09-15,,,,,,,01661905,,locate,no_disclosure
+TAH,2019,2019-08-14,,,,,,,02133268,,locate,no_disclosure
+TAH,2020,2020-08-19,gearing,,,,unspecified,Bank loans – unsecured,02268497,87,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2020,2020-08-19,interest_cover,,,,unspecified,Bank loans – unsecured,02268497,87,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2020,2020-08-19,leverage,,,,unspecified,Syndicated Facility Agreement and US Private Placement,02268497,14,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2020,2020-08-19,interest_cover,,,,unspecified,US Private Placement,02268497,64,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2021,2021-08-18,gearing,,,Subject to financial undertakings as to gearing and interest cover.,unspecified,Bank loans - unsecured / US private placement notes,02408150,95,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2021,2021-08-18,interest_cover,,,Subject to financial undertakings as to gearing and interest cover.,unspecified,Bank loans - unsecured / US private placement notes,02408150,95,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2022,2022-08-24,gearing,,,,unspecified,Bank loans – unsecured revolving facility,02556991,107,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2022,2022-08-24,interest_cover,,,,unspecified,Bank loans – unsecured revolving facility,02556991,107,llm:anthropic/claude-opus-5-5,no_threshold
+TAH,2023,2023-08-24,gearing,,,Gearing is managed primarily through the ratio of net debt to EBITDA,net_debt_ebitda,Bank loans - unsecured / US private placement,02701599,93,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2023,2023-08-24,interest_cover,,,,unspecified,Bank loans - unsecured / US private placement,02701599,93,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2024,2024-08-28,,,,,,,02845115,,llm:anthropic/claude-sonnet-5,mention_only
+TAH,2025,2025-08-27,gearing,,,Net debt to EBITDA (before significant items),net_debt_ebitda,Bank loans – unsecured / US private placement,02986154,109,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2025,2025-08-27,interest_cover,,,Financial undertakings as to interest cover,unspecified,Bank loans – unsecured / US private placement,02986154,109,llm:anthropic/claude-sonnet-5,no_threshold
+TAH,2026,2026-08-26,,,,,,,03130162,,llm:anthropic/claude-sonnet-5,no_disclosure

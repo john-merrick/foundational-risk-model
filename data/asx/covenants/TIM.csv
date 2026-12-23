@@ -1,0 +1,2 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TIM,2008,2009-01-23,,,,,,,00921071,,llm:anthropic/claude-sonnet-5,mention_only

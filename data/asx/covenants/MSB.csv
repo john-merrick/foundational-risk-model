@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MSB,2008,2008-10-17,,,,,,,00891596,,locate,no_disclosure
+MSB,2009,2009-10-28,,,,,,,01004120,,locate,no_disclosure
+MSB,2010,2010-10-29,,,,,,,01114721,,locate,no_disclosure
+MSB,2011,2011-10-24,,,,,,,01231769,,locate,no_disclosure
+MSB,2012,2012-08-22,,,,,,,01325143,,locate,no_disclosure
+MSB,2013,2013-10-11,,,,,,,01452578,,locate,no_disclosure
+MSB,2014,2014-10-23,,,,,,,01565599,,locate,no_disclosure
+MSB,2015,2015-09-21,,,,,,,01663718,,locate,no_disclosure
+MSB,2016,2016-10-21,,,,,,,01792409,,locate,no_disclosure
+MSB,2017,2017-10-16,,,,,,,01908430,,locate,no_disclosure
+MSB,2018,2018-10-30,,,,,,,02041377,174,llm:anthropic/claude-sonnet-5,mention_only
+MSB,2019,2019-10-29,other,>=,,Obliged to maintain certain levels of cash in the United States and a minimum unrestricted cash balance across the Group,unspecified,Hercules loan facility,02165545,98,llm:anthropic/claude-sonnet-5,no_threshold
+MSB,2020,2020-10-26,other,,,Obliged to maintain certain levels of cash in the United States and a minimum unrestricted cash balance across the Group,unspecified,Hercules loan facility,02298984,98,llm:anthropic/claude-sonnet-5,no_threshold
+MSB,2021,2021-10-29,other,>=,,Minimum unrestricted cash balance equal to the lesser of: four months liquidity (prior four calendar months net cash outflows in operating and investing activities) plus unpaid accounts payable after 120 days; and the outstanding loan balance,unspecified,Hercules loan facility,02444748,87,llm:anthropic/claude-sonnet-5,no_threshold
+MSB,2022,2022-10-24,other,>=,35.0,Obliged to maintain a minimum unrestricted cash balance in the United States of $35.0 million,unspecified,Oaktree loan and security agreement,02586615,94,llm:anthropic/claude-sonnet-5,ok
+MSB,2023,2023-10-30,other,>=,35.0,Obliged to maintain a minimum unrestricted cash balance in the United States of $35.0 million,unspecified,Oaktree loan facility,02732516,102,llm:anthropic/claude-sonnet-5,ok
+MSB,2024,2024-10-17,other,>=,25.0,Minimum unrestricted cash balance we need to maintain,unspecified,Oaktree loan facility,02868910,17,llm:anthropic/claude-sonnet-5,ok
+MSB,2025,2025-10-27,other,>=,12.8,Obliged to maintain a minimum unrestricted cash balance which reduces at a proportionate rate with each quarterly repayment of principal,unspecified,Oaktree loan and security agreement,03015724,198,llm:anthropic/claude-sonnet-5,ok
+MSB,2026,2026-10-12,other,>=,25.0,minimum unrestricted cash balance under its loan and security agreement with the new credit-line facility,unspecified,credit-line facility,03151280,203,llm:anthropic/claude-sonnet-5,ok

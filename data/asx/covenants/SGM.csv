@@ -1,0 +1,25 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SGM,2008,2008-10-17,,,,,,,00891747,70,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2009,2009-10-20,,,,,,,01000416,64,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2010,2010-10-19,,,,,,,01109485,97,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2011,2011-10-10,,,,,,,01226805,100,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2012,2012-10-15,,,,,,,01343073,102,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2013,2013-10-15,,,,,,,01453317,101,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2014,2014-10-13,,,,,,,01561513,96,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2015,2015-10-12,,,,,,,01670782,81,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2016,2016-10-10,,,,,,,01787578,89,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2017,2017-10-09,,,,,,,01905620,85,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2018,2018-10-08,,,,,,,02031536,86,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2019,2019-10-10,,,,,,,02157337,43,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2020,2020-10-08,,,,,,,02291214,92,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2021,2021-10-08,,,,,,,02432995,101,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2022,2022-10-05,,,,,,,02577785,122,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2023,2023-09-28,other,,,The amount of credit available is subject to limits from loan covenants as specified in the loan facilities.,unspecified,unsecured global multi-currency/multi-option loan facilities,02717613,118,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2024,2024-10-09,,,,,,,02865149,116,llm:anthropic/claude-sonnet-5,mention_only
+SGM,2025,2025-09-03,leverage,,,,net_debt_ebitda,unsecured global multi-currency/multi-option loan facilities,02990325,124,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2025,2025-09-03,interest_cover,,,,ebitda_interest,unsecured global multi-currency/multi-option loan facilities,02990325,124,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2025,2025-09-03,other,,,,unspecified,unsecured global multi-currency/multi-option loan facilities,02990325,124,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2026,2026-08-18,leverage,,,Financial covenant relating to Net Debt to EBITDA,net_debt_ebitda,syndicated loan facilities,03126153,163,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2026,2026-08-18,interest_cover,,,Financial covenant relating to EBITDA to Net Interest Expense,ebitda_interest,syndicated loan facilities,03126153,163,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2026,2026-08-18,other,,,Financial covenant relating to Tangible Net Worth,unspecified,syndicated loan facilities,03126153,163,llm:anthropic/claude-sonnet-5,no_threshold
+SGM,2026,2026-08-18,other,>=,,Combined Total Tangible Assets and EBITDA of the guarantors must meet minimum threshold levels,unspecified,syndicated loan facilities,03126153,163,llm:anthropic/claude-sonnet-5,no_threshold

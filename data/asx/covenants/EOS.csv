@@ -1,0 +1,28 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EOS,2008,2009-03-31,,,,,,,00940703,,locate,no_text
+EOS,2009,2010-03-30,,,,,,,01051291,,locate,no_text
+EOS,2010,2011-04-18,,,,,,,01172077,,locate,no_disclosure
+EOS,2011,2012-04-20,,,,,,,01289303,,locate,no_disclosure
+EOS,2012,2013-04-15,,,,,,,01400023,,locate,no_disclosure
+EOS,2013,2014-04-03,,,,,,,01506600,,locate,no_disclosure
+EOS,2014,2015-04-17,,,,,,,01616884,,locate,no_disclosure
+EOS,2015,2016-03-11,,,,,,,01721609,,locate,no_disclosure
+EOS,2016,2017-04-10,,,,,,,01846708,,locate,no_disclosure
+EOS,2017,2018-03-28,,,,,,,01966278,,locate,no_disclosure
+EOS,2018,2019-03-14,,,,,,,02086382,,locate,no_disclosure
+EOS,2019,2020-04-09,,,,,,,02224179,,locate,no_disclosure
+EOS,2020,2021-04-15,,,,,,,02363942,,locate,no_disclosure
+EOS,2021,2022-04-26,,,,,,,02513414,,locate,no_disclosure
+EOS,2022,2023-04-17,other,>,1.6,Asset coverage ratio,unspecified,WHSP facilities,02654729,114,llm:anthropic/claude-sonnet-5,ok
+EOS,2022,2023-04-17,other,>,0.9,"EOS Group's actual cash inflows (over a 3-month period), relative to the Company's cash inflow forecast (over that 3-month period)",unspecified,WHSP facilities,02654729,114,llm:anthropic/claude-sonnet-5,ok
+EOS,2022,2023-04-17,other,<,1.1,"EOS Group's actual cash outflows (over a 3-month period), relative to the Company's cash outflow forecast (over that 3-month period)",unspecified,WHSP facilities,02654729,114,llm:anthropic/claude-sonnet-5,ok
+EOS,2022,2023-04-17,interest_cover,>,2.0,EOS Group's net cash flow from operations (adjusted for interest payments) relative to the interest expense,unspecified,WHSP facilities,02654729,114,llm:anthropic/claude-sonnet-5,ok
+EOS,2022,2023-04-17,other,>=,55.0,Total cash balance required from 5 June 2022 (90 days prior to Maturity Date),unspecified,RNC facility,02654729,114,llm:anthropic/claude-sonnet-5,ok
+EOS,2023,2024-04-19,other,>,0.9,"Group's actual cash inflows (over a 3-month period), relative to the Group's cash inflow forecast (over that 3-month period)",unspecified,WHSP facilities,02797835,109,llm:anthropic/claude-sonnet-5,ok
+EOS,2023,2024-04-19,other,<,1.1,"Group's actual cash outflows (over a 3-month period), relative to the Group's cash outflow forecast (over that 3-month period)",unspecified,WHSP facilities,02797835,109,llm:anthropic/claude-sonnet-5,ok
+EOS,2023,2024-04-19,other,>,1.6,Asset coverage ratio tested monthly until 31 December 2023 then quarterly until facilities repaid,unspecified,WHSP facilities,02797835,109,llm:anthropic/claude-sonnet-5,ok
+EOS,2023,2024-04-19,interest_cover,>,2.0,Group's net cash flow from operations (adjusted for interest payments) relative to the interest expense,unspecified,WHSP facilities,02797835,109,llm:anthropic/claude-sonnet-5,ok
+EOS,2024,2025-04-17,other,>,1.6,,unspecified,WHSP/EFA borrowing facilities,02939303,96,llm:anthropic/claude-sonnet-5,ok
+EOS,2024,2025-04-17,interest_cover,>,2.0,Group’s net cash flow from operations (adjusted for interest payments) relative to the interest expense,unspecified,WHSP/EFA borrowing facilities,02939303,96,llm:anthropic/claude-sonnet-5,ok
+EOS,2025,2026-04-17,other,>,220.0,Tangible Net Worth exceed $220.0m,unspecified,Export Finance Australia bond facility,03083737,102,llm:anthropic/claude-sonnet-5,ok
+EOS,2025,2026-04-17,other,>=,35.0,minimum unrestricted cash balance of $35.0m maintained by certain Group entities designated as guarantors,unspecified,Export Finance Australia bond facility,03083737,102,llm:anthropic/claude-sonnet-5,ok

@@ -1,0 +1,26 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+VEA,2018,2019-03-28,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02090610,85,llm:anthropic/claude-sonnet-5,ok
+VEA,2018,2019-03-28,other,<=,60.0,,unspecified,major borrowing facilities,02090610,85,llm:anthropic/claude-sonnet-5,ok
+VEA,2018,2019-03-28,leverage,<=,2.0,,unspecified,major borrowing facilities,02090610,85,llm:anthropic/claude-sonnet-5,ok
+VEA,2018,2019-03-28,other,>=,1.2,,unspecified,major borrowing facilities,02090610,85,llm:anthropic/claude-sonnet-5,ok
+VEA,2019,2020-03-18,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02215632,108,llm:anthropic/claude-sonnet-5,ok
+VEA,2019,2020-03-18,other,<=,0.6,,unspecified,major borrowing facilities,02215632,108,llm:anthropic/claude-sonnet-5,ok
+VEA,2019,2020-03-18,leverage,<=,2.0,,unspecified,major borrowing facilities,02215632,108,llm:anthropic/claude-sonnet-5,ok
+VEA,2020,2021-03-16,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02353949,136,llm:anthropic/claude-sonnet-5,ok
+VEA,2020,2021-03-16,other,<=,0.6,,unspecified,major borrowing facilities,02353949,136,llm:anthropic/claude-sonnet-5,ok
+VEA,2020,2021-03-16,leverage,<=,2.0,,unspecified,major borrowing facilities,02353949,136,llm:anthropic/claude-sonnet-5,ok
+VEA,2021,2022-03-18,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02500552,146,llm:anthropic/claude-sonnet-5,ok
+VEA,2021,2022-03-18,other,<=,0.6,,unspecified,major borrowing facilities,02500552,146,llm:anthropic/claude-sonnet-5,ok
+VEA,2021,2022-03-18,leverage,<=,2.0,,unspecified,major borrowing facilities,02500552,146,llm:anthropic/claude-sonnet-5,ok
+VEA,2022,2023-02-21,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02633634,106,llm:anthropic/claude-sonnet-5,ok
+VEA,2022,2023-02-21,other,<=,0.6,,unspecified,major borrowing facilities,02633634,106,llm:anthropic/claude-sonnet-5,ok
+VEA,2022,2023-02-21,leverage,<=,2.0,,unspecified,major borrowing facilities,02633634,106,llm:anthropic/claude-sonnet-5,ok
+VEA,2023,2024-02-21,interest_cover,>=,3.0,,unspecified,major borrowing facilities,02775386,100,llm:anthropic/claude-sonnet-5,ok
+VEA,2023,2024-02-21,other,<=,0.6,,unspecified,major borrowing facilities,02775386,100,llm:anthropic/claude-sonnet-5,ok
+VEA,2023,2024-02-21,leverage,<=,2.0,,unspecified,major borrowing facilities,02775386,100,llm:anthropic/claude-sonnet-5,ok
+VEA,2024,2025-02-25,interest_cover,>=,3.0,,unspecified,committed borrowing facilities,02918324,127,llm:anthropic/claude-sonnet-5,ok
+VEA,2024,2025-02-25,other,<=,0.6,,unspecified,committed borrowing facilities,02918324,127,llm:anthropic/claude-sonnet-5,ok
+VEA,2024,2025-02-25,leverage,<=,2.0,,unspecified,committed borrowing facilities,02918324,127,llm:anthropic/claude-sonnet-5,ok
+VEA,2025,2026-02-24,interest_cover,>=,3.0,,unspecified,committed borrowing facilities,03063915,133,llm:anthropic/claude-sonnet-5,ok
+VEA,2025,2026-02-24,other,<=,0.6,,unspecified,committed borrowing facilities,03063915,133,llm:anthropic/claude-sonnet-5,ok
+VEA,2025,2026-02-24,leverage,<=,2.0,,unspecified,committed borrowing facilities,03063915,133,llm:anthropic/claude-sonnet-5,ok

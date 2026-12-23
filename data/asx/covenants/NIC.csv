@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+NIC,2017,2018-08-16,,,,,,,02010393,,locate,no_disclosure
+NIC,2018,2018-10-26,,,,,,,02039517,,llm:anthropic/claude-sonnet-5,no_disclosure
+NIC,2019,2020-04-29,,,,,,,02229616,,locate,no_disclosure
+NIC,2020,2021-02-24,,,,,,,02345944,,locate,no_disclosure
+NIC,2021,2022-04-29,,,,,,,02515919,,locate,no_disclosure
+NIC,2022,2023-04-28,,,,,,,02660033,,locate,no_disclosure
+NIC,2023,2024-04-29,other,,,A number of financial and non-financial covenants exist for both the Notes and the Bank Facility.,unspecified,Senior Notes and Bank Facility,02800820,64,llm:anthropic/claude-sonnet-5,no_threshold
+NIC,2024,2025-04-17,other,<=,2.5,Attributable EBITDA to Fixed Charges,unspecified,Senior Unsecured Notes October 2028,02939411,59,llm:anthropic/claude-sonnet-5,ok
+NIC,2024,2025-04-17,leverage,<=,2.5,Net Debt to Consolidated EBITDA,net_debt_ebitda,Bank facility October 2028 / May 2029,02939411,60,llm:anthropic/claude-sonnet-5,ok
+NIC,2024,2025-04-17,other,<,1.3,Cashflow to Debt Service,unspecified,Bank facility October 2028 / May 2029,02939411,60,llm:anthropic/claude-sonnet-5,ok
+NIC,2024,2025-04-17,other,<=,1.5,Debt to Equity ratio,gross_debt_debt_equity,Bank facility October 2028 / May 2029,02939411,60,llm:anthropic/claude-sonnet-5,ok
+NIC,2024,2025-04-17,other,>=,1.75,"Security Coverage Ratio from Angel Nickel Industry for the $250,000,000 bank facility",unspecified,Bank facility May 2029,02939411,60,llm:anthropic/claude-sonnet-5,ok
+NIC,2025,2026-04-24,leverage,<=,2.5,Net Debt to Consolidated EBITDA,net_debt_ebitda,Bank facilities maturing October 2028 and May 2029,03086059,93,llm:anthropic/claude-sonnet-5,ok
+NIC,2025,2026-04-24,other,<,1.3,Cashflow to Debt Service,unspecified,Bank facilities maturing October 2028 and May 2029,03086059,93,llm:anthropic/claude-sonnet-5,ok
+NIC,2025,2026-04-24,other,<=,1.5,Debt to Equity Ratio,gross_debt_debt_equity,Bank facilities maturing October 2028 and May 2029,03086059,93,llm:anthropic/claude-sonnet-5,ok
+NIC,2025,2026-04-24,other,>=,1.75,"Security Coverage Ratio from Angel Nickel Industry for the $250,000,000 Secured Bank Facility",unspecified,"$250,000,000 Secured Bank Facility",03086059,93,llm:anthropic/claude-sonnet-5,ok

@@ -1,0 +1,8 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DML,2008,2008-10-22,,,,,,,00893381,,locate,no_disclosure
+DML,2009,2009-10-26,,,,,,,01002865,,locate,no_disclosure
+DML,2010,2010-10-22,,,,,,,01111423,,locate,no_disclosure
+DML,2011,2011-10-13,,,,,,,01228057,,locate,no_disclosure
+DML,2012,2012-10-03,,,,,,,01339762,,locate,no_disclosure
+DML,2013,2013-10-18,,,,,,,01454626,82,llm:anthropic/claude-sonnet-5,mention_only
+DML,2014,2014-10-24,other,>=,2.0,Average cash balance during the ten days immediately preceding the last business day of each calendar month of no less than $2.0 million on and prior to 31 August 2014 and $3.0 million on and after 30 September 2014.,unspecified,Boseto debt facility,01565915,15,llm:anthropic/claude-sonnet-5,ok

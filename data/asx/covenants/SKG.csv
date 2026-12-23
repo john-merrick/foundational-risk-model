@@ -1,0 +1,4 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SKG,2021,2023-07-31,,,,,,,02692325,,locate,no_disclosure
+SKG,2022,2023-07-31,,,,,,,02692318,,llm:anthropic/claude-sonnet-5,no_disclosure
+SKG,2026,2026-08-14,,,,,,,03125132,49,llm:anthropic/claude-sonnet-5,mention_only

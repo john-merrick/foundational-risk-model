@@ -1,0 +1,14 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RWC,2016,2016-09-30,,,,,,,01784561,48,llm:anthropic/claude-sonnet-5,mention_only
+RWC,2017,2017-09-28,,,,,,,01901047,51,llm:anthropic/claude-sonnet-5,mention_only
+RWC,2018,2018-09-27,,,,,,,02027051,58,llm:anthropic/claude-sonnet-5,mention_only
+RWC,2019,2019-09-26,other,,,The Facilities contain financial covenants which the Company is in compliance with.,unspecified,syndicated facility agreement,02151204,79,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2020,2020-09-16,other,,,The Facility contains financial covenants which the Company is in compliance with.,unspecified,Syndicated Facility,02281550,49,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2021,2021-08-23,other,,,The Facility contains financial covenants which the Company is in compliance with.,unspecified,$750 million syndicated facility agreement,02409881,107,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2022,2022-08-22,other,,,The new facilities contain financial covenants which the Company is in compliance with.,unspecified,syndicated multi-currency and bilateral facilities / USPP notes,02555661,100,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2023,2023-08-21,other,,,The facilities contain financial covenants which the Company is in compliance with.,unspecified,syndicated multi-currency facility / bilateral US dollar facility / USPP notes,02699509,103,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2024,2024-08-20,leverage,,,The facilities contain financial covenants which the Company is in compliance with as at 30 June 2024.,unspecified,syndicated multi-currency facility and bilateral US dollar facility,02841133,95,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2025,2025-08-19,,,,,,,02981721,114,llm:anthropic/claude-sonnet-5,mention_only
+RWC,2026,2026-08-18,leverage,,,,net_debt_ebitda,facility agreement,03126055,104,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2026,2026-08-18,interest_cover,,,,ebitda_interest,facility agreement,03126055,104,llm:anthropic/claude-sonnet-5,no_threshold
+RWC,2026,2026-08-18,other,,,,unspecified,facility agreement,03126055,104,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,34 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EHL,2008,2008-10-09,,,,,,,00888927,,locate,no_disclosure
+EHL,2009,2009-10-15,leverage,<,,The gearing ratio is determined as total debt over the last 12 months EBITDA.,gross_debt_ebitda,,00998670,78,llm:anthropic/claude-sonnet-5,unparsed
+EHL,2010,2010-10-12,leverage,,,The Group's gearing is 1.6 times (Net Debt : EBITDA) at 30 June 2010 and within our target range of 1.5 - 2.0 times,net_debt_ebitda,$595 million debt facility,01107068,18,llm:anthropic/claude-sonnet-5,no_threshold
+EHL,2011,2011-10-07,leverage,<,3.0,Gearing ratio determined as total debt over the last twelve months divided by normalised EBITDA,gross_debt_ebitda,banking facility,01226317,72,llm:anthropic/claude-sonnet-5,ok
+EHL,2012,2012-10-16,leverage,<,3.0,Total debt excluding effects of hedge accounting and fair value adjustments over the last twelve months divided by normalised EBITDA,gross_debt_ebitda,banking covenant,01343533,74,llm:anthropic/claude-sonnet-5,ok
+EHL,2013,2013-10-16,leverage,<,3.0,Total Debt:EBITDA,gross_debt_ebitda,senior debt facility and USPP notes,01453571,20,llm:anthropic/claude-sonnet-5,ok
+EHL,2013,2013-10-16,interest_cover,>,4.0,EBITDA:Net Interest,ebitda_interest,senior debt facility and USPP notes,01453571,20,llm:anthropic/claude-sonnet-5,ok
+EHL,2013,2013-10-16,other,<,80.0,Total Debt:Tangible Assets,gross_debt_assets,senior debt facility and USPP notes,01453571,20,llm:anthropic/claude-sonnet-5,ok
+EHL,2014,2014-10-15,gearing,<=,65.0,Net debt: Net Tangible Assets,net_debt_assets,A$50 million secured multi-currency revolving credit facility,01562226,20,llm:anthropic/claude-sonnet-5,ok
+EHL,2014,2014-10-15,interest_cover,>=,2.25,Operating EBITDA: Interest Expense,ebitda_interest,A$50 million secured multi-currency revolving credit facility,01562226,20,llm:anthropic/claude-sonnet-5,ok
+EHL,2015,2015-10-14,interest_cover,>=,1.25,Operating EBITDA : Interest expense,ebitda_interest,Asset Backed Loan,01671973,18,llm:anthropic/claude-sonnet-5,ok
+EHL,2015,2015-10-14,gearing,<=,65.0,Net debt : Net tangible assets,net_debt_assets,Asset Backed Loan,01671973,18,llm:anthropic/claude-sonnet-5,ok
+EHL,2016,2016-11-10,interest_cover,>=,1.25,"Springing maintenance covenant on ABL, engages if facility utilised greater than 50%",unspecified,Asset backed loan (ABL),01800907,14,llm:anthropic/claude-sonnet-5,ok
+EHL,2016,2016-11-10,gearing,<=,65.0,"Springing maintenance covenant on ABL, engages if facility utilised greater than 50%",unspecified,Asset backed loan (ABL),01800907,14,llm:anthropic/claude-sonnet-5,ok
+EHL,2017,2017-10-20,other,>,3.0,,unspecified,Revolving credit facility,01910473,13,llm:anthropic/claude-sonnet-5,ok
+EHL,2017,2017-10-20,other,>,1.2,,unspecified,Revolving credit facility,01910473,13,llm:anthropic/claude-sonnet-5,ok
+EHL,2018,2018-10-16,,,,,,,02034543,11,llm:anthropic/claude-sonnet-5,states_none
+EHL,2019,2019-10-15,,,,,,,02159267,11,llm:anthropic/claude-sonnet-5,states_none
+EHL,2020,2020-10-13,other,>,3.0,Based on an independent valuation of the rental fleet in ratio to the drawn LNA,unspecified,Revolving Credit Facility (LNA),02292990,97,llm:anthropic/claude-sonnet-5,ok
+EHL,2020,2020-10-13,other,>,1.5,Fixed charge coverage ratio under the RCF facility,unspecified,Revolving Credit Facility,02292990,97,llm:anthropic/claude-sonnet-5,ok
+EHL,2020,2020-10-13,leverage,<,2.0,Permits incurrence of indebtedness provided Net Leverage Ratio is less than this threshold,unspecified,Secured Notes,02292990,97,llm:anthropic/claude-sonnet-5,ok
+EHL,2021,2021-10-18,,,,,,,02437036,,llm:anthropic/claude-sonnet-5,no_disclosure
+EHL,2022,2022-10-18,leverage,,,Leverage ratio - Net debt / Operating EBITDA.,net_debt_ebitda,Secured Notes,02583567,12,llm:anthropic/claude-sonnet-5,no_threshold
+EHL,2022,2022-10-18,interest_cover,,,Interest cover ratio - Operating EBITDA / Net Interest expense.,ebitda_interest,Secured Notes,02583567,12,llm:anthropic/claude-sonnet-5,no_threshold
+EHL,2023,2023-10-25,leverage,<=,1.75,net debt divided by operating EBITDA,net_debt_ebitda,AUD Notes,02729876,97,llm:anthropic/claude-opus-5-5,no_context
+EHL,2023,2023-10-25,leverage,<=,2.0,net debt divided by operating EBITDA,net_debt_ebitda,AUD Notes,02729876,97,llm:anthropic/claude-opus-5-5,no_context
+EHL,2024,2024-10-21,,,,,,,02869860,22,llm:anthropic/claude-sonnet-5,mention_only
+EHL,2025,2025-08-20,other,>,2.0,The facilities require the Group to maintain a collateral coverage ratio greater than 2.0x,unspecified,Revolving Credit Facility,02982291,111,llm:anthropic/claude-sonnet-5,ok
+EHL,2025,2025-08-20,other,>,1.5,The facilities require the Group to maintain a fixed charge coverage ratio greater than 1.5x,unspecified,Revolving Credit Facility,02982291,111,llm:anthropic/claude-sonnet-5,ok
+EHL,2026,2026-08-20,interest_cover,>=,2.75,,unspecified,Revolving Syndicated Facility,03127189,140,llm:anthropic/claude-sonnet-5,ok
+EHL,2026,2026-08-20,leverage,<,2.75,,unspecified,Revolving Syndicated Facility,03127189,140,llm:anthropic/claude-sonnet-5,ok
+EHL,2026,2026-08-20,other,>,2.0,,unspecified,Revolving Credit Facility,03127189,135,llm:anthropic/claude-sonnet-5,ok
+EHL,2026,2026-08-20,other,>,1.5,,unspecified,Revolving Credit Facility,03127189,135,llm:anthropic/claude-sonnet-5,ok

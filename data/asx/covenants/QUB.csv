@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+QUB,2010,2010-09-29,,,,,,,01102507,,locate,no_disclosure
+QUB,2011,2011-08-18,,,,,,,01208192,,locate,no_text
+QUB,2012,2012-10-12,,,,,,,01342684,68,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2013,2013-10-11,,,,,,,01452470,72,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2014,2014-10-13,,,,,,,01561676,78,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2015,2015-10-16,,,,,,,01673122,92,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2016,2016-10-19,,,,,,,01791213,92,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2017,2017-10-19,,,,,,,01909847,90,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2018,2018-10-17,,,,,,,02035291,114,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2019,2019-08-22,,,,,,,02136711,89,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2020,2020-08-25,,,,,,,02270934,96,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2021,2021-08-26,,,,,,,02412345,106,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2022,2022-08-25,,,,,,,02557928,108,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2023,2023-08-24,,,,,,,02701667,109,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2024,2024-08-22,,,,,,,02842534,115,llm:anthropic/claude-sonnet-5,mention_only
+QUB,2025,2025-08-21,,,,,,,02983131,,llm:anthropic/claude-sonnet-5,no_disclosure

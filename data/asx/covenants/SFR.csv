@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SFR,2008,2008-10-20,,,,,,,00892167,,locate,no_disclosure
+SFR,2009,2009-10-30,,,,,,,01006458,,locate,no_disclosure
+SFR,2010,2010-10-28,,,,,,,01113985,,locate,no_disclosure
+SFR,2011,2011-10-27,,,,,,,01233781,,locate,no_disclosure
+SFR,2012,2012-10-29,,,,,,,01349251,,locate,no_disclosure
+SFR,2013,2013-10-29,,,,,,,01459140,,locate,no_disclosure
+SFR,2014,2014-10-22,,,,,,,01565086,113,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2015,2015-10-20,,,,,,,01674038,49,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2016,2016-10-14,,,,,,,01789894,85,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2017,2017-09-29,,,,,,,01902291,,locate,no_disclosure
+SFR,2018,2018-10-19,,,,,,,02036503,,locate,no_disclosure
+SFR,2019,2019-10-01,,,,,,,02154167,,locate,no_disclosure
+SFR,2020,2020-08-27,,,,,,,02272386,66,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2021,2021-08-31,,,,,,,02414867,70,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2022,2022-09-30,,,,,,,02576288,110,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2023,2023-08-31,,,,,,,02705646,69,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2024,2024-08-29,,,,,,,02846268,63,llm:anthropic/claude-sonnet-5,mention_only
+SFR,2025,2025-08-28,other,,,Interest is based on SOFR plus a margin linked to Sandfire's Net Leverage Ratio.,unspecified,Corporate Revolver Facility,02986927,95,llm:anthropic/claude-sonnet-5,no_threshold
+SFR,2026,2026-08-26,other,,,There have been no breaches in the financial covenants of any interest-bearing liabilities during the current or prior financial year.,unspecified,Corporate Revolver Facility,03129994,209,llm:anthropic/claude-sonnet-5,no_threshold

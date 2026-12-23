@@ -1,0 +1,18 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ALQ,2013,2013-06-28,,,,,,,01420725,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2014,2014-06-27,,,,,,,01529037,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2015,2015-06-26,,,,,,,01636525,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2016,2016-06-24,,,,,,,01751432,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2017,2017-06-19,,,,,,,01866339,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2018,2018-07-30,,,,,,,02003744,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALQ,2019,2019-06-26,leverage,<=,,,unspecified,,02117553,80,llm:anthropic/claude-sonnet-5,no_threshold
+ALQ,2020,2020-06-25,leverage,<=,4.0,Group's lenders have approved increasing the maximum leverage covenant to 4.0 times,net_debt_ebitda,bank facilities,02248004,80,llm:anthropic/claude-sonnet-5,ok
+ALQ,2021,2021-06-23,leverage,,,Net debt to Underlying EBITDA,net_debt_ebitda,bilateral debt facility and long-term note agreements,02387189,21,llm:anthropic/claude-sonnet-5,no_threshold
+ALQ,2021,2021-06-23,interest_cover,,,Underlying EBITDA to Net finance expense,ebitda_interest,bilateral debt facility and long-term note agreements,02387189,21,llm:anthropic/claude-sonnet-5,no_threshold
+ALQ,2022,2022-07-19,leverage,,,Leverage ratio of 1.9x (from 1.6x last year),unspecified,,02543179,8,llm:anthropic/claude-sonnet-5,no_threshold
+ALQ,2023,2023-06-21,,,,,,,02678068,,llm:anthropic/claude-opus-5-5,no_disclosure
+ALQ,2024,2024-06-26,,,,,,,02821860,104,llm:anthropic/claude-sonnet-5,mention_only
+ALQ,2025,2025-06-27,interest_cover,>,3.75,Underlying EBITDA (pre-IFRS16 basis) divided by net interest expense related to interest-bearing loans and borrowings (excluding lease interest),ebitda_interest,bank loans and long-term notes,02962737,91,llm:anthropic/claude-sonnet-5,ok
+ALQ,2025,2025-06-27,leverage,<,3.25,Net debt divided by underlying EBITDA (pre-IFRS16 basis),net_debt_ebitda,bank loans and long-term notes,02962737,91,llm:anthropic/claude-sonnet-5,ok
+ALQ,2026,2026-06-26,interest_cover,>,3.75,Underlying EBITDA (as reported on a pre-IFRS16 basis) divided by net interest expense related to interest-bearing loans and borrowings (excluding interest attributable to lease liabilities),ebitda_interest,bank loans and long-term notes (USPP),03108208,104,llm:anthropic/claude-sonnet-5,ok
+ALQ,2026,2026-06-26,leverage,<,3.25,Net debt divided by underlying EBITDA (as reported on a pre-IFRS16 basis),net_debt_ebitda,bank loans and long-term notes (USPP),03108208,104,llm:anthropic/claude-sonnet-5,ok

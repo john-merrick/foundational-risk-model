@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PXA,2021,2021-09-28,leverage,,,,net_debt_ebitda,facility agreement,02426889,31,llm:anthropic/claude-sonnet-5,no_threshold
+PXA,2021,2021-09-28,interest_cover,,,,ebitda_interest,facility agreement,02426889,31,llm:anthropic/claude-sonnet-5,no_threshold
+PXA,2022,2022-08-26,,,,,,,02558810,,locate,no_disclosure
+PXA,2023,2023-08-25,,,,,,,02702409,,locate,no_disclosure
+PXA,2024,2024-08-21,,,,,,,02841780,,locate,no_disclosure
+PXA,2025,2025-08-29,leverage,<,3.5,Net debt divided by adjusted EBITDA for the Obligor Group,net_debt_ebitda,RCF (CTD and Bilateral Facility Agreements),02987959,145,llm:anthropic/claude-sonnet-5,ok
+PXA,2025,2025-08-29,interest_cover,>,3.0,Adjusted EBITDA divided by adjusted net interest for the Obligor Group,ebitda_interest,RCF (CTD and Bilateral Facility Agreements),02987959,145,llm:anthropic/claude-sonnet-5,ok
+PXA,2026,2026-08-28,leverage,<,3.5,Net debt divided by adjusted EBITDA for the Obligor Group,net_debt_ebitda,RCF,03131925,179,llm:anthropic/claude-sonnet-5,ok
+PXA,2026,2026-08-28,interest_cover,>,3.0,Adjusted EBITDA divided by adjusted net interest for the Obligor Group,ebitda_interest,RCF,03131925,179,llm:anthropic/claude-sonnet-5,ok

@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DBI,2020,2021-03-29,interest_cover,,,,unspecified,Secured bank facilities,02358271,90,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2020,2021-03-29,gearing,,,,unspecified,Secured bank facilities,02358271,90,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2021,2022-03-29,interest_cover,,,,ebitda_interest,various loan facilities,02503734,95,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2021,2022-03-29,gearing,,,,unspecified,various loan facilities,02503734,95,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2022,2023-03-30,interest_cover,,,,ebitda_interest,various debt facilities,02649103,88,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2022,2023-03-30,gearing,,,,unspecified,various debt facilities,02649103,88,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2023,2024-03-28,interest_cover,,,Generally in the form of interest cover ratios,unspecified,various debt facilities,02790194,87,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2023,2024-03-28,gearing,,,Generally in the form of gearing ratios,unspecified,various debt facilities,02790194,87,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2024,2025-03-27,other,,,"Debt covenants attached to debt facilities, generally in the form of debt service cover ratios",unspecified,various debt facilities,02930851,85,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2024,2025-03-27,gearing,,,"Debt covenants attached to debt facilities, generally in the form of gearing ratios",unspecified,various debt facilities,02930851,85,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2025,2026-03-30,other,,,Debt covenants are generally in the form of debt service coverage ratios and gearing ratios,unspecified,Group debt facilities,03077508,82,llm:anthropic/claude-sonnet-5,no_threshold
+DBI,2025,2026-03-30,gearing,,,Debt covenants are generally in the form of debt service coverage ratios and gearing ratios,unspecified,Group debt facilities,03077508,82,llm:anthropic/claude-sonnet-5,no_threshold

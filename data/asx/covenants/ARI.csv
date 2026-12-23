@@ -1,0 +1,5 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ARI,2012,2012-09-28,,,,,,,01338759,117,llm:anthropic/claude-sonnet-5,mention_only
+ARI,2013,2013-09-30,,,,,,,01448875,124,llm:anthropic/claude-sonnet-5,mention_only
+ARI,2014,2014-09-30,gearing,,,Net debt to net debt plus equity; targeted range for debt considered appropriate in normal circumstances is 30%-40%,net_debt_net_debt_equity,Group borrowings,01557726,63,llm:anthropic/claude-sonnet-5,no_threshold
+ARI,2015,2015-09-30,,,,,,,01667336,41,llm:anthropic/claude-sonnet-5,mention_only

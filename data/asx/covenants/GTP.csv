@@ -1,0 +1,4 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+GTP,2008,2008-12-29,other,,,"The ratio of senior (excludes TREES and structured finance debt) debt to specified operating cash flow (as defined), measured at March half-year and September full year",unspecified,Club bank corporate borrowings,00916865,29,llm:anthropic/claude-sonnet-5,no_threshold
+GTP,2008,2008-12-29,other,<=,60.0,Ratio of the debt to the value of the properties held as security to the facility plus the fair value of the held to maturity investment,unspecified,Great Southern Property Trust limited recourse borrowings,00916865,105,llm:anthropic/claude-sonnet-5,ok
+GTP,2008,2008-12-29,gearing,,,Financial covenants include a gearing ratio covenant,unspecified,Club bank corporate borrowings,00916865,105,llm:anthropic/claude-sonnet-5,no_threshold

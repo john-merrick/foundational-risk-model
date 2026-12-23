@@ -1,0 +1,226 @@
+ticker,covenant_class,reason,source
+360,corporate,family location technology platform; GICS industry group: Software & Services,annual report FY2024 ids_id 02939314 p15
+4DX,corporate,medical lung imaging technology; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03143231 p40
+A2M,corporate,"branded milk products; GICS industry group: Food, Beverage & Tobacco",annual report FY2026 ids_id 03125479 p97
+AAI,resources,"bauxite mining, alumina refining and aluminium smelting (integrated producer); GICS industry group: Materials",annual report FY2025 ids_id 03074165 p11
+AFI,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03132125 p66
+AGL,utility,electricity generation and energy retail (gentailer); GICS industry group: Utilities,annual report FY2026 ids_id 03124145 p17
+AIA,infrastructure,"owns and operates Auckland Airport (aeronautical, retail, property); GICS industry group: Transportation",annual report FY2026 ids_id 03127171 p44
+ALD,corporate,"fuel import, refining, distribution and convenience retail; GICS Energy but not a producer (judgement); GICS industry group: Energy",annual report FY2025 ids_id 03063116 p208
+ALK,resources,"gold mining (Tomingley, Costerfield, Björkdal) and development; GICS industry group: Materials",annual report FY2026 ids_id 03147814 p108
+ALL,corporate,gaming content and machines; GICS industry group: Consumer Services,annual report FY2025 ids_id 03041058 p4
+ALQ,corporate,testing and inspection services; GICS industry group: Commercial & Professional Services,annual report FY2026 ids_id 03108208 p24
+ALX,infrastructure,"owns and operates toll roads (APRR France, Warnow Tunnel, Dulles Greenway); GICS industry group: Transportation",annual report FY2025 ids_id 03065288 p62
+AMC,corporate,packaging manufacture; GICS industry group: Materials,annual report FY2026 ids_id 03145683 p1
+AMP,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2025 ids_id 03059435 p38
+ANN,corporate,protective gloves and clothing; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03128533 p38
+ANZ,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03163290 p137
+APA,infrastructure,"gas transmission pipelines and energy infrastructure; GICS Utilities, but a pipeline/network owner, which SPEC_v2 lists under infrastructure (judgement); GICS industry group: Utilities",annual report FY2026 ids_id 03127268 p58
+APE,corporate,motor vehicle retail and servicing; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2025 ids_id 03085899 p18
+ARB,corporate,4WD accessories manufacture; GICS industry group: Automobiles & Components,annual report FY2026 ids_id 03129547 p18
+ARG,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03135429 p20
+ASB,corporate,shipbuilding; GICS industry group: Capital Goods,annual report FY2026 ids_id 03132764 p74
+SKG,reit,self-storage property investment and operation (formerly Abacus Storage King); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03125132 p4
+ASX,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03124741 p15
+AUB,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03129234 p17
+AZJ,infrastructure,owns the regulated Central Queensland Coal Network and runs rail haulage; network dominates assets and debt (judgement: haulage is a transport business); GICS industry group: Transportation,annual report FY2026 ids_id 03125859 p11
+BEN,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03128710 p42
+BFL,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2025 ids_id 03062611 p60
+BGA,corporate,"dairy and food products; GICS industry group: Food, Beverage & Tobacco",annual report FY2026 ids_id 03127260 p45
+BGL,resources,"gold exploration, development, mining and processing (Bellevue); GICS industry group: Materials",annual report FY2026 ids_id 03141906 p30
+BHP,resources,"diversified mining (iron ore, copper, coal, potash); GICS industry group: Materials",annual report FY2026 ids_id 03126193 p113
+BOQ,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03152667 p136
+BPT,resources,oil and gas exploration and production; GICS industry group: Energy,annual report FY2026 ids_id 03122476 p67
+BRG,corporate,small appliances; GICS industry group: Consumer Durables & Apparel,annual report FY2026 ids_id 03126615 p21
+BSL,corporate,steel manufacture; GICS industry group: Materials,annual report FY2026 ids_id 03125497 p95
+BWP,reit,"property investment (large-format retail, Bunnings warehouses); GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2026 ids_id 03126607 p31
+BXB,corporate,pallet and container pooling; GICS industry group: Commercial & Professional Services,annual report FY2026 ids_id 03127208 p76
+CAR,corporate,online vehicle marketplaces; GICS industry group: Media & Entertainment,annual report FY2026 ids_id 03123323 p25
+CBA,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03124133 p195
+CDA,corporate,electronic equipment; GICS industry group: Technology Hardware & Equipment,annual report FY2026 ids_id 03140631 p35
+CEN,utility,"electricity generation (geothermal, hydro, thermal) and energy retail (gentailer); GICS industry group: Utilities",annual report FY2026 ids_id 03123274 p97
+CGF,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03126064 p21
+CHC,reit,stapled property group: property funds management and co-investment in property funds (note: earnings mostly funds management; kept reit as v1 group); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03128143 p12
+CIA,resources,iron ore concentrate production and exploration (Labrador Trough); GICS industry group: Materials,annual report FY2026 ids_id 03098511 p116
+CIP,reit,property investment (industrial); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03142769 p24
+CLW,reit,property investment (long-WALE property); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03128177 p8
+CMM,resources,"gold exploration, development and production (Karlawinda); GICS industry group: Materials",annual report FY2026 ids_id 03130825 p67
+CNU,infrastructure,New Zealand wholesale fixed-line fibre/copper network (telecom fixed-line network); GICS industry group: Telecommunication Services,annual report FY2026 ids_id 03128526 p89
+COH,corporate,hearing implants; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03126043 p130
+COL,corporate,supermarkets; GICS industry group: Consumer Staples Distribution & Retail,annual report FY2026 ids_id 03129459 p98
+CPU,corporate,share registry services; GICS industry group: Commercial & Professional Services,annual report FY2026 ids_id 03133935 p24
+CQR,reit,property investment (convenience retail); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03128181 p8
+CSC,resources,copper mining (Capstone Copper); GICS industry group: Materials,annual report FY2025 ids_id 03067553 p11
+CSL,corporate,"biotherapies; GICS industry group: Pharmaceuticals, Biotechnology & Life Sciences",annual report FY2026 ids_id 03126093 p57
+CTD,corporate,travel management; GICS industry group: Consumer Services,annual report FY2026 ids_id 03135707 p14
+CWY,corporate,waste management; GICS industry group: Commercial & Professional Services,annual report FY2026 ids_id 03127174 p48
+CYL,resources,gold mining and exploration (Plutonic); GICS industry group: Materials,annual report FY2026 ids_id 03155401 p8
+DBI,infrastructure,owns the regulated Dalrymple Bay coal export terminal (port); GICS industry group: Transportation,annual report FY2025 ids_id 03077508 p26
+DNL,corporate,explosives and fertiliser manufacture and distribution; GICS industry group: Materials,annual report FY2026 ids_id 03166004 p79
+DOW,corporate,integrated services; GICS industry group: Commercial & Professional Services,annual report FY2026 ids_id 03127454 p27
+DRO,corporate,counter-drone technology; GICS industry group: Capital Goods,annual report FY2025 ids_id 03064514 p10
+DRR,resources,"mining royalty portfolio (Mining Area C etc.); GICS Materials (judgement: royalty holder, revenue tied to mine output); GICS industry group: Materials",annual report FY2026 ids_id 03126083 p4
+DXS,reit,"owns, manages and develops real assets (office, industrial) and manages funds; GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2026 ids_id 03127400 p140
+DYL,resources,uranium exploration and development (Tumas); GICS industry group: Energy,annual report FY2026 ids_id 03139951 p32
+EBO,corporate,healthcare and animal care distribution; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03126553 p52
+EDV,corporate,drinks retail and hotels; GICS industry group: Consumer Staples Distribution & Retail,annual report FY2026 ids_id 03128577 p65
+EMR,resources,gold mining (Okvau) and development; GICS industry group: Materials,annual report FY2026 ids_id 03154245 p108
+EOS,corporate,space and defence systems; GICS industry group: Capital Goods,annual report FY2025 ids_id 03083737 p44
+EVN,resources,gold mining; GICS industry group: Materials,annual report FY2026 ids_id 03155518 p30
+EVT,corporate,"cinemas, hotels and property; GICS industry group: Media & Entertainment",annual report FY2026 ids_id 03128703 p4
+FBU,corporate,building products and construction; GICS industry group: Capital Goods,annual report FY2026 ids_id 03126564 p11
+FLT,corporate,travel retail; GICS industry group: Consumer Services,annual report FY2026 ids_id 03129964 p6
+FMG,resources,"iron ore exploration, development, production and sale; GICS industry group: Materials",annual report FY2026 ids_id 03127319 p144
+FPH,corporate,medical devices; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03097362 p75
+FRW,corporate,express package and mail; GICS industry group: Transportation,annual report FY2026 ids_id 03125495 p36
+GDG,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03130908 p37
+GGP,resources,gold and copper production (Telfer) and development; GICS industry group: Materials,annual report FY2026 ids_id 03130947 p94
+GMD,resources,"gold mining, development and exploration; GICS industry group: Materials",annual report FY2026 ids_id 03127756 p50
+GMG,reit,"stapled property group owning, developing and managing industrial property and data centres (note: large development and funds management earnings; kept reit as v1 group); GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2026 ids_id 03127333 p225
+GNE,utility,electricity generation and energy retail (gentailer); also Kupe oil and gas interest; GICS industry group: Utilities,annual report FY2026 ids_id 03130768 p144
+GPT,reit,"stapled property group: property investment, development and funds management; GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2024 ids_id 02914708 p8
+GQG,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2025 ids_id 03059805 p15
+HDN,reit,property investment (convenience-based retail and services); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03143776 p12
+HUB,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03126148 p16
+HVN,corporate,"integrated retail, franchise and property; GICS industry group: Consumer Discretionary Distribution & Retail",annual report FY2026 ids_id 03132026 p30
+IAG,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03124614 p59
+IFL,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2025 ids_id 03011354 p15
+IFT,infrastructure,"infrastructure investor: data centres (CDC), airports, renewables, telecom network; GICS Capital Goods (judgement); GICS industry group: Capital Goods",annual report FY2026 ids_id 03097375 p40
+IGO,resources,"nickel, copper, cobalt mining and lithium interests; GICS industry group: Materials",annual report FY2026 ids_id 03130782 p81
+ILU,resources,"mineral sands mining and processing, rare earths; GICS industry group: Materials",annual report FY2025 ids_id 03061353 p42
+IMD,corporate,mining technology and drilling products; GICS Materials but a services business (judgement); GICS industry group: Materials,annual report FY2026 ids_id 03125551 p53
+JBH,corporate,consumer electronics retail; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2026 ids_id 03138422 p19
+JHX,corporate,fibre cement building products manufacture; GICS industry group: Materials,annual report FY2026 ids_id 03096235 p6
+L1G,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03125606 p57
+LLC,corporate,"property development, construction and investment management (judgement: stapled, but v1 group nonfin and not a REIT); GICS industry group: Real Estate Management & Development",annual report FY2026 ids_id 03125594 p122
+LNW,corporate,games; GICS industry group: Consumer Services,annual report FY2025 ids_id 03089193 p85
+LOV,corporate,fashion jewellery retail; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2026 ids_id 03156017 p16
+LSF,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03130355 p13
+LTR,resources,"lithium exploration, development and mining (Kathleen Valley); GICS industry group: Materials",annual report FY2026 ids_id 03132787 p52
+LYC,resources,rare earths mining and processing; GICS industry group: Materials,annual report FY2026 ids_id 03130363 p15
+MCY,utility,renewable electricity generation and energy retail (gentailer); GICS industry group: Utilities,annual report FY2026 ids_id 03126045 p106
+MEZ,utility,renewable electricity generation and energy retail (gentailer); GICS industry group: Utilities,annual report FY2026 ids_id 03129952 p8
+MFF,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03124733 p14
+BJY,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2025 ids_id 02980740 p16
+MGR,reit,"stapled group: real estate investment, capital management and development (incl. residential development; kept reit as v1 group); GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2026 ids_id 03126554 p50
+MIN,resources,"mining (iron ore, lithium) and mining services (judgement: mining dominates assets); GICS industry group: Materials",annual report FY2026 ids_id 03130767 p84
+MND,corporate,engineering and construction services; GICS industry group: Capital Goods,annual report FY2026 ids_id 03153685 p54
+MPL,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03139909 p31
+MQG,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03091887 p124
+MSB,corporate,"cellular medicines (biotech); GICS industry group: Pharmaceuticals, Biotechnology & Life Sciences",annual report FY2026 ids_id 03151280 p4
+MTS,corporate,grocery and hardware wholesale; GICS industry group: Consumer Staples Distribution & Retail,annual report FY2026 ids_id 03122944 p84
+MXT,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03178989 p4
+NAB,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03162154 p164
+NEM,resources,gold production; GICS industry group: Materials,annual report FY2024 ids_id 02927012 p17
+NHC,resources,"coal mining, port infrastructure and agriculture; GICS industry group: Energy",annual report FY2026 ids_id 03139480 p65
+NHF,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03128550 p43
+NIC,resources,nickel mining and nickel pig iron / matte processing (Indonesia); GICS industry group: Materials,annual report FY2025 ids_id 03086059 p4
+NSR,reit,self-storage owner/operator (stapled REIT); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2025 ids_id 02983102 p16
+NST,resources,"gold exploration, development, mining and processing; GICS industry group: Materials",annual report FY2026 ids_id 03127194 p98
+NWH,corporate,"engineering, construction and mining services; GICS industry group: Capital Goods",annual report FY2026 ids_id 03157708 p22
+NWL,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03130130 p42
+NWS,corporate,media and information services; GICS industry group: Media & Entertainment,annual report FY2026 ids_id 03143060 p12
+NXG,resources,uranium exploration and development (exploration and development stage); GICS industry group: Energy,annual report FY2025 ids_id 03068269 p12
+NXT,infrastructure,develops and operates data centres (data-centre platform); GICS Software & Services; GICS industry group: Software & Services,annual report FY2026 ids_id 03131688 p19
+OBM,resources,"gold exploration, mining and development (Davyhurst); GICS industry group: Materials",annual report FY2026 ids_id 03130398 p19
+ORA,corporate,packaging manufacture; GICS industry group: Materials,annual report FY2026 ids_id 03124691 p95
+ORG,utility,energy retail and generation (gentailer) plus interest in Australia Pacific LNG; GICS industry group: Utilities,annual report FY2026 ids_id 03124633 p63
+ORI,corporate,explosives and blasting services manufacture and distribution; GICS industry group: Materials,annual report FY2026 ids_id 03164787 p32
+PDI,resources,"gold mining (Kiniéro, Nampala) and exploration; GICS industry group: Materials",annual report FY2026 ids_id 03145891 p73
+PDN,resources,uranium mining (Langer Heinrich); GICS industry group: Energy,annual report FY2026 ids_id 03130131 p91
+PLS,resources,lithium mining (Pilgangoora); GICS industry group: Materials,annual report FY2026 ids_id 03128560 p94
+PME,corporate,medical imaging software; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03126343 p11
+PMV,corporate,specialty retail; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2026 ids_id 03156577 p21
+PNI,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03121876 p10
+PPT,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03143803 p21
+PRN,corporate,contract mining services; GICS Materials but a services business (judgement); GICS industry group: Materials,annual report FY2026 ids_id 03128524 p91
+PRU,resources,gold mining in West Africa; GICS industry group: Materials,annual report FY2026 ids_id 03129960 p34
+PXA,corporate,electronic property settlement exchange; GICS industry group: Real Estate Management & Development,annual report FY2026 ids_id 03131925 p103
+QAN,corporate,airline; GICS industry group: Transportation,annual report FY2026 ids_id 03130961 p40
+QBE,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2025 ids_id 03062481 p30
+QUB,corporate,"import-export logistics, including port services and logistics property (judgement: logistics operator, not an owner of a regulated port); GICS industry group: Transportation",annual report FY2025 ids_id 02983131 p11
+RDX,corporate,chemical distribution; GICS industry group: Capital Goods,annual report FY2026 ids_id 03131347 p16
+REA,corporate,online property advertising; GICS industry group: Media & Entertainment,annual report FY2026 ids_id 03122354 p96
+REG,corporate,residential aged care; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03128719 p99
+REH,corporate,plumbing and HVAC supply; GICS industry group: Capital Goods,annual report FY2026 ids_id 03128585 p57
+RGN,reit,investment in and management of convenience retail properties; GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03126058 p20
+RHC,corporate,private hospitals; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03143741 p73
+RIO,resources,diversified mining; GICS industry group: Materials,annual report FY2024 ids_id 02916302 p148
+RMD,corporate,sleep and respiratory devices; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03125096 p4
+RMS,resources,"gold mining, development and exploration; GICS industry group: Materials",annual report FY2026 ids_id 03153570 p107
+RRL,resources,"gold production (Duketon, Tropicana); GICS industry group: Materials",annual report FY2026 ids_id 03127918 p69
+RSG,resources,gold mining and exploration; GICS industry group: Materials,annual report FY2025 ids_id 03075177 p75
+RWC,corporate,plumbing products; GICS industry group: Capital Goods,annual report FY2026 ids_id 03126055 p42
+RYM,corporate,retirement villages and aged care; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03101333 p50
+S32,resources,diversified mining and metals; GICS industry group: Materials,annual report FY2026 ids_id 03130846 p148
+SCG,reit,stapled group owning and operating shopping centres (Westfield Australia/NZ); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2025 ids_id 03074004 p10
+SDF,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03129862 p76
+SEK,corporate,online employment marketplace; GICS industry group: Media & Entertainment,annual report FY2026 ids_id 03124207 p4
+SFR,resources,"copper, zinc and lead concentrate production; GICS industry group: Materials",annual report FY2026 ids_id 03129994 p158
+SGH,corporate,"diversified operating and investment group (industrial services, media); GICS industry group: Capital Goods",annual report FY2026 ids_id 03123738 p47
+SGM,corporate,metal recycling and IT asset lifecycle services; GICS industry group: Materials,annual report FY2026 ids_id 03126153 p23
+SGP,reit,stapled group: commercial property investment and residential/land lease communities development (kept reit as v1 group); GICS industry group: Equity Real Estate Investment Trusts (REITs),annual report FY2026 ids_id 03126747 p14
+SHL,corporate,medical diagnostic services; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03143546 p12
+SIG,corporate,pharmacy wholesale and franchising; GICS industry group: Health Care Equipment & Services,annual report FY2026 ids_id 03131056 p33
+SMR,resources,metallurgical coal mining; GICS industry group: Materials,annual report FY2025 ids_id 03084283 p3
+SNZ,corporate,retirement villages and aged care; GICS industry group: Health Care Equipment & Services,annual report FY2025 ids_id 03065975 p65
+SOL,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03143014 p25
+SPK,corporate,telecommunications services; GICS industry group: Telecommunication Services,annual report FY2026 ids_id 03127162 p285
+STO,resources,"oil and gas exploration, development and production; GICS industry group: Energy",annual report FY2025 ids_id 03061561 p138
+SUL,corporate,specialty retail; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2026 ids_id 03127163 p49
+SUN,financial,v1 group insurer (rules unchanged from v1); GICS industry group: Insurance,annual report FY2026 ids_id 03124139 p76
+TAH,corporate,wagering and media; GICS industry group: Consumer Services,annual report FY2026 ids_id 03130162 p50
+TCL,infrastructure,"develops, operates and maintains toll roads in Australia and North America; GICS industry group: Transportation",annual report FY2026 ids_id 03124627 p91
+TLC,corporate,lotteries and Keno; GICS industry group: Consumer Services,annual report FY2026 ids_id 03126744 p42
+TLS,corporate,telecommunications services (judgement: integrated telco; fixed-line network is a minority of the business); GICS industry group: Telecommunication Services,annual report FY2026 ids_id 03124608 p43
+TLX,corporate,"radiopharmaceuticals; GICS industry group: Pharmaceuticals, Biotechnology & Life Sciences",annual report FY2025 ids_id 03062607 p142
+TNE,corporate,enterprise software; GICS industry group: Software & Services,annual report FY2026 ids_id 03166447 p60
+TPG,corporate,telecommunications services; GICS industry group: Telecommunication Services,annual report FY2025 ids_id 03066069 p45
+TUA,corporate,mobile telecommunications (Singapore); GICS industry group: Telecommunication Services,annual report FY2026 ids_id 03142537 p28
+TWE,corporate,"wine; GICS industry group: Food, Beverage & Tobacco",annual report FY2026 ids_id 03124706 p55
+VAU,resources,gold mining and exploration; GICS industry group: Materials,annual report FY2026 ids_id 03157997 p16
+VCX,reit,"property investment, management, development and leasing (shopping centres); GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2026 ids_id 03127437 p51
+VEA,corporate,"fuel refining, distribution and convenience retail; GICS Energy but not a producer (judgement); GICS industry group: Energy",annual report FY2025 ids_id 03063915 p100
+VGN,corporate,airline; GICS industry group: Transportation,annual report FY2026 ids_id 03131827 p15
+VNT,corporate,essential infrastructure services; GICS industry group: Capital Goods,annual report FY2025 ids_id 03061990 p69
+WAF,resources,"gold production (Sanbrado, Kiaka); GICS industry group: Materials",annual report FY2025 ids_id 03072810 p28
+WAM,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03131970 p32
+WBC,financial,v1 group bank (rules unchanged from v1); GICS industry group: Banks,annual report FY2026 ids_id 03160745 p59
+WDS,resources,"hydrocarbon exploration, development, production and marketing; GICS industry group: Energy",annual report FY2025 ids_id 03063879 p144
+WES,corporate,diversified retail and industrial conglomerate; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2026 ids_id 03130819 p112
+WGX,resources,"gold exploration, development and mining; GICS industry group: Materials",annual report FY2026 ids_id 03156507 p92
+WHC,resources,coal mining; GICS industry group: Energy,annual report FY2026 ids_id 03126736 p12
+WLE,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Not Applic,annual report FY2026 ids_id 03126294 p29
+WOR,corporate,engineering services; GICS industry group: Capital Goods,annual report FY2026 ids_id 03130216 p111
+WOW,corporate,supermarkets; GICS industry group: Consumer Staples Distribution & Retail,annual report FY2026 ids_id 03130111 p101
+WTC,corporate,logistics software; GICS industry group: Software & Services,annual report FY2026 ids_id 03151512 p93
+XRO,corporate,small-business accounting software; GICS industry group: Software & Services,annual report FY2026 ids_id 03093686 p83
+XYZ,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2025 ids_id 03066117 p5
+YAL,resources,coal mining; GICS industry group: Energy,annual report FY2025 ids_id 03085791 p93
+ZIM,resources,platinum group metals mining (Great Dyke); GICS industry group: Materials,annual report FY2026 ids_id 03144779 p99
+ZIP,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2026 ids_id 03127396 p60
+ARI,resources,"iron ore mining and supply, mining consumables and steel (judgement: mining was the largest segment; steel-making alone would be corporate); GICS industry group: Materials",annual report FY2015 ids_id 01667336 p30
+TEN,corporate,free-to-air television; GICS industry group: Media & Entertainment,annual report FY2016 ids_id 01799432 p22
+VAH,corporate,airline; GICS industry group: Transportation,annual report FY2019 ids_id 02148062 p17
+DSH,corporate,consumer electronics retail; GICS industry group: Consumer Discretionary Distribution & Retail,annual report FY2015 ids_id 01651299 p31
+RCR,corporate,engineering and infrastructure services; GICS industry group: Capital Goods,annual report FY2018 ids_id 02027979 p13
+SGH_6353,corporate,legal practices; GICS industry group: Commercial & Professional Services,annual report FY2022 ids_id 02579135 p15
+BLY,corporate,drilling services and drilling equipment for miners; GICS Energy but a services business (judgement); GICS industry group: Energy,annual report FY2023 ids_id 02776800 p5
+EHL,corporate,mining equipment rental; GICS industry group: Capital Goods,annual report FY2026 ids_id 03127189 p73
+BBG,corporate,surf apparel; GICS industry group: Consumer Durables & Apparel,annual report FY2017 ids_id 01909169 p30
+SDA,corporate,remote satellite communications services; GICS industry group: Telecommunication Services,annual report FY2018 ids_id 02097653 p30
+HST,corporate,building technical services; GICS industry group: Capital Goods,annual report FY2011 ids_id 01223525 p50
+AGO,resources,"exploration, development, mining and sale of iron ore; GICS industry group: Materials",annual report FY2018 ids_id 02029505 p21
+MBN,resources,nickel mining and concentrate production (Brazil); GICS industry group: Materials,annual report FY2014 ids_id 01611825 p37
+DML,resources,copper production (Boseto) and exploration; GICS industry group: Materials,annual report FY2014 ids_id 01565915 p11
+RFG,corporate,food franchising; GICS industry group: Consumer Services,annual report FY2026 ids_id 03130036 p98
+ABS,corporate,childcare centres; GICS industry group: Consumer Services,no annual report text
+TIM,corporate,"agribusiness managed investment schemes; GICS industry group: Food, Beverage & Tobacco",annual report FY2008 ids_id 00921071 p34
+GTP,corporate,"agribusiness managed investment schemes; GICS industry group: Food, Beverage & Tobacco",annual report FY2008 ids_id 00916865 p33
+BNB,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,no annual report text
+AFG,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,annual report FY2008 ids_id 00874780 p11
+CNP,reit,"property investment, management, development and funds management (Centro); GICS industry group: Equity Real Estate Investment Trusts (REITs)",annual report FY2010 ids_id 01093361 p33
+QIN,corporate,sandalwood plantation investment and products; GICS industry group: Materials,annual report FY2017 ids_id 01921389 p8
+GNS,corporate,timber plantations and wood products; GICS industry group: Materials,annual report FY2012 ids_id 01329308 p9
+KZL,resources,"mineral exploration, development and production; GICS industry group: Materials",annual report FY2011 ids_id 01219926 p17
+OCV,financial,v1 group divfin (rules unchanged from v1); GICS industry group: Financial Services,no annual report text

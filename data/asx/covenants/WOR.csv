@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WOR,2008,2008-08-22,,,,,,,00872075,41,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2009,2009-08-26,,,,,,,00981412,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2010,2010-08-31,,,,,,,01093854,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2011,2011-08-24,,,,,,,01210133,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2012,2012-08-29,,,,,,,01327526,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2013,2013-08-14,,,,,,,01433570,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2014,2014-08-27,,,,,,,01546823,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2015,2015-08-26,,,,,,,01654833,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2016,2016-08-24,,,,,,,01770781,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2017,2017-08-23,,,,,,,01886850,,llm:anthropic/claude-sonnet-5,no_disclosure
+WOR,2018,2018-08-22,leverage,,,,unspecified,,02012261,9,llm:anthropic/claude-sonnet-5,no_threshold
+WOR,2019,2019-08-21,,,,,,,02136108,85,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2020,2020-08-26,other,,,Neither the Group nor any of its subsidiaries is in breach of externally imposed capital requirements.,unspecified,,02271821,104,llm:anthropic/claude-sonnet-5,no_threshold
+WOR,2021,2021-08-25,,,,,,,02411627,110,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2022,2022-08-24,,,,,,,02557314,109,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2023,2023-08-23,,,,,,,02701029,92,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2024,2024-08-27,,,,,,,02844684,63,llm:anthropic/claude-sonnet-5,mention_only
+WOR,2025,2025-08-27,interest_cover,>=,,EBITDA to total interest ratio (equal or over three),ebitda_interest,unsecured bank loans,02986256,103,llm:anthropic/claude-sonnet-5,unparsed
+WOR,2025,2025-08-27,leverage,<=,,net borrowings to EBITDA ratio (equal over lower than three),net_debt_ebitda,unsecured bank loans,02986256,103,llm:anthropic/claude-sonnet-5,unparsed
+WOR,2026,2026-08-26,interest_cover,>=,,EBITDA to total interest ratio (equal or over three),ebitda_interest,unsecured bank loans,03130216,128,llm:anthropic/claude-sonnet-5,unparsed
+WOR,2026,2026-08-26,leverage,<=,,net borrowings to EBITDA ratio (equal or lower than three),net_debt_ebitda,unsecured bank loans,03130216,128,llm:anthropic/claude-sonnet-5,unparsed

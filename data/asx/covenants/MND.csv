@@ -1,0 +1,39 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MND,2008,2008-10-23,,,,,,,00893455,93,llm:anthropic/claude-sonnet-5,mention_only
+MND,2009,2009-10-19,,,,,,,00999567,96,llm:anthropic/claude-sonnet-5,mention_only
+MND,2010,2010-10-19,other,,,Current ratio debt covenant,unspecified,,01109548,96,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2010,2010-10-19,interest_cover,,,Interest cover ratio debt covenant,unspecified,,01109548,96,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2011,2011-10-19,other,,,,unspecified,,01229876,94,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2011,2011-10-19,interest_cover,,,,unspecified,,01229876,94,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2012,2012-10-16,other,,,,unspecified,banking facility,01343764,91,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2012,2012-10-16,gearing,,,,unspecified,banking facility,01343764,91,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2013,2013-10-15,other,,,Banking facility covenant: current ratio,unspecified,banking facility,01453216,87,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2013,2013-10-15,gearing,,,Banking facility covenant: gearing ratio,unspecified,banking facility,01453216,87,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2013,2013-10-15,leverage,,,Banking facility covenant: operating leverage ratio,unspecified,banking facility,01453216,87,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2014,2014-10-17,other,,,"Management continually monitor the Group's net cash/debt position and the gearing levels to ensure compliance with the Group's banking facility covenants, including the current ratio, gearing ratio, operating leverage ratio and fixed charge coverage ",unspecified,banking facility,01563148,51,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2015,2015-10-12,gearing,,,,unspecified,banking facility,01671111,70,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2015,2015-10-12,other,,,,unspecified,banking facility,01671111,70,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2016,2016-10-17,gearing,,,,unspecified,banking facility,01790156,39,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2016,2016-10-17,other,,,,unspecified,banking facility,01790156,39,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2017,2017-10-16,gearing,,,,unspecified,banking facility,01908509,40,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2017,2017-10-16,other,,,,unspecified,banking facility,01908509,40,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2018,2018-10-15,gearing,,,,unspecified,banking facility,02033947,39,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2018,2018-10-15,leverage,,,,unspecified,banking facility,02033947,39,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2018,2018-10-15,other,,,,unspecified,banking facility,02033947,39,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2019,2019-10-14,gearing,,,,unspecified,banking facility,02158376,87,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2019,2019-10-14,other,,,,unspecified,banking facility,02158376,87,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2020,2020-10-19,gearing,,,,unspecified,banking facility,02295106,96,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2020,2020-10-19,other,,,,unspecified,banking facility,02295106,96,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2021,2021-10-18,gearing,,,,unspecified,banking facility,02436646,99,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2021,2021-10-18,other,,,,unspecified,banking facility,02436646,99,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2022,2022-10-17,gearing,,,,unspecified,banking facility,02582897,107,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2022,2022-10-17,other,,,,unspecified,banking facility,02582897,107,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2023,2023-10-16,gearing,,,,unspecified,banking facility,02725653,104,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2023,2023-10-16,other,,,,unspecified,banking facility,02725653,104,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2024,2024-10-14,gearing,,,,unspecified,banking facility,02866762,122,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2024,2024-10-14,leverage,,,,unspecified,banking facility,02866762,122,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2024,2024-10-14,other,,,,unspecified,banking facility,02866762,122,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2025,2025-10-20,gearing,,,,unspecified,banking facility,03011962,122,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2025,2025-10-20,other,,,,unspecified,banking facility,03011962,122,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2026,2026-10-19,gearing,,,,unspecified,banking facility,03153685,109,llm:anthropic/claude-sonnet-5,no_threshold
+MND,2026,2026-10-19,other,,,,unspecified,banking facility,03153685,109,llm:anthropic/claude-sonnet-5,no_threshold

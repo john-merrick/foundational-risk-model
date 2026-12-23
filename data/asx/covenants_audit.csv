@@ -1,0 +1,67 @@
+ticker,fiscal_year,metric,threshold_extracted,threshold_verified,basis_extracted,basis_verified,page,ok,note
+BXB,2008,leverage,3.5,3.5,net_debt_ebitda,net_debt_ebitda,00881205 p146,1,net debt to EBITDA no more than 3.5 to 1 (major borrowing facilities)
+FPH,2010,gearing,80.0,,unspecified,unspecified,01074962 p73,0,"printed 80% is a guarantor-coverage test (guaranteeing group tangible assets >= 80% of group), not gearing; should be metric other"
+NWS,2023,leverage,3.25,3.25,net_debt_ebitda,net_debt_ebitda,02721520 p102,1,"Foxtel Debt Group (subsidiary borrowing group) covenant, net debt to EBITDA not more than 3.25 to 1.0"
+NWS,2024,interest_cover,3.0,3.0,ebitda_interest,unspecified,02865667 p64,1,"REA Credit Facility interest coverage not less than 3.0 to 1.0; definition not printed, basis should be unspecified"
+SHL,2009,leverage,3.5,3.5,net_debt_ebitda,net_debt_ebitda,00993725 p109,1,Debt to EBITDA covenant max 3.5 times under main bank facilities
+BLY,2011,leverage,3.5,3.5,net_debt_ebitda,net_debt_ebitda,01287675 p102,1,debt (offset by cash) to EBITDA not more than 3.5:1 ($85m revolver)
+DNL,2023,leverage,1.5,,net_debt_ebitda,,02738740 p60,0,"1.5x is the internal target range ('Financial metric targets are maintained inside debt covenant restrictions'), not a covenant"
+REH,2026,leverage,3.5,3.5,net_debt_ebitda,net_debt_ebitda,03128585 p106,1,Net Leverage Ratio <=3.5x under bank facilities
+RMD,2021,leverage,3.5,3.5,gross_debt_ebitda,gross_debt_ebitda,02408165 p53,1,consolidated funded debt to EBITDA no more than 3.50 to 1.00 (Note Purchase Agreement)
+REA,2017,leverage,3.25,3.25,unspecified,unspecified,01910127 p74,1,net leverage ratio not more than 3.25 to 1.0 (definition not printed)
+NWS,2016,leverage,3.0,3.0,unspecified,unspecified,01788959 p124,1,adjusted operating income leverage ratio not more than 3.0 to 1.0 (Credit Agreement)
+VEA,2023,leverage,2.0,2.0,unspecified,unspecified,02775386 p100,1,leverage ratio must not be more than 2.0x (financial covenants list)
+REA,2021,interest_cover,3.0,3.0,ebitda_interest,unspecified,02423313 p90,1,interest coverage ratio not less than 3.0 to 1.0; basis not printed
+PXA,2026,leverage,3.5,3.5,net_debt_ebitda,net_debt_ebitda,03131925 p179,1,Net leverage ratio less than 3.5x = net debt / adjusted EBITDA of Obligor Group
+RGN,2021,interest_cover,2.0,2.0,ebitda_interest,ebitda_interest,02427179 p112,1,ICR (EBITDA to net interest expense) more than 2.00 times
+SGP,2009,interest_cover,2.0,2.0,ebit_interest,ebit_interest,00988252 p114,1,Interest cover (Adjusted EBITA / financing expenses) greater than 2.0 times; page states compliance with both financial covenants (flagged no_context only because of column interleaving)
+RGN,2014,gearing,50.0,50.0,net_debt_assets,net_debt_assets,01556947 p89,1,gearing (finance debt net of cash / total tangible assets net of cash) does not exceed 50%
+GPT,2010,gearing,55.0,55.0,gross_debt_assets,gross_debt_assets,01158052 p90,1,55% maximum GPT debt to total tangible assets on look-through basis (also 40% balance-sheet limit)
+CHC,2012,gearing,55.0,55.0,gross_debt_assets,gross_debt_assets,01337892 p109,0,"threshold printed, but it is a default trigger of a fund/JV facility ('if the Fund ... allows'), not Charter Hall Group corporate debt"
+SGP,2013,gearing,45.0,45.0,gross_debt_assets,gross_debt_assets,01446876 p130,1,"Total liabilities / total tangible assets less than 45%; numerator is total liabilities, not debt"
+CLW,2022,gearing,50.0,50.0,gross_debt_assets,gross_debt_assets,02558244 p53,1,total liabilities to total tangible assets exceeds 50% = default; numerator total liabilities
+CQR,2015,interest_cover,2.0,2.0,unspecified,unspecified,01666982 p70,1,interest cover ratio of no less than 2.00 times (also look-through gearing <=50%)
+GPT,2015,interest_cover,2.0,2.0,ebit_interest,ebit_interest,01725528 p49,1,EBIT to finance costs not to be less than 2 times
+CLW,2025,interest_cover,2.0,2.0,ebitda_interest,unspecified,02983504 p26,1,interest cover ratio falls below 2.00:1 = repayment event; definition not printed (model said ebitda_interest)
+TCL,2019,interest_cover,1.05,1.05,unspecified,unspecified,02131164 p124,1,A25 non-recourse debt ICR greater than 1.05 times (asset-level debt)
+AIA,2021,gearing,60.0,60.0,gross_debt_debt_equity,gross_debt_debt_equity,02408687 p150,1,Gearing <=60% (debt + derivative liabilities over same plus equity)
+TCL,2020,interest_cover,1.15,1.15,unspecified,unspecified,02265607 p141,1,Airport Motorway Trust ICR greater than 1.15 times (non-recourse asset debt)
+TCL,2014,interest_cover,1.15,1.15,ebitda_interest,unspecified,01550401 p116,1,M1 Eastern Distributor ICR greater than 1.15 times default covenant; basis not printed (model said ebitda_interest)
+TCL,2010,gearing,60.0,60.0,unspecified,unspecified,01100682 p92,1,market-capitalisation based gearing must not exceed 60%
+TCL,2017,interest_cover,1.2,1.2,unspecified,unspecified,01894043 p77,1,Transurban Queensland / AirportlinkM7 ICR greater than 1.20 times
+TCL,2012,gearing,60.0,60.0,unspecified,unspecified,01328277 p102,1,market-capitalisation based gearing must not exceed 60 per cent
+TCL,2016,interest_cover,1.15,1.15,unspecified,unspecified,01777336 p74,1,non-recourse trust ICR greater than 1.15 times
+YAL,2016,leverage,3.0,3.0,gross_debt_ebitda,gross_debt_ebitda,01850682 p123,1,"finance debt to EBITDA covenant 3.0 (page prints 'not less than', evidently a misprint; FY2017 report says less than 3.0 times)"
+YAL,2017,interest_cover,5.0,5.0,ebitda_interest,unspecified,01976882 p115,1,interest cover ratio greater than 5.0 times (CBA guarantee facility)
+YAL,2021,gearing,75.0,75.0,unspecified,unspecified,02515170 p87,1,gearing ratio will not exceed 0.75
+EVN,2026,leverage,2.5,2.5,gross_debt_ebitda,unspecified,03155518 p97,1,leverage ratio not greater than 2.5 to 1; definition not printed (model said gross_debt_ebitda)
+YAL,2016,interest_cover,1.15,1.15,unspecified,unspecified,01850682 p122,1,interest cover ratio not less than 1.15 for 12 months to 30 June 2017 and thereafter
+GGP,2025,leverage,1.2,,net_debt_ebitda,net_debt_ebitda,02999969 p85,0,"page: EBITDA must exceed 1.2x net debt, i.e. net debt/EBITDA <= 0.83; stored as leverage > 1.2 (inverted ratio)"
+YAL,2013,interest_cover,3.0,3.0,unspecified,unspecified,01508682 p113,1,interest cover ratio not less than 3:1 (breach waived)
+YAL,2013,leverage,3.0,3.0,gross_debt_ebitda,gross_debt_ebitda,01508682 p113,1,debt to EBITDA not exceed 3:1 (breach waived)
+MEZ,2014,interest_cover,2.5,2.5,ebitda_interest,ebitda_interest,01555468 p92,1,EBITDAF interest cover > 2.5 times
+MEZ,2011,interest_cover,2.5,2.5,ebitda_interest,ebitda_interest,01458810 p44,1,EBITDAF interest cover > 2.5 times
+MEZ,2013,interest_cover,2.5,2.5,ebitda_interest,ebitda_interest,01458812 p38,1,EBITDAF interest cover > 2.5 times
+MEZ,2013,gearing,55.0,55.0,net_debt_net_debt_equity,net_debt_net_debt_equity,01458812 p38,1,Net debt to net debt plus equity < 55%
+GPT,2008,fair_value_gain,-927.2,-927.2,current,current,00946589 p79,1,"fair value (m AUD): (79.8) IP fair value adjustment + net loss on derivatives 847.4 ($M, consolidated columns)"
+VCX,2020,fair_value_gain,-1658.1,-1658.1,current,current,02268624 p78,1,"fair value (m AUD): property revaluation decrement (1,717.9) + net MTM on derivatives 59.8"
+MGR,2012,fair_value_gain,73.1,73.1,current,current,01324607 p42,1,fair value (m AUD): 148.7 IP gain - 15.8 IPUC loss + 38.8 gain on financial instruments - 98.6 loss on financial instruments
+VCX,2018,fair_value_gain,647.3,647.3,current,current,02009634 p80,1,fair value (m AUD): 634.7 revaluation increment + 12.6 MTM on derivatives
+SGP,2012,fair_value_gain,-28.2,-28.2,current,current,01321229 p58,1,fair value (m AUD): 42.2 commercial - 14.9 retirement living + (55.5) other financial assets; consolidated columns
+GPT,2012,fair_value_gain,135.2,135.2,current,current,01388292 p40,1,fair value (m AUD): 175.1 IP - 39.9 net loss on derivatives; FY2013 report restates FY2012 comparative to 124.2 (cmp_diff)
+GPT,2023,fair_value_gain,-431.1,-431.1,current,current,02774297 p100,1,fair value (m AUD): (399.3) IP + (31.8) derivatives
+VCX,2017,fair_value_gain,851.6,851.6,current,current,01884196 p69,1,"fair value (m AUD): 906.7 revaluation increment + (55.1) MTM on derivatives (page text partly garbled, digits intact)"
+MGR,2019,fair_value_gain,460.0,460.0,current,current,02131543 p77,1,fair value (m AUD): 516 revaluation + 7 gain on financial instruments - 63 loss on financial instruments
+CLW,2018,fair_value_gain,4.6,4.6,current,current,02028279 p26,1,fair value (m AUD): 0.3 financial assets + 6.1 IP + (1.8) derivatives ($m)
+CLW,2017,fair_value_gain,7.9,7.9,current,current,01884959 p14,1,fair value (m AUD): 0.2 financial assets + 7.4 IP + 0.3 derivatives
+SGP,2018,fair_value_gain,101.0,101.0,current,current,02012852 p59,1,"fair value (m AUD): 96 + 59 IP, (73) resident obligations, 26 other financial assets, +5 derivatives gain, -12 fair value hedge loss (p96); all lines printed; definition-heavy"
+GPT,2024,fair_value_gain,-262.7,-262.7,current,current,02914708 p68,1,fair value (m AUD): (242.0) IP loss + (20.7) derivatives loss
+GPT,2014,fair_value_gain,125.3,125.3,current,current,01612318 p33,1,"fair value (m AUD): 208.9 IP + 1.2 unlisted equity - 84.8 derivatives (label loss/(gain), plain = loss)"
+NSR,2017,fair_value_gain,76.803,76.803,current,current,01886565 p31,1,"fair value (m AUD): Fair value adjustments 76,803 ($'000)"
+QUB,2012,fair_value_gain,-6.994,-6.994,current,current,01342684 p57,1,"fair value (m AUD): (2,812) financial liabilities at FVTPL + (4,182) IP losses"
+RYM,2024,fair_value_gain,179.545,179.545,current,current,03002076 p38,1,"fair value (m NZD): 179,545 ($000) fair-value movement of investment properties; FY2025 report comparative differs (cmp_diff, restated)"
+EVT,2022,fair_value_gain,0.03,0.03,current,current,02568835 p71,1,fair value (m AUD): Fair value increment/(decrement) 30 ($000) in investment property note
+AIA,2023,fair_value_gain,-140.4,-140.4,current,current,02701380 p130,1,fair value (m NZD): (139.7) IP + (0.7) derivatives
+IFT,2026,fair_value_gain,23.2,23.2,current,current,03097375 p35,1,fair value (m NZD): 16.9 net gain on FX and derivatives (combined line includes FX) + 6.3 IP revaluation
+HVN,2018,fair_value_gain,55.053,55.053,current,current,02027865 p88,1,"fair value (m AUD): 51,646 Australian IP + nil overseas + 3,407 equity investments to fair value ($000, segment/other income note)"
+EVT,2017,fair_value_gain,-0.25,-0.25,current,current,01896449 p56,1,"fair value (m AUD): (250) ($000) fair value (decrement)/increment, bracket = decrement"

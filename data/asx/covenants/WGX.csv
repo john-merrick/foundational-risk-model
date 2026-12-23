@@ -1,0 +1,11 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+WGX,2017,2017-10-20,,,,,,,01910627,,locate,no_disclosure
+WGX,2018,2018-10-26,,,,,,,02039954,,llm:anthropic/claude-sonnet-5,no_disclosure
+WGX,2019,2019-10-10,,,,,,,02157426,89,llm:anthropic/claude-sonnet-5,mention_only
+WGX,2020,2020-10-13,,,,,,,02293192,91,llm:anthropic/claude-sonnet-5,mention_only
+WGX,2021,2021-10-28,,,,,,,02443609,88,llm:anthropic/claude-sonnet-5,mention_only
+WGX,2022,2022-10-21,,,,,,,02585917,91,llm:anthropic/claude-sonnet-5,mention_only
+WGX,2023,2023-10-20,,,,,,,02728557,92,llm:anthropic/claude-sonnet-5,mention_only
+WGX,2024,2024-10-23,,,,,,,02871283,,llm:anthropic/claude-sonnet-5,no_disclosure
+WGX,2025,2025-10-20,other,,,"This facility is subject to the fulfilment of financial covenants, as are commonly found in lending arrangements with financial institutions.",unspecified,Syndicated Facility Agreement,03012373,109,llm:anthropic/claude-sonnet-5,no_threshold
+WGX,2026,2026-10-23,,,,,,,03156507,162,llm:anthropic/claude-sonnet-5,mention_only

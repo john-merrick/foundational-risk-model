@@ -1,0 +1,17 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+XRO,2013,2013-05-23,,,,,,,01411505,,locate,no_disclosure
+XRO,2014,2014-05-22,,,,,,,01519686,,locate,no_disclosure
+XRO,2015,2015-05-21,,,,,,,01627133,,locate,no_disclosure
+XRO,2016,2016-05-12,,,,,,,01740059,,locate,no_disclosure
+XRO,2017,2017-05-11,,,,,,,01856388,,locate,no_disclosure
+XRO,2018,2018-05-10,,,,,,,01980188,54,llm:anthropic/claude-sonnet-5,mention_only
+XRO,2019,2019-05-16,,,,,,,02105997,73,llm:anthropic/claude-sonnet-5,mention_only
+XRO,2020,2020-05-14,,,,,,,02235128,56,llm:anthropic/claude-sonnet-5,mention_only
+XRO,2021,2021-05-13,,,,,,,02374179,,locate,no_disclosure
+XRO,2022,2022-05-12,,,,,,,02520826,,locate,no_disclosure
+XRO,2023,2023-05-18,,,,,,,02667212,,locate,no_disclosure
+XRO,2024,2024-05-23,,,,,,,02810231,,locate,no_disclosure
+XRO,2025,2025-05-15,,,,,,,02948448,,locate,no_disclosure
+XRO,2026,2026-05-14,leverage,<=,3.0,"Net leverage not greater than 3.0:1 (or in the 12 months following a material acquisition, not greater than 3.5:1)",net_debt_ebitda,Syndicated facilities,03093686,65,llm:anthropic/claude-sonnet-5,ok
+XRO,2026,2026-05-14,interest_cover,>=,3.0,Interest cover not less than 3.0:1,ebitda_interest,Syndicated facilities,03093686,65,llm:anthropic/claude-sonnet-5,ok
+XRO,2026,2026-05-14,other,>=,85.0,EBITDA and Total Assets for the consolidated guarantor entities will not be less than 85% of the EBITDA and Total Assets of the Group,unspecified,Syndicated facilities,03093686,65,llm:anthropic/claude-sonnet-5,ok

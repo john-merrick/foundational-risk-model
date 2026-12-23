@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+GMD,2008,2008-10-30,,,,,,,00897650,,locate,no_disclosure
+GMD,2009,2009-10-27,,,,,,,01003287,,locate,no_disclosure
+GMD,2010,2010-10-29,,,,,,,01115693,,locate,no_disclosure
+GMD,2011,2011-09-30,,,,,,,01224018,,locate,no_disclosure
+GMD,2012,2012-09-25,,,,,,,01336776,,locate,no_disclosure
+GMD,2013,2013-09-27,,,,,,,01447701,,locate,no_disclosure
+GMD,2014,2014-10-01,,,,,,,01558102,,locate,no_disclosure
+GMD,2015,2015-09-30,,,,,,,01667562,,locate,no_disclosure
+GMD,2016,2016-10-03,,,,,,,01785435,,locate,no_disclosure
+GMD,2017,2017-09-27,,,,,,,01900826,,locate,no_disclosure
+GMD,2018,2018-09-18,,,,,,,02023735,,locate,no_disclosure
+GMD,2019,2019-09-06,,,,,,,02144508,,locate,no_disclosure
+GMD,2020,2020-09-25,,,,,,,02285817,,locate,no_disclosure
+GMD,2021,2021-09-28,,,,,,,02427315,,locate,no_disclosure
+GMD,2022,2022-09-20,,,,,,,02570184,,locate,no_disclosure
+GMD,2023,2023-09-15,other,,,The facilities contain typical financial covenants,unspecified,Asset finance facility,02712830,80,llm:anthropic/claude-sonnet-5,no_threshold
+GMD,2024,2024-08-29,other,,,,unspecified,Asset finance facility,02845896,111,llm:anthropic/claude-sonnet-5,no_threshold
+GMD,2025,2025-08-21,other,,,The facilities contain typical financial covenants,unspecified,Asset finance facility,02982995,101,llm:anthropic/claude-sonnet-5,no_threshold
+GMD,2026,2026-08-20,other,,,,unspecified,asset finance facility,03127756,77,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,14 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EVT,2016,2016-09-16,,,,,,,01779496,,locate,no_disclosure
+EVT,2017,2017-09-15,,,,,,,01896449,,locate,no_disclosure
+EVT,2018,2018-09-14,,,,,,,02022430,,locate,no_disclosure
+EVT,2019,2019-09-13,,,,,,,02146522,,locate,no_disclosure
+EVT,2020,2020-09-18,,,,,,,02282362,,llm:anthropic/claude-sonnet-5,no_disclosure
+EVT,2021,2021-09-17,,,,,,,02422638,45,llm:anthropic/claude-sonnet-5,mention_only
+EVT,2022,2022-09-16,,,,,,,02568835,51,llm:anthropic/claude-sonnet-5,mention_only
+EVT,2023,2023-09-15,,,,,,,02712335,19,llm:anthropic/claude-sonnet-5,mention_only
+EVT,2024,2024-08-26,,,,,,,02843832,32,llm:anthropic/claude-sonnet-5,mention_only
+EVT,2025,2025-08-25,leverage,<=,,,unspecified,secured bank debt facility,02984557,96,llm:anthropic/claude-opus-5-5,unparsed
+EVT,2025,2025-08-25,other,>=,,,unspecified,secured bank debt facility,02984557,96,llm:anthropic/claude-opus-5-5,unparsed
+EVT,2026,2026-08-24,leverage,<=,,,unspecified,secured bank debt facility,03128703,97,llm:anthropic/claude-opus-5-5,unparsed
+EVT,2026,2026-08-24,other,>=,,,unspecified,secured bank debt facility,03128703,97,llm:anthropic/claude-opus-5-5,unparsed

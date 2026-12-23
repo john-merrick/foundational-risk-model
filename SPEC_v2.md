@@ -115,3 +115,10 @@ pages ≈ US$100, fair-value field ≈ US$25), tracked in the extraction logs.
 
 ## 8. Change log
 - 2026-12-23: workstreams 1–2 and §6 frozen.
+- 2026-12-23 (data cleaning, before any v2 label or model output was computed): disclosed covenants used by the
+  engine and the class defaults exclude rows flagged `prov`/`unparsed` (threshold not verifiable on the page),
+  `no_context` (likely a target or achieved ratio) and `metric_unit` (unit contradicts the metric), and rows whose
+  comparator contradicts the metric's direction (e.g. "EBITDA must exceed 1.2x net debt" stored as leverage > 1.2;
+  47 rows) — all identified in the extraction audit. Each annual report counts once per metric and basis (its
+  tightest threshold). Class defaults derived and frozen in `data/universe/covenant_defaults.csv` (11 class × metric
+  defaults; utility has too few disclosures and uses the v1 generic thresholds).

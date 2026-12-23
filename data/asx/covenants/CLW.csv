@@ -1,0 +1,34 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CLW,2016,2016-11-08,,,,,,,01799851,25,llm:anthropic/claude-sonnet-5,mention_only
+CLW,2017,2017-08-18,,,,,,,01884959,30,llm:anthropic/claude-sonnet-5,mention_only
+CLW,2018,2018-09-28,gearing,,,"maintaining gearing, interest cover ratios and other covenants within approved limits",unspecified,Syndicated bank facility,02028279,39,llm:anthropic/claude-sonnet-5,no_threshold
+CLW,2018,2018-09-28,interest_cover,,,"maintaining gearing, interest cover ratios and other covenants within approved limits",unspecified,Syndicated bank facility,02028279,39,llm:anthropic/claude-sonnet-5,no_threshold
+CLW,2019,2019-09-30,gearing,,,"maintaining gearing, interest cover ratios and other covenants within approved limits",unspecified,bank facilities,02153134,46,llm:anthropic/claude-sonnet-5,no_threshold
+CLW,2019,2019-09-30,interest_cover,,,"maintaining gearing, interest cover ratios and other covenants within approved limits",unspecified,bank facilities,02153134,46,llm:anthropic/claude-sonnet-5,no_threshold
+CLW,2020,2020-09-23,interest_cover,>=,2.0,interest cover ratio falls below 2.00:1,ebitda_interest,Syndicated and bilateral facilities,02284405,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2020,2020-09-23,gearing,<=,50.0,total liabilities to total tangible assets ratio exceeds 50%,gross_debt_assets,Syndicated and bilateral facilities,02284405,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2020,2020-09-23,other,<=,27.5,priority indebtedness for non-recourse debt of the REIT over the total look through tangible assets exceeds 27.5%,unspecified,Syndicated and bilateral facilities,02284405,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2021,2021-09-22,interest_cover,>=,2.0,,unspecified,Syndicated and bilateral facilities,02424446,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2021,2021-09-22,gearing,<=,50.0,,gross_debt_assets,Syndicated and bilateral facilities,02424446,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2021,2021-09-22,other,<=,27.5,,unspecified,Syndicated and bilateral facilities,02424446,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2021,2021-09-22,other,<=,20.0,,unspecified,Syndicated and bilateral facilities,02424446,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2021,2021-09-22,other,<=,60.0,,unspecified,Syndicated and bilateral facilities,02424446,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2022,2022-08-25,interest_cover,>=,2.0,interest cover ratio falls below 2.00:1,ebitda_interest,syndicated and bilateral facilities,02558244,53,llm:anthropic/claude-sonnet-5,ok
+CLW,2022,2022-08-25,gearing,<=,50.0,total liabilities to total tangible assets ratio exceeds 50%,gross_debt_assets,syndicated and bilateral facilities,02558244,53,llm:anthropic/claude-sonnet-5,ok
+CLW,2023,2023-08-21,interest_cover,>=,2.0,,unspecified,Syndicated and bilateral facilities,02699779,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2023,2023-08-21,gearing,<=,50.0,,gross_debt_assets,Syndicated and bilateral facilities,02699779,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2023,2023-08-21,other,<=,27.5,,unspecified,Syndicated and bilateral facilities,02699779,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2023,2023-08-21,other,<=,5.0,,unspecified,Syndicated and bilateral facilities,02699779,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2023,2023-08-21,other,<=,60.0,,unspecified,Syndicated and bilateral facilities,02699779,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2024,2024-08-21,interest_cover,>=,2.0,interest cover ratio falls below 2.00:1,unspecified,Syndicated and bilateral facilities,02842062,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2024,2024-08-21,gearing,<=,50.0,total liabilities to total tangible assets ratio exceeds 50%,gross_debt_assets,Syndicated and bilateral facilities,02842062,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2024,2024-08-21,other,<=,27.5,the aggregate of the priority indebtedness ratio for the Group and the priority indebtedness ratio for the non-recourse debt exceeds 27.5%,unspecified,Syndicated and bilateral facilities,02842062,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2024,2024-08-21,other,<=,5.0,the aggregate of priority debt and any secured finance debt exceeds 5%,unspecified,Syndicated and bilateral facilities,02842062,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2024,2024-08-21,other,<=,60.0,total unsecured debt over unencumbered assets of the REIT exceeds 60%,unspecified,Syndicated and bilateral facilities,02842062,27,llm:anthropic/claude-sonnet-5,ok
+CLW,2025,2025-08-21,interest_cover,>=,2.0,interest cover ratio falls below 2.00:1,ebitda_interest,Syndicated and bilateral facilities,02983504,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2025,2025-08-21,gearing,<=,50.0,total liabilities to total tangible assets ratio exceeds 50%,gross_debt_assets,Syndicated and bilateral facilities,02983504,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2025,2025-08-21,other,<=,27.5,the aggregate of the priority indebtedness ratio for the Group and the priority indebtedness ratio for the non-recourse debt exceeds 27.5%,unspecified,Syndicated and bilateral facilities,02983504,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2025,2025-08-21,other,<=,5.0,the aggregate of priority debt and any secured finance debt exceeds 5%,unspecified,Syndicated and bilateral facilities,02983504,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2025,2025-08-21,other,<=,60.0,total unsecured debt over unencumbered assets of the REIT exceeds 60%,unspecified,Syndicated and bilateral facilities,02983504,26,llm:anthropic/claude-sonnet-5,ok
+CLW,2026,2026-08-21,interest_cover,,,,unspecified,secured corporate finance platform,03128177,22,llm:anthropic/claude-sonnet-5,no_threshold
+CLW,2026,2026-08-21,other,,,,unspecified,secured corporate finance platform,03128177,22,llm:anthropic/claude-sonnet-5,no_threshold

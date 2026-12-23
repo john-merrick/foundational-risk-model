@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ARB,2015,2015-09-04,,,,,,,01659109,,locate,no_disclosure
+ARB,2016,2016-08-17,,,,,,,01767838,,locate,no_disclosure
+ARB,2017,2017-08-16,,,,,,,01884167,,locate,no_disclosure
+ARB,2018,2018-08-22,,,,,,,02012250,,locate,no_disclosure
+ARB,2019,2019-08-20,,,,,,,02135395,,locate,no_disclosure
+ARB,2020,2020-08-18,,,,,,,02267819,,locate,no_disclosure
+ARB,2021,2021-08-17,,,,,,,02407678,,locate,no_disclosure
+ARB,2022,2022-08-23,,,,,,,02556589,,locate,no_disclosure
+ARB,2023,2023-08-22,,,,,,,02700294,,locate,no_disclosure
+ARB,2024,2024-08-20,,,,,,,02841309,,locate,no_disclosure
+ARB,2025,2025-08-19,,,,,,,02981924,,locate,no_disclosure
+ARB,2026,2026-08-25,,,,,,,03129547,,locate,no_disclosure

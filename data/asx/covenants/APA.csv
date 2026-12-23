@@ -1,0 +1,32 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+APA,2008,2008-09-26,interest_cover,>=,1.1,"APA's debt covenant Interest Cover Ratio for the financial year was 1.86 times, well in excess of its default ratio of 1.1 times.",unspecified,debt facilities,00884210,33,llm:anthropic/claude-sonnet-5,ok
+APA,2009,2009-09-28,interest_cover,>=,1.1,Debt covenant default ratio,ebitda_interest,,00992279,42,llm:anthropic/claude-sonnet-5,ok
+APA,2010,2010-09-27,interest_cover,>=,1.1,"APA's Interest Cover Ratio ... debt covenant default ratio of 1.1 times, and distribution lock up ratio of 1.3 times",ebitda_interest,debt facilities,01101541,49,llm:anthropic/claude-sonnet-5,ok
+APA,2010,2010-09-27,interest_cover,>=,1.3,distribution lock up ratio of 1.3 times,ebitda_interest,debt facilities,01101541,49,llm:anthropic/claude-sonnet-5,ok
+APA,2010,2010-09-27,gearing,<=,,Gearing ratio determined in accordance with covenants in all debt facilities as Net Debt to Net Debt plus Book Equity,net_debt_net_debt_equity,all debt facilities,01101541,48,llm:anthropic/claude-sonnet-5,no_threshold
+APA,2011,2011-09-26,,,,,,,01221436,,llm:anthropic/claude-sonnet-5,no_disclosure
+APA,2012,2012-09-21,interest_cover,>=,1.1,APA's interest cover ratio compared against its debt covenant default ratio of 1.1 times,ebitda_interest,debt facilities,01335759,38,llm:anthropic/claude-sonnet-5,ok
+APA,2012,2012-09-21,interest_cover,>=,1.3,Distribution lock up ratio referenced against interest cover,ebitda_interest,debt facilities,01335759,38,llm:anthropic/claude-sonnet-5,ok
+APA,2012,2012-09-21,gearing,,,Gearing ratio determined in accordance with covenants in all debt facilities as net debt to net debt plus book equity,net_debt_net_debt_equity,debt facilities,01335759,38,llm:anthropic/claude-sonnet-5,no_threshold
+APA,2013,2013-09-20,interest_cover,>=,1.1,Interest cover ratio; calculation does not include significant items in EBITDA,ebitda_interest,APA debt facilities,01445667,37,llm:anthropic/claude-sonnet-5,ok
+APA,2013,2013-09-20,interest_cover,>=,1.3,Interest cover ratio; calculation does not include significant items in EBITDA,ebitda_interest,APA debt facilities,01445667,37,llm:anthropic/claude-sonnet-5,ok
+APA,2014,2014-09-26,interest_cover,>=,1.1,"Interest cover ratio; for the calculation of interest cover, significant items are excluded from the EBITDA used",ebitda_interest,senior debt facilities,01556590,37,llm:anthropic/claude-sonnet-5,ok
+APA,2014,2014-09-26,interest_cover,>=,1.3,"Interest cover ratio; for the calculation of interest cover, significant items are excluded from the EBITDA used",ebitda_interest,senior debt facilities,01556590,37,llm:anthropic/claude-sonnet-5,ok
+APA,2014,2014-09-26,gearing,,,Gearing ratio determined in accordance with covenants in certain senior debt facilities as net debt to net debt plus book equity,net_debt_net_debt_equity,senior debt facilities,01556590,37,llm:anthropic/claude-sonnet-5,no_threshold
+APA,2015,2015-09-25,interest_cover,>=,1.1,"APA's interest cover ratio for the financial year, at 2.59 times, remains well in excess of its debt covenant default ratio of 1.1 times",ebitda_interest,senior debt facilities,01665487,49,llm:anthropic/claude-sonnet-5,ok
+APA,2015,2015-09-25,interest_cover,>=,1.3,distribution lock up ratio of 1.3 times,ebitda_interest,senior debt facilities,01665487,49,llm:anthropic/claude-sonnet-5,ok
+APA,2015,2015-09-25,gearing,,,Gearing ratio determined in accordance with covenants in certain senior debt facilities as net debt to net debt plus book equity.,net_debt_net_debt_equity,senior debt facilities,01665487,48,llm:anthropic/claude-sonnet-5,no_threshold
+APA,2016,2016-09-23,interest_cover,>=,1.1,Interest cover ratio compared to debt covenant default ratio,ebitda_interest,debt facilities,01781810,27,llm:anthropic/claude-sonnet-5,ok
+APA,2016,2016-09-23,interest_cover,>=,1.3,Interest cover ratio compared to distribution lock up ratio,ebitda_interest,debt facilities,01781810,27,llm:anthropic/claude-sonnet-5,ok
+APA,2017,2017-09-22,interest_cover,>=,1.1,APA's interest cover ratio,ebitda_interest,debt facilities,01898998,27,llm:anthropic/claude-sonnet-5,ok
+APA,2017,2017-09-22,interest_cover,>=,1.3,APA's interest cover ratio,ebitda_interest,debt facilities,01898998,27,llm:anthropic/claude-sonnet-5,ok
+APA,2018,2018-09-21,interest_cover,>=,1.1,APA's interest cover ratio compared against its debt covenant default ratio,unspecified,Group borrowings,02024974,30,llm:anthropic/claude-sonnet-5,ok
+APA,2018,2018-09-21,interest_cover,>=,1.3,Interest cover ratio threshold triggering distribution lock up,unspecified,Group borrowings,02024974,30,llm:anthropic/claude-sonnet-5,ok
+APA,2019,2019-09-20,,,,,,,02149157,99,llm:anthropic/claude-sonnet-5,mention_only
+APA,2020,2020-08-26,,,,,,,02271800,107,llm:anthropic/claude-sonnet-5,mention_only
+APA,2021,2021-08-25,,,,,,,02411561,107,llm:anthropic/claude-sonnet-5,mention_only
+APA,2022,2022-08-24,,,,,,,02557210,,llm:anthropic/claude-sonnet-5,no_disclosure
+APA,2023,2023-08-23,,,,,,,02700930,152,llm:anthropic/claude-sonnet-5,mention_only
+APA,2024,2024-08-28,,,,,,,02845302,162,llm:anthropic/claude-sonnet-5,mention_only
+APA,2025,2025-08-20,,,,,,,02982271,193,llm:anthropic/claude-sonnet-5,mention_only
+APA,2026,2026-08-20,,,,,,,03127268,,locate,no_disclosure

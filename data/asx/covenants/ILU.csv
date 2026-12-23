@@ -1,0 +1,21 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ILU,2008,2009-04-14,gearing,,,Net debt divided by total capital. Net debt is total borrowings less cash and cash equivalents. Total capital is total equity excluding hedge reserve and foreign currency translation reserve plus net debt.,net_debt_net_debt_equity,bank facilities,00944066,69,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2009,2010-04-13,gearing,,,Net debt divided by total capital. Net debt is total borrowings less cash and cash equivalents. Total capital is total equity excluding hedge and FX reserves plus net debt.,net_debt_net_debt_equity,bank covenants,01054327,59,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2010,2011-04-12,gearing,,,Net debt divided by total capital. Net debt is total borrowings less cash and cash equivalents. Total capital is total equity excluding hedge and FX reserves plus net debt.,net_debt_net_debt_equity,bank facilities,01170448,59,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2011,2012-03-27,,,,,,,01282555,76,llm:anthropic/claude-sonnet-5,mention_only
+ILU,2012,2013-03-28,,,,,,,01395735,76,llm:anthropic/claude-sonnet-5,mention_only
+ILU,2013,2014-03-25,gearing,,,Gearing ratio calculated as net debt / (net debt + equity),net_debt_net_debt_equity,bank facilities,01503807,114,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2014,2015-03-18,gearing,,,Gearing ratio calculated as net debt / (net debt + equity),net_debt_net_debt_equity,bank facilities,01609563,134,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2015,2016-02-19,gearing,,,net debt / (net debt + equity),net_debt_net_debt_equity,bank covenants,01713289,72,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2016,2017-02-23,gearing,,,Gearing ratio calculated as net debt / (net debt + equity),net_debt_net_debt_equity,bank covenants,01831238,79,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2017,2018-02-27,,,,,,,01955486,,llm:anthropic/claude-sonnet-5,no_disclosure
+ILU,2018,2019-02-21,,,,,,,02077730,,llm:anthropic/claude-sonnet-5,no_disclosure
+ILU,2019,2020-02-20,,,,,,,02204263,,locate,no_disclosure
+ILU,2020,2021-02-25,,,,,,,02345978,,locate,no_disclosure
+ILU,2021,2022-02-24,,,,,,,02490667,,locate,no_disclosure
+ILU,2022,2023-02-21,,,,,,,02633520,,locate,no_disclosure
+ILU,2023,2024-02-21,,,,,,,02775224,,locate,no_disclosure
+ILU,2024,2025-02-19,interest_cover,,,,unspecified,MOFA loan facility,02915710,111,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2024,2025-02-19,gearing,,,,unspecified,MOFA loan facility,02915710,111,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2025,2026-02-18,interest_cover,,,,unspecified,MOFA,03061353,129,llm:anthropic/claude-sonnet-5,no_threshold
+ILU,2025,2026-02-18,gearing,,,,unspecified,MOFA,03061353,129,llm:anthropic/claude-sonnet-5,no_threshold

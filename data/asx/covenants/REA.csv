@@ -1,0 +1,26 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+REA,2008,2008-10-27,,,,,,,00895157,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2009,2009-10-22,,,,,,,01001530,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2010,2010-10-25,,,,,,,01111949,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2011,2011-10-07,,,,,,,01226188,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2012,2012-10-12,,,,,,,01342661,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2013,2013-10-07,,,,,,,01451001,,llm:anthropic/claude-sonnet-5,no_disclosure
+REA,2014,2014-10-13,,,,,,,01561421,,locate,no_disclosure
+REA,2015,2015-10-08,,,,,,,01669886,,locate,no_disclosure
+REA,2016,2016-10-07,leverage,<=,3.25,net leverage ratio,net_debt_ebitda,loan facility,01787213,93,llm:anthropic/claude-sonnet-5,ok
+REA,2016,2016-10-07,interest_cover,>=,3.0,interest coverage ratio,ebitda_interest,loan facility,01787213,93,llm:anthropic/claude-sonnet-5,ok
+REA,2017,2017-10-20,leverage,<=,3.25,Net leverage ratio,unspecified,Unsecured syndicated revolving loan facility,01910127,74,llm:anthropic/claude-sonnet-5,ok
+REA,2017,2017-10-20,interest_cover,>=,3.0,Interest coverage ratio,unspecified,Unsecured syndicated revolving loan facility,01910127,74,llm:anthropic/claude-sonnet-5,ok
+REA,2018,2018-10-19,leverage,<=,3.25,,net_debt_ebitda,Unsecured syndicated revolving loan facility,02036254,81,llm:anthropic/claude-sonnet-5,ok
+REA,2018,2018-10-19,interest_cover,>=,3.0,,ebitda_interest,Unsecured syndicated revolving loan facility,02036254,81,llm:anthropic/claude-sonnet-5,ok
+REA,2019,2019-10-18,leverage,<=,3.25,The loan facility requires the Group to maintain a net leverage ratio of not more than 3.25 to 1.0,net_debt_ebitda,Unsecured syndicated revolving loan facility,02160914,88,llm:anthropic/claude-sonnet-5,ok
+REA,2019,2019-10-18,interest_cover,>=,3.0,an interest coverage ratio of not less than 3.0 to 1.0,ebitda_interest,Unsecured syndicated revolving loan facility,02160914,88,llm:anthropic/claude-sonnet-5,ok
+REA,2020,2020-10-16,leverage,<=,3.25,net leverage ratio of not more than 3.25 to 1.0,net_debt_ebitda,Unsecured syndicated revolving loan facility,02294617,88,llm:anthropic/claude-sonnet-5,ok
+REA,2020,2020-10-16,interest_cover,>=,3.0,interest coverage ratio of not less than 3.0 to 1.0,ebitda_interest,Unsecured syndicated revolving loan facility,02294617,88,llm:anthropic/claude-sonnet-5,ok
+REA,2021,2021-09-20,leverage,<=,3.5,Net leverage ratio of not more than 3.50 to 1.0,net_debt_ebitda,Unsecured bridge facility,02423313,90,llm:anthropic/claude-sonnet-5,ok
+REA,2021,2021-09-20,interest_cover,>=,3.0,Interest coverage ratio of not less than 3.0 to 1.0,ebitda_interest,Unsecured bridge facility,02423313,90,llm:anthropic/claude-sonnet-5,ok
+REA,2022,2022-09-16,,,,,,,02568904,87,llm:anthropic/claude-sonnet-5,mention_only
+REA,2023,2023-09-12,,,,,,,02710763,92,llm:anthropic/claude-sonnet-5,mention_only
+REA,2024,2024-08-09,,,,,,,02837793,101,llm:anthropic/claude-sonnet-5,mention_only
+REA,2025,2025-08-06,,,,,,,02977263,134,llm:anthropic/claude-sonnet-5,mention_only
+REA,2026,2026-08-06,,,,,,,03122354,117,llm:anthropic/claude-sonnet-5,mention_only

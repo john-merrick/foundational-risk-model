@@ -1,0 +1,8 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TUA,2020,2020-10-30,,,,,,,02302006,,locate,no_disclosure
+TUA,2021,2021-10-27,,,,,,,02442328,,locate,no_disclosure
+TUA,2022,2022-10-21,,,,,,,02586058,,locate,no_disclosure
+TUA,2023,2023-10-20,,,,,,,02728473,,locate,no_disclosure
+TUA,2024,2024-10-22,,,,,,,02870942,,locate,no_disclosure
+TUA,2025,2025-09-24,,,,,,,02999184,,locate,no_disclosure
+TUA,2026,2026-09-23,,,,,,,03142537,,locate,no_disclosure

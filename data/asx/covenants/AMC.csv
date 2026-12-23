@@ -1,0 +1,25 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+AMC,2008,2008-09-19,,,,,,,00881646,104,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2009,2009-09-18,,,,,,,00989303,116,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2010,2010-09-17,interest_cover,>,6.0,Metrics are maintained in excess of any debt covenant restrictions.,ebitda_interest,,01098897,131,llm:anthropic/claude-sonnet-5,ok
+AMC,2011,2011-09-15,,,,,,,01218294,139,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2012,2012-09-20,,,,,,,01335013,119,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2013,2013-09-19,,,,,,,01445059,131,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2014,2014-09-18,,,,,,,01553876,143,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2015,2015-09-17,,,,,,,01662477,87,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2016,2016-09-15,,,,,,,01779089,82,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2017,2017-09-27,,,,,,,01900307,77,llm:anthropic/claude-sonnet-5,mention_only
+AMC,2018,2018-09-10,leverage,,,"Net debt/profit before interest, tax, depreciation and amortisation (PBITDA) pre significant items",net_debt_ebitda,,02020381,83,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2018,2018-09-10,interest_cover,,,PBITDA pre significant items/net finance costs,ebitda_interest,,02020381,83,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2019,2019-09-25,leverage,,,Total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank loans and notes,02150598,87,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2019,2019-09-25,interest_cover,,,Adjusted EBITDA divided by net interest expense,ebitda_interest,bank loans and notes,02150598,87,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2020,2020-09-28,leverage,,,Total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank loans and notes,02285921,103,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2020,2020-09-28,interest_cover,,,Adjusted EBITDA divided by net interest expense,ebitda_interest,bank loans and notes,02285921,103,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2021,2021-09-30,leverage,,,Total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank loans and notes,02428297,100,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2021,2021-09-30,interest_cover,,,Adjusted EBITDA divided by net interest expense,ebitda_interest,bank loans and notes,02428297,100,llm:anthropic/claude-sonnet-5,no_threshold
+AMC,2022,2022-09-28,leverage,<=,3.0,calculated as total net debt divided by Ad usted EBI A,net_debt_ebitda,bank debt facilities,02573590,101,llm:anthropic/claude-opus-5-5,ok
+AMC,2022,2022-09-28,other,<=,10.0,limiting the amount of secured indebtedness the Company can incur to 10.0 of total tangible assets sub ect to some e ceptions and variations by facility,unspecified,primary bank debt facilities and notes,02573590,101,llm:anthropic/claude-opus-5-5,ok
+AMC,2023,2023-09-27,leverage,<=,3.9,Calculated as total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank debt facilities,02716996,102,llm:anthropic/claude-sonnet-5,ok
+AMC,2024,2024-09-25,leverage,<=,3.9,Calculated as total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank debt facilities,02857947,100,llm:anthropic/claude-sonnet-5,ok
+AMC,2025,2025-09-24,leverage,<=,3.9,Total net debt divided by Adjusted EBITDA,net_debt_ebitda,bank debt facilities,02999203,115,llm:anthropic/claude-sonnet-5,ok
+AMC,2026,2026-09-30,leverage,<=,3.9,"Leverage ratio not higher than 3.9 times, stepping up to 4.25 times for the twelve consecutive calendar months following the consummation of an acquisition with aggregate consideration in excess of $375 million",unspecified,bank debt facility / syndicated facility,03145683,116,llm:anthropic/claude-sonnet-5,ok

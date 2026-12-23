@@ -1,0 +1,1 @@
+{"task": "fair_value", "tier": "default", "model": "anthropic/claude-opus-5-5", "doc_hash": "bb4ae5a455ca70a3", "pages_sent": [20, 46, 47, 66, 75], "failed_hint": ["missing:current"], "chars_in": 31268, "chars_out": 87, "est_cost": 0.045393571428571436, "seconds": 6.9, "response": {"period_end": "2019-03-31", "prior_period_end": "2018-03-31", "currency": "AUD", "items": []}}

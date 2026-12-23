@@ -1,0 +1,31 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SGP,2008,2008-08-14,,,,,,,00869364,,locate,no_text
+SGP,2009,2009-09-15,gearing,<,45.0,Total liabilities / Total tangible assets,gross_debt_assets,interest-bearing loans and borrowings,00988252,114,llm:anthropic/claude-opus-5-5,ok
+SGP,2009,2009-09-15,interest_cover,>,2.0,Adjusted EBITA / Financing expenses,ebit_interest,interest-bearing loans and borrowings,00988252,114,llm:anthropic/claude-opus-5-5,no_context
+SGP,2010,2010-09-14,gearing,<,45.0,"Total liabilities/Total tangible assets. Limited to Stockland's Balance Sheet liabilities with no look through gearing and excluding the mark to market of derivatives, GPT exposure and the gross up of Retirement Living resident obligations.",gross_debt_assets,interest-bearing loans and borrowings,01097953,117,llm:anthropic/claude-opus-5-5,ok
+SGP,2010,2010-09-14,interest_cover,>,2.0,"Adjusted EBITA/Financing expenses; excludes certain items such as impairments, write-downs, fair value gains or losses relating to assets and hedging arrangements etc.",ebit_interest,interest-bearing loans and borrowings,01097953,117,llm:anthropic/claude-opus-5-5,no_context
+SGP,2011,2011-09-19,gearing,<,45.0,Total liabilities / Total tangible assets,gross_debt_assets,interest-bearing loans and borrowings,01219082,124,llm:anthropic/claude-opus-5-5,ok
+SGP,2011,2011-09-19,interest_cover,>,2.0,Adjusted EBITA / Financing expenses,ebit_interest,interest-bearing loans and borrowings,01219082,124,llm:anthropic/claude-opus-5-5,no_context
+SGP,2011,2011-09-19,other,<,15.0,less than 15% of total equity,unspecified,interest-bearing loans and borrowings,01219082,124,llm:anthropic/claude-opus-5-5,ok
+SGP,2012,2012-08-08,gearing,<,45.0,Total liabilities / Total tangible assets,gross_debt_assets,interest-bearing loans and borrowings,01321229,126,llm:anthropic/claude-sonnet-5,ok
+SGP,2012,2012-08-08,interest_cover,>,2.0,Adjusted EBITA / Financing expenses,ebit_interest,interest-bearing loans and borrowings,01321229,126,llm:anthropic/claude-sonnet-5,ok
+SGP,2012,2012-08-08,other,<,15.0,Priority indebtedness as a percentage of total equity,unspecified,interest-bearing loans and borrowings,01321229,126,llm:anthropic/claude-sonnet-5,ok
+SGP,2013,2013-09-25,gearing,<,45.0,Total liabilities/Total tangible assets. The gearing covenant is limited to Stockland's Balance Sheet liabilities with no look through gearing and excludes the mark to market of derivatives and the gross up of Retirement Living resident obligations.,gross_debt_assets,interest-bearing loans and borrowings,01446876,130,llm:anthropic/claude-opus-5-5,ok
+SGP,2013,2013-09-25,interest_cover,>,2.0,"Adjusted EBITA/Financing expenses; excludes certain items such as impairments, write-downs, fair value gains or losses relating to assets and hedging arrangements etc.",ebit_interest,interest-bearing loans and borrowings,01446876,130,llm:anthropic/claude-opus-5-5,no_context
+SGP,2013,2013-09-25,other,<,15.0,less than 15% of total equity,unspecified,interest-bearing loans and borrowings,01446876,130,llm:anthropic/claude-opus-5-5,ok
+SGP,2014,2014-09-23,,,,,,,01555248,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGP,2015,2015-08-19,,,,,,,01651845,17,llm:anthropic/claude-sonnet-5,mention_only
+SGP,2016,2016-08-17,,,,,,,01767803,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGP,2017,2017-08-16,,,,,,,01884161,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGP,2018,2018-08-23,,,,,,,02012852,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGP,2019,2019-08-21,,,,,,,02136020,94,llm:anthropic/claude-sonnet-5,mention_only
+SGP,2020,2020-08-25,,,,,,,02271074,100,llm:anthropic/claude-sonnet-5,mention_only
+SGP,2021,2021-08-20,,,,,,,02409449,,llm:anthropic/claude-sonnet-5,no_disclosure
+SGP,2022,2022-08-19,,,,,,,02555234,149,llm:anthropic/claude-sonnet-5,mention_only
+SGP,2023,2023-08-24,,,,,,,02701598,137,llm:anthropic/claude-sonnet-5,mention_only
+SGP,2024,2024-08-22,gearing,<,50.0,Financial Indebtedness / Total Tangible Assets,gross_debt_assets,financing arrangements,02842564,21,llm:anthropic/claude-sonnet-5,ok
+SGP,2024,2024-08-22,interest_cover,>,2.0,Interest Coverage Ratio,unspecified,financing arrangements,02842564,21,llm:anthropic/claude-sonnet-5,ok
+SGP,2025,2025-08-20,gearing,<=,50.0,Gearing: does not exceed 50%,unspecified,financing arrangements,02982418,131,llm:anthropic/claude-sonnet-5,ok
+SGP,2025,2025-08-20,interest_cover,>=,2.0,Interest Cover Ratio: is not less than 2 times,unspecified,financing arrangements,02982418,131,llm:anthropic/claude-sonnet-5,ok
+SGP,2026,2026-08-19,gearing,<=,50.0,Gearing: does not exceed 50%.,unspecified,financing arrangements,03126747,125,llm:anthropic/claude-sonnet-5,ok
+SGP,2026,2026-08-19,interest_cover,>=,2.0,Interest Cover Ratio: is not less than 2 times.,unspecified,financing arrangements,03126747,125,llm:anthropic/claude-sonnet-5,ok

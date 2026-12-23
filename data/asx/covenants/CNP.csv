@@ -1,0 +1,9 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CNP,2008,2008-09-25,other,,,Loan to value ratio covenant breached due to consolidation of managed funds,unspecified,Australian lenders and US private placement notes,00883766,73,llm:anthropic/claude-sonnet-5,no_threshold
+CNP,2009,2009-09-29,other,<=,65.0,LVR covenants increased to 65% for a number of the Group's managed funds,unspecified,managed funds debt facilities,00992993,84,llm:anthropic/claude-sonnet-5,ok
+CNP,2009,2009-09-29,other,,,Bank debt subject to loan to value ratio covenant,unspecified,CMCS 24 bank debt,00992993,107,llm:anthropic/claude-sonnet-5,no_threshold
+CNP,2009,2009-09-29,other,,,Debt covenant ratio applicable to Centro Saturn Residual 1 LLC bank debt,unspecified,Centro Saturn Residual 1 LLC bank debt,00992993,107,llm:anthropic/claude-sonnet-5,no_threshold
+CNP,2009,2009-09-29,other,,,"Priority debt covenant based on equity accounted model, breached FY2008",unspecified,Australian lenders / US private placement notes,00992993,107,llm:anthropic/claude-sonnet-5,no_threshold
+CNP,2010,2010-08-31,interest_cover,,,Centro has one headstock financial covenant – a cash Interest Cover Ratio (ICR),unspecified,headstock debt facilities,01093361,15,llm:anthropic/claude-sonnet-5,no_threshold
+CNP,2010,2010-08-31,other,<=,65.0,Loan to Value Ratio (LVR) covenants have been increased to 65% for a number of the Group's managed funds,unspecified,managed funds debt facilities,01093361,92,llm:anthropic/claude-sonnet-5,ok
+CNP,2011,2011-08-29,,,,,,,01211806,,locate,no_text

@@ -1,0 +1,12 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+HDN,2021,2021-06-30,2021-09-30,current,fair_value_gain,16.8,AUD,02428346,26,llm:anthropic/claude-sonnet-5,ok
+HDN,2022,2022-06-30,2022-09-30,current,fair_value_gain,225.3,AUD,02574889,29,llm:anthropic/claude-opus-5-5,ok
+HDN,2021,2021-06-30,2022-09-30,comparative,fair_value_gain,16.8,AUD,02574889,29,llm:anthropic/claude-opus-5-5,ok
+HDN,2023,2023-06-30,2023-09-27,current,fair_value_gain,-86.9,AUD,02716990,37,derived:sum_lines,ok
+HDN,2022,2022-06-30,2023-09-27,comparative,fair_value_gain,225.3,AUD,02716990,37,derived:sum_lines,ok
+HDN,2024,2024-06-30,2024-09-27,current,fair_value_gain,-84.4,AUD,02859352,37,derived:sum_lines,ok
+HDN,2023,2023-06-30,2024-09-27,comparative,fair_value_gain,-86.9,AUD,02859352,37,derived:sum_lines,ok
+HDN,2025,2025-06-30,2025-09-29,current,fair_value_gain,85.0,AUD,03001523,36,derived:sum_lines,ok
+HDN,2024,2024-06-30,2025-09-29,comparative,fair_value_gain,-84.4,AUD,03001523,36,derived:sum_lines,ok
+HDN,2026,2026-06-30,2026-09-25,current,fair_value_gain,188.8,AUD,03143776,24,llm:anthropic/claude-opus-5-5,ok
+HDN,2025,2025-06-30,2026-09-25,comparative,fair_value_gain,85.0,AUD,03143776,24,llm:anthropic/claude-opus-5-5,ok

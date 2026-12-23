@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+TLC,2022,2022-09-29,gearing,,,Subject to financial undertakings as to gearing and interest cover (reporting commences on 30 June 2023).,unspecified,"Bank overdraft, Bank loans, US Private Placement notes",02574788,108,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2022,2022-09-29,interest_cover,,,Subject to financial undertakings as to gearing and interest cover (reporting commences on 30 June 2023).,unspecified,"Bank overdraft, Bank loans, US Private Placement notes",02574788,108,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2023,2023-08-23,,,,,,,02701001,26,llm:anthropic/claude-sonnet-5,mention_only
+TLC,2024,2024-08-21,leverage,,,All facilities are subject to financial undertakings as to leverage and interest cover,net_debt_ebitda,Bank loans and US Private Placement notes,02841813,94,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2024,2024-08-21,interest_cover,,,All facilities are subject to financial undertakings as to leverage and interest cover,unspecified,Bank loans and US Private Placement notes,02841813,94,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2025,2025-08-20,leverage,,,Net debt / EBITDA,net_debt_ebitda,bank loans and US Private Placement,02982407,99,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2025,2025-08-20,interest_cover,,,,unspecified,bank loans and US Private Placement,02982407,99,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2026,2026-08-19,leverage,,,All facilities are subject to financial undertakings as to leverage and interest cover,net_debt_ebitda,Bank loans and US Private Placement notes,03126744,117,llm:anthropic/claude-sonnet-5,no_threshold
+TLC,2026,2026-08-19,interest_cover,,,All facilities are subject to financial undertakings as to leverage and interest cover,unspecified,Bank loans and US Private Placement notes,03126744,117,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,16 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ALQ,2013,2013-03-31,2013-06-28,current,fair_value_gain,16.2,AUD,01420725,90,llm:anthropic/claude-opus-5-5,ok
+ALQ,2012,2012-03-31,2013-06-28,comparative,fair_value_gain,2.8,AUD,01420725,90,llm:anthropic/claude-opus-5-5,ok
+ALQ,2014,2014-03-31,2014-06-27,current,fair_value_gain,,AUD,01529037,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2015,2015-03-31,2015-06-26,current,fair_value_gain,,AUD,01636525,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2016,2016-03-31,2016-06-24,current,fair_value_gain,,AUD,01751432,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2017,2017-03-31,2017-06-19,current,fair_value_gain,,AUD,01866339,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2018,2018-03-31,2018-07-30,current,fair_value_gain,,AUD,02003744,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2019,2019-03-31,2019-06-26,current,fair_value_gain,,AUD,02117553,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2020,2020-03-31,2020-06-25,current,fair_value_gain,,AUD,02248004,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2021,2021-03-31,2021-06-23,current,fair_value_gain,,AUD,02387189,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2022,2022-03-31,2022-07-19,current,fair_value_gain,,AUD,02543179,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2023,2023-03-31,2023-06-21,current,fair_value_gain,,AUD,02678068,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2024,2024-03-31,2024-06-26,current,fair_value_gain,,AUD,02821860,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2025,2025-03-31,2025-06-27,current,fair_value_gain,,AUD,02962737,,llm:anthropic/claude-opus-5-5,not_presented
+ALQ,2026,2026-03-31,2026-06-26,current,fair_value_gain,,AUD,03108208,,llm:anthropic/claude-opus-5-5,not_presented

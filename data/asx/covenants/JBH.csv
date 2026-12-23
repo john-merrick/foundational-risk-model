@@ -1,0 +1,41 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+JBH,2008,2008-09-12,other,>=,1.75,Sum of EBITDA plus operating lease expense plus rent expense divided by the sum of interest expense plus operating lease expense plus rent expense,unspecified,financing arrangements,00879824,59,llm:anthropic/claude-sonnet-5,ok
+JBH,2008,2008-09-12,leverage,<=,3.5,"Outstanding debt divided by earnings before interest, tax, depreciation and amortisation",gross_debt_ebitda,financing arrangements,00879824,59,llm:anthropic/claude-sonnet-5,ok
+JBH,2009,2009-09-11,other,>=,1.75,(EBITDA plus operating lease expense plus rent expense) divided by (interest expense plus operating lease expense plus rent expense),unspecified,financing arrangements,00987552,68,llm:anthropic/claude-sonnet-5,ok
+JBH,2009,2009-09-11,leverage,<=,3.5,"outstanding debt divided by earnings before interest, tax, depreciation and amortisation",gross_debt_ebitda,financing arrangements,00987552,68,llm:anthropic/claude-sonnet-5,ok
+JBH,2010,2010-09-10,other,>=,1.75,Sum of EBITDA plus operating lease expense plus rent expense divided by sum of interest expense plus operating lease expense plus rent expense,unspecified,financing arrangements,01097199,68,llm:anthropic/claude-sonnet-5,ok
+JBH,2010,2010-09-10,leverage,<=,3.5,"Outstanding debt divided by earnings before interest, tax, depreciation and amortisation",gross_debt_ebitda,financing arrangements,01097199,68,llm:anthropic/claude-sonnet-5,ok
+JBH,2011,2011-09-09,other,>=,1.75,Sum of EBITDA plus operating lease expense plus rent expense divided by the sum of interest expense plus operating lease expense plus rent expense,unspecified,syndicated facilities agreement,01216803,73,llm:anthropic/claude-sonnet-5,ok
+JBH,2011,2011-09-09,leverage,<=,3.5,"Outstanding debt divided by EBITDA excluding any loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense",gross_debt_ebitda,syndicated facilities agreement,01216803,73,llm:anthropic/claude-sonnet-5,ok
+JBH,2012,2012-09-14,other,>=,1.75,"Sum of EBITDA excluding loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense divided by interest expense plus operating lease expense plus rent expense",unspecified,syndicated facilities agreement,01333292,83,llm:anthropic/claude-sonnet-5,ok
+JBH,2012,2012-09-14,leverage,<=,3.25,"Outstanding debt divided by EBITDA excluding loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense",gross_debt_ebitda,syndicated facilities agreement,01333292,83,llm:anthropic/claude-sonnet-5,ok
+JBH,2013,2013-09-13,other,>=,1.75,"Sum of EBITDA excluding loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense divided by sum of interest expense plus operating lease expense plus rent expense",unspecified,syndicated facilities agreement,01443440,88,llm:anthropic/claude-sonnet-5,ok
+JBH,2013,2013-09-13,leverage,<=,3.25,"Outstanding debt divided by EBITDA excluding loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense",gross_debt_ebitda,syndicated facilities agreement,01443440,88,llm:anthropic/claude-sonnet-5,ok
+JBH,2013,2013-09-13,other,>=,150.0,Total assets less total liabilities,unspecified,syndicated facilities agreement,01443440,88,llm:anthropic/claude-sonnet-5,ok
+JBH,2014,2014-09-12,other,>=,1.75,"Sum of EBITDA excluding any loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense divided by sum of interest expense plus operating lease expense plus rent expense",ebitda_interest,syndicated facilities agreement,01552325,92,llm:anthropic/claude-sonnet-5,ok
+JBH,2014,2014-09-12,leverage,<=,3.25,"Outstanding debt divided by EBITDA excluding any loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense",gross_debt_ebitda,syndicated facilities agreement,01552325,92,llm:anthropic/claude-sonnet-5,ok
+JBH,2014,2014-09-12,other,>=,150.0,Total assets less total liabilities,unspecified,syndicated facilities agreement,01552325,92,llm:anthropic/claude-sonnet-5,ok
+JBH,2015,2015-09-11,other,>=,1.75,"Sum of EBITDA excluding any loss/gain on disposal of plant and equipment, operating lease expense, rent expense and share based payments expense divided by net interest expense plus operating lease expense plus rent expense",ebitda_interest,bank financing arrangements,01660816,89,llm:anthropic/claude-sonnet-5,ok
+JBH,2015,2015-09-11,leverage,<=,3.25,"Outstanding net debt divided by EBITDA excluding any loss/gain on disposal of plant and equipment, fixed rent expense and share based payments expense",net_debt_ebitda,bank financing arrangements,01660816,89,llm:anthropic/claude-sonnet-5,ok
+JBH,2016,2016-09-16,leverage,,,,unspecified,Group's financing facilities,01779559,24,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2016,2016-09-16,other,,,,unspecified,Group's financing facilities,01779559,24,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2017,2017-09-15,leverage,,,,unspecified,Group's financing facilities,01896440,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2017,2017-09-15,other,,,,unspecified,Group's financing facilities,01896440,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2018,2018-09-14,leverage,,,,gross_debt_ebitda,Group financing facilities,02022407,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2018,2018-09-14,other,,,,unspecified,Group financing facilities,02022407,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2019,2019-09-13,leverage,,,,gross_debt_ebitda,term debt facilities,02146519,28,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2019,2019-09-13,other,,,,unspecified,term debt facilities,02146519,28,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2020,2020-09-18,leverage,,,,unspecified,financing facilities,02282330,25,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2020,2020-09-18,other,,,,unspecified,financing facilities,02282330,25,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2021,2021-09-17,leverage,,,The financial covenants included in the Group's financing facilities are leverage and fixed charges cover ratios.,unspecified,term debt and trade finance facilities,02422594,25,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2021,2021-09-17,other,,,The financial covenants included in the Group's financing facilities are leverage and fixed charges cover ratios.,unspecified,term debt and trade finance facilities,02422594,25,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2022,2022-09-16,leverage,,,,unspecified,Group financing facilities,02568857,26,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2022,2022-09-16,other,,,,unspecified,Group financing facilities,02568857,26,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2023,2023-09-15,leverage,,,,unspecified,Group financing facilities,02712317,26,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2023,2023-09-15,other,,,,unspecified,Group financing facilities,02712317,26,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2024,2024-09-13,leverage,,,,unspecified,Group's financing facilities,02853235,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2024,2024-09-13,other,,,,unspecified,Group's financing facilities,02853235,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2025,2025-09-12,leverage,,,The financial covenants included in the Group's financing facilities are leverage and fixed charges cover ratios.,unspecified,Group financing facilities,02994399,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2025,2025-09-12,other,,,The financial covenants included in the Group's financing facilities are leverage and fixed charges cover ratios.,unspecified,Group financing facilities,02994399,27,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2026,2026-09-11,leverage,,,,unspecified,Group's financing facilities,03138422,26,llm:anthropic/claude-sonnet-5,no_threshold
+JBH,2026,2026-09-11,other,,,,unspecified,Group's financing facilities,03138422,26,llm:anthropic/claude-sonnet-5,no_threshold

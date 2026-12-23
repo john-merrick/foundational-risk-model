@@ -1,0 +1,14 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+LOV,2015,2015-08-27,other,,,,unspecified,secured bank loan (CBA),01655726,57,llm:anthropic/claude-sonnet-5,no_threshold
+LOV,2016,2016-09-28,other,,,,unspecified,Secured bank loan,01783223,59,llm:anthropic/claude-sonnet-5,no_threshold
+LOV,2017,2017-09-28,other,,,,unspecified,secured bank loan,01901106,57,llm:anthropic/claude-sonnet-5,no_threshold
+LOV,2018,2018-09-28,,,,,,,02027714,72,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2019,2019-09-26,,,,,,,02151258,72,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2020,2020-09-21,,,,,,,02283263,38,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2021,2021-09-15,,,,,,,02421539,57,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2022,2022-10-17,,,,,,,02583148,57,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2023,2023-09-07,,,,,,,02709052,57,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2024,2024-10-22,other,,,,unspecified,CBA cash advance/multi-option facility and HSBC revolving loan facility,02870620,61,llm:anthropic/claude-sonnet-5,no_threshold
+LOV,2025,2025-10-22,,,,,,,03013466,63,llm:anthropic/claude-sonnet-5,mention_only
+LOV,2026,2026-10-23,gearing,,,"customary covenants being a gearing ratio, reported on every six months",unspecified,cash advance facility,03156017,63,llm:anthropic/claude-sonnet-5,no_threshold
+LOV,2026,2026-10-23,other,,,"customary covenants being a fixed-charge coverage ratio, reported on every six months",unspecified,cash advance facility,03156017,63,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,45 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+EVN,2012,2012-10-26,other,,,Macquarie has placed covenants over the bank loan based on production levels and operating costs.,unspecified,Edna May loan facility,01348088,91,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2013,2013-10-24,other,,,,unspecified,corporate loan facility,01456961,108,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2013,2013-10-24,leverage,,,,unspecified,corporate loan facility,01456961,108,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2013,2013-10-24,interest_cover,,,,unspecified,corporate loan facility,01456961,108,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2013,2013-10-24,gearing,,,,unspecified,corporate loan facility,01456961,108,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2014,2014-10-24,leverage,,,,unspecified,corporate loan facility,01565854,121,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2014,2014-10-24,interest_cover,,,,unspecified,corporate loan facility,01565854,121,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2014,2014-10-24,gearing,,,,unspecified,corporate loan facility,01565854,121,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2014,2014-10-24,other,,,,unspecified,corporate loan facility,01565854,121,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2015,2015-10-23,leverage,,,,unspecified,corporate loan facility,01675319,123,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2015,2015-10-23,interest_cover,,,,unspecified,corporate loan facility,01675319,123,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2015,2015-10-23,gearing,,,,unspecified,corporate loan facility,01675319,123,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2015,2015-10-23,other,,,,unspecified,corporate loan facility,01675319,123,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2016,2016-10-24,leverage,,,,unspecified,revolving credit facility,01792672,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2016,2016-10-24,interest_cover,,,,unspecified,revolving credit facility,01792672,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2016,2016-10-24,gearing,,,,unspecified,revolving credit facility,01792672,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2016,2016-10-24,other,,,,unspecified,revolving credit facility,01792672,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2017,2017-10-20,other,,,,unspecified,Senior Secured Revolving and Term Facility,01910133,143,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2017,2017-10-20,leverage,,,,unspecified,Senior Secured Revolving and Term Facility,01910133,143,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2018,2018-10-19,other,,,,unspecified,Senior Secured Revolving and Term Facility,02036232,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2018,2018-10-19,leverage,,,,unspecified,Senior Secured Revolving and Term Facility,02036232,137,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2019,2019-10-25,leverage,,,,unspecified,Senior Secured Revolving and Term Facility,02163604,132,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2019,2019-10-25,other,,,,unspecified,Senior Secured Revolving and Term Facility,02163604,132,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2020,2020-10-23,leverage,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02297822,170,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2020,2020-10-23,interest_cover,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02297822,170,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2020,2020-10-23,other,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02297822,170,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2021,2021-10-18,leverage,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02436769,205,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2021,2021-10-18,interest_cover,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02436769,205,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2021,2021-10-18,other,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02436769,205,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2022,2022-10-21,leverage,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02585572,109,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2022,2022-10-21,interest_cover,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02585572,109,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2022,2022-10-21,other,,,,unspecified,Senior Secured Revolving and Term Loan Facility,02585572,109,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2023,2023-10-18,leverage,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02726898,130,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2023,2023-10-18,interest_cover,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02726898,130,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2023,2023-10-18,other,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02726898,130,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2024,2024-10-17,leverage,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02868548,207,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2024,2024-10-17,interest_cover,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02868548,207,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2024,2024-10-17,other,,,,unspecified,"Senior Secured Revolving, Term Loan Facility and USPP",02868548,207,llm:anthropic/claude-sonnet-5,no_threshold
+EVN,2025,2025-10-15,other,<=,0.5,,unspecified,Syndicated Facility Agreement and USPP Notes,03010220,88,llm:anthropic/claude-sonnet-5,metric_unit
+EVN,2025,2025-10-15,leverage,<=,2.5,,unspecified,Syndicated Facility Agreement and USPP Notes,03010220,88,llm:anthropic/claude-sonnet-5,ok
+EVN,2025,2025-10-15,interest_cover,>=,3.5,,unspecified,Syndicated Facility Agreement and USPP Notes,03010220,88,llm:anthropic/claude-sonnet-5,ok
+EVN,2026,2026-10-22,other,<=,0.5,,gross_debt_assets,Syndicated Facility Agreement and USPP and Guarantee Agreement,03155518,97,llm:anthropic/claude-sonnet-5,metric_unit
+EVN,2026,2026-10-22,leverage,<=,2.5,,gross_debt_ebitda,Syndicated Facility Agreement and USPP and Guarantee Agreement,03155518,97,llm:anthropic/claude-sonnet-5,ok
+EVN,2026,2026-10-22,interest_cover,>=,3.5,,ebitda_interest,Syndicated Facility Agreement and USPP and Guarantee Agreement,03155518,97,llm:anthropic/claude-sonnet-5,ok

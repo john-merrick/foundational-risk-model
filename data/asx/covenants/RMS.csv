@@ -1,0 +1,20 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RMS,2008,2008-10-24,,,,,,,00894626,,locate,no_disclosure
+RMS,2009,2009-10-23,,,,,,,01001777,,locate,no_disclosure
+RMS,2010,2010-10-22,,,,,,,01111377,,locate,no_disclosure
+RMS,2011,2011-10-17,,,,,,,01229296,,locate,no_disclosure
+RMS,2012,2012-10-19,,,,,,,01345489,,locate,no_disclosure
+RMS,2013,2013-10-18,,,,,,,01454978,,locate,no_disclosure
+RMS,2014,2014-09-26,,,,,,,01556709,,locate,no_disclosure
+RMS,2015,2015-10-23,,,,,,,01675979,,locate,no_disclosure
+RMS,2016,2016-10-21,,,,,,,01792528,,locate,no_disclosure
+RMS,2017,2017-10-27,,,,,,,01913322,,locate,no_disclosure
+RMS,2018,2018-10-26,,,,,,,02039908,,locate,no_disclosure
+RMS,2019,2019-10-21,,,,,,,02161456,,locate,no_disclosure
+RMS,2020,2020-10-23,,,,,,,02298417,111,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2021,2021-10-22,,,,,,,02440053,110,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2022,2022-10-21,,,,,,,02586212,167,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2023,2023-10-20,,,,,,,02728485,99,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2024,2024-10-18,,,,,,,02869691,107,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2025,2025-10-24,,,,,,,03015263,174,llm:anthropic/claude-sonnet-5,mention_only
+RMS,2026,2026-10-16,other,,,,unspecified,Syndicated Facility Agreement (SFA),03153570,189,llm:anthropic/claude-sonnet-5,no_threshold

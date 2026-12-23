@@ -1,0 +1,37 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+PLS,2010,2010-10-29,,,,,,,01115775,,locate,no_disclosure
+PLS,2011,2011-10-26,,,,,,,01233338,,locate,no_disclosure
+PLS,2012,2012-09-28,,,,,,,01338087,,locate,no_disclosure
+PLS,2013,2013-09-27,,,,,,,01448067,,locate,no_disclosure
+PLS,2014,2014-09-30,,,,,,,01557372,,locate,no_disclosure
+PLS,2015,2015-10-01,,,,,,,01668054,,locate,no_disclosure
+PLS,2016,2016-10-11,,,,,,,01788274,,locate,no_disclosure
+PLS,2017,2017-10-09,other,,,The secured debt has certain financial covenants that if breached could cause early repayment.,unspecified,Secured debt,01905745,69,llm:anthropic/claude-sonnet-5,no_threshold
+PLS,2018,2018-10-09,gearing,>=,50.0,book to equity ratio must not be less than 50%,unspecified,US$100 million secured bond,02032353,81,llm:anthropic/claude-sonnet-5,ok
+PLS,2018,2018-10-09,other,>=,15.0,liquidity ratio of at least A$15 million,unspecified,US$100 million secured bond,02032353,81,llm:anthropic/claude-sonnet-5,ok
+PLS,2018,2018-10-09,other,>=,1.0,current ratio of a minimum of 1:1,unspecified,US$100 million secured bond,02032353,81,llm:anthropic/claude-sonnet-5,ok
+PLS,2019,2019-10-09,gearing,>=,50.0,book to equity ratio must not be less than 50%,unspecified,secured bond facility,02157010,64,llm:anthropic/claude-sonnet-5,ok
+PLS,2019,2019-10-09,other,>=,15.0,liquidity ratio of at least A$15 million,unspecified,secured bond facility,02157010,64,llm:anthropic/claude-sonnet-5,ok
+PLS,2019,2019-10-09,other,>=,1.0,current ratio of a minimum of 1:1,unspecified,secured bond facility,02157010,64,llm:anthropic/claude-sonnet-5,ok
+PLS,2020,2020-10-16,gearing,>=,50.0,book to equity ratio must not be less than 50%,gross_debt_debt_equity,US$ Secured Bond,02294756,72,llm:anthropic/claude-sonnet-5,ok
+PLS,2020,2020-10-16,other,>=,15.0,liquidity of at least A$15 million,unspecified,US$ Secured Bond,02294756,72,llm:anthropic/claude-sonnet-5,ok
+PLS,2020,2020-10-16,other,>=,1.0,current ratio of a minimum of 1:1,unspecified,US$ Secured Bond,02294756,72,llm:anthropic/claude-sonnet-5,ok
+PLS,2021,2021-10-21,other,>=,1.15,Not less than 1.15:1 each quarter from and after the September 2022 quarter,unspecified,US$110 million syndicated senior debt facility,02438933,79,llm:anthropic/claude-sonnet-5,ok
+PLS,2021,2021-10-21,other,>=,1.25,Not less than 1.25:1 each quarter from and after the September 2022 quarter,unspecified,US$110 million syndicated senior debt facility,02438933,79,llm:anthropic/claude-sonnet-5,ok
+PLS,2021,2021-10-21,other,>=,25.0,Not less than 25% each quarter from and after the September 2022 quarter,unspecified,US$110 million syndicated senior debt facility,02438933,79,llm:anthropic/claude-sonnet-5,ok
+PLS,2021,2021-10-21,other,>=,20.0,Required to maintain a minimum liquidity position of AU$20 million at all times,unspecified,US$110 million syndicated senior debt facility,02438933,79,llm:anthropic/claude-sonnet-5,ok
+PLS,2022,2022-10-13,other,>=,20000000.0,,unspecified,"US$130,000,000 syndicated senior debt facility",02581830,95,llm:anthropic/claude-opus-5-5,ok
+PLS,2022,2022-10-13,other,>=,1.15,,unspecified,"US$130,000,000 syndicated senior debt facility",02581830,95,llm:anthropic/claude-opus-5-5,ok
+PLS,2022,2022-10-13,other,>=,1.25,,unspecified,"US$130,000,000 syndicated senior debt facility",02581830,95,llm:anthropic/claude-opus-5-5,ok
+PLS,2022,2022-10-13,other,>=,25.0,,unspecified,"US$130,000,000 syndicated senior debt facility",02581830,95,llm:anthropic/claude-opus-5-5,ok
+PLS,2023,2023-08-25,leverage,<=,3.5,"Gross Leverage Ratio not greater than 3.5:1 until 31 December 2023, not greater than 3.0:1 from 1 January 2024 to 30 June 2025 and not greater than 2.0:1 thereafter",gross_debt_ebitda,secured debt facilities,02702285,205,llm:anthropic/claude-sonnet-5,ok
+PLS,2023,2023-08-25,interest_cover,>=,4.0,Interest Cover Ratio not less than 4.0:1,ebitda_interest,secured debt facilities,02702285,205,llm:anthropic/claude-sonnet-5,ok
+PLS,2023,2023-08-25,gearing,<=,40.0,Net Gearing Ratio not greater than 40%,net_debt_net_debt_equity,secured debt facilities,02702285,205,llm:anthropic/claude-sonnet-5,ok
+PLS,2023,2023-08-25,other,>=,50.0,"At all times prior to P680 completion date, minimum liquidity position of A$50M must be maintained (reducing to A$30M following P680 Project Completion)",unspecified,secured debt facilities,02702285,205,llm:anthropic/claude-sonnet-5,ok
+PLS,2024,2024-08-26,leverage,<=,3.0,Gross Leverage Ratio not greater than 3.0:1 from 1 January 2024 to 30 June 2025 and not greater than 2.0:1 thereafter,gross_debt_ebitda,secured debt facilities (including secured Government facility),02843720,161,llm:anthropic/claude-sonnet-5,ok
+PLS,2024,2024-08-26,leverage,<=,2.0,Gross Leverage Ratio not greater than 2.0:1 thereafter from 30 June 2025,gross_debt_ebitda,secured debt facilities (including secured Government facility),02843720,161,llm:anthropic/claude-sonnet-5,ok
+PLS,2024,2024-08-26,interest_cover,>=,4.0,Interest Cover Ratio not less than 4.0:1,ebitda_interest,secured debt facilities (including secured Government facility),02843720,161,llm:anthropic/claude-sonnet-5,ok
+PLS,2024,2024-08-26,gearing,<=,40.0,Net Gearing Ratio not greater than 40%,net_debt_net_debt_equity,secured debt facilities (including secured Government facility),02843720,161,llm:anthropic/claude-sonnet-5,ok
+PLS,2024,2024-08-26,other,>=,50.0,Minimum liquidity position of A$50M maintained prior to P680 completion date (reducing to A$30M following P680 Project Completion),unspecified,secured debt facilities (including secured Government facility),02843720,161,llm:anthropic/claude-sonnet-5,ok
+PLS,2025,2025-08-25,leverage,,,Net senior debt / 12 month rolling EBITDA (per the definition of the RCF Syndicated Facility Agreement dated 14th October 2024),net_debt_ebitda,Secured revolving credit facility (RCF),02984348,160,llm:anthropic/claude-sonnet-5,no_threshold
+PLS,2026,2026-08-24,other,,,The RCF is subject to certain covenants which are tested at the end of each annual and interim reporting period.,unspecified,Secured revolving credit facility (RCF),03128560,194,llm:anthropic/claude-sonnet-5,no_threshold

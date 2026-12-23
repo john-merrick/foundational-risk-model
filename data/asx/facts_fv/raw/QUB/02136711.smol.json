@@ -1,0 +1,1 @@
+{"task": "fair_value", "tier": "smol", "model": "anthropic/claude-sonnet-5", "doc_hash": "d762c08768ecc0c8", "pages_sent": [53, 92, 94], "failed_hint": [], "chars_in": 12828, "chars_out": 87, "est_cost": 0.011430428571428572, "seconds": 1.7, "response": {"period_end": "2019-06-30", "prior_period_end": "2018-06-30", "currency": "AUD", "items": []}}

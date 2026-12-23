@@ -1,0 +1,8 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+LNW,2022,2023-05-18,leverage,<=,4.5,Consolidated Net First Lien Leverage Ratio of L&W and its Restricted Subsidiaries,net_debt_ebitda,LNWI Credit Agreement (revolving facility),02667462,98,llm:anthropic/claude-sonnet-5,ok
+LNW,2022,2023-05-18,leverage,<=,2.5,SciPlay maximum Total Net Leverage Ratio,net_debt_ebitda,SciPlay Revolver,02667462,98,llm:anthropic/claude-sonnet-5,ok
+LNW,2022,2023-05-18,interest_cover,>=,4.0,SciPlay minimum Fixed Charge Coverage Ratio,ebitda_interest,SciPlay Revolver,02667462,98,llm:anthropic/claude-sonnet-5,ok
+LNW,2023,2024-02-28,leverage,<=,4.5,"Maximum Consolidated Net First Lien Leverage Ratio, tested quarterly if outstanding revolving borrowings exceed 30% of revolving commitments",net_debt_ebitda,LNWI Credit Agreement (revolving facility),02778845,98,llm:anthropic/claude-sonnet-5,ok
+LNW,2024,2025-05-02,leverage,<=,4.5,"Maximum Consolidated Net First Lien Leverage Ratio, tested quarterly if outstanding borrowings under revolving facility exceed 30% of commitments",net_debt_ebitda,LNWI Credit Agreement (revolving facility),02944306,102,llm:anthropic/claude-sonnet-5,ok
+LNW,2025,2026-05-01,leverage,<=,4.5,"Consolidated Net First Lien Leverage Ratio as defined in the LNWI Credit Agreement, tested at the end of each fiscal quarter",net_debt_ebitda,LNWI Revolver / LNWI Credit Agreement,03089193,104,llm:anthropic/claude-sonnet-5,ok
+LNW,2025,2026-05-01,leverage,<=,4.5,Financial covenant tested at end of each fiscal quarter requiring maximum consolidated net first lien leverage ratio,net_debt_ebitda,LNWI Term Loan A / LNWI Credit Agreement A,03089193,103,llm:anthropic/claude-sonnet-5,ok

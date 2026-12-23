@@ -1,0 +1,1 @@
+{"task": "covenant", "tier": "smol", "model": "anthropic/claude-sonnet-5", "doc_hash": "8065dc2cb287915e", "pages_sent": [23], "failed_hint": [], "chars_in": 6297, "chars_out": 83, "est_cost": 0.005812428571428571, "seconds": 1.9, "response": {"covenant_statement": true, "statement_page": 23, "no_covenants": false, "covenants": []}}

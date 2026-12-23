@@ -1,0 +1,29 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+AIA,2008,2008-09-30,,,,,,,00885106,,locate,no_disclosure
+AIA,2009,2009-10-01,,,,,,,00994159,30,llm:anthropic/claude-sonnet-5,mention_only
+AIA,2010,2010-09-29,,,,,,,01102417,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2011,2011-09-30,,,,,,,01223828,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2012,2012-09-24,,,,,,,01335934,12,llm:anthropic/claude-sonnet-5,mention_only
+AIA,2013,2013-10-01,,,,,,,01449444,16,llm:anthropic/claude-sonnet-5,mention_only
+AIA,2017,2017-08-23,,,,,,,01886895,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2018,2018-08-23,,,,,,,02012648,,locate,no_disclosure
+AIA,2019,2019-08-22,,,,,,,02136570,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2020,2020-08-20,gearing,<=,60.0,Gearing defined as nominal value of debt plus derivative liabilities divided by nominal value of debt plus derivative liabilities plus the book value of equity,gross_debt_debt_equity,bank facilities and USPP notes,02268926,49,llm:anthropic/claude-sonnet-5,def_not_on_page
+AIA,2020,2020-08-20,interest_cover,>=,1.5,"Interest coverage defined as reported NPAT plus taxation, interest expense, revaluations and derivative changes (broadly EBIT) divided by interest expense",ebit_interest,bank facilities and USPP notes,02268926,49,llm:anthropic/claude-sonnet-5,def_not_on_page
+AIA,2021,2021-08-19,gearing,<=,60.0,Gearing defined as nominal value of debt plus derivative liabilities divided by nominal value of debt plus derivative liabilities plus the book value of equity,gross_debt_debt_equity,bank facilities,02408687,150,llm:anthropic/claude-sonnet-5,ok
+AIA,2021,2021-08-19,interest_cover,>=,1.5,"Interest coverage defined as reported NPAT plus taxation, interest expense, revaluations and derivative changes (broadly EBIT) divided by interest expense",ebit_interest,bank facilities,02408687,150,llm:anthropic/claude-sonnet-5,ok
+AIA,2021,2021-08-19,interest_cover,>=,2.0,"New EBITDA-based interest coverage covenant replacing the previous EBIT-based measure, stepping up over time",ebitda_interest,bank facilities,02408687,80,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,gearing,<=,60.0,Gearing defined as nominal value of debt plus derivative liabilities divided by nominal value of debt plus derivative liabilities plus the book value of equity,gross_debt_debt_equity,bank facilities,02554454,195,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,interest_cover,>=,1.25,"Interest coverage defined as reported NPAT plus taxation, interest expense, revaluations, derivative changes and depreciation (broadly EBITDA) divided by interest expense",ebitda_interest,bank facilities,02554454,108,llm:anthropic/claude-sonnet-5,def_not_on_page
+AIA,2022,2022-08-18,other,>=,2.5,,unspecified,S&P rating threshold,02554454,108,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,other,>=,11.0,,unspecified,S&P rating threshold,02554454,108,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,interest_cover,>=,1.25,EBITDA-based interest coverage covenant for the 12 months ending Jun 2022,ebitda_interest,bank facility,02554454,124,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,interest_cover,>=,2.0,EBITDA-based interest coverage covenant for the 12 months ending Jun 2023,ebitda_interest,bank facility,02554454,124,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,interest_cover,>=,2.5,EBITDA-based interest coverage covenant for the 12 months ending Jun 2024,ebitda_interest,bank facility,02554454,124,llm:anthropic/claude-sonnet-5,ok
+AIA,2022,2022-08-18,interest_cover,>=,3.0,EBITDA-based interest coverage covenant for the 12 months ending Dec 2024 onwards,ebitda_interest,bank facility,02554454,124,llm:anthropic/claude-sonnet-5,ok
+AIA,2023,2023-08-24,gearing,<=,60.0,Gearing defined as nominal value of debt plus derivative liabilities divided by nominal value of debt plus derivative liabilities plus the book value of equity,gross_debt_debt_equity,bank facilities,02701380,214,llm:anthropic/claude-sonnet-5,ok
+AIA,2023,2023-08-24,interest_cover,>=,2.0,"Interest coverage defined as reported NPAT plus taxation, interest expense, depreciation, revaluations and derivative changes (broadly EBITDA) divided by interest",ebitda_interest,bank facilities,02701380,214,llm:anthropic/claude-sonnet-5,ok
+AIA,2024,2024-08-22,,,,,,,02842319,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2025,2025-08-21,,,,,,,02982933,,llm:anthropic/claude-sonnet-5,no_disclosure
+AIA,2026,2026-08-20,gearing,<=,60.0,Gearing is defined as nominal value of debt plus derivative liabilities divided by nominal value of debt plus derivative liabilities plus the book value of equity,gross_debt_debt_equity,bank facilities / debt,03127171,215,llm:anthropic/claude-sonnet-5,ok
+AIA,2026,2026-08-20,interest_cover,>=,3.0,"Interest coverage is defined as reported NPAT plus taxation, interest expense, depreciation, revaluations and derivative changes (broadly EBITDA) divided by interest",ebitda_interest,bank facilities / debt,03127171,215,llm:anthropic/claude-sonnet-5,ok

@@ -1,0 +1,5 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+KZL,2008,2008-10-09,,,,,,,00888940,,llm:anthropic/claude-sonnet-5,no_disclosure
+KZL,2009,2009-09-24,,,,,,,00991440,,llm:anthropic/claude-sonnet-5,no_disclosure
+KZL,2010,2010-09-22,,,,,,,01100367,,llm:anthropic/claude-sonnet-5,no_disclosure
+KZL,2011,2011-09-21,,,,,,,01219926,,llm:anthropic/claude-sonnet-5,no_disclosure

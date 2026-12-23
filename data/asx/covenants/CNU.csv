@@ -1,0 +1,15 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CNU,2013,2013-08-29,leverage,<=,3.75,The ratio for net debt to EBITDA for Chorus' key financial covenants is 3.75 times (net debt includes the senior portion of CFH debt securities and net lease obligations),net_debt_ebitda,syndicated bank facility / EMTN,01438492,15,llm:anthropic/claude-sonnet-5,ok
+CNU,2014,2014-08-26,leverage,<=,4.25,"Covenant levels increased from 3.75 to 4.25 times net debt to EBITDA at pricing levels consistent with the Commission's initial pricing principle decisions, stepping down to 3.75 times if final pricing principle prices are consistent with current reg",net_debt_ebitda,committed bank facilities,01545989,38,llm:anthropic/claude-sonnet-5,ok
+CNU,2015,2015-08-24,leverage,<=,3.75,Net debt/EBITDA; senior debt ratio currently 3.75 times,net_debt_ebitda,senior debt,01653281,31,llm:anthropic/claude-sonnet-5,ok
+CNU,2016,2016-08-29,leverage,<=,4.0,Financial covenants require senior debt ratio to be no greater than 4.0 times,gross_debt_ebitda,bank facilities and debt securities,01772413,24,llm:anthropic/claude-sonnet-5,ok
+CNU,2017,2017-08-28,leverage,<=,4.75,Financial covenants require senior debt ratio to be no greater than 4.75 times,net_debt_ebitda,debt agreements,01888561,24,llm:anthropic/claude-sonnet-5,ok
+CNU,2018,2018-08-27,leverage,<=,4.75,Financial covenants require senior debt ratio to be no greater than 4.75 times,net_debt_ebitda,senior debt,02013951,28,llm:anthropic/claude-sonnet-5,ok
+CNU,2019,2019-08-26,leverage,<=,4.75,Financial covenants require senior debt ratio to be no greater than 4.75 times,net_debt_ebitda,senior debt,02137803,29,llm:anthropic/claude-sonnet-5,ok
+CNU,2020,2020-08-24,leverage,<=,4.75,Financial covenants require senior debt ratio to be no greater than 4.75 times,gross_debt_ebitda,senior debt,02270189,32,llm:anthropic/claude-sonnet-5,ok
+CNU,2021,2021-08-23,leverage,<=,4.75,Financial covenants require senior debt ratio to be no greater than 4.75 times,net_debt_ebitda,senior debt/bank covenant,02409868,26,llm:anthropic/claude-sonnet-5,ok
+CNU,2022,2022-08-22,leverage,<=,5.5,financial covenants require senior debt ratio to be no greater than 5.5x,net_debt_ebitda,senior debt (bank/EMTN/bonds facilities),02555650,22,llm:anthropic/claude-sonnet-5,ok
+CNU,2023,2023-08-21,leverage,<=,5.5,Financial covenants require senior debt ratio to be no greater than 5.5x; net debt/EBITDA based on S&P and bank covenant methodologies,net_debt_ebitda,bank/debt financing agreements,02699486,21,llm:anthropic/claude-sonnet-5,ok
+CNU,2024,2024-08-27,,,,,,,02844330,43,llm:anthropic/claude-sonnet-5,mention_only
+CNU,2025,2025-08-25,leverage,<=,5.5,Financial covenants require senior debt ratio to be no greater than 5.5x,net_debt_ebitda,senior debt/bank facilities,02984264,27,llm:anthropic/claude-sonnet-5,ok
+CNU,2026,2026-08-24,leverage,<=,6.75,Bank covenant senior debt calculation that excludes capital notes; Net debt/EBITDA,net_debt_ebitda,bank facilities,03128526,26,llm:anthropic/claude-sonnet-5,ok

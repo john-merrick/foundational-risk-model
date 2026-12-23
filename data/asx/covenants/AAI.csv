@@ -1,0 +1,10 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+AAI,2023,2024-07-23,interest_cover,>=,3.0,,unspecified,Amended Revolving Credit Facility,02831322,37,llm:anthropic/claude-opus-5-5,ok
+AAI,2023,2024-07-23,interest_cover,>=,4.0,,unspecified,Amended Revolving Credit Facility,02831322,37,llm:anthropic/claude-opus-5-5,ok
+AAI,2023,2024-07-23,gearing,<=,,,gross_debt_debt_equity,Amended Revolving Credit Facility,02831322,37,llm:anthropic/claude-opus-5-5,prov_fail:.60 to 1.00
+AAI,2023,2024-07-23,leverage,<=,3.25,,unspecified,Revolving Credit Facility,02831322,75,llm:anthropic/claude-opus-5-5,ok
+AAI,2024,2025-03-20,interest_cover,>=,3.0,,unspecified,Amended Revolving Credit Facility,02928368,39,llm:anthropic/claude-opus-5-5,ok
+AAI,2024,2025-03-20,interest_cover,>=,4.0,,unspecified,Amended Revolving Credit Facility,02928368,39,llm:anthropic/claude-opus-5-5,ok
+AAI,2024,2025-03-20,gearing,<=,,,gross_debt_debt_equity,Amended Revolving Credit Facility,02928368,39,llm:anthropic/claude-opus-5-5,prov_fail:.60 to 1.00
+AAI,2025,2026-03-20,interest_cover,>=,4.0,,unspecified,Amended Revolving Credit Facility,03074165,38,llm:anthropic/claude-opus-5-5,ok
+AAI,2025,2026-03-20,gearing,<=,,,gross_debt_debt_equity,Amended Revolving Credit Facility,03074165,38,llm:anthropic/claude-opus-5-5,prov_fail:.60 to 1.00

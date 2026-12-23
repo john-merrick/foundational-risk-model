@@ -1,0 +1,32 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RFG,2008,2008-10-23,,,,,,,00893532,,llm:anthropic/claude-sonnet-5,no_disclosure
+RFG,2009,2009-10-09,,,,,,,00997023,,llm:anthropic/claude-sonnet-5,no_disclosure
+RFG,2010,2010-10-21,interest_cover,,,,unspecified,Senior Debt Facility,01110681,45,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2010,2010-10-21,leverage,,,,unspecified,Senior Debt Facility,01110681,45,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2010,2010-10-21,gearing,,,,unspecified,Senior Debt Facility,01110681,45,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2011,2011-10-25,interest_cover,,,,unspecified,NAB senior debt facility,01232528,33,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2011,2011-10-25,leverage,,,,unspecified,NAB senior debt facility,01232528,33,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2011,2011-10-25,gearing,,,,unspecified,NAB senior debt facility,01232528,33,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2012,2012-10-23,leverage,<=,2.5,,unspecified,NAB senior debt facility,01346207,35,llm:anthropic/claude-sonnet-5,ok
+RFG,2012,2012-10-23,interest_cover,,,,unspecified,NAB senior debt facility,01346207,35,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2012,2012-10-23,gearing,,,,unspecified,NAB senior debt facility,01346207,35,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2013,2013-10-25,leverage,<=,2.5,Net debt / trailing EBITDA,net_debt_ebitda,NAB senior debt facility,01457320,37,llm:anthropic/claude-sonnet-5,ok
+RFG,2013,2013-10-25,gearing,<=,50.0,Net debt / (net debt + equity),net_debt_net_debt_equity,NAB senior debt facility,01457320,37,llm:anthropic/claude-sonnet-5,ok
+RFG,2013,2013-10-25,interest_cover,,,,unspecified,NAB senior debt facility,01457320,37,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2014,2014-10-09,leverage,,,net debt / trailing EBITDA,net_debt_ebitda,NAB senior facility agreement,01560886,35,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2014,2014-10-09,interest_cover,,,Interest / trailing EBITDA,ebitda_interest,NAB senior facility agreement,01560886,35,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2014,2014-10-09,gearing,,,net debt / (net debt + equity),net_debt_net_debt_equity,NAB senior facility agreement,01560886,35,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2015,2015-10-23,gearing,,,The Group's gearing ratio for covenant reporting under the senior debt facility with the National Australia Bank (net debt/net debt + equity),net_debt_net_debt_equity,senior debt facility with National Australia Bank,01675439,77,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2016,2016-10-28,gearing,,,"Net debt/net debt + equity, for covenant reporting under the senior debt facility with the NAB",net_debt_net_debt_equity,senior debt facility with NAB,01795231,79,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2017,2017-10-27,gearing,,,The Group's gearing ratio for covenant reporting under the senior bi-lateral debt facility with the NAB and Westpac (net debt/net debt + equity) was 34.7%,net_debt_net_debt_equity,senior bi-lateral debt facility with NAB and Westpac,01913514,36,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2018,2018-10-25,leverage,<=,5.0,Operating Leverage ratio (Secured Net Debt/EBITDA),net_debt_ebitda,senior debt facilities,02038844,24,llm:anthropic/claude-sonnet-5,ok
+RFG,2018,2018-10-25,interest_cover,>=,3.0,Interest cover ratio,unspecified,senior debt facilities,02038844,24,llm:anthropic/claude-sonnet-5,ok
+RFG,2019,2019-10-29,leverage,,,,unspecified,syndicated debt facility,02165374,22,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2019,2019-10-29,interest_cover,,,,unspecified,syndicated debt facility,02165374,22,llm:anthropic/claude-sonnet-5,no_threshold
+RFG,2020,2020-10-20,,,,,,,02295958,30,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2021,2021-10-22,,,,,,,02439372,55,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2022,2022-10-28,,,,,,,02589758,59,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2023,2023-10-25,,,,,,,02729897,104,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2024,2024-08-20,,,,,,,02841177,107,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2025,2025-08-20,,,,,,,02982373,31,llm:anthropic/claude-sonnet-5,mention_only
+RFG,2026,2026-08-26,,,,,,,03130036,28,llm:anthropic/claude-sonnet-5,mention_only

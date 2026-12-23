@@ -1,0 +1,30 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+RCR,2008,2008-09-25,,,,,,,00883858,,locate,no_disclosure
+RCR,2009,2009-09-24,,,,,,,00991181,,locate,no_disclosure
+RCR,2010,2010-10-07,interest_cover,,,,unspecified,bank credit facilities,01105916,102,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2010,2010-10-07,leverage,,,,unspecified,bank credit facilities,01105916,102,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2010,2010-10-07,gearing,,,,unspecified,bank credit facilities,01105916,102,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2011,2011-09-20,interest_cover,,,,unspecified,bank credit facilities,01219794,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2011,2011-09-20,leverage,,,,unspecified,bank credit facilities,01219794,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2011,2011-09-20,gearing,,,,unspecified,bank credit facilities,01219794,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2012,2012-09-06,interest_cover,,,,unspecified,bank credit facilities,01330984,112,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2012,2012-09-06,leverage,,,,unspecified,bank credit facilities,01330984,112,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2012,2012-09-06,gearing,,,,unspecified,bank credit facilities,01330984,112,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2013,2013-10-15,interest_cover,,,,unspecified,bank credit facilities,01453419,114,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2013,2013-10-15,leverage,,,,unspecified,bank credit facilities,01453419,114,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2013,2013-10-15,gearing,,,,unspecified,bank credit facilities,01453419,114,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2014,2014-08-21,interest_cover,,,,unspecified,bank credit facilities,01544523,124,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2014,2014-08-21,leverage,,,,unspecified,bank credit facilities,01544523,124,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2014,2014-08-21,gearing,,,,unspecified,bank credit facilities,01544523,124,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2015,2015-08-20,other,,,"The Company must maintain six covenants relating to the debt drawn under the bank's credit facilities, for which a compliance certificate must be produced attesting to certain ratios for interest cover, leverage, gearing and guarantor group testing.",unspecified,bank credit facilities,01652280,115,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2016,2016-08-25,interest_cover,,,"The Company must maintain six covenants relating to the debt drawn under the bank's credit facilities, for which a compliance certificate must be produced attesting to certain ratios for interest cover, leverage, gearing and guarantor group testing.",unspecified,bank credit facilities,01771179,107,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2016,2016-08-25,leverage,,,"The Company must maintain six covenants relating to the debt drawn under the bank's credit facilities, for which a compliance certificate must be produced attesting to certain ratios for interest cover, leverage, gearing and guarantor group testing.",unspecified,bank credit facilities,01771179,107,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2016,2016-08-25,gearing,,,"The Company must maintain six covenants relating to the debt drawn under the bank's credit facilities, for which a compliance certificate must be produced attesting to certain ratios for interest cover, leverage, gearing and guarantor group testing.",unspecified,bank credit facilities,01771179,107,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2016,2016-08-25,other,,,"The Company must maintain six covenants relating to the debt drawn under the bank's credit facilities, for which a compliance certificate must be produced attesting to certain ratios for interest cover, leverage, gearing and guarantor group testing.",unspecified,bank credit facilities,01771179,107,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2017,2017-08-24,interest_cover,,,,unspecified,bank credit facilities,01887513,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2017,2017-08-24,leverage,,,,unspecified,bank credit facilities,01887513,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2017,2017-08-24,gearing,,,,unspecified,bank credit facilities,01887513,104,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2018,2018-09-28,interest_cover,,,,unspecified,Banking Facility (syndicated bank facility),02027979,73,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2018,2018-09-28,leverage,,,,unspecified,Banking Facility (syndicated bank facility),02027979,73,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2018,2018-09-28,gearing,,,,unspecified,Banking Facility (syndicated bank facility),02027979,73,llm:anthropic/claude-sonnet-5,no_threshold
+RCR,2018,2018-09-28,other,,,,unspecified,Banking Facility (syndicated bank facility),02027979,73,llm:anthropic/claude-sonnet-5,no_threshold

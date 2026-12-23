@@ -1,0 +1,4 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+WES,2008,2008-06-30,2008-09-26,current,fair_value_gain,,AUD,00884278,,llm:anthropic/claude-opus-5-5,not_presented
+WES,2009,2009-06-30,2009-09-25,current,fair_value_gain,-140.0,AUD,00991613,122,llm:anthropic/claude-opus-5-5,ok
+WES,2008,2008-06-30,2009-09-25,comparative,fair_value_gain,-1.0,AUD,00991613,122,llm:anthropic/claude-opus-5-5,ok

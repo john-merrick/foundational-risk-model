@@ -1,0 +1,1 @@
+{"task": "covenant", "tier": "default", "model": "anthropic/claude-opus-5-5", "doc_hash": "7740be2070d5f5de", "pages_sent": [22, 63], "failed_hint": ["ctx:1"], "chars_in": 22077, "chars_out": 83, "est_cost": 0.032230238095238097, "seconds": 3.0, "response": {"covenant_statement": true, "statement_page": 22, "no_covenants": false, "covenants": []}}

@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DRR,2021,2021-08-18,leverage,,,Covenants that relate to the ratio of Net Debt to EBITDA,net_debt_ebitda,Revolving Cash Advance Facility,02408114,35,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2021,2021-08-18,interest_cover,,,"Covenants that relate to the ratio of Earnings before Interest, Taxation and Depreciation and Amortisation (""EBITDA"") to Net Finance Expense",ebitda_interest,Revolving Cash Advance Facility,02408114,35,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2022,2022-08-18,interest_cover,,,"Ratio of Earnings before Interest, Taxation and Depreciation and Amortisation (EBITDA) to Net Finance Expense",ebitda_interest,bilateral credit facilities,02554465,38,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2022,2022-08-18,leverage,,,Ratio of Net Debt to EBITDA,net_debt_ebitda,bilateral credit facilities,02554465,38,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2023,2023-08-15,interest_cover,,,"ratio of Earnings before Interest, Taxation and Depreciation and Amortisation (""EBITDA"") to Net Finance Expense",ebitda_interest,Bilateral Credit Facility,02697454,38,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2023,2023-08-15,leverage,,,ratio of Net Debt to EBITDA,net_debt_ebitda,Bilateral Credit Facility,02697454,38,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2024,2024-08-20,interest_cover,,,"ratio of Earnings Before Interest, Tax, Depreciation and Amortisation (""EBITDA"") to Net Finance Expense",ebitda_interest,borrowings,02841150,74,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page
+DRR,2024,2024-08-20,leverage,,,the ratio of Net Debt to EBITDA,net_debt_ebitda,borrowings,02841150,74,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2025,2025-08-19,,,,,,,02981794,,locate,no_disclosure
+DRR,2026,2026-08-18,interest_cover,,,"Ratio of Earnings before Interest, Taxation and Depreciation and Amortisation (EBITDA) to Net Finance Expense",ebitda_interest,bilateral credit facility and bridge facility,03126083,77,llm:anthropic/claude-sonnet-5,no_threshold
+DRR,2026,2026-08-18,leverage,,,Ratio of Net Debt to EBITDA,net_debt_ebitda,bilateral credit facility and bridge facility,03126083,77,llm:anthropic/claude-sonnet-5,no_threshold

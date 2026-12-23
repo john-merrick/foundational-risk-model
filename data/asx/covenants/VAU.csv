@@ -1,0 +1,4 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+VAU,2024,2024-10-23,other,,,Certain financial covenants under the Syndicated Facility Agreement; no specific thresholds disclosed,unspecified,Bank syndicate debt facility (Syndicated Facility Agreement),02871403,64,llm:anthropic/claude-sonnet-5,no_threshold
+VAU,2025,2025-10-15,other,,,,unspecified,Syndicated Facility Agreement,03010267,60,llm:anthropic/claude-sonnet-5,no_threshold
+VAU,2026,2026-10-27,,,,,,,03157997,,locate,no_disclosure

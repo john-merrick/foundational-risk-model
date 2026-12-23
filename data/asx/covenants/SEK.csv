@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SEK,2008,2008-09-24,,,,,,,00883390,70,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2009,2009-10-15,,,,,,,00998872,68,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2010,2010-10-15,,,,,,,01108253,70,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2011,2011-10-20,,,,,,,01230531,76,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2012,2012-10-30,,,,,,,01350001,72,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2013,2013-10-30,,,,,,,01459893,77,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2014,2014-10-28,,,,,,,01567447,91,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2015,2015-10-28,,,,,,,01677603,83,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2016,2016-10-26,,,,,,,01793866,71,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2017,2017-10-30,,,,,,,01914393,74,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2018,2018-10-29,,,,,,,02040158,91,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2019,2019-10-28,,,,,,,02164495,105,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2020,2020-09-29,other,,,,unspecified,senior syndicated debt facility,02286544,111,llm:anthropic/claude-sonnet-5,no_threshold
+SEK,2021,2021-10-18,other,,,"Subject to continuing to meet certain financial covenants, certain revolving bank loan facilities may be drawn down at any time.",unspecified,senior syndicated debt facility,02436984,124,llm:anthropic/claude-sonnet-5,no_threshold
+SEK,2022,2022-10-18,,,,,,,02583802,86,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2023,2023-10-16,,,,,,,02725959,94,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2024,2024-08-13,,,,,,,02838762,83,llm:anthropic/claude-sonnet-5,mention_only
+SEK,2025,2025-08-19,leverage,,,SEEK's loan facilities require compliance with financial covenants related to leverage and serviceability,net_debt_ebitda,bank loan facilities,02981878,89,llm:anthropic/claude-sonnet-5,no_threshold
+SEK,2025,2025-08-19,other,,,SEEK's loan facilities require compliance with financial covenants related to leverage and serviceability,unspecified,bank loan facilities,02981878,89,llm:anthropic/claude-sonnet-5,no_threshold
+SEK,2026,2026-08-12,leverage,,,,unspecified,syndicated bank facilities,03124207,110,llm:anthropic/claude-sonnet-5,no_threshold
+SEK,2026,2026-08-12,other,,,,unspecified,syndicated bank facilities,03124207,110,llm:anthropic/claude-sonnet-5,no_threshold

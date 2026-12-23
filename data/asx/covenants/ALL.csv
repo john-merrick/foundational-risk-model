@@ -1,0 +1,26 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ALL,2008,2009-03-19,,,,,,,00937944,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALL,2009,2010-03-25,other,,,The committed bank facility is secured by a negative pledge that imposes certain financial covenants.,unspecified,Syndicated Facility,01050039,106,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2010,2011-03-30,other,,,The committed bank facility is secured by a negative pledge that imposes certain financial covenants.,unspecified,Syndicated Facility,01166433,99,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2011,2012-03-30,leverage,,,Gearing ratio (gross debt/bank EBITDA),gross_debt_ebitda,Syndicated Facility,01283613,102,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2011,2012-03-30,interest_cover,,,Interest coverage ratio (bank EBITDA/interest expense),ebitda_interest,Syndicated Facility,01283613,102,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2012,2012-12-21,other,,,,unspecified,Syndicated Facility (bank loan),01369817,107,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2013,2013-12-19,other,,,The committed bank facility is secured by a negative pledge that imposes certain financial covenants.,unspecified,Syndicated Facility,01478479,105,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2014,2014-12-18,,,,,,,01586028,97,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2015,2015-12-23,other,,,The Group is subject to certain customary financial covenants measured on a six-monthly basis,unspecified,Syndicated Facilities (Term Loan B / Revolving facility),01699326,103,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2016,2016-12-22,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,gross_debt_ebitda,Term Loan B / Revolving facility (syndicated bank facility),01815660,88,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2016,2016-12-22,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,net_debt_ebitda,Term Loan B / Revolving facility (syndicated bank facility),01815660,88,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2016,2016-12-22,interest_cover,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement; interest expense includes ongoing finance fees relating to bank debt facility arrangements,ebitda_interest,Term Loan B / Revolving facility (syndicated bank facility),01815660,88,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2017,2017-12-22,,,,,,,01936943,82,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2018,2018-12-20,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,gross_debt_ebitda,Term Loan B / corporate facility,02062179,91,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2018,2018-12-20,interest_cover,,,"Bank EBITDA/interest expense, interest expense includes ongoing finance fees relating to bank debt facility arrangements",ebitda_interest,Term Loan B / corporate facility,02062179,91,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2019,2019-12-20,,,,,,,02187709,88,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2020,2020-12-18,,,,,,,02324324,83,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2021,2021-12-22,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,gross_debt_ebitda,Syndicated Facility Agreement,02470195,93,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2021,2021-12-22,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,net_debt_ebitda,Syndicated Facility Agreement,02470195,93,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2021,2021-12-22,interest_cover,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,ebitda_interest,Syndicated Facility Agreement,02470195,93,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2022,2022-12-21,,,,,,,02615226,93,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2023,2023-12-21,,,,,,,02757299,98,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2024,2024-12-18,,,,,,,02897776,95,llm:anthropic/claude-sonnet-5,mention_only
+ALL,2025,2025-12-15,leverage,,,Bank EBITDA refers to Consolidated EBITDA for the Group as defined in Aristocrat's Syndicated Facility Agreement,net_debt_ebitda,Syndicated bank facilities (Term Loan A and revolving facility),03041058,98,llm:anthropic/claude-sonnet-5,no_threshold
+ALL,2025,2025-12-15,interest_cover,,,"Bank EBITDA/interest expense, interest expense includes ongoing finance fees relating to bank debt facility arrangements, such as line fees",ebitda_interest,Syndicated bank facilities (Term Loan A and revolving facility),03041058,98,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page

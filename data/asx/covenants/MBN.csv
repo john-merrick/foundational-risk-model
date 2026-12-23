@@ -1,0 +1,8 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MBN,2008,2008-10-24,,,,,,,00894790,,locate,no_disclosure
+MBN,2009,2010-03-31,,,,,,,01051891,,locate,no_disclosure
+MBN,2010,2011-04-14,other,>=,200.0,Maintaining a tangible net worth of US$200 million,unspecified,Senior Loan agreement,01171465,85,llm:anthropic/claude-sonnet-5,ok
+MBN,2010,2011-04-14,other,>=,25.0,Maintaining a required contingency cash balance of US$25 million,unspecified,Senior Loan agreement,01171465,85,llm:anthropic/claude-sonnet-5,ok
+MBN,2011,2012-04-16,,,,,,,01287696,,llm:anthropic/claude-sonnet-5,no_disclosure
+MBN,2013,2014-05-26,,,,,,,01520444,58,llm:anthropic/claude-sonnet-5,mention_only
+MBN,2014,2015-03-27,,,,,,,01611825,,llm:anthropic/claude-sonnet-5,no_disclosure

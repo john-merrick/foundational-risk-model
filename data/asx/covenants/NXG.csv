@@ -1,0 +1,6 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+NXG,2021,2022-02-28,,,,,,,02492571,,locate,no_disclosure
+NXG,2022,2023-02-27,,,,,,,02636333,,locate,no_disclosure
+NXG,2023,2024-03-07,,,,,,,02782881,,locate,no_disclosure
+NXG,2024,2025-03-04,,,,,,,02922265,,locate,no_disclosure
+NXG,2025,2026-03-04,,,,,,,03068269,,locate,no_disclosure

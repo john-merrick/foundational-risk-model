@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SDA,2013,2014-08-12,,,,,,,01541789,,locate,no_text
+SDA,2014,2015-04-22,interest_cover,,,Pro forma EBITDA/pro forma net interest expense,ebitda_interest,major borrowing facilities,01617821,68,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2014,2015-04-22,leverage,,,Net debt/pro forma EBITDA,net_debt_ebitda,major borrowing facilities,01617821,68,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2015,2016-04-26,interest_cover,,,Pro forma EBITDA / net interest expense,ebitda_interest,major borrowing facilities,01733846,66,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2015,2016-04-26,leverage,,,Net debt / Pro forma EBITDA,net_debt_ebitda,major borrowing facilities,01733846,66,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2016,2017-03-30,interest_cover,,,Underlying EBITDA / underlying net interest expenses,ebitda_interest,syndicated debt facility,01843450,80,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2016,2017-03-30,leverage,,,Net debt / underlying EBITDA,net_debt_ebitda,syndicated debt facility,01843450,80,llm:anthropic/claude-sonnet-5,no_threshold
+SDA,2017,2018-04-20,interest_cover,>=,3.0,The ratio of pro-forma underlying EBITDA to net interest expenses is not less than 3:1,ebitda_interest,borrowing facility,01973070,68,llm:anthropic/claude-sonnet-5,ok
+SDA,2017,2018-04-20,leverage,<=,3.5,The ratio of net debt to pro forma underlying EBITDA does not exceed 3.5:1,net_debt_ebitda,borrowing facility,01973070,68,llm:anthropic/claude-sonnet-5,ok
+SDA,2018,2019-04-18,leverage,<=,4.0,"The covenants require that the ratio of net debt to pro forma underlying EBITDA, as defined in the agreement, does not exceed 4:1",net_debt_ebitda,Senior Secured Credit Facility,02097653,66,llm:anthropic/claude-sonnet-5,ok
+SDA,2019,2020-03-30,leverage,,,Single net leverage covenant which applies only when 35% or more of the Revolving Credit Facility has been drawn on by the Company,net_debt_ebitda,Revolving Credit Facility,02219631,10,llm:anthropic/claude-sonnet-5,no_threshold

@@ -1,0 +1,22 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+LLC,2008,2008-10-14,,,,,,,00890183,,locate,no_disclosure
+LLC,2009,2009-10-12,,,,,,,00997272,9,llm:anthropic/claude-sonnet-5,mention_only
+LLC,2010,2010-10-11,interest_cover,,,"Calculated as operating EBITDA plus interest income divided by interest finance costs, including capitalised finance costs",ebitda_interest,banking facilities,01106510,62,llm:anthropic/claude-sonnet-5,no_threshold
+LLC,2011,2011-10-07,,,,,,,01226295,16,llm:anthropic/claude-sonnet-5,mention_only
+LLC,2012,2012-10-15,,,,,,,01343185,150,llm:anthropic/claude-sonnet-5,mention_only
+LLC,2013,2013-09-30,,,,,,,01448607,162,llm:anthropic/claude-sonnet-5,mention_only
+LLC,2014,2014-09-30,,,,,,,01557614,137,llm:anthropic/claude-sonnet-5,mention_only
+LLC,2015,2015-09-30,,,,,,,01667381,,locate,no_disclosure
+LLC,2016,2016-08-19,,,,,,,01768770,,locate,no_disclosure
+LLC,2017,2017-08-28,,,,,,,01888641,,llm:anthropic/claude-sonnet-5,no_disclosure
+LLC,2018,2018-08-22,,,,,,,02011984,,llm:anthropic/claude-sonnet-5,no_disclosure
+LLC,2019,2019-08-19,,,,,,,02134709,,llm:anthropic/claude-sonnet-5,no_disclosure
+LLC,2020,2020-08-17,,,,,,,02267166,,llm:anthropic/claude-sonnet-5,no_disclosure
+LLC,2021,2021-08-16,,,,,,,02407038,,locate,no_disclosure
+LLC,2022,2022-08-22,,,,,,,02555717,,locate,no_disclosure
+LLC,2023,2023-08-14,,,,,,,02696969,,locate,no_disclosure
+LLC,2024,2024-08-19,,,,,,,02840682,,llm:anthropic/claude-sonnet-5,no_disclosure
+LLC,2025,2025-08-18,gearing,,,,unspecified,bank credit facilities,02981282,109,llm:anthropic/claude-sonnet-5,no_threshold
+LLC,2025,2025-08-18,interest_cover,,,,unspecified,bank credit facilities,02981282,109,llm:anthropic/claude-sonnet-5,no_threshold
+LLC,2026,2026-08-17,gearing,,,,unspecified,,03125594,128,llm:anthropic/claude-sonnet-5,no_threshold
+LLC,2026,2026-08-17,interest_cover,,,,unspecified,,03125594,128,llm:anthropic/claude-sonnet-5,no_threshold

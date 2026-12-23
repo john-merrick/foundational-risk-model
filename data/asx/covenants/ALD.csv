@@ -1,0 +1,18 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+ALD,2008,2009-03-23,other,,,"Under the loan and note agreements, the Caltex Australia Group is required to comply with certain financial covenants.",unspecified,bank loans and US notes,00938597,103,llm:anthropic/claude-sonnet-5,no_threshold
+ALD,2009,2010-03-22,,,,,,,01048850,118,llm:anthropic/claude-sonnet-5,mention_only
+ALD,2010,2011-03-18,,,,,,,01163218,112,llm:anthropic/claude-sonnet-5,mention_only
+ALD,2011,2012-03-30,,,,,,,01283831,107,llm:anthropic/claude-sonnet-5,mention_only
+ALD,2012,2013-03-28,other,,,"Under the loan and note agreements, the Caltex Australia Group is required to comply with certain financial covenants.",unspecified,"Bank loans, domestic medium term notes, subordinated notes and US notes",01395685,111,llm:anthropic/claude-sonnet-5,no_threshold
+ALD,2013,2014-03-31,,,,,,,01505170,127,llm:anthropic/claude-sonnet-5,mention_only
+ALD,2014,2015-03-27,,,,,,,01611979,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2015,2016-03-31,,,,,,,01726869,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2016,2017-03-31,,,,,,,01843643,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2017,2018-03-29,,,,,,,01966535,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2018,2019-03-28,,,,,,,02090586,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2020,2021-03-30,,,,,,,02358866,36,llm:anthropic/claude-sonnet-5,mention_only
+ALD,2021,2022-02-21,,,,,,,02488921,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2022,2023-02-20,,,,,,,02632936,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2023,2024-02-19,,,,,,,02774162,,llm:anthropic/claude-sonnet-5,no_disclosure
+ALD,2024,2025-02-24,gearing,<=,60.0,Net borrowings divided by total capital (net borrowings = interest-bearing liabilities less cash; total capital = equity plus net borrowings),net_debt_net_debt_equity,Bank loans and US Private Placement Notes,02917609,156,llm:anthropic/claude-sonnet-5,ok
+ALD,2025,2026-02-23,,,,,,,03063116,,llm:anthropic/claude-sonnet-5,no_disclosure

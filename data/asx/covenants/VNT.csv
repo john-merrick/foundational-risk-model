@@ -1,0 +1,12 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+VNT,2020,2021-11-18,,,,,,,02454387,,locate,no_text
+VNT,2021,2022-02-23,leverage,,,,unspecified,Syndicated Banking Facilities,02489945,135,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2021,2022-02-23,interest_cover,,,,unspecified,Syndicated Banking Facilities,02489945,135,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2022,2023-02-24,leverage,,,Calculated as Net Debt/bank adjusted EBITDA.,net_debt_ebitda,Syndicated Banking Facilities,02635563,62,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2022,2023-02-24,interest_cover,,,Calculated as bank adjusted EBITDA/net finance costs.,ebitda_interest,Syndicated Banking Facilities,02635563,62,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2023,2024-02-21,leverage,,,Calculated as Net Debt/bank adjusted EBITDA,net_debt_ebitda,Syndicated Banking Facilities,02775409,62,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2023,2024-02-21,interest_cover,,,Calculated as bank adjusted EBITDA/net finance costs,ebitda_interest,Syndicated Banking Facilities,02775409,62,llm:anthropic/claude-sonnet-5,no_threshold
+VNT,2024,2025-02-19,leverage,<=,3.25,Leverage ratio,unspecified,syndicated banking facilities,02915818,72,llm:anthropic/claude-sonnet-5,ok
+VNT,2024,2025-02-19,interest_cover,>=,4.0,Interest coverage ratio,unspecified,syndicated banking facilities,02915818,72,llm:anthropic/claude-sonnet-5,ok
+VNT,2025,2026-02-19,leverage,<=,3.25,,unspecified,Syndicated Facilities,03061990,61,llm:anthropic/claude-sonnet-5,ok
+VNT,2025,2026-02-19,interest_cover,>=,4.0,,unspecified,Syndicated Facilities,03061990,61,llm:anthropic/claude-sonnet-5,ok

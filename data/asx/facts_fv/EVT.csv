@@ -1,0 +1,15 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+EVT,2016,2016-06-30,2016-09-16,current,fair_value_gain,0.58,AUD,01779496,41,llm:anthropic/claude-opus-5-5,ok
+EVT,2015,2015-06-30,2016-09-16,comparative,fair_value_gain,1.319,AUD,01779496,41,llm:anthropic/claude-opus-5-5,ok
+EVT,2017,2017-06-30,2017-09-15,current,fair_value_gain,-0.25,AUD,01896449,56,llm:anthropic/claude-sonnet-5,ok
+EVT,2016,2016-06-30,2017-09-15,comparative,fair_value_gain,0.58,AUD,01896449,56,llm:anthropic/claude-sonnet-5,ok
+EVT,2018,2018-06-30,2018-09-14,current,fair_value_gain,5.75,AUD,02022430,55,llm:anthropic/claude-opus-5-5,ok
+EVT,2017,2017-06-30,2018-09-14,comparative,fair_value_gain,-0.25,AUD,02022430,55,llm:anthropic/claude-opus-5-5,ok
+EVT,2019,2019-06-30,2019-09-13,current,fair_value_gain,2.2,AUD,02146522,66,llm:anthropic/claude-sonnet-5,ok
+EVT,2018,2018-06-30,2019-09-13,comparative,fair_value_gain,5.75,AUD,02146522,66,llm:anthropic/claude-sonnet-5,ok
+EVT,2020,2020-06-30,2020-09-18,current,fair_value_gain,-1.65,AUD,02282362,72,llm:anthropic/claude-sonnet-5,ok
+EVT,2019,2019-06-30,2020-09-18,comparative,fair_value_gain,2.2,AUD,02282362,72,llm:anthropic/claude-sonnet-5,ok
+EVT,2021,2021-06-30,2021-09-17,current,fair_value_gain,6.95,AUD,02422638,74,llm:anthropic/claude-sonnet-5,ok
+EVT,2020,2020-06-30,2021-09-17,comparative,fair_value_gain,-1.65,AUD,02422638,74,llm:anthropic/claude-sonnet-5,ok
+EVT,2022,2022-06-30,2022-09-16,current,fair_value_gain,0.03,AUD,02568835,71,llm:anthropic/claude-sonnet-5,ok
+EVT,2021,2021-06-30,2022-09-16,comparative,fair_value_gain,6.95,AUD,02568835,71,llm:anthropic/claude-sonnet-5,ok

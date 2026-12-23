@@ -1,0 +1,45 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+MTS,2008,2008-07-31,,,,,,,00864908,81,llm:anthropic/claude-sonnet-5,mention_only
+MTS,2009,2009-07-30,other,,,EBITDAR divided by Total Net Interest plus Gross Rent Expense,unspecified,Syndicated senior loan facility,00972700,38,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2009,2009-07-30,leverage,,,Total Group Debt divided by EBITDA,gross_debt_ebitda,Syndicated senior loan facility,00972700,38,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2009,2009-07-30,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,Syndicated senior loan facility,00972700,38,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2010,2010-07-30,other,,,EBITDAR divided by Total Net Interest plus Gross Rent Expense,unspecified,Bank loans - syndicated loan note subscription facility,01083572,83,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2010,2010-07-30,leverage,,,Total Group Debt divided by EBITDA,gross_debt_ebitda,Bank loans - syndicated loan note subscription facility,01083572,83,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2010,2010-07-30,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,Bank loans - syndicated loan note subscription facility,01083572,83,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2011,2011-07-29,other,,,EBITDAR divided by Total Net Interest plus Net Rent Expense,ebitda_interest,Bank loans — syndicated,01202417,81,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2011,2011-07-29,leverage,,,Total Group Debt divided by EBITDA,gross_debt_ebitda,Bank loans — syndicated,01202417,81,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2011,2011-07-29,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,Bank loans — syndicated,01202417,81,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2012,2012-06-28,other,,,EBITDAR divided by Total Net Interest plus Net Rent Expense,unspecified,"syndicated bank facility, working capital facilities, USPP",01309326,65,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2012,2012-06-28,leverage,,,Total Group Debt divided by EBITDA,gross_debt_ebitda,"syndicated bank facility, working capital facilities, USPP",01309326,65,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2012,2012-06-28,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facility, working capital facilities, USPP",01309326,65,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2013,2013-07-26,other,,,EBITDAR divided by Total Net Interest plus Net Rent Expense,unspecified,"syndicated bank facility, working capital bank facilities and USPP debt",01428164,100,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2013,2013-07-26,leverage,,,Total Group Debt divided by EBITDA,gross_debt_ebitda,"syndicated bank facility, working capital bank facilities and USPP debt",01428164,100,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2013,2013-07-26,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facility, working capital bank facilities and USPP debt",01428164,100,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2014,2014-07-25,other,,,"Earnings Before Interest, Tax, Depreciation, Amortisation and Net Rent (EBITDAR) divided by Total Net Interest plus Net Rent Expense",unspecified,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01536145,103,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2014,2014-07-25,leverage,,,"Total Group Debt divided by Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA)",gross_debt_ebitda,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01536145,103,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2014,2014-07-25,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01536145,103,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2015,2015-07-27,other,,,"Underlying Earnings Before Interest, Tax, Depreciation, Amortisation and Net Rent (EBITDAR) divided by Total Net Interest plus Net Rent Expense",unspecified,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01644151,84,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2015,2015-07-27,leverage,,,"Total Group Debt divided by Underlying Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA)",gross_debt_ebitda,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01644151,84,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2015,2015-07-27,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facility, working capital bank facilities, $50.0 million bilateral facility, USPP debt",01644151,84,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2016,2016-07-25,other,,,Underlying EBITDAR divided by Total Net Interest plus Net Rent Expense,unspecified,"syndicated bank facilities, working capital facilities and USPP debt",01760015,63,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2016,2016-07-25,leverage,,,Total Group Debt divided by Underlying EBITDA,gross_debt_ebitda,"syndicated bank facilities, working capital facilities and USPP debt",01760015,63,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2016,2016-07-25,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facilities, working capital facilities and USPP debt",01760015,63,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2017,2017-07-31,other,,,Underlying EBITDAR divided by Total Net Interest plus Net Rent Expense,unspecified,"syndicated bank facilities, working capital facilities and USPP debt",01878687,37,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2017,2017-07-31,leverage,,,Total Group Debt divided by Underlying EBITDA,gross_debt_ebitda,"syndicated bank facilities, working capital facilities and USPP debt",01878687,37,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2017,2017-07-31,other,>=,,A fixed figure representing the Group share capital and reserves,unspecified,"syndicated bank facilities, working capital facilities and USPP debt",01878687,37,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2018,2018-07-25,,,,,,,02002196,,llm:anthropic/claude-sonnet-5,no_disclosure
+MTS,2019,2019-07-26,,,,,,,02126618,,locate,no_disclosure
+MTS,2020,2020-07-23,other,,,Underlying EBITDAR divided by Total Net Interest plus Net Rent Expense,ebitda_interest,syndicated bank facilities and working capital facilities,02257931,39,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2020,2020-07-23,leverage,,,Total Group Debt divided by Underlying EBITDA,gross_debt_ebitda,syndicated bank facilities and working capital facilities,02257931,39,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2021,2021-07-30,other,,,,unspecified,syndicated bank facilities and working capital facilities,02401489,93,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2021,2021-07-30,leverage,,,,unspecified,syndicated bank facilities and working capital facilities,02401489,93,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2022,2022-08-08,other,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02550749,98,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2022,2022-08-08,leverage,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02550749,98,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2023,2023-08-15,interest_cover,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02697643,99,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2023,2023-08-15,leverage,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02697643,99,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2024,2024-08-12,other,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02838398,96,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2024,2024-08-12,leverage,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02838398,96,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2025,2025-08-08,other,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02978391,86,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2025,2025-08-08,leverage,,,,unspecified,"syndicated, bilateral and working capital bank facilities",02978391,86,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2026,2026-08-07,interest_cover,,,"Covenant under syndicated, bilateral and working capital bank facilities",unspecified,"syndicated, bilateral and working capital bank facilities",03122944,104,llm:anthropic/claude-sonnet-5,no_threshold
+MTS,2026,2026-08-07,leverage,,,"Covenant under syndicated, bilateral and working capital bank facilities; margin linked to escalation matrix",unspecified,"syndicated, bilateral and working capital bank facilities",03122944,104,llm:anthropic/claude-sonnet-5,no_threshold;def_not_on_page

@@ -1,0 +1,29 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+DNL,2009,2009-11-30,,,,,,,01017229,97,llm:anthropic/claude-sonnet-5,mention_only
+DNL,2010,2010-11-26,other,,,"Debt covenants relating to the Syndicated facility (AUD1,080.0m) have been measured and are within the debt covenant targets",unspecified,"Syndicated facility (AUD1,080.0m)",01125514,94,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2011,2011-11-25,other,,,Debt covenants relating to the Bank facility (AUD900.0m) have been measured and are within the debt covenant targets for the year ended 30 September 2011.,unspecified,Bank facility (AUD900.0m),01245545,94,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2012,2012-11-23,other,,,Debt covenants relating to the Bank facility (AUD900.0m) have been measured and are within the debt covenant targets for the year ended 30 September 2012.,unspecified,Bank facility (AUD900m),01359294,97,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2013,2013-11-22,leverage,,,"Gearing ratio (Gross debt to Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA))",gross_debt_ebitda,Bank facility,01468567,101,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2013,2013-11-22,interest_cover,,,Interest cover,unspecified,Bank facility,01468567,101,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2014,2014-11-24,leverage,,,"Net Debt over EBITDA, excluding individually material items",net_debt_ebitda,Bank facility,01577202,105,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2014,2014-11-24,interest_cover,,,Average 12 month rolling EBITDA over Net Interest expense before accounting adjustments,ebitda_interest,Bank facility,01577202,105,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2015,2015-11-20,leverage,<=,,Target range equal or less than 2.5; metrics maintained in excess of any debt covenant restrictions,net_debt_ebitda,,01687161,66,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2015,2015-11-20,interest_cover,>=,,Target range equal or more than 6.0; metrics maintained in excess of any debt covenant restrictions,ebitda_interest,,01687161,66,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2016,2016-11-18,leverage,<=,,Gearing ratio (net debt/EBITDA) before individually material items; metrics maintained in excess of debt covenant restrictions,net_debt_ebitda,,01803364,72,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2016,2016-11-18,interest_cover,>=,,EBITDA interest cover before individually material items; metrics maintained in excess of debt covenant restrictions,ebitda_interest,,01803364,72,llm:anthropic/claude-sonnet-5,no_threshold
+DNL,2017,2017-11-24,,,,,,,01925556,71,llm:anthropic/claude-sonnet-5,mention_only
+DNL,2018,2018-11-23,,,,,,,02051383,72,llm:anthropic/claude-sonnet-5,mention_only
+DNL,2019,2019-11-22,,,,,,,02176114,76,llm:anthropic/claude-sonnet-5,mention_only
+DNL,2020,2020-11-19,leverage,<=,2.5,Net debt/EBITDA before individually material items; Financial metric targets are maintained inside debt covenant restrictions,net_debt_ebitda,,02310790,95,llm:anthropic/claude-sonnet-5,ok
+DNL,2020,2020-11-19,interest_cover,>=,6.0,EBITDA interest cover; Financial metric targets are maintained inside debt covenant restrictions,ebitda_interest,,02310790,95,llm:anthropic/claude-sonnet-5,ok
+DNL,2021,2021-11-25,leverage,<=,2.5,Net debt/EBITDA before individually material items; financial metric targets are maintained inside debt covenant restrictions,net_debt_ebitda,,02457290,100,llm:anthropic/claude-sonnet-5,ok
+DNL,2021,2021-11-25,interest_cover,>=,6.0,EBITDA interest cover; financial metric targets are maintained inside debt covenant restrictions,ebitda_interest,,02457290,100,llm:anthropic/claude-sonnet-5,ok
+DNL,2022,2022-11-28,leverage,<=,1.5,Net debt/EBITDA before individually material items. Net debt does not include trade working capital facilities.,net_debt_ebitda,IPL debt covenants,02604240,98,llm:anthropic/claude-sonnet-5,ok
+DNL,2022,2022-11-28,interest_cover,>=,6.0,"EBITDA interest cover, consistent with IPL debt covenants.",ebitda_interest,IPL debt covenants,02604240,98,llm:anthropic/claude-sonnet-5,ok
+DNL,2023,2023-11-13,leverage,<=,1.5,"Net debt/EBITDA (times), consistent with IPL debt covenants, net debt does not include trade working capital facilities",net_debt_ebitda,bank facilities,02738740,60,llm:anthropic/claude-sonnet-5,ok
+DNL,2023,2023-11-13,interest_cover,>=,6.0,Interest cover (times) = 12 month rolling EBITDA ex IMIs/net interest expense before accounting adjustments,ebitda_interest,bank facilities,02738740,60,llm:anthropic/claude-sonnet-5,def_not_on_page
+DNL,2024,2024-11-11,leverage,<=,1.5,"Consistent with IPL debt covenants, net debt does not include trade working capital facilities.",net_debt_ebitda,,02878926,62,llm:anthropic/claude-sonnet-5,ok
+DNL,2024,2024-11-11,interest_cover,>=,6.0,Interest Cover = 12 month rolling EBITDA ex IMIs/net interest expense before accounting adjustments.,ebitda_interest,,02878926,62,llm:anthropic/claude-sonnet-5,def_not_on_page
+DNL,2025,2025-11-17,leverage,<=,2.0,Net debt/EBITDA before individually material items; policy range equal or less than 2.0,net_debt_ebitda,,03027047,98,llm:anthropic/claude-sonnet-5,ok
+DNL,2025,2025-11-17,interest_cover,>=,6.0,Interest cover (times); policy range equal or more than 6.0,ebitda_interest,,03027047,98,llm:anthropic/claude-sonnet-5,ok
+DNL,2026,2026-11-16,,,,,,,03166004,125,llm:anthropic/claude-opus-5-5,mention_only

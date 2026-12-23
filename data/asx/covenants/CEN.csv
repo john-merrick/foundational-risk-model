@@ -1,0 +1,13 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+CEN,2015,2015-09-23,other,,,Contact complied with all borrowings covenants during the reporting period.,unspecified,Deed of Negative Pledge and Guarantee and USPP agreements,01664399,33,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2016,2016-08-15,other,,,"The Deed of Negative Pledge and Guarantee and the USPP note agreements contain various debt covenants, all of which Contact complied with during the reporting period.",unspecified,Deed of Negative Pledge and Guarantee / USPP notes,01766822,33,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2017,2017-08-14,other,,,"The Deed of Negative Pledge and Guarantee and the USPP note agreements contain various debt covenants, all of which Contact complied with during the reporting period.",unspecified,Deed of Negative Pledge and Guarantee / USPP notes,01883170,37,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2018,2018-08-13,other,,,"The Deed of Negative Pledge and Guarantee and the USPP note agreements contain various debt covenants, all of which Contact complied with during the reporting period.",unspecified,Deed of Negative Pledge and Guarantee / USPP notes,02008500,59,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2019,2019-08-12,other,,,"The Deed of Negative Pledge and Guarantee and the USPP note agreements contain various debt covenants, all of which Contact complied with during the reporting period.",unspecified,Deed of Negative Pledge and Guarantee / USPP notes,02132413,74,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2020,2020-08-10,other,,,"The Deed of Negative Pledge and Guarantee and the USPP note agreements contain various debt covenants, all of which Contact complied with during the reporting period.",unspecified,Deed of Negative Pledge and Guarantee / USPP notes,02264600,82,llm:anthropic/claude-sonnet-5,no_threshold
+CEN,2021,2021-08-16,,,,,,,02406959,90,llm:anthropic/claude-sonnet-5,mention_only
+CEN,2022,2022-08-15,,,,,,,02552878,112,llm:anthropic/claude-sonnet-5,mention_only
+CEN,2023,2023-08-14,,,,,,,02696901,98,llm:anthropic/claude-sonnet-5,mention_only
+CEN,2024,2024-08-19,,,,,,,02840555,105,llm:anthropic/claude-sonnet-5,mention_only
+CEN,2025,2025-08-18,,,,,,,02981125,,llm:anthropic/claude-sonnet-5,no_disclosure
+CEN,2026,2026-08-10,,,,,,,03123274,,llm:anthropic/claude-sonnet-5,no_disclosure

@@ -1,0 +1,18 @@
+ticker,fiscal_year,report_date,metric,comparator,threshold,definition,basis,facility,doc_ids_id,page,method,check
+SNZ,2012,2013-07-17,,,,,,,01425615,,locate,no_disclosure
+SNZ,2013,2014-03-25,,,,,,,01503587,,locate,no_disclosure
+SNZ,2014,2015-03-25,,,,,,,01611070,,locate,no_disclosure
+SNZ,2015,2016-03-24,,,,,,,01725461,,locate,no_disclosure
+SNZ,2016,2017-02-23,,,,,,,01831201,,locate,no_disclosure
+SNZ,2017,2018-02-23,gearing,,,Total Debt of the Summerset Group / Property Value of the Summerset Group,gross_debt_assets,bank and bond facilities,01954102,33,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2018,2019-02-22,gearing,,,Total Debt of the Summerset Group / Property Value of the Summerset Group,gross_debt_assets,Bank facility and retail bonds,02078368,36,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2019,2020-02-25,gearing,,,Total Debt of the Summerset Group / Property Value of the Summerset Group,gross_debt_assets,Bank facility and retail bonds,02206058,40,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2020,2021-02-23,gearing,<=,,Total debt of the Summerset Group / Property value of the Summerset Group,gross_debt_assets,Bank facility and retail bonds,02344460,42,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2021,2022-02-24,gearing,,,Total debt of the Summerset Group / Property value of the Summerset Group,gross_debt_assets,Bank facility and retail bonds,02490663,38,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2022,2023-02-24,gearing,,,Total debt of the Summerset Group / property value of the Summerset Group,gross_debt_assets,Bank facility and retail bonds,02635561,46,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2023,2024-02-26,gearing,<=,,Total debt of the Summerset Group / property value of the Summerset Group,gross_debt_assets,Bank facilities and retail bonds,02777221,186,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2023,2024-02-26,interest_cover,>=,,"ICR coverage ratio, required covenant measure",unspecified,Bank facilities and retail bonds,02777221,187,llm:anthropic/claude-sonnet-5,no_threshold
+SNZ,2024,2025-02-28,interest_cover,>=,1.75,"Ratio of Adjusted EBITDA to Interest Expense, calculated on a 12-month rolling basis",ebitda_interest,bank and bond debt facilities,02920450,93,llm:anthropic/claude-sonnet-5,ok
+SNZ,2024,2025-02-28,gearing,<=,50.0,Total loans and borrowings (gross borrowings at face value) shall not exceed 50% of total property value,gross_debt_assets,bank and bond debt facilities,02920450,93,llm:anthropic/claude-sonnet-5,ok
+SNZ,2025,2026-02-27,interest_cover,>=,1.75,"Ratio of Adjusted EBITDA to Interest Expense, calculated on a 12-month rolling basis",ebitda_interest,syndicated bank facility and retail bonds,03065975,87,llm:anthropic/claude-sonnet-5,ok
+SNZ,2025,2026-02-27,other,<=,50.0,Total loans and borrowings (gross borrowings at face value) shall not exceed 50% of total property value,gross_debt_assets,syndicated bank facility and retail bonds,03065975,87,llm:anthropic/claude-sonnet-5,ok
