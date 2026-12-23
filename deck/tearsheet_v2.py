@@ -187,7 +187,7 @@ Top-10% capture: share of onsets in each date's riskiest tenth.</p>
 <li>Neither model nor scorecard tracks the cycle: correlation of yearly mean score with the realised rate is
 {X['cycle_corr']['raw']:+.2f} (raw), {X['cycle_corr']['model']:+.2f} (calibrated), {X['cycle_corr']['scorecard']:+.2f} (scorecard).</li>
 <li>Raw scores averaged {pct(M['model_raw']['mean_predicted'], 1)} vs a realised {pct(S['base_rate'], 1)}, much closer than v1
-on its own labels (18.1% vs 12.7%): most of v1's over-prediction came from generic tests flagging infrastructure.</li>
+on its own labels (18.1% vs 12.7%), though v2 labels also have a higher base rate.</li>
 </ul></div></div>
 
 <div class="cols"><div>
