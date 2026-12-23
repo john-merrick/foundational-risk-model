@@ -177,3 +177,140 @@ def test_coverage_stops_after_insolvency_only_for_delisted_companies():
     assert gone[2016] == (0, "not_expected") and gone[2014] == (1, "missing")
     alive = _cov("2005-01-01", [2008, 2015], ["2007-01-02", "2026-12-10"], stop="2017-07-03")
     assert alive[2018] == (1, "missing")  # still listed after a DOCA: later years are expected
+
+
+# ---- half-year (interim) reports, SPEC_v2 §5 ---------------------------------------------------------------------
+from arf.asx import docs as asx_docs  # noqa: E402
+from arf.asx.docs import (classify_h1, coverage_rows_h1, h1_fiscal_year, parse_h1_end,  # noqa: E402
+                          select_ticker_h1)
+
+FIX_H1 = Path(__file__).parent / "fixtures" / "asx_h1"
+
+
+@pytest.mark.parametrize("headline,kind", [  # real ASX headlines
+    ("Half Yearly Report and Accounts", "h1_report"),
+    ("Appendix 4D and Half-Year Financial Report", "h1_report"),
+    ("Westpac 2009 Interim Financial Report", "h1_report"),
+    ("Half-year Report Incorporating Appendix 4D", "h1_report"),
+    ("BOQ_Profit Announcement_HY2010", "h1_results"),
+    ("HY16 Directors Report and Consolidated Financial Report", "h1_report"),
+    ('1H FY2019 Appendix 4D, Directors\' Report & Financial Report', "h1_report"),
+    ("Appendix 4D", "appendix_4d"),
+    ("Results Half Year 31 December 2015 and Appendix 4D", "appendix_4d"),
+    ("CBA 2010 Interim Results PA Document", "h1_results"),
+    ("Financial Results & Outlook Half Year Ended 31 December 2017", "h1_results"),
+    ("Contact Energy - 2019 Interim Results", "h1_results"),
+    ("Half Year Results Presentation", None),
+    ("ANZ 2017 Half Year Results Investor Discussion Pack", None),
+    ("Half Year Results Media Release", None),
+    ("Interim Dividend Announcement", None),
+    ("Half Year Results Announcement Date", None),
+    ("Santos reports 3 percent lift in first half profit to A271m", None),
+    ("CBA PA Half Year 311211 - Changes to comparative information", None),
+    ("ANZ response to FSI Interim Report", None),
+    ("2015 Annual Report", None),
+    ("Q2 FY17 Results Materials", None),
+])
+def test_classify_h1(headline, kind):
+    assert classify_h1(headline) == kind
+
+
+def test_h1_end_from_text():
+    sto = (FIX_H1 / "STO_H1FY2009_page0005.txt").read_text()  # 'FOR THE SIX MONTHS ENDED 30 JUNE 2009'
+    bhp = (FIX_H1 / "BHP_H1FY2010_page0021.txt").read_text()  # 'for the half-year ended 31 December 2009'
+    assert parse_h1_end([sto], date(2009, 8, 20)) == ("2009-06-30", 1)
+    assert parse_h1_end([bhp], date(2010, 2, 10)) == ("2009-12-31", 1)
+    assert parse_h1_end([bhp], date(2009, 12, 31)) == ("", 0)  # not before lodgement
+
+
+@pytest.mark.parametrize("h1_end,fy_ends,fye,fy,flags", [
+    ("2015-12-31", ["2015-06-30", "2016-06-30"], 6, 2016, []),  # June year end: half to Dec 2015 is FY2016
+    ("2015-06-30", ["2014-12-31", "2015-12-31"], 12, 2015, []),  # December year end: half to June 2015 is FY2015
+    ("2014-03-31", ["2013-09-30", "2014-09-30"], 9, 2014, []),  # bank, September year end
+    ("2016-01-03", ["2016-06-26"], 6, 2016, []),  # 52-week half ending in January
+    ("2026-12-31", [], 6, 2027, ["fy_end_not_indexed"]),
+    ("2015-09-30", ["2015-06-30", "2016-06-30"], 6, 2016, ["h1_end_mismatch_fye(06)"]),
+    ("2015-06-30", ["2015-06-30"], 6, 2015, ["h1_end_is_fy_end", "h1_end_mismatch_fye(06)"]),
+])
+def test_h1_fiscal_year(h1_end, fy_ends, fye, fy, flags):
+    assert h1_fiscal_year(date.fromisoformat(h1_end), [date.fromisoformat(d) for d in fy_ends], fye) == (fy, flags)
+
+
+def _h1cand(date_s, headline, pages, ids, code="BHP"):
+    return {"code": code, "date": date_s, "time": "", "price_sensitive": "0", "headline": headline,
+            "pages": str(pages), "ids_id": ids, "url": "", "ticker": code, "kind": classify_h1(headline),
+            "d": date.fromisoformat(date_s), "part": None}
+
+
+def test_h1_selection_rejects_candidates_without_statements():
+    # BHP H1 FY2009 (real lodgement 2009-02-04): the results document carries the statements; a same-period
+    # 'Half Yearly Report' whose text has no primary statements gives way to it
+    cands = [_h1cand("2009-02-04", "BHP Billiton Results for Half Year Ended 31 December 2008", 36, "00924549"),
+             _h1cand("2009-02-05", "Half Yearly Report", 12, "SHORT")]
+    stats = {"00924549": {"period_end": "2008-12-31", "words_per_1k": "15.0", "statements": "3"},
+             "SHORT": {"period_end": "2008-12-31", "words_per_1k": "15.0", "statements": "0"}}
+    rows, rejected = select_ticker_h1("BHP", cands, stats, [date(2008, 6, 30), date(2009, 6, 30)], 6)
+    assert [(r["fiscal_year"], r["ids_id"], r["doc_type"], r["period"]) for r in rows] == [
+        (2009, "00924549", "half_year_results", "H1")]
+    assert rejected == {2009: ["SHORT:without_statements"]} and "rejected=SHORT:without_statements" in rows[0]["flags"]
+    # before download (no text statistics) the full report is preferred and the fiscal year is provisional
+    rows, _ = select_ticker_h1("BHP", cands, {}, [], 6)
+    assert [(r["fiscal_year"], r["ids_id"]) for r in rows] == [(2009, "SHORT")]
+    assert rows[0]["flags"].startswith("fy_provisional")
+
+
+def test_h1_companion_statements_lodged_with_half_year_documents(tmp_path, monkeypatch):
+    # Suncorp 2009-02-24 (real headlines): the statements are 'Consolidated Financial Report' with no period hint;
+    # BHP 2009-09-23: single-entity full-year accounts lodged with a 'Notice of Interim Dividend' are not candidates
+    ann = tmp_path / "ann"
+    ann.mkdir()
+    (ann / "SUN.csv").write_text(
+        "code,date,time,price_sensitive,headline,pages,ids_id,url\n"
+        "SUN,2009-02-24,,0,Appendix 4D,7,a,\nSUN,2009-02-24,,0,Consolidated Financial Report,19,b,\n"
+        "SUN,2009-02-24,,0,Media Release,4,c,\nSUN,2009-02-24,,0,Half Year Results 2009,17,d,\n"
+        "SUN,2009-03-02,,0,Consolidated Financial Report,19,e,\n"
+        "SUN,2009-09-23,,0,BHP Billiton Limited Single Entity Accounts Y/E 30 June 2009,44,f,\n"
+        "SUN,2009-09-23,,0,BHP Billiton - Notice of Interim Dividend,1,g,\n")
+    monkeypatch.setattr(asx_docs, "ANN_DIR", ann)
+    got = {c["ids_id"]: c["kind"] for c in asx_docs.candidates_h1("SUN", ["SUN"])}
+    assert got == {"a": "appendix_4d", "b": "h1_report", "d": "h1_results"}
+
+
+def test_h1_coverage_expects_halves_of_expected_fiscal_years():
+    import pandas as pd
+    cov = pd.DataFrame([{"ticker": "T", "group": "nonfin", "fiscal_year": str(y), "period_end": f"{y}-06-30",
+                         "expected": e, "status": "", "detail": d} for y, e, d in
+                        [(2013, "0", "before_first_full_fy_after_listing_2013-01-01"), (2014, "1", ""), (2015, "1", ""),
+                         (2016, "1", "")]])
+    idx = pd.DataFrame([{"ticker": "T", "fiscal_year": "2014", "period_end": "2013-12-31",
+                         "doc_type": "half_year_report", "ids_id": "h14", "path": "p"},
+                        {"ticker": "T", "fiscal_year": "2017", "period_end": "2016-12-31",
+                         "doc_type": "half_year_report", "ids_id": "h17", "path": "p"}])
+    rows = coverage_rows_h1(cov, idx, {2015: "2015-06-28"}, ["2013-02-01", "2015-02-10", "2016-09-01"],
+                            {2016: ["x:without_statements"]})
+    got = {r["fiscal_year"]: (r["period_end"], r["expected"], r["status"], r["detail"]) for r in rows}
+    assert got[2013][1:3] == (0, "not_expected")
+    assert got[2014] == ("2013-12-31", 1, "found", "half_year_report:h14")
+    assert got[2015] == ("2014-12-31", 1, "missing", "no_half_year_document_headline")
+    assert got[2016] == ("2015-12-31", 1, "missing", "candidates_rejected:x:without_statements")
+    assert got[2017] == ("2016-12-31", 0, "found", "half_year_report:h17:fy_not_in_coverage")
+
+
+def test_h1_companion_without_half_year_end_is_rejected():
+    # Tuas 2020-10-30: full-year statements lodged on the day of a half-year-hinted notice (text: 'year ended')
+    c = _h1cand("2020-10-30", "Financial Statements", 40, "02302006", code="TUA") | {"kind": "h1_report",
+                                                                                    "companion": True}
+    rows, rejected = select_ticker_h1("TUA", [c], {"02302006": {"period_end": "", "words_per_1k": "14",
+                                                                "statements": "3"}}, [date(2020, 7, 31)], 7)
+    assert rows == [] and rejected == {2020: ["02302006:companion_without_half_year_end"]}
+
+
+def test_h1_low_text_documents_need_ocr_not_rejection():
+    # Steadfast (AUB) 'Half Year Accounts' 2013-02-25: 38 pages, 9,951 characters of text (scanned pages)
+    c = _h1cand("2013-02-25", "Half Year Accounts", 38, "01385230", code="AUB")
+    st = {"01385230": {"period_end": "2012-12-31", "words_per_1k": "18.6", "chars": "9951", "statements": "0"}}
+    rows, rejected = select_ticker_h1("AUB", [c], st, [date(2013, 6, 30)], 6)
+    assert [r["ids_id"] for r in rows] == ["01385230"] and "text_unreadable_needs_ocr" in rows[0]["flags"]
+    # once OCR'd, a document still without statements is rejected
+    rows, rejected = select_ticker_h1("AUB", [c], st, [date(2013, 6, 30)], 6, frozenset({"01385230"}))
+    assert rows == [] and rejected == {2013: ["01385230:without_statements"]}

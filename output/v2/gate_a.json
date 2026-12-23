@@ -1,0 +1,111 @@
+{
+ "by_class": [
+  {
+   "covenant_class": "corporate",
+   "n": 1482,
+   "v1_share": 0.1248,
+   "v2_share": 0.1626
+  },
+  {
+   "covenant_class": "financial",
+   "n": 602,
+   "v1_share": 0.0831,
+   "v2_share": 0.0831
+  },
+  {
+   "covenant_class": "infrastructure",
+   "n": 133,
+   "v1_share": 0.609,
+   "v2_share": 0.391
+  },
+  {
+   "covenant_class": "reit",
+   "n": 245,
+   "v1_share": 0.0449,
+   "v2_share": 0.0816
+  },
+  {
+   "covenant_class": "resources",
+   "n": 767,
+   "v1_share": 0.1551,
+   "v2_share": 0.1721
+  },
+  {
+   "covenant_class": "utility",
+   "n": 89,
+   "v1_share": 0.2022,
+   "v2_share": 0.1573
+  }
+ ],
+ "infra_utility": {
+  "n": 222,
+  "v1_share": 0.44594594594594594,
+  "v2_share": 0.2972972972972973,
+  "ratio": 0.6666666666666667
+ },
+ "infra_severe_cases": [],
+ "test_sources": {
+  "class_default": 0.831,
+  "company": 0.1488,
+  "generic": 0.0203
+ },
+ "test_sources_by_class": [
+  {
+   "cls": "corporate",
+   "class_default": 0.866,
+   "company": 0.134,
+   "generic": 0.0
+  },
+  {
+   "cls": "infrastructure",
+   "class_default": 0.627,
+   "company": 0.373,
+   "generic": 0.0
+  },
+  {
+   "cls": "reit",
+   "class_default": 0.446,
+   "company": 0.554,
+   "generic": 0.0
+  },
+  {
+   "cls": "resources",
+   "class_default": 0.957,
+   "company": 0.043,
+   "generic": 0.0
+  },
+  {
+   "cls": "utility",
+   "class_default": 0.0,
+   "company": 0.198,
+   "generic": 0.802
+  }
+ ],
+ "v1_model_on_labels": {
+  "v1": {
+   "n": 1728,
+   "onsets": 220,
+   "base_rate": 0.12731481481481483,
+   "auc_model": 0.6870689655172414,
+   "auc_scorecard": 0.6699813117916567,
+   "auc_leverage": 0.5599376003852153,
+   "brier_model": 0.11626928472222221,
+   "base_brier": 0.11110575274348422
+  },
+  "v2": {
+   "n": 1721,
+   "onsets": 307,
+   "base_rate": 0.17838466008134804,
+   "auc_model": 0.6392911278098494,
+   "auc_scorecard": 0.6547000907629152,
+   "auc_leverage": 0.5252233169004604,
+   "brier_model": 0.15462765601394537,
+   "base_brier": 0.14656357312900997
+  }
+ },
+ "frames": {
+  "FY": 3318,
+  "H1": 2988
+ },
+ "h1_with_ttm_revenue": 2761
+}

@@ -12,6 +12,12 @@ prior balance date; tickers run concurrently. `fiscal_year` in the facts comes f
 report (calendar year of the balance date; 52/53-week years ending in the first days of January count to the prior
 year), falling back to the index year when no balance date was read.
 
+Half-year (interim) reports (SPEC_v2 §5): run with `index_csv=data/asx/docs/index_h1.csv`,
+`facts_dir=data/asx/facts_h1`, `log_csv=data/asx/extract_log_h1.csv`. Index rows with `period=H1` use the H1 page
+locator and prompt (current half-year and comparative columns, with the comparative balance date read separately);
+facts carry `period` and the index fiscal year: current values and flow comparatives are `H1`, balance-sheet
+comparatives at the prior year end are `FY` rows of that year (see `fact_rows`).
+
 Usage (inside the eval kernel, which supplies `completion`):
     from arf.extract.run import run
     def ask(prompt, system, schema, tier):
@@ -31,6 +37,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import Callable
 
@@ -57,6 +64,8 @@ class Report:
     provisional: bool = False  # index fiscal year not yet confirmed from the document text (AsxDocs flag)
     parts: tuple[tuple[str, Path], ...] = ()
     unreadable: bool = False  # AsxDocs flag text_unreadable_needs_ocr: garbled text layer, not sent to the model
+    period: str = "FY"  # index column `period`: FY (annual report) or H1 (half-year report, SPEC_v2 §5)
+    period_end: str = ""  # index period end (H1: half-year end read from the document text at selection)
 
     def load(self) -> tuple[list[str], list[tuple[str, int]]]:
         """Page texts (virtual 1-based numbering across parts) and virtual page -> (ids_id, real page)."""
@@ -107,7 +116,8 @@ def _report(r: dict, pdir: Path, groups: dict[str, str], parts: tuple = ()) -> R
     group = groups.get(r["ticker"]) or r.get("group") or "nonfin"
     flags = r.get("flags") or ""
     return Report(r["ticker"], int(r["fiscal_year"]), r["date"], r["ids_id"], pdir, group,
-                  "fy_provisional" in flags, parts, "text_unreadable" in flags)
+                  "fy_provisional" in flags, parts, "text_unreadable" in flags, r.get("period") or "FY",
+                  r.get("period_end") or "")
 
 
 class Spend:
@@ -151,13 +161,13 @@ def retire(path: Path) -> Path:
 def call_model(rep: Report, pages: list[str], ask: Ask, tier: str, wide: bool, facts_dir: Path,
                failed: list[str] | None = None) -> dict:
     """One extraction call on the located pages; cached to disk. `failed`: check flags of the previous attempt."""
-    chosen = locate.select_pages(pages, wide=wide)
+    chosen = locate.select_pages(pages, wide=wide, h1=rep.period == "H1")
     sel = locate.flat(chosen)
     prompt = llm.build_prompt(rep.ticker, rep.fiscal_year,
-                              {p: locate.compact(pages[p - 1])[:MAX_PAGE_CHARS] for p in sel}, failed)
-    system = llm.system_prompt(rep.group)
+                              {p: locate.compact(pages[p - 1])[:MAX_PAGE_CHARS] for p in sel}, failed, rep.period)
+    system = llm.system_prompt(rep.group, rep.period)
     t0 = time.time()
-    resp = ask(prompt, system, llm.response_schema(rep.group), tier)
+    resp = ask(prompt, system, llm.response_schema(rep.group, rep.period), tier)
     secs = time.time() - t0
     model = resp.pop("_model", tier)
     chars_in, chars_out = len(prompt) + len(system), len(json.dumps(resp, separators=(",", ":")))
@@ -181,18 +191,46 @@ def fiscal_year_of(period_end: str | None) -> int | None:
     return y - 1 if (m == 1 and d <= 7) else y
 
 
-def evaluate(rep: Report, rec: dict, pages: list[str], prev: dict[str, tuple[str, dict[str, float]]]):
+Earlier = dict[str, tuple[str, dict[str, float]]]  # period end -> (currency, current-basis values)
+FLOW_FIELDS = frozenset([f for f in FIELD_NAMES if BY_NAME[f].statement in ("income", "cashflow")] + list(llm.AUX))
+
+
+def h1_reference(resp: dict, prev: Earlier, ref: Earlier | None) -> dict[str, float] | None:
+    """Earlier-reported values for a half-year report's comparatives, like with like: flows from the prior
+    half-year report (its current column), balances from the annual report for the comparative balance date
+    (`ref`, FY facts) or else the half-year report for that date."""
+    cur = (resp.get("currency") or "").upper()
+    out: dict[str, float] = {}
+    flows = prev.get(resp.get("prior_period_end") or "")
+    if flows and flows[0] == cur:
+        out |= {f: v for f, v in flows[1].items() if f in FLOW_FIELDS}
+    pbd = resp.get("prior_balance_date") or ""
+    bal = (ref or {}).get(pbd) or prev.get(pbd)
+    if bal and bal[0] == cur:
+        out |= {f: v for f, v in bal[1].items() if f not in FLOW_FIELDS}
+    return out or None
+
+
+def evaluate(rep: Report, rec: dict, pages: list[str], prev: Earlier, ref: Earlier | None = None):
     """Values and checks for one attempt. `prev`: balance date -> (currency, current values) of earlier reports
-    of the ticker, used to compare this report's comparatives with what was reported a year earlier."""
+    of the ticker, used to compare this report's comparatives with what was reported a year earlier. `ref`
+    (half-year reports): the same from the ticker's annual reports (FY facts)."""
     resp = rec["response"]
     cur = (resp.get("currency") or "").upper()
-    before = prev.get(resp.get("prior_period_end") or "")
-    prev_current = before[1] if before and before[0] == cur else None
+    if rep.period == "H1":
+        prev_current = h1_reference(resp, prev, ref)
+    else:
+        before = prev.get(resp.get("prior_period_end") or "")
+        prev_current = before[1] if before and before[0] == cur else None
     signs = {f: BY_NAME[f].sign for f in FIELD_NAMES}
     texts = {i: t for i, t in enumerate(pages, start=1)}
     values = llm.combine(llm.to_items(resp, texts), signs)
-    flags, report = checks.check_report(values, texts, rep.group, rep.fiscal_year, resp.get("period_end"),
-                                        resp.get("currency"), prev_current)
+    if rep.period == "H1":
+        flags, report = checks.check_report(values, texts, rep.group, rep.fiscal_year, resp.get("period_end"),
+                                            resp.get("currency"), prev_current, "H1", rep.period_end or None)
+    else:
+        flags, report = checks.check_report(values, texts, rep.group, rep.fiscal_year, resp.get("period_end"),
+                                            resp.get("currency"), prev_current)
     return values, flags, report
 
 
@@ -210,19 +248,38 @@ def _severity(report_flags: list[str]) -> float:
     return n
 
 
+def comparative_balance_period(period_end: str | None, balance_date: str | None, fiscal_year: int) -> tuple[str, int]:
+    """(period, fiscal_year) of a half-year report's balance-sheet comparative: the prior year end (``FY``, its
+    own fiscal year) when the date is up to ~8.5 months before the half-year end, else the half-year one year
+    earlier (``H1``). Unknown dates: the prior year end."""
+    try:
+        gap = (date.fromisoformat(period_end or "") - date.fromisoformat(balance_date or "")).days
+    except ValueError:
+        return "FY", fiscal_year - 1
+    if gap <= 260:
+        return "FY", fiscal_year_of(balance_date) or fiscal_year - 1
+    return "H1", fiscal_year - 1
+
+
 def fact_rows(rep: Report, rec: dict, values, flags, where: list[tuple[str, int]]) -> list[dict]:
+    """Fact rows (SPEC §4.2). Half-year reports add `period`: current values and flow comparatives are `H1` of the
+    index fiscal year / the prior fiscal year; balance-sheet comparatives carry their own date and period
+    (normally `FY` at the prior year end)."""
     resp = rec["response"]
     currency = (resp.get("currency") or "").upper()
+    h1 = rep.period == "H1"
     # fiscal year from the document's balance dates; the index year is the fallback (it can be provisional)
-    fy_cur = fiscal_year_of(resp.get("period_end")) or rep.fiscal_year
-    fy_pri = fiscal_year_of(resp.get("prior_period_end")) or fy_cur - 1
+    fy_cur = rep.fiscal_year if h1 else fiscal_year_of(resp.get("period_end")) or rep.fiscal_year
+    fy_pri = fy_cur - 1 if h1 else fiscal_year_of(resp.get("prior_period_end")) or fy_cur - 1
+    pbd = resp.get("prior_balance_date") or resp.get("prior_period_end")
+    bal_period, bal_fy = comparative_balance_period(resp.get("period_end"), pbd, rep.fiscal_year) if h1 else ("", 0)
     rows = []
     for (f, basis), val in values.items():
         if f not in BY_NAME:
             continue  # auxiliary check-only fields
         method = f"llm:{rec['model']}" if len(val.items) == 1 else "derived:sum_lines"
         doc, page = (where[val.page - 1] if val.page and 0 < val.page <= len(where) else (rep.ids_id, ""))
-        rows.append({
+        row = {
             "ticker": rep.ticker,
             "fiscal_year": fy_cur if basis == "current" else fy_pri,
             "period_end": resp.get("period_end") if basis == "current" else resp.get("prior_period_end"),
@@ -230,7 +287,12 @@ def fact_rows(rep: Report, rec: dict, values, flags, where: list[tuple[str, int]
             "value": "" if val.value is None else round(val.value, 6),
             "currency": currency, "doc_ids_id": doc, "page": page, "method": method,
             "check": ";".join(flags.get((f, basis), [])) or "ok",
-        })
+        }
+        if h1:
+            row["period"] = "H1"
+            if basis == "comparative" and f not in FLOW_FIELDS:
+                row |= {"fiscal_year": bal_fy, "period_end": pbd, "period": bal_period}
+        rows.append(row)
     order = {n: i for i, n in enumerate(FIELD_NAMES)}
     rows.sort(key=lambda r: (r["fiscal_year"], r["basis"] != "current", order[r["field"]]))
     return rows
@@ -245,8 +307,9 @@ def _log_row(rep: Report, rec: dict, report_flags: list[str], chosen: bool) -> d
 
 
 def process_ticker(reps: list[Report], ask: Ask | None, facts_dir: Path, spend: Spend,
-                   escalate: bool = True) -> tuple[list[dict], list[dict]]:
-    """Extract all reports of one ticker in fiscal-year order. Returns (fact rows, log rows)."""
+                   escalate: bool = True, ref: Earlier | None = None) -> tuple[list[dict], list[dict]]:
+    """Extract all reports of one ticker in fiscal-year order. Returns (fact rows, log rows). `ref`: values of the
+    ticker's annual reports by balance date (comparative checks of half-year reports)."""
     facts, logs = [], []
     prev: dict[str, tuple[str, dict[str, float]]] = {}
     for rep in sorted(reps, key=lambda r: r.fiscal_year):
@@ -263,8 +326,8 @@ def process_ticker(reps: list[Report], ask: Ask | None, facts_dir: Path, spend: 
         attempts = []
         for tier, wide in (("smol", False), ("default", True)):
             path = raw_path(facts_dir, rep, tier)
-            if rep.unreadable or not path.exists() and not any(locate.select_pages(pages, wide=True)[k]
-                                                              for k in locate.PRIMARY):
+            if rep.unreadable or not path.exists() and not any(
+                    locate.select_pages(pages, wide=True, h1=rep.period == "H1")[k] for k in locate.PRIMARY):
                 logs.append({"ticker": rep.ticker, "fiscal_year": rep.fiscal_year, "ids_id": rep.ids_id,
                              "pages_sent": "", "tier": "", "chars_in": 0, "chars_out": 0, "est_cost": 0,
                              "checks": "needs_ocr" if rep.unreadable else "no_statements", "seconds": 0,
@@ -284,7 +347,7 @@ def process_ticker(reps: list[Report], ask: Ask | None, facts_dir: Path, spend: 
                 spend.add(rec["est_cost"])
             else:
                 break
-            attempts.append((rec, *evaluate(rep, rec, pages, prev)))
+            attempts.append((rec, *evaluate(rep, rec, pages, prev, ref)))
         if not attempts:
             continue
         # fewest failing checks, then most values, then the later (stronger) attempt
@@ -301,6 +364,18 @@ def process_ticker(reps: list[Report], ask: Ask | None, facts_dir: Path, spend: 
     return facts, logs
 
 
+def load_reference(path: Path) -> Earlier:
+    """Current-basis values of a facts file by period end: (currency, {field: value})."""
+    out: Earlier = {}
+    if not path.exists():
+        return out
+    with open(path, newline="") as f:
+        for r in csv.DictReader(f):
+            if r["basis"] == "current" and r["value"] != "" and r["period_end"]:
+                out.setdefault(r["period_end"], (r["currency"], {}))[1][r["field"]] = float(r["value"])
+    return out
+
+
 def _write_csv(path: Path, columns, rows) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
@@ -314,13 +389,18 @@ def _write_csv(path: Path, columns, rows) -> None:
 def run(ask: Ask | None = None, index_csv: Path | None = None, docs_root: Path | None = None,
         facts_dir: Path | None = None, log_csv: Path | None = None, universe_csv: Path | None = None,
         workers: int = 16, max_cost: float = 1000.0, tickers: list[str] | None = None,
-        escalate: bool = True, deadline: float | None = None) -> dict:
-    """Process every indexed report with page text; returns a summary dict."""
+        escalate: bool = True, deadline: float | None = None, ref_facts_dir: Path | None = None) -> dict:
+    """Process every indexed report with page text; returns a summary dict.
+
+    Half-year indexes (column `period` = H1, e.g. `data/asx/docs/index_h1.csv`) write fact files with the extra
+    `period` column; their comparatives are checked against the annual-report facts in `ref_facts_dir`
+    (default `data/asx/facts`)."""
     index_csv = index_csv or ROOT / "data/asx/docs/index.csv"
     docs_root = docs_root or ROOT / "data/asx/docs"
     facts_dir = facts_dir or ROOT / "data/asx/facts"
     log_csv = log_csv or ROOT / "data/asx/extract_log.csv"
     universe_csv = universe_csv or ROOT / "data/universe/universe.csv"
+    ref_facts_dir = ref_facts_dir or ROOT / "data/asx/facts"
     reps = load_index(index_csv, docs_root, load_groups(universe_csv))
     if tickers:
         reps = [r for r in reps if r.ticker in set(tickers)]
@@ -339,10 +419,12 @@ def run(ask: Ask | None = None, index_csv: Path | None = None, docs_root: Path |
     lock = threading.Lock()
 
     def one(tic: str):
-        facts, logs = process_ticker(by_ticker[tic], ask, facts_dir, spend, escalate)
+        h1 = any(r.period == "H1" for r in by_ticker[tic])
+        ref = load_reference(ref_facts_dir / f"{tic}.csv") if h1 else None
+        facts, logs = process_ticker(by_ticker[tic], ask, facts_dir, spend, escalate, ref)
         with lock:
             if facts:
-                _write_csv(facts_dir / f"{tic}.csv", FACT_COLUMNS, facts)
+                _write_csv(facts_dir / f"{tic}.csv", FACT_COLUMNS + (("period",) if h1 else ()), facts)
             log_rows[tic] = logs + [r for r in log_rows.get(tic, [])
                                     if r["ids_id"] not in {x["ids_id"] for x in logs}]
             _write_csv(log_csv, LOG_COLUMNS, [r for t in sorted(log_rows) for r in log_rows[t]])

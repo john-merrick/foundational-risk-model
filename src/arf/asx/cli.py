@@ -1,6 +1,8 @@
-"""Command line: ``uv run python -m arf.asx.cli universe|announcements|select|download|pages``.
+"""Command line: ``uv run python -m arf.asx.cli universe|announcements|select|download|pages|ocr [--period h1]``.
 
-All steps are resumable: pages and PDFs are cached on disk, so reruns only fetch what is missing.
+``--period h1`` runs select/download/pages/ocr for half-year (interim) reports (``index_h1.csv``, SPEC_v2 §5)
+instead of full-year documents. All steps are resumable: pages and PDFs are cached on disk, so reruns only fetch
+what is missing.
 """
 from __future__ import annotations
 
@@ -77,22 +79,22 @@ def cmd_announcements(args, fetcher: Fetcher) -> None:
 
 def cmd_select(args, fetcher: Fetcher) -> None:
     from . import docs
-    docs.select_all()
+    docs.select_all_h1() if args.period == "h1" else docs.select_all()
 
 
 def cmd_download(args, fetcher: Fetcher) -> None:
     from . import docs
-    docs.download_all(fetcher, tickers=args.codes)
+    (docs.download_all_h1 if args.period == "h1" else docs.download_all)(fetcher, tickers=args.codes)
 
 
 def cmd_pages(args, fetcher: Fetcher) -> None:
     from . import docs
-    docs.extract_all(tickers=args.codes, workers=args.workers)
+    (docs.extract_all_h1 if args.period == "h1" else docs.extract_all)(tickers=args.codes, workers=args.workers)
 
 
 def cmd_ocr(args, fetcher: Fetcher) -> None:
     from . import docs
-    ids = docs.ocr_all(tickers=args.codes, workers=args.workers)
+    ids = (docs.ocr_all_h1 if args.period == "h1" else docs.ocr_all)(tickers=args.codes, workers=args.workers)
     log.info("OCR'd %d documents: %s", len(ids), " ".join(ids))
 
 
@@ -102,6 +104,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--codes", nargs="*", help="restrict to these codes/tickers")
     p.add_argument("--interval", type=float, default=0.5, help="seconds between ASX requests (>= 0.5)")
     p.add_argument("--workers", type=int, default=6, help="parallel pdftotext processes (pages)")
+    p.add_argument("--period", choices=["fy", "h1"], default="fy",
+                   help="document set for select/download/pages/ocr: full-year (fy) or half-year (h1) reports")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s", stream=sys.stdout)
     fetcher = Fetcher(min_interval=max(0.5, args.interval))

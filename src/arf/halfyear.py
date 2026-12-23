@@ -40,6 +40,25 @@ def _wide(facts: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     return vals, dates
 
 
+HALF_DAYS = (165, 200)  # a half-year ends ~6 months after the previous year end and before this one
+
+
+def aligned_h1(h1_end: pd.Series, fy_end: pd.Series) -> pd.Series:
+    """True where the H1 period end sits 165–200 days after FY(t−1)'s end and before FY(t)'s end (each check only
+    where that FY exists). Drops quarterlies, mislabelled fiscal years and changes of balance date (SPEC_v2 §8)."""
+    e = pd.to_datetime(h1_end)
+    co, fy = e.index.get_level_values(0), e.index.get_level_values(1)
+    end = pd.to_datetime(fy_end)
+    this = end.reindex(pd.MultiIndex.from_arrays([co, fy])).to_numpy()
+    prev = end.reindex(pd.MultiIndex.from_arrays([co, fy - 1])).to_numpy()
+    lo, hi = HALF_DAYS
+    after = (e.to_numpy() - prev) / np.timedelta64(1, "D")
+    before = (this - e.to_numpy()) / np.timedelta64(1, "D")
+    ok_after = np.isnan(after) | ((after >= lo) & (after <= hi))
+    ok_before = np.isnan(before) | ((before >= lo) & (before <= hi))
+    return pd.Series(ok_after & ok_before, index=e.index)
+
+
 def build_frames_v2(fy_facts: pd.DataFrame, h1_facts: pd.DataFrame, groups: pd.Series, classes: pd.Series,
                     events: pd.DataFrame | None = None, country: str = "AU") -> pd.DataFrame:
     if "period" in h1_facts:
@@ -51,6 +70,8 @@ def build_frames_v2(fy_facts: pd.DataFrame, h1_facts: pd.DataFrame, groups: pd.S
     h1 = h1.reindex(columns=fields + ["period_end"])
     fy_d = fy_d.reindex(columns=fields)
     h1_d = h1_d.reindex(columns=fields)
+    keep = aligned_h1(h1["period_end"], fy["period_end"])
+    h1, h1_d = h1[keep], h1_d[keep]
 
     rows = []
     # FY frames

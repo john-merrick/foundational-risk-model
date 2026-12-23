@@ -102,3 +102,13 @@ def test_ratio_excluded_company_has_events_only():
                              ebitda_interest=-0.02)])
     flags = E.rule_flags(f, E.load_covenants().iloc[0:0], empty)
     assert not flags.any(axis=1).iloc[0]
+
+
+def test_misaligned_half_year_dropped():
+    fy = pd.Series(pd.to_datetime(["2015-06-30", "2016-06-30"]),
+                   index=pd.MultiIndex.from_tuples([("A", 2015), ("A", 2016)]))
+    h1 = pd.Series(pd.to_datetime(["2015-12-31", "2016-03-31"]),
+                   index=pd.MultiIndex.from_tuples([("A", 2016), ("B", 2016)]))
+    h1b = pd.Series(pd.to_datetime(["2016-03-31"]), index=pd.MultiIndex.from_tuples([("A", 2016)]))
+    assert H.aligned_h1(h1, fy).tolist() == [True, True]  # B has no FY to check against
+    assert H.aligned_h1(h1b, fy).tolist() == [False]  # a March quarterly is not a half-year

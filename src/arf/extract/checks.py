@@ -14,10 +14,16 @@ Row flags (attached to the field/basis they concern):
   more than 40% of compared fields differ by more than 5%.
 Report flags: `missing:<field>` for core fields absent from the current year, `period` when the balance date does
 not fall in the expected fiscal year, `currency` when the reporting currency is missing.
+
+Half-year reports (`period="H1"`, SPEC_v2 §5): the same balance-sheet, profit, subtotal and scale checks on both
+columns; comparatives are compared like with like (flows with the prior half-year report, year-end balances with
+the annual report for that date); `period` when the half-year end is not ~6 months before a year end in the
+fiscal year (or differs from the half-year end read from the document at selection).
 """
 from __future__ import annotations
 
 import re
+from datetime import date, timedelta
 
 from arf.extract.llm import Value, figures, norm_number
 
@@ -93,10 +99,15 @@ def _close(a: float, b: float, rel: float, absolute: float = 0.6) -> bool:
 
 def check_report(values: dict[tuple[str, str], Value], pages: dict[int, str], group: str, fiscal_year: int,
                  period_end: str | None, currency: str | None,
-                 prev_current: dict[str, float] | None = None) -> tuple[dict[tuple[str, str], list[str]], list[str]]:
+                 prev_current: dict[str, float] | None = None, period: str = "FY",
+                 expected_end: str | None = None) -> tuple[dict[tuple[str, str], list[str]], list[str]]:
     """Run all checks. Returns (row flags keyed by (field, basis), report-level flags).
 
-    `prev_current`: field -> current-basis value (millions) from the previous fiscal year's report, if any."""
+    `prev_current`: field -> current-basis value (millions) from the previous fiscal year's report, if any; for a
+    half-year report (`period="H1"`) the caller supplies, per field, the value reported earlier for the date of
+    this report's comparative (prior half-year report for flows, annual report for year-end balances).
+    `period="H1"`: the half-year end must lie ~6 months before a year end in `fiscal_year` and, when
+    `expected_end` (half-year end read from the document text at selection) is given, within 10 days of it."""
     flags: dict[tuple[str, str], list[str]] = {k: [] for k in values}
     report: list[str] = []
     nums_cache: dict[int, set[str]] = {}
@@ -174,6 +185,9 @@ def check_report(values: dict[tuple[str, str], Value], pages: dict[int, str], gr
             report.append(f"missing:{f}")
     if not period_end or not re.match(r"\d{4}-\d\d-\d\d$", period_end):
         report.append("period")
+    elif period == "H1":
+        if not _h1_period_ok(period_end, fiscal_year, expected_end):
+            report.append("period")
     else:
         y, m = int(period_end[:4]), int(period_end[5:7])
         if not (y == fiscal_year or (y == fiscal_year + 1 and m == 1 and int(period_end[8:10]) <= 7)):
@@ -185,6 +199,19 @@ def check_report(values: dict[tuple[str, str], Value], pages: dict[int, str], gr
         if n:
             report.append(f"{fl}:{n}")
     return flags, report
+
+
+def _h1_period_ok(period_end: str, fiscal_year: int, expected_end: str | None) -> bool:
+    try:
+        pe = date.fromisoformat(period_end)
+    except ValueError:
+        return False
+    fe = pe + timedelta(days=182)
+    if (fe.year - 1 if (fe.month == 1 and fe.day <= 7) else fe.year) != fiscal_year:
+        return False
+    if expected_end:
+        return abs((pe - date.fromisoformat(expected_end)).days) <= 10
+    return True
 
 
 # `label` is informational (pdftotext often separates labels from figures), so it does not trigger escalation.

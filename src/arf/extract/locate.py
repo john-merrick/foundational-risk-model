@@ -31,14 +31,18 @@ SECTIONS: dict[str, tuple[str, ...]] = {
                  "financing activities"),
 }
 _TITLE_PREFIX = re.compile(r"^(?:[\d.]+\s+|note\s+\d+\s+)?(?:the\s+)?(?:consolidated\s+|group\s+)?", re.I)
+# half-year reports: 'Condensed consolidated statement of ...', 'Consolidated interim income statement'
+_TITLE_PREFIX_H1 = re.compile(r"^(?:[\d.]+\s+|note\s+\d+\s+)?(?:the\s+)?(?:(?:condensed|interim|half[- ]year(?:ly)?|"
+                              r"consolidated|group)\s+)*", re.I)
 
 
-def _title_hit(text: str, kind: str, n: int = 15) -> bool:
+def _title_hit(text: str, kind: str, n: int = 15, h1: bool = False) -> bool:
     """A statement title at the start of one of the first n lines, or of two adjacent lines joined."""
     lines = [ln.strip() for ln in text.splitlines() if ln.strip() and not _WATERMARK.match(ln)][:n]
     cands = lines + [a + " " + b for a, b in zip(lines, lines[1:])]
+    prefix = _TITLE_PREFIX_H1 if h1 else _TITLE_PREFIX
     for c in cands:
-        rest = c[_TITLE_PREFIX.match(c).end():]
+        rest = c[prefix.match(c).end():]
         m = TITLES[kind].match(rest)
         if m:
             return True
@@ -96,6 +100,12 @@ _PENALTY = re.compile(r"five[- ]year|ten[- ]year|5[- ]year|10[- ]year|financial 
                       r"half[- ]year|interim|parent entity|segment|summar|directors.? report|key figures|"
                       r"highlights|operating and financial review|\bcontents\b|cross guarantee|closed group|"
                       r"held for sale|discontinued operations? (?:balance|assets)|pro[- ]forma", re.I)
+# half-year reports name the half/interim period on every statement page
+_PENALTY_H1 = re.compile(_PENALTY.pattern.replace(r"half[- ]year|interim|", ""), re.I)
+H1_LABELS: dict[str, tuple[str, ...]] = {
+    "income": ("profit for the half", "loss for the half", "net profit for the half", "profit after tax for the half",
+               "profit/(loss) for the half", "(loss)/profit for the half"),
+}
 _CONSOLIDATED = re.compile(r"consolidated|group", re.I)
 PRIMARY = ("income", "balance", "cashflow")
 NOTES = ("borrowings", "expenses", "leases", "shares")
@@ -157,22 +167,23 @@ def _label_hits(text: str, labels: tuple[str, ...]) -> int:
     return len(hits)
 
 
-def score_page(text: str) -> dict[str, float]:
-    """Score one page for every kind; higher is more likely."""
+def score_page(text: str, h1: bool = False) -> dict[str, float]:
+    """Score one page for every kind; higher is more likely. `h1`: half-year report (interim titles/labels)."""
     head = _head(text)
     low = text.lower()
     nums = len(_NUM.findall(text))
     scores: dict[str, float] = {}
-    penal = 4.0 if _PENALTY.search(head) else 0.0
+    penal = 4.0 if (_PENALTY_H1 if h1 else _PENALTY).search(head) else 0.0
     for kind in PRIMARY:
-        s = float(_label_hits(text, LABELS[kind])) + 0.5 * sum(1 for kw in SECTIONS[kind] if kw in low)
-        if _title_hit(text, kind):
+        labels = LABELS[kind] + H1_LABELS.get(kind, ()) if h1 else LABELS[kind]
+        s = float(_label_hits(text, labels)) + 0.5 * sum(1 for kw in SECTIONS[kind] if kw in low)
+        if _title_hit(text, kind, h1=h1):
             s += 6
             if _CONSOLIDATED.search(head):
                 s += 1
         if nums < 40:
             s -= 4
-        if "notes to the" in head.lower() and not _title_hit(text, kind):
+        if "notes to the" in head.lower() and not _title_hit(text, kind, h1=h1):
             s -= 2
         scores[kind] = s - penal
     for kind in NOTES:
@@ -188,7 +199,7 @@ def score_page(text: str) -> dict[str, float]:
                                                               low):
         scores["shares"] += 3
     # notes should not be primary statements
-    if any(_title_hit(text, k) for k in PRIMARY):
+    if any(_title_hit(text, k, h1=h1) for k in PRIMARY):
         for kind in NOTES:
             scores[kind] -= 3
     if "lease" not in low:
@@ -198,22 +209,23 @@ def score_page(text: str) -> dict[str, float]:
     return scores
 
 
-def rank(pages: list[str]) -> dict[str, list[tuple[float, int]]]:
+def rank(pages: list[str], h1: bool = False) -> dict[str, list[tuple[float, int]]]:
     """For each kind, (score, page) sorted best first; page numbers are 1-based."""
     table: dict[str, list[tuple[float, int]]] = {k: [] for k in PRIMARY + NOTES}
     for i, text in enumerate(pages, start=1):
         if not text.strip():
             continue
-        for k, s in score_page(text).items():
+        for k, s in score_page(text, h1).items():
             table[k].append((s, i))
     for k in table:
         table[k].sort(key=lambda t: (-t[0], t[1]))
     return table
 
 
-def select_pages(pages: list[str], wide: bool = False) -> dict[str, list[int]]:
-    """Choose pages per kind. `wide` (escalation) keeps more candidates and both neighbours of primary pages."""
-    table = rank(pages)
+def select_pages(pages: list[str], wide: bool = False, h1: bool = False) -> dict[str, list[int]]:
+    """Choose pages per kind. `wide` (escalation) keeps more candidates and both neighbours of primary pages.
+    `h1`: the document is a half-year (interim) report."""
+    table = rank(pages, h1)
     chosen: dict[str, list[int]] = {}
     for kind in PRIMARY:
         cands = table[kind]
@@ -226,12 +238,20 @@ def select_pages(pages: list[str], wide: bool = False) -> dict[str, list[int]]:
         for p in (best - 1, best + 1):
             # continuation: adjacent page scoring for this kind, without another statement's title
             if 1 <= p <= len(pages) and page_score.get(p, 0) >= 3 and \
-                    not any(_title_hit(pages[p - 1], k) for k in PRIMARY if k != kind):
+                    not any(_title_hit(pages[p - 1], k, h1=h1) for k in PRIMARY if k != kind):
                 sel.append(p)
         if wide:
             sel += [p for s, p in cands[1:3] if s >= 0.6 * best_s]
             sel += [best - 1, best + 1]
         chosen[kind] = sorted({p for p in sel if 1 <= p <= len(pages)})
+    inc, bal, cf = chosen["income"], chosen["balance"], chosen["cashflow"]
+    if h1 and inc and cf:
+        # half-year statements are printed together; a balance sheet located outside the income-to-cash-flow block
+        # (a summary table, while the statement itself has no title in the text, as in bank results packs) brings
+        # in the pages of the block
+        lo, hi = min(inc[0], cf[0]), max(inc[-1], cf[-1])
+        if hi - lo <= 6 and not any(lo <= p <= hi for p in bal):
+            chosen["balance"] = sorted(set(bal) | (set(range(lo, hi + 1)) - set(inc) - set(cf)))
     used = {p for v in chosen.values() for p in v}
     for kind in NOTES:
         cands = [(s, p) for s, p in table[kind] if s >= 5]

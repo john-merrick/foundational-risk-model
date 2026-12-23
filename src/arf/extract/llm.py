@@ -81,11 +81,44 @@ def field_lines(fields: tuple[Field, ...]) -> str:
     return "\n".join(out)
 
 
-def system_prompt(group: str) -> str:
-    return SYSTEM + field_lines(fields_for(group)) + f"\n\nSector group of this entity: {group}.\n"
+def _h1(text: str, swaps: tuple[tuple[str, str], ...]) -> str:
+    for a, b in swaps:
+        assert a in text, a
+        text = text.replace(a, b)
+    return text
 
 
-def response_schema(group: str) -> dict:
+# Half-year (interim) reports (SPEC_v2 §5): the FY prompt with the period wording and column rules replaced.
+SYSTEM_H1 = _h1(SYSTEM, (
+    ("an ASX-listed entity's annual report.", "an ASX-listed entity's half-year (interim) financial report."),
+    ("- period_end / prior_period_end: balance dates (YYYY-MM-DD) of the current and prior-year columns.\n",
+     "- period_end: end date (YYYY-MM-DD) of the current half-year: the six months ending on that date.\n"
+     "- prior_period_end: end date of the comparative column of the income statement and cash flow statement\n"
+     "  (normally the same half-year one year earlier).\n"
+     "- prior_balance_date: date of the comparative column of the balance sheet (normally the previous financial\n"
+     "  year end; some reports show the previous half-year end instead).\n"),
+    ('  b: "cur" = the financial year this report is for; "pri" = the immediately preceding year\'s comparative column\n'
+     "     (it may be labelled restated). Ignore any older columns.\n",
+     '  b: "cur" = the current half-year column: six months to period_end for income-statement and cash-flow\n'
+     '     items, at period_end for balance-sheet items and shares on issue; "pri" = the comparative column:\n'
+     "     the comparative half-year to prior_period_end for income-statement and cash-flow items, at\n"
+     "     prior_balance_date for balance-sheet items and shares on issue (when the balance sheet shows both the\n"
+     "     previous financial year end and the half-year one year earlier, use the previous financial year end).\n"
+     "     Comparatives may be labelled restated. Ignore any other columns (full-year, second-half or rolling\n"
+     "     twelve-month figures).\n"),
+    ("- npat is the total profit/(loss) for the year of", "- npat is the total profit/(loss) for the half-year of"),
+    ("Fields (name [sign] statement: definition):\n",
+     "Field definitions say 'for the year'; for this report read 'for the half-year'.\n"
+     "Fields (name [sign] statement: definition):\n"),
+))
+
+
+def system_prompt(group: str, period: str = "FY") -> str:
+    return (SYSTEM_H1 if period == "H1" else SYSTEM) + field_lines(fields_for(group)) + \
+        f"\n\nSector group of this entity: {group}.\n"
+
+
+def response_schema(group: str, period: str = "FY") -> dict:
     names = [f.name for f in fields_for(group)] + list(AUX)
     item = {
         "type": "object",
@@ -100,15 +133,15 @@ def response_schema(group: str) -> dict:
         },
         "required": ["f", "b", "v", "s", "neg", "p", "l"],
     }
+    dates = ["period_end", "prior_period_end"] + (["prior_balance_date"] if period == "H1" else [])
     return {
         "type": "object",
         "properties": {
-            "period_end": {"type": "string"},
-            "prior_period_end": {"type": "string"},
+            **{d: {"type": "string"} for d in dates},
             "currency": {"type": "string"},
             "values": {"type": "array", "items": item},
         },
-        "required": ["period_end", "prior_period_end", "currency", "values"],
+        "required": dates + ["currency", "values"],
     }
 
 
@@ -126,15 +159,29 @@ HINTS = {
 }
 
 
-def build_prompt(ticker: str, fiscal_year: int, pages: dict[int, str], failed: list[str] | None = None) -> str:
+HINTS_H1 = HINTS | {
+    "npat_pbt_tax": "profit for the half-year did not equal profit before tax - income tax (+ discontinued profit)",
+    "cmp_diff_many": "many comparative values differed from the earlier reports for the same dates (check you used "
+                     "the right columns: prior half-year for flows, prior year end for the balance sheet)",
+    "period": "the half-year end did not match the expected half-year",
+}
+
+
+def build_prompt(ticker: str, fiscal_year: int, pages: dict[int, str], failed: list[str] | None = None,
+                 period: str = "FY") -> str:
     """User prompt: document identity, optional failed-check hints (escalation), then the compacted pages."""
-    head = (f"Entity ASX code: {ticker}. This is the annual report for the financial year ending in {fiscal_year} "
-            f"(FY{fiscal_year}).\n")
+    if period == "H1":
+        head = (f"Entity ASX code: {ticker}. This is the half-year (interim) report for the first half of the "
+                f"financial year ending in {fiscal_year} (H1 FY{fiscal_year}).\n")
+    else:
+        head = (f"Entity ASX code: {ticker}. This is the annual report for the financial year ending in {fiscal_year} "
+                f"(FY{fiscal_year}).\n")
+    hints = HINTS_H1 if period == "H1" else HINTS
     if failed:
         kinds = []
         for fl in failed:
             k = fl.split(":")[0]
-            h = HINTS.get(k)
+            h = hints.get(k)
             if h and h not in kinds:
                 kinds.append(h + (f" ({fl.split(':', 1)[1]})" if ":" in fl and k in ("missing", "subtotal", "x1000")
                                   else ""))

@@ -1,0 +1,64 @@
+                        AGL Energy Limited and controlled entities
+                        Condensed consolidated Statement of Financial Position
+                        As at 31 December 2014
+
+                                                                                                            31 Dec       30 June
+                                                                                                              2014         2014
+                                                                                                  Note            $m        $m
+
+
+
+
+For personal use only
+                        Current assets
+                        Cash and cash equivalents                                                                 385       456
+                        Trade and other receivables                                                          1,633        1,902
+                        Inventories                                                                               379       191
+                        Other financial assets                                                                    214       114
+                        Other assets                                                                              387       318
+                                                                                                             2,998        2,981
+                        Assets classified as held for sale                                                        438       430
+                        Total current assets                                                                 3,436        3,411
+                        Non-current assets
+                        Trade and other receivables                                                               45         46
+                        Inventories                                                                               28         28
+                        Other financial assets                                                                    526       484
+                        Investments in associates and joint ventures                                10            115        32
+                        Exploration and evaluation assets                                                         392       372
+                        Oil and gas assets                                                                        176       170
+                        Property, plant and equipment                                                        7,287        5,694
+                        Intangible assets                                                                    3,249        3,248
+                        Deferred tax assets                                                                       656       631
+                        Other assets                                                                              13         18
+                        Total non-current assets                                                           12,487        10,723
+                        Total assets                                                                       15,923        14,134
+                        Current liabilities
+                        Trade and other payables                                                             1,309        1,417
+                        Borrowings                                                                  11            765        45
+                        Provisions                                                                                147       101
+                        Current tax liabilities                                                                   83         49
+                        Other financial liabilities                                                               415       477
+                                                                                                             2,719        2,089
+                        Liabilities directly associated with assets classified as held for sale                   77         77
+                        Total current liabilities                                                            2,796        2,166
+                        Non-current liabilities
+                        Borrowings                                                                  11       2,921        3,669
+                        Provisions                                                                                178       106
+                        Deferred tax liabilities                                                                  40         50
+                        Other financial liabilities                                                               473       280
+                        Other liabilities                                                                         547       275
+                        Total non-current liabilities                                                        4,159        4,380
+                        Total liabilities                                                                    6,955        6,546
+                        Net assets                                                                           8,968        7,588
+                        Equity
+                        Issued capital                                                              12       6,674        5,437
+                        Reserves                                                                                  (63)      (99)
+                        Retained earnings                                                                    2,353        2,249
+                        Total equity attributable to owners of AGL Energy Limited                            8,964        7,587
+                        Non-controlling interests                                                                4            1
+                        Total equity                                                                         8,968        7,588
+
+
+                        Notes to the condensed consolidated financial statements are included on pages 7 to 24.
+
+                                                                                                                                   4

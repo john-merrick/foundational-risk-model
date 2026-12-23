@@ -131,3 +131,13 @@ pages ≈ US$100, fair-value field ≈ US$25), tracked in the extraction logs.
   its toll roads and its statutory EBITDA/interest ratios are not meaningful — a logged accounting limitation.
   With the ALX exemption applied: infrastructure/utility FY stress share 29.7% vs v1 44.6% (ratio 0.67) — criterion
   5 still fails on labels.
+- 2026-12-23 (post-hoc, after seeing REIT v2 stress share 22%): the v1-generic fallback applies the metrics v1
+  applied per class — cover + leverage for non-REITs, gearing only for REITs. The first implementation gave REITs a
+  generic 4.0x net debt/EBITDA test, which v1 never had and which REIT debt (asset-backed) is not tested on; REIT
+  share fell to 8.2%.
+- 2026-12-23 (data quality, before any v2 model output): H1 frames are dropped unless the half-year end is 165–200
+  days after the previous FY end and before the current FY end (where those exist) — removes quarterlies indexed
+  as halves, mislabelled fiscal years and balance-date changes (35 of 3,023 H1 frames).
+- 2026-12-23: H1 data complete — 2,946/3,344 expected halves (88.1%); extraction US$208.51; audit 63/63 manual,
+  99/100 random. H1 EBITDA-based ratios exist for 61% of non-financial H1 frames (FY 77%) because TTM needs D&A
+  in all three reports.

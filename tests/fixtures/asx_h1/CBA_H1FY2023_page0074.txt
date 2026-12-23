@@ -1,0 +1,59 @@
+                                                                                                                                              As at 1
+                                                                                                              31 Dec 22       30 Jun 22      31 Dec 21       Dec 22 vs      Dec 22 vs
+
+
+
+
+For personal use only
+                        Balance Sheet                                                                                $M              $M             $M       Jun 22 %       Dec 21 %
+                                     2
+                        Home loans                                                                             100,580        100,003          98,402                 1              2
+                                         3
+                        Business loans                                                                         123,154        117,115         108,766                 5             13
+                        Margin loans                                                                              2,113          2,261           2,363              (7)           (11)
+                        Consumer finance                                                                          1,878          1,813           1,851                4              1
+                        Total interest earning assets                                                          227,725        221,192         211,382                 3              8
+                        Non-lending interest earning assets                                                           48             62            111            (23)            (57)
+                        Other assets                                                                              1,043          1,185             761            (12)              37
+                        Total assets                                                                           228,816        222,439         212,254                 3              8
+                                                3,4
+                        Transaction deposits                                                                    36,301          37,209         37,373               (2)            (3)
+                        Savings deposits 4                                                                      74,582          75,641         75,148               (1)            (1)
+                        Investment deposits and other                                                           49,929          36,471         34,619               37              44
+                        Total interest bearing deposits                                                        160,812        149,321         147,140                 8              9
+                        Non-interest bearing transaction deposits                                               66,383          72,403         68,114               (8)            (3)
+                        Other non-interest bearing liabilities                                                    2,101          1,611           1,174              30              79
+                        Total liabilities                                                                      229,296        223,335         216,428                 3              6
+
+
+                                                                                                                                        Half Year Ended 1
+                                                                                                                                                             Dec 22 vs      Dec 22 vs
+                        Key Financial Metrics                                                                 31 Dec 22       30 Jun 22      31 Dec 21       Jun 22 %       Dec 21 %
+
+                        Performance indicators
+                        Net interest margin (%)                                                                    3. 63          2. 98           2. 95       65 bpts         68 bpts
+                        Return on assets (%)                                                                        1. 7            1. 4           1. 4       30 bpts         30 bpts
+                        Operating expenses to total operating income (%)                                           30. 3          37. 7           37. 5     (740)bpts      (720)bpts
+                        Impairment expense annualised as a % of average GLAAs (%)                                  0. 23          0. 08           0. 03       15 bpts         20 bpts
+                        Other information
+                        Average interest earning assets ($M) 5                                                 209,267        201,306         192,816                 4              9
+                        Risk weighted assets ($M)                                                              149,523        147,326         141,974                 1              5
+                        Troublesome and impaired assets ($M) 6                                                    3,629          3,439           3,513                6              3
+                        Troublesome and impaired assets as a % of TCE (%) 6                                        2. 30          2. 28           2. 46         2 bpts       (16)bpts
+                        Number of full-time equivalent staff (FTE)                                                5,582          5,732           5,770              (3)            (3)
+
+                    1      Comparative information has been restated to conform to presentation in the current period.
+                    2      Home loans are presented gross of $14,218 million of mortgage offset balances (30 June 2022: $12,619 million; 31 December 2021: $13,845 million). These
+                           balances are required to be grossed up under accounting standards, but are netted down for the calculation of customer interest payments.
+                    3      Business loans include $331 million of Cash Management Pooling Facilities (CMPF) (30 June 2022: $266 million; 31 December 2021: $268 million). Transaction
+                           deposits include $954 million of CMPF liabilities (30 June 2022: $1,124 million; 31 December 2021: $811 million). These balances are required to be grossed up
+                           under accounting standards, but are netted down for the calculation of customer interest payments and risk weighted assets.
+                    4      Transaction and Savings deposits include $14,218 million of mortgage offset balances (30 June 2022: $12,619 million; 31 December 2021: $13,845 million).
+                    5      Average interest earning assets are presented net of mortgage offset balances, which reduce customer interest payments. Average interest earning assets are
+                           also used in the calculation of divisional net interest margin.
+                    6      Commercial troublesome and impaired assets only.
+
+
+
+
+                    46             Commonwealth Bank of Australia – Profit Announcement – For the half year ended 31 December 2022

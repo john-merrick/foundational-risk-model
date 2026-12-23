@@ -1,0 +1,70 @@
+         BHP Billiton Half-Year Financial Report
+
+
+         Consolidated Cash Flow Statement
+         for the half-year ended 31 December 2009
+
+                                                                                          Half-year ended    Half-year ended    Year ended
+                                                                                            31 December        31 December         30 June
+                                                                                                     2009               2008          2009
+                                                                                                    US$M               US$M          US$M
+         Operating activities
+
+
+
+
+For personal use only
+         Profit before taxation                                                                     8,888             6,892         11,617
+         Adjustments for:
+            Non-cash exceptional items                                                              (618)             4,225          5,460
+            Depreciation and amortisation expense                                                   2,318             1,953          3,871
+            Exploration and evaluation expense (excluding impairment)                                 295               496          1,009
+            Net (gain)/loss on sale of non-current assets                                             (95)               17            (38)
+            Impairments of property, plant and equipment, investments and intangibles                   18               87            190
+            Employee share awards expense                                                               61               89            185
+            Financial income and expenses                                                             232               332            543
+            Other                                                                                   (160)             (243)          (320)
+         Changes in assets and liabilities:
+            Trade and other receivables                                                           (1,001)              5,367         4,894
+            Inventories                                                                             (284)                 34         (116)
+            Trade and other payables                                                                (242)              (863)         (847)
+            Net other financial assets and liabilities                                              (190)              (556)         (769)
+            Provisions and other liabilities                                                        (333)              (841)         (497)
+         Cash generated from operations                                                             8,889            16,989        25,182
+         Dividends received                                                                             6                 15            30
+         Interest received                                                                             61                114           205
+         Interest paid                                                                              (205)              (261)         (519)
+         Income tax paid                                                                          (2,646)            (3,048)       (5,129)
+         Royalty related taxation paid                                                              (389)              (715)         (906)
+         Net operating cash flows                                                                   5,716            13,094        18,863
+         Investing activities
+         Purchases of property, plant and equipment                                               (4,606)            (5,345)       (9,492)
+         Exploration expenditure (including amounts expensed)                                       (439)              (620)       (1,243)
+         Purchase of intangibles                                                                     (39)                (6)         (141)
+         Purchase of financial assets                                                               (103)               (15)          (40)
+         Purchases of, or increased investment in, subsidiaries, operations and jointly
+         controlled entities, net of their cash                                                         –              (276)         (286)
+         Payment on sale of operations                                                              (160)              (126)         (126)
+         Cash outflows from investing activities                                                  (5,347)            (6,388)      (11,328)
+         Proceeds from sale of property, plant and equipment                                           50                 26           164
+         Proceeds from sale of financial assets                                                        30                 57            96
+         Proceeds or deposits received from sale or partial sale of subsidiaries,
+         operations and jointly controlled entities, net of their cash                                 37                  –            17
+         Net investing cash flows                                                                 (5,230)            (6,305)      (11,051)
+         Financing activities
+         Proceeds from ordinary shares                                                                  4                  20           29
+         Proceeds from interest bearing liabilities                                                   346                569         7,323
+         Proceeds from debt related instruments                                                        47                354           354
+         Repayment of interest bearing liabilities                                                  (733)            (2,022)       (3,748)
+         Purchase of shares by Employee Share Ownership Plan Trusts                                 (180)                (90)        (169)
+         Dividends paid                                                                           (2,282)            (2,281)       (4,563)
+         Dividends paid to minority interests                                                       (169)              (205)         (406)
+         Net financing cash flows                                                                 (2,967)            (3,655)       (1,180)
+         Net (decrease)/increase in cash and cash equivalents                                     (2,481)              3,134         6,632
+         Cash and cash equivalents, net of overdrafts, at beginning of period                     10,831               4,173         4,173
+         Effect of foreign currency exchange rate changes on cash and cash equivalents                 30              (155)            26
+         Cash and cash equivalents, net of overdrafts, at end of period                             8,380              7,152       10,831
+         The accompanying notes form part of these half-year financial statements.
+
+
+         20

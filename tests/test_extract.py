@@ -331,3 +331,87 @@ def test_fiscal_year_of_balance_date():
     assert fiscal_year_of("2017-01-01") == 2016  # 53-week year ending in the first days of January
     assert fiscal_year_of("2019-03-31") == 2019
     assert fiscal_year_of("") is None
+
+
+# ---- half-year (interim) reports, SPEC_v2 §5 ---------------------------------------------------------------------
+# Real page text: AGL H1 FY2015 balance sheet (idsId 01597948 p41), CBA H1 FY2023 results pack (02631372 p74,
+# p97-101: summary balance sheet, then income statement, comprehensive income, untitled balance sheet, equity,
+# cash flow statement).
+from pathlib import Path  # noqa: E402
+
+from arf.extract import run as extract_run  # noqa: E402
+
+FIX_H1 = Path(__file__).parent / "fixtures" / "asx_h1"
+
+
+def _h1_page(name: str) -> str:
+    return (FIX_H1 / name).read_text()
+
+
+def test_locate_h1_condensed_statement_titles():
+    agl = _h1_page("AGL_H1FY2015_page0041.txt")  # 'Condensed consolidated Statement of Financial Position'
+    assert not locate._title_hit(agl, "balance") and locate._title_hit(agl, "balance", h1=True)
+    assert locate.score_page(agl, h1=True)["balance"] > locate.score_page(agl)["balance"]
+
+
+def test_locate_h1_statement_block_brings_in_untitled_balance_sheet():
+    pages = [_h1_page(f"CBA_H1FY2023_page{p}.txt") for p in ("0074", "0097", "0098", "0099", "0100", "0101")]
+    h1 = locate.select_pages(pages, h1=True)
+    assert h1["income"] == [2] and h1["cashflow"] == [6]
+    assert 4 in h1["balance"]  # the balance sheet (no title in the text) sits between them
+    assert locate.select_pages(pages)["income"] == []  # FY mode penalises half-year pages, unchanged
+
+
+def test_h1_prompt_and_schema():
+    sys_h1 = llm.system_prompt("nonfin", "H1")
+    assert "half-year (interim) financial report" in sys_h1 and "prior_balance_date" in sys_h1
+    assert llm.system_prompt("nonfin") == llm.SYSTEM + llm.field_lines(llm.fields_for("nonfin")) + \
+        "\n\nSector group of this entity: nonfin.\n"
+    assert "prior_balance_date" in llm.response_schema("bank", "H1")["required"]
+    assert "prior_balance_date" not in llm.response_schema("bank")["properties"]
+    assert "first half of the financial year ending in 2015 (H1 FY2015)" in llm.build_prompt("AGL", 2015, {}, None, "H1")
+
+
+AGL_H1 = {1: _h1_page("AGL_H1FY2015_page0041.txt")}
+
+
+def test_h1_period_check():
+    v = values([item("total_assets", "cur", "15,923"), item("total_assets", "pri", "14,134")], AGL_H1)
+    ok = checks.check_report(v, AGL_H1, "nonfin", 2015, "2014-12-31", "AUD", period="H1")[1]
+    assert "period" not in ok
+    # a June year-end company's half to 31 December 2014 is FY2015, not FY2014
+    assert "period" in checks.check_report(v, AGL_H1, "nonfin", 2014, "2014-12-31", "AUD", period="H1")[1]
+    # half-year end read at selection disagrees with the transcribed one
+    assert "period" in checks.check_report(v, AGL_H1, "nonfin", 2015, "2014-12-31", "AUD", period="H1",
+                                           expected_end="2014-06-30")[1]
+
+
+def _h1_report(fy=2015, period_end="2014-12-31"):
+    return extract_run.Report("AGL", fy, "2015-02-25", "01597948", FIX_H1, "nonfin", period="H1",
+                              period_end=period_end)
+
+
+def test_h1_fact_rows_label_comparatives_by_their_own_period():
+    resp = {"period_end": "2014-12-31", "prior_period_end": "2013-12-31", "prior_balance_date": "2014-06-30",
+            "currency": "AUD", "values": [item("total_assets", "cur", "15,923"), item("total_assets", "pri", "14,134"),
+                                           item("npat", "cur", "180"), item("npat", "pri", "(10)")]}
+    rec = {"model": "m", "response": resp}
+    v = llm.combine(llm.to_items(resp, AGL_H1), SIGNS)
+    rows = extract_run.fact_rows(_h1_report(), rec, v, {}, [("01597948", 41)])
+    got = {(r["basis"], r["field"]): (r["fiscal_year"], r["period"], r["period_end"]) for r in rows}
+    assert got[("current", "total_assets")] == (2015, "H1", "2014-12-31")
+    assert got[("current", "npat")] == (2015, "H1", "2014-12-31")
+    assert got[("comparative", "npat")] == (2014, "H1", "2013-12-31")
+    assert got[("comparative", "total_assets")] == (2014, "FY", "2014-06-30")  # prior year end
+    assert all(r["page"] == 41 for r in rows)
+    # a balance-sheet comparative at the half-year one year earlier stays H1
+    assert extract_run.comparative_balance_period("2014-12-31", "2013-12-31", 2015) == ("H1", 2014)
+    assert extract_run.comparative_balance_period("2014-12-31", "", 2015) == ("FY", 2014)
+
+
+def test_h1_comparatives_checked_like_with_like():
+    resp = {"prior_period_end": "2013-12-31", "prior_balance_date": "2014-06-30", "currency": "AUD"}
+    prev = {"2013-12-31": ("AUD", {"npat": 211.0, "total_assets": 13900.0})}  # earlier half-year report
+    ref = {"2014-06-30": ("AUD", {"npat": 634.0, "total_assets": 14134.0})}  # annual report FY2014
+    assert extract_run.h1_reference(resp, prev, ref) == {"npat": 211.0, "total_assets": 14134.0}
+    assert extract_run.h1_reference(resp | {"currency": "NZD"}, prev, ref) is None
