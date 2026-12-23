@@ -1,0 +1,117 @@
+{
+ "n": 3522,
+ "onsets": 641,
+ "signals": {
+  "ebitda_missing": {
+   "prevalence": 0.5148,
+   "n_on": 1813,
+   "rate_on": 0.1544,
+   "rate_off": 0.2112,
+   "mean_model_on": 0.1743,
+   "mean_model_off": 0.2272,
+   "coef": -0.196,
+   "odds_ratio": 0.82,
+   "ci95": [
+    -0.528,
+    0.156
+   ],
+   "auc_model": 0.6756,
+   "auc_with_signal": 0.6758
+  },
+  "profit_no_cash": {
+   "prevalence": 0.038,
+   "n_on": 134,
+   "rate_on": 0.2015,
+   "rate_off": 0.1812,
+   "mean_model_on": 0.3093,
+   "mean_model_off": 0.1956,
+   "coef": -0.249,
+   "odds_ratio": 0.78,
+   "ci95": [
+    -1.131,
+    0.533
+   ],
+   "auc_model": 0.6756,
+   "auc_with_signal": 0.6756
+  },
+  "post_period_event": {
+   "prevalence": 0.1122,
+   "n_on": 395,
+   "rate_on": 0.2582,
+   "rate_off": 0.1724,
+   "mean_model_on": 0.2508,
+   "mean_model_off": 0.1935,
+   "coef": 0.346,
+   "odds_ratio": 1.41,
+   "ci95": [
+    0.011,
+    0.667
+   ],
+   "auc_model": 0.6756,
+   "auc_with_signal": 0.678
+  },
+  "short_term_debt": {
+   "prevalence": 0.0557,
+   "n_on": 196,
+   "rate_on": 0.2602,
+   "rate_off": 0.1774,
+   "mean_model_on": 0.2258,
+   "mean_model_off": 0.1984,
+   "coef": 0.409,
+   "odds_ratio": 1.5,
+   "ci95": [
+    -0.023,
+    0.827
+   ],
+   "auc_model": 0.6756,
+   "auc_with_signal": 0.6752
+  },
+  "growth_thin_margin": {
+   "prevalence": 0.0273,
+   "n_on": 96,
+   "rate_on": 0.25,
+   "rate_off": 0.1801,
+   "mean_model_on": 0.3596,
+   "mean_model_off": 0.1955,
+   "coef": -0.081,
+   "odds_ratio": 0.92,
+   "ci95": [
+    -0.988,
+    0.584
+   ],
+   "auc_model": 0.6756,
+   "auc_with_signal": 0.6753
+  }
+ },
+ "cases": {
+  "DSH": {
+   "ebitda_missing": true,
+   "profit_no_cash": true,
+   "post_period_event": false,
+   "short_term_debt": true,
+   "growth_thin_margin": false
+  },
+  "RCR": {
+   "ebitda_missing": true,
+   "profit_no_cash": false,
+   "post_period_event": true,
+   "short_term_debt": false,
+   "growth_thin_margin": true
+  },
+  "BBG": {
+   "ebitda_missing": true,
+   "profit_no_cash": false,
+   "post_period_event": true,
+   "short_term_debt": true,
+   "growth_thin_margin": false
+  },
+  "TEN": {
+   "ebitda_missing": true,
+   "profit_no_cash": false,
+   "post_period_event": false,
+   "short_term_debt": true,
+   "growth_thin_margin": false
+  }
+ },
+ "combined_in_sample_auc": 0.6773
+}

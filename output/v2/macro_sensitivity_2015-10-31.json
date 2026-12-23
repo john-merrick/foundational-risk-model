@@ -1,0 +1,85 @@
+{
+ "cutoff": "2015-10-31",
+ "n_at_risk": 130,
+ "regimes": {
+  "all_history": {
+   "mean_p2y": 0.2428,
+   "rules": {
+    "cov_interest_cover": 0.1083,
+    "cov_leverage": 0.0668,
+    "cov_gearing": 0.049,
+    "ebitda_nonpositive": 0.0443,
+    "loss": 0.016,
+    "equity_drop": 0.0212,
+    "ev_administration": 0.0105,
+    "ev_covenant": 0.0034,
+    "ev_going_concern": 0.0161
+   },
+   "by_class": {
+    "corporate": 0.2725,
+    "financial": 0.1991,
+    "infrastructure": 0.367,
+    "reit": 0.0568,
+    "resources": 0.2514,
+    "utility": 0.363
+   }
+  },
+  "gfc": {
+   "mean_p2y": 0.2415,
+   "rules": {
+    "cov_interest_cover": 0.1082,
+    "cov_leverage": 0.0661,
+    "cov_gearing": 0.0485,
+    "ebitda_nonpositive": 0.0442,
+    "loss": 0.016,
+    "equity_drop": 0.0209,
+    "ev_administration": 0.0104,
+    "ev_covenant": 0.0034,
+    "ev_going_concern": 0.0163
+   },
+   "by_class": {
+    "corporate": 0.2707,
+    "financial": 0.1974,
+    "infrastructure": 0.3665,
+    "reit": 0.0594,
+    "resources": 0.2495,
+    "utility": 0.3625
+   }
+  }
+ },
+ "macro_step1_au": {
+  "all_history": {
+   "audusd": 0.807,
+   "commodity_aud": 6.798,
+   "commodity_sdr": 8.487,
+   "cpi_inflation": 2.941,
+   "gdp_growth": 3.012,
+   "gov_10y": 5.152,
+   "industrial_production": NaN,
+   "policy_rate": 4.769,
+   "unemployment": 5.398
+  },
+  "gfc": {
+   "audusd": 0.863,
+   "commodity_aud": 48.987,
+   "commodity_sdr": 29.314,
+   "cpi_inflation": 4.118,
+   "gdp_growth": 2.292,
+   "gov_10y": 5.875,
+   "industrial_production": NaN,
+   "policy_rate": 6.63,
+   "unemployment": 4.297
+  }
+ },
+ "rank_corr": {
+  "all_history": {
+   "all_history": 1.0,
+   "gfc": 0.998
+  },
+  "gfc": {
+   "all_history": 0.998,
+   "gfc": 1.0
+  }
+ },
+ "top_movers_gfc_vs_benign": {}
+}

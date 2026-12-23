@@ -1,0 +1,220 @@
+{
+ "cutoff": "2024-10-31",
+ "n_at_risk": 170,
+ "regimes": {
+  "all_history": {
+   "mean_p2y": 0.178,
+   "rules": {
+    "cov_interest_cover": 0.0597,
+    "cov_leverage": 0.0543,
+    "cov_gearing": 0.0241,
+    "ebitda_nonpositive": 0.0254,
+    "loss": 0.0239,
+    "equity_drop": 0.026,
+    "ev_administration": 0.0115,
+    "ev_covenant": 0.0036,
+    "ev_going_concern": 0.0206
+   },
+   "by_class": {
+    "corporate": 0.1636,
+    "financial": 0.2456,
+    "infrastructure": 0.3557,
+    "reit": 0.0312,
+    "resources": 0.1686,
+    "utility": 0.169
+   }
+  },
+  "gfc": {
+   "mean_p2y": 0.1741,
+   "rules": {
+    "cov_interest_cover": 0.0553,
+    "cov_leverage": 0.0521,
+    "cov_gearing": 0.0228,
+    "ebitda_nonpositive": 0.0232,
+    "loss": 0.0245,
+    "equity_drop": 0.0261,
+    "ev_administration": 0.0115,
+    "ev_covenant": 0.0036,
+    "ev_going_concern": 0.0202
+   },
+   "by_class": {
+    "corporate": 0.1579,
+    "financial": 0.2486,
+    "infrastructure": 0.3617,
+    "reit": 0.0306,
+    "resources": 0.161,
+    "utility": 0.155
+   }
+  },
+  "covid": {
+   "mean_p2y": 0.1996,
+   "rules": {
+    "cov_interest_cover": 0.0723,
+    "cov_leverage": 0.06,
+    "cov_gearing": 0.0244,
+    "ebitda_nonpositive": 0.0302,
+    "loss": 0.0299,
+    "equity_drop": 0.0294,
+    "ev_administration": 0.0116,
+    "ev_covenant": 0.0036,
+    "ev_going_concern": 0.0226
+   },
+   "by_class": {
+    "corporate": 0.184,
+    "financial": 0.2841,
+    "infrastructure": 0.393,
+    "reit": 0.0312,
+    "resources": 0.1805,
+    "utility": 0.2033
+   }
+  },
+  "rate_hikes": {
+   "mean_p2y": 0.1688,
+   "rules": {
+    "cov_interest_cover": 0.0552,
+    "cov_leverage": 0.051,
+    "cov_gearing": 0.0227,
+    "ebitda_nonpositive": 0.0226,
+    "loss": 0.0208,
+    "equity_drop": 0.0257,
+    "ev_administration": 0.0114,
+    "ev_covenant": 0.0036,
+    "ev_going_concern": 0.0187
+   },
+   "by_class": {
+    "corporate": 0.1574,
+    "financial": 0.2326,
+    "infrastructure": 0.3383,
+    "reit": 0.03,
+    "resources": 0.1565,
+    "utility": 0.1553
+   }
+  },
+  "benign": {
+   "mean_p2y": 0.1718,
+   "rules": {
+    "cov_interest_cover": 0.0558,
+    "cov_leverage": 0.0508,
+    "cov_gearing": 0.0247,
+    "ebitda_nonpositive": 0.0242,
+    "loss": 0.0221,
+    "equity_drop": 0.0255,
+    "ev_administration": 0.0115,
+    "ev_covenant": 0.0036,
+    "ev_going_concern": 0.0207
+   },
+   "by_class": {
+    "corporate": 0.1595,
+    "financial": 0.2358,
+    "infrastructure": 0.328,
+    "reit": 0.0291,
+    "resources": 0.1651,
+    "utility": 0.154
+   }
+  }
+ },
+ "macro_step1_au": {
+  "all_history": {
+   "audusd": 0.769,
+   "commodity_aud": 6.479,
+   "commodity_sdr": 7.11,
+   "cpi_inflation": 2.79,
+   "gdp_growth": 2.767,
+   "gov_10y": 3.918,
+   "industrial_production": NaN,
+   "policy_rate": 3.258,
+   "unemployment": 5.422
+  },
+  "gfc": {
+   "audusd": 0.863,
+   "commodity_aud": 48.987,
+   "commodity_sdr": 29.314,
+   "cpi_inflation": 4.118,
+   "gdp_growth": 2.292,
+   "gov_10y": 5.875,
+   "industrial_production": NaN,
+   "policy_rate": 6.63,
+   "unemployment": 4.297
+  },
+  "covid": {
+   "audusd": 0.677,
+   "commodity_aud": -8.052,
+   "commodity_sdr": -10.672,
+   "cpi_inflation": 0.844,
+   "gdp_growth": -2.613,
+   "gov_10y": 1.06,
+   "industrial_production": NaN,
+   "policy_rate": 0.68,
+   "unemployment": 5.649
+  },
+  "rate_hikes": {
+   "audusd": 0.702,
+   "commodity_aud": 19.788,
+   "commodity_sdr": 17.656,
+   "cpi_inflation": 6.928,
+   "gdp_growth": 3.873,
+   "gov_10y": 2.922,
+   "industrial_production": NaN,
+   "policy_rate": 1.101,
+   "unemployment": 3.891
+  },
+  "benign": {
+   "audusd": 0.764,
+   "commodity_aud": 14.909,
+   "commodity_sdr": 16.695,
+   "cpi_inflation": 1.895,
+   "gdp_growth": 2.629,
+   "gov_10y": 2.561,
+   "industrial_production": NaN,
+   "policy_rate": 1.532,
+   "unemployment": 5.626
+  }
+ },
+ "rank_corr": {
+  "all_history": {
+   "all_history": 1.0,
+   "gfc": 0.995,
+   "covid": 0.987,
+   "rate_hikes": 0.993,
+   "benign": 0.991
+  },
+  "gfc": {
+   "all_history": 0.995,
+   "gfc": 1.0,
+   "covid": 0.983,
+   "rate_hikes": 0.991,
+   "benign": 0.991
+  },
+  "covid": {
+   "all_history": 0.987,
+   "gfc": 0.983,
+   "covid": 1.0,
+   "rate_hikes": 0.986,
+   "benign": 0.98
+  },
+  "rate_hikes": {
+   "all_history": 0.993,
+   "gfc": 0.991,
+   "covid": 0.986,
+   "rate_hikes": 1.0,
+   "benign": 0.99
+  },
+  "benign": {
+   "all_history": 0.991,
+   "gfc": 0.991,
+   "covid": 0.98,
+   "rate_hikes": 0.99,
+   "benign": 1.0
+  }
+ },
+ "top_movers_gfc_vs_benign": {
+  "AIA": 0.066,
+  "NXT": 0.058,
+  "ZIP": 0.056,
+  "SEK": 0.054,
+  "WLE": 0.046,
+  "SNZ": 0.044,
+  "NAB": 0.042,
+  "LSF": 0.036
+ }
+}
