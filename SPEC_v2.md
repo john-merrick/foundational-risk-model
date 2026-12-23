@@ -176,7 +176,7 @@ pages ≈ US$100, fair-value field ≈ US$25), tracked in the extraction logs.
 - 2026-12-24 **v2 result (pre-registered test, §6/§9): DOES NOT PASS — 1 of 5 criteria.** 24 cutoffs, 3,522
   evaluable at-risk origins, 641 onsets. (1) Brier 0.1475 vs base 0.1489 and scorecard 0.1443 — fail. (2) AUC 0.638
   vs scorecard 0.655, difference −0.018 [−0.067, +0.034] — fail. (3) interval coverage 78.2% / 93.5% — pass.
-  (4) 1 of 4 eligible severe cases in the top fifth (12 of 16 scored cases were already in stress at their last
-  origin) — fail. (5) infrastructure/utility ratio 0.67 — fail. The calibration layer's fitted slope was 0.08–0.51,
+  (4) 1 of 4 eligible severe cases in the top fifth (11 of the 15 cases scored before their event were already in
+  stress at their last origin) — fail. (5) infrastructure/utility ratio 0.67 — fail. The calibration layer's fitted slope was 0.08–0.51,
   shrinking scores toward the trailing mean and lowering pooled AUC (raw 0.676). Exploratory analyses (not
   pre-registered) are in `output/v2/backtest/exploratory.json`.
