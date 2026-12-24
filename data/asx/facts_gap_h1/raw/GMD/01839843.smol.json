@@ -1,0 +1,1 @@
+{"tier": "smol", "model": "anthropic/claude-sonnet-5", "doc_hash": "ffeec2c498e98651", "pages_sent": [9, 12, 17], "failed_hint": [], "chars_in": 10841, "chars_out": 11, "est_cost": 0.009347285714285712, "seconds": 1.5, "response": {"_1": "{}"}}

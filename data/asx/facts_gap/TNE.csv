@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+TNE,2008,2008-09-30,2010-01-11,comparative,d_and_a,2.072,AUD,01028299,66,llm:anthropic/claude-sonnet-5,ok
+TNE,2008,2008-09-30,2010-01-11,comparative,finance_costs,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented
+TNE,2008,2008-09-30,2010-01-11,comparative,impairment_expense,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented
+TNE,2008,2008-09-30,2010-01-11,comparative,ebit,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented
+TNE,2009,2009-09-30,2010-01-11,current,d_and_a,3.45,AUD,01028299,66,llm:anthropic/claude-sonnet-5,ok
+TNE,2009,2009-09-30,2010-01-11,current,finance_costs,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented
+TNE,2009,2009-09-30,2010-01-11,current,impairment_expense,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented
+TNE,2009,2009-09-30,2010-01-11,current,ebit,,AUD,01028299,,llm:anthropic/claude-sonnet-5,not_presented

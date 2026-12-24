@@ -1,0 +1,8 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ALD,2008,2008-12-31,2010-03-22,comparative,d_and_a,176.969,AUD,01048850,137,derived:sum_lines,ok
+ALD,2008,2008-12-31,2010-03-22,comparative,finance_costs,59.83,AUD,01048850,95,llm:anthropic/claude-sonnet-5,ok
+ALD,2008,2008-12-31,2010-03-22,comparative,ebit,,AUD,01048850,,llm:anthropic/claude-sonnet-5,not_presented
+ALD,2009,2009-12-31,2010-03-22,current,d_and_a,196.64,AUD,01048850,137,derived:sum_lines,ok
+ALD,2009,2009-12-31,2010-03-22,current,finance_costs,29.845,AUD,01048850,95,llm:anthropic/claude-sonnet-5,ok
+ALD,2009,2009-12-31,2010-03-22,current,impairment_expense,107.021,AUD,01048850,137,derived:sum_lines,ok
+ALD,2009,2009-12-31,2010-03-22,current,ebit,,AUD,01048850,,llm:anthropic/claude-sonnet-5,not_presented

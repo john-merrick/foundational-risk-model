@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+MTS,2007,2006-10-31,2007-12-04,comparative,d_and_a,24.62,AUD,00791284,23,derived:sum_lines,ok,H1
+MTS,2007,2006-10-31,2007-12-04,comparative,finance_costs,32.834,AUD,00791284,23,llm:anthropic/claude-opus-5-5,ok,H1
+MTS,2007,2006-10-31,2007-12-04,comparative,impairment_expense,,AUD,00791284,,llm:anthropic/claude-opus-5-5,not_presented,H1
+MTS,2007,2006-10-31,2007-12-04,comparative,ebit,,AUD,00791284,,llm:anthropic/claude-opus-5-5,not_presented,H1
+MTS,2008,2007-10-31,2007-12-04,current,d_and_a,25.082,AUD,00791284,23,derived:sum_lines,ok,H1
+MTS,2008,2007-10-31,2007-12-04,current,finance_costs,27.652,AUD,00791284,23,llm:anthropic/claude-opus-5-5,ok,H1
+MTS,2008,2007-10-31,2007-12-04,current,impairment_expense,,AUD,00791284,,llm:anthropic/claude-opus-5-5,not_presented,H1
+MTS,2008,2007-10-31,2007-12-04,current,ebit,,AUD,00791284,,llm:anthropic/claude-opus-5-5,not_presented,H1
+MTS,2008,2007-10-31,2008-12-02,comparative,d_and_a,25.1,AUD,00909918,23,derived:sum_lines,ok,H1
+MTS,2008,2007-10-31,2008-12-02,comparative,finance_costs,27.7,AUD,00909918,23,llm:anthropic/claude-sonnet-5,ok,H1
+MTS,2008,2007-10-31,2008-12-02,comparative,impairment_expense,,AUD,00909918,,llm:anthropic/claude-sonnet-5,not_presented,H1
+MTS,2008,2007-10-31,2008-12-02,comparative,ebit,,AUD,00909918,,llm:anthropic/claude-sonnet-5,not_presented,H1
+MTS,2009,2008-10-31,2008-12-02,current,d_and_a,23.2,AUD,00909918,23,derived:sum_lines,ok,H1
+MTS,2009,2008-10-31,2008-12-02,current,finance_costs,37.8,AUD,00909918,23,llm:anthropic/claude-sonnet-5,ok,H1
+MTS,2009,2008-10-31,2008-12-02,current,impairment_expense,,AUD,00909918,,llm:anthropic/claude-sonnet-5,not_presented,H1
+MTS,2009,2008-10-31,2008-12-02,current,ebit,,AUD,00909918,,llm:anthropic/claude-sonnet-5,not_presented,H1

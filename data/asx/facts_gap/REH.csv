@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+REH,2021,2021-06-30,2022-08-23,comparative,d_and_a,84.282,AUD,02556880,73,llm:anthropic/claude-sonnet-5,ok
+REH,2021,2021-06-30,2022-08-23,comparative,finance_costs,112.289,AUD,02556880,57,llm:anthropic/claude-sonnet-5,net_finance
+REH,2021,2021-06-30,2022-08-23,comparative,impairment_expense,,AUD,02556880,,llm:anthropic/claude-sonnet-5,not_presented
+REH,2021,2021-06-30,2022-08-23,comparative,ebit,492.572,AUD,02556880,57,llm:anthropic/claude-sonnet-5,ok
+REH,2022,2022-06-30,2022-08-23,current,d_and_a,83.717,AUD,02556880,73,llm:anthropic/claude-sonnet-5,ok
+REH,2022,2022-06-30,2022-08-23,current,finance_costs,68.803,AUD,02556880,57,llm:anthropic/claude-sonnet-5,net_finance
+REH,2022,2022-06-30,2022-08-23,current,impairment_expense,,AUD,02556880,,llm:anthropic/claude-sonnet-5,not_presented
+REH,2022,2022-06-30,2022-08-23,current,ebit,578.204,AUD,02556880,57,llm:anthropic/claude-sonnet-5,ok

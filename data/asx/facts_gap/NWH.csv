@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+NWH,2024,2024-06-30,2025-10-23,comparative,d_and_a,145.553,AUD,03014408,97,llm:anthropic/claude-sonnet-5,ok
+NWH,2024,2024-06-30,2025-10-23,comparative,finance_costs,21.447,AUD,03014408,77,llm:anthropic/claude-sonnet-5,ok
+NWH,2024,2024-06-30,2025-10-23,comparative,impairment_expense,,AUD,03014408,,llm:anthropic/claude-sonnet-5,not_presented
+NWH,2024,2024-06-30,2025-10-23,comparative,ebit,,AUD,03014408,,llm:anthropic/claude-sonnet-5,not_presented
+NWH,2025,2025-06-30,2025-10-23,current,d_and_a,190.59,AUD,03014408,97,llm:anthropic/claude-sonnet-5,ok
+NWH,2025,2025-06-30,2025-10-23,current,finance_costs,31.585,AUD,03014408,77,llm:anthropic/claude-sonnet-5,ok
+NWH,2025,2025-06-30,2025-10-23,current,impairment_expense,,AUD,03014408,,llm:anthropic/claude-sonnet-5,not_presented
+NWH,2025,2025-06-30,2025-10-23,current,ebit,,AUD,03014408,,llm:anthropic/claude-sonnet-5,not_presented

@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+WDS,2010,2010-06-30,2011-08-17,comparative,d_and_a,394.0,USD,01207849,13,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2010,2010-06-30,2011-08-17,comparative,finance_costs,10.0,USD,01207849,10,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2010,2010-06-30,2011-08-17,comparative,impairment_expense,95.0,USD,01207849,13,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2010,2010-06-30,2011-08-17,comparative,ebit,1220.0,USD,01207849,10,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2011,2011-06-30,2011-08-17,current,d_and_a,299.0,USD,01207849,13,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2011,2011-06-30,2011-08-17,current,finance_costs,15.0,USD,01207849,10,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2011,2011-06-30,2011-08-17,current,impairment_expense,14.0,USD,01207849,13,llm:anthropic/claude-sonnet-5,ok,H1
+WDS,2011,2011-06-30,2011-08-17,current,ebit,1234.0,USD,01207849,10,llm:anthropic/claude-sonnet-5,ok,H1

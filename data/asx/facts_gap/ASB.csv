@@ -1,0 +1,15 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ASB,2009,2009-06-30,2010-08-20,comparative,d_and_a,8.076,AUD,01089835,46,llm:anthropic/claude-opus-5-5,ok
+ASB,2009,2009-06-30,2010-08-20,comparative,finance_costs,1.984,AUD,01089835,23,llm:anthropic/claude-opus-5-5,ok
+ASB,2009,2009-06-30,2010-08-20,comparative,ebit,,AUD,01089835,,llm:anthropic/claude-opus-5-5,not_presented
+ASB,2010,2010-06-30,2010-08-20,current,d_and_a,11.966,AUD,01089835,46,llm:anthropic/claude-opus-5-5,ok
+ASB,2010,2010-06-30,2010-08-20,current,finance_costs,2.838,AUD,01089835,23,llm:anthropic/claude-opus-5-5,ok
+ASB,2010,2010-06-30,2010-08-20,current,impairment_expense,2.462,AUD,01089835,23,llm:anthropic/claude-opus-5-5,ok
+ASB,2010,2010-06-30,2010-08-20,current,ebit,,AUD,01089835,,llm:anthropic/claude-opus-5-5,not_presented
+ASB,2010,2010-06-30,2011-08-19,comparative,d_and_a,14.428,AUD,01208615,4,llm:anthropic/claude-sonnet-5,ok
+ASB,2010,2010-06-30,2011-08-19,comparative,finance_costs,2.838,AUD,01208615,14,llm:anthropic/claude-sonnet-5,ok
+ASB,2010,2010-06-30,2011-08-19,comparative,impairment_expense,2.462,AUD,01208615,14,llm:anthropic/claude-sonnet-5,ok
+ASB,2010,2010-06-30,2011-08-19,comparative,ebit,52.731,AUD,01208615,4,llm:anthropic/claude-sonnet-5,ok
+ASB,2011,2011-06-30,2011-08-19,current,d_and_a,15.466,AUD,01208615,4,llm:anthropic/claude-sonnet-5,ok
+ASB,2011,2011-06-30,2011-08-19,current,finance_costs,2.739,AUD,01208615,14,llm:anthropic/claude-sonnet-5,ok
+ASB,2011,2011-06-30,2011-08-19,current,ebit,22.102,AUD,01208615,4,llm:anthropic/claude-sonnet-5,ok

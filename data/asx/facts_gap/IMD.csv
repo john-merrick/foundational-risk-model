@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+IMD,2017,2017-06-30,2018-08-20,comparative,d_and_a,11.275,AUD,02010924,18,derived:sum_lines,ok
+IMD,2017,2017-06-30,2018-08-20,comparative,impairment_expense,,AUD,02010924,,llm:anthropic/claude-sonnet-5,not_presented
+IMD,2017,2017-06-30,2018-08-20,comparative,ebit,20.221,AUD,02010924,18,llm:anthropic/claude-sonnet-5,ok
+IMD,2018,2018-06-30,2018-08-20,current,d_and_a,13.105,AUD,02010924,18,derived:sum_lines,ok
+IMD,2018,2018-06-30,2018-08-20,current,impairment_expense,,AUD,02010924,,llm:anthropic/claude-sonnet-5,not_presented
+IMD,2018,2018-06-30,2018-08-20,current,ebit,29.279,AUD,02010924,18,llm:anthropic/claude-sonnet-5,ok

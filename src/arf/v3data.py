@@ -21,6 +21,8 @@ from .halfyear import build_frames_v2
 
 ROOT = Path(__file__).resolve().parents[2]
 IMPUTE_LOOKBACK = pd.DateOffset(years=3)
+# gap-fill flags marking known mis-reads (interest paid as finance costs; PBT or segment EBIT as EBIT): excluded
+GAP_DROP_CHECKS = ("cash_line", "ebit_label")
 
 
 def _load(root: Path, dirs: tuple[str, ...]) -> pd.DataFrame:
@@ -31,7 +33,8 @@ def _load(root: Path, dirs: tuple[str, ...]) -> pd.DataFrame:
 def merge_gap(orig: pd.DataFrame, gap: pd.DataFrame, keys: list[str]) -> pd.DataFrame:
     if gap.empty:
         return orig
-    gap = gap[gap["value"].notna()]
+    bad = gap["check"].fillna("").str.contains("|".join(GAP_DROP_CHECKS)) if "check" in gap else False
+    gap = gap[gap["value"].notna() & ~bad]
     have = orig[orig["value"].notna()].set_index(keys).index
     return pd.concat([orig, gap[~gap.set_index(keys).index.isin(have)]], ignore_index=True)
 

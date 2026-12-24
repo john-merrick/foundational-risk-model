@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+SEK,2007,2007-06-30,2008-09-24,comparative,d_and_a,3.224,AUD,00883390,73,llm:anthropic/claude-opus-5-5,ok
+SEK,2007,2007-06-30,2008-09-24,comparative,finance_costs,0.351,AUD,00883390,53,llm:anthropic/claude-opus-5-5,ok
+SEK,2007,2007-06-30,2008-09-24,comparative,impairment_expense,,AUD,00883390,,llm:anthropic/claude-opus-5-5,not_presented
+SEK,2007,2007-06-30,2008-09-24,comparative,ebit,,AUD,00883390,,llm:anthropic/claude-opus-5-5,not_presented
+SEK,2008,2008-06-30,2008-09-24,current,d_and_a,4.536,AUD,00883390,72,llm:anthropic/claude-opus-5-5,ok
+SEK,2008,2008-06-30,2008-09-24,current,finance_costs,2.342,AUD,00883390,53,llm:anthropic/claude-opus-5-5,ok
+SEK,2008,2008-06-30,2008-09-24,current,impairment_expense,,AUD,00883390,,llm:anthropic/claude-opus-5-5,not_presented
+SEK,2008,2008-06-30,2008-09-24,current,ebit,,AUD,00883390,,llm:anthropic/claude-opus-5-5,not_presented
+SEK,2015,2015-06-30,2016-10-26,comparative,d_and_a,43.2,AUD,01793866,66,llm:anthropic/claude-sonnet-5,ok
+SEK,2015,2015-06-30,2016-10-26,comparative,finance_costs,30.7,AUD,01793866,59,llm:anthropic/claude-sonnet-5,ok
+SEK,2015,2015-06-30,2016-10-26,comparative,impairment_expense,,AUD,01793866,,llm:anthropic/claude-sonnet-5,not_presented
+SEK,2015,2015-06-30,2016-10-26,comparative,ebit,,AUD,01793866,,llm:anthropic/claude-sonnet-5,not_presented
+SEK,2016,2016-06-30,2016-10-26,current,d_and_a,53.4,AUD,01793866,66,llm:anthropic/claude-sonnet-5,ok
+SEK,2016,2016-06-30,2016-10-26,current,finance_costs,41.5,AUD,01793866,59,llm:anthropic/claude-sonnet-5,ok
+SEK,2016,2016-06-30,2016-10-26,current,impairment_expense,,AUD,01793866,,llm:anthropic/claude-sonnet-5,not_presented
+SEK,2016,2016-06-30,2016-10-26,current,ebit,,AUD,01793866,,llm:anthropic/claude-sonnet-5,not_presented

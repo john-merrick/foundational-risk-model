@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ALX,2021,2021-12-31,2023-02-23,comparative,d_and_a,61.48,AUD,02634939,90,llm:anthropic/claude-opus-5-5,ok
+ALX,2021,2021-12-31,2023-02-23,comparative,impairment_expense,,AUD,02634939,,llm:anthropic/claude-opus-5-5,not_presented
+ALX,2021,2021-12-31,2023-02-23,comparative,ebit,,AUD,02634939,,llm:anthropic/claude-opus-5-5,not_presented
+ALX,2022,2022-12-31,2023-02-23,current,d_and_a,66.245,AUD,02634939,90,llm:anthropic/claude-opus-5-5,ok
+ALX,2022,2022-12-31,2023-02-23,current,impairment_expense,,AUD,02634939,,llm:anthropic/claude-opus-5-5,not_presented
+ALX,2022,2022-12-31,2023-02-23,current,ebit,,AUD,02634939,,llm:anthropic/claude-opus-5-5,not_presented

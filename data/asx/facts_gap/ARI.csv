@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ARI,2011,2011-06-30,2012-09-28,comparative,d_and_a,213.5,AUD,01338759,105,llm:anthropic/claude-sonnet-5,ok
+ARI,2011,2011-06-30,2012-09-28,comparative,finance_costs,101.1,AUD,01338759,64,llm:anthropic/claude-sonnet-5,ok
+ARI,2011,2011-06-30,2012-09-28,comparative,impairment_expense,2.2,AUD,01338759,105,llm:anthropic/claude-sonnet-5,ok
+ARI,2011,2011-06-30,2012-09-28,comparative,ebit,,AUD,01338759,,llm:anthropic/claude-sonnet-5,not_presented
+ARI,2012,2012-06-30,2012-09-28,current,d_and_a,220.8,AUD,01338759,105,llm:anthropic/claude-sonnet-5,ok
+ARI,2012,2012-06-30,2012-09-28,current,finance_costs,121.1,AUD,01338759,64,llm:anthropic/claude-sonnet-5,ok
+ARI,2012,2012-06-30,2012-09-28,current,impairment_expense,142.2,AUD,01338759,105,llm:anthropic/claude-sonnet-5,ok
+ARI,2012,2012-06-30,2012-09-28,current,ebit,,AUD,01338759,,llm:anthropic/claude-sonnet-5,not_presented
+ARI,2013,2013-06-30,2014-09-30,comparative,d_and_a,316.7,AUD,01557726,45,derived:sum_lines,ok
+ARI,2013,2013-06-30,2014-09-30,comparative,finance_costs,119.0,AUD,01557726,45,llm:anthropic/claude-sonnet-5,ok
+ARI,2013,2013-06-30,2014-09-30,comparative,impairment_expense,930.1,AUD,01557726,45,derived:sum_lines,ok
+ARI,2013,2013-06-30,2014-09-30,comparative,ebit,-715.1,AUD,01557726,19,llm:anthropic/claude-sonnet-5,ok
+ARI,2014,2014-06-30,2014-09-30,current,d_and_a,367.5,AUD,01557726,45,derived:sum_lines,ok
+ARI,2014,2014-06-30,2014-09-30,current,finance_costs,117.5,AUD,01557726,45,llm:anthropic/claude-sonnet-5,ok
+ARI,2014,2014-06-30,2014-09-30,current,impairment_expense,13.1,AUD,01557726,45,derived:sum_lines,ok
+ARI,2014,2014-06-30,2014-09-30,current,ebit,400.5,AUD,01557726,19,llm:anthropic/claude-sonnet-5,ok

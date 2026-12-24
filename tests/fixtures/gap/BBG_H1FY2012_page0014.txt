@@ -1,0 +1,63 @@
+                                                                                                  Notes to the financial statements
+                                                                                                               31 December 2011 : :
+
+                        Note 2.           Segment information (continued)
+                        Segment information provided to the CEO
+                        The segment information provided to the CEO for the reportable segments for the half-year ended 31 December is as
+                        follows:
+
+
+
+
+For personal use only
+                        Half–year                                                                                     Rest of
+                        2011                                      Australasia       Americas          Europe         the world          Total
+                                                                    $’000            $’000             $’000           $’000            $’000
+
+                        Sales to external customers                 295,908          400,794         150,474                ---        847,176
+                        Third party royalties                            ---              ---             ---            1,311           1,311
+                        Total segment revenue                       295,908          400,794         150,474             1,311         848,487
+
+                        EBITDA*                                       26,960          30,139           15,643            1,311          74,053
+
+                        Less: depreciation and amortisation                                                                            (22,058)
+                        Less: impairment charge**                                                                                      (14,986)
+                        Less: net interest expense                                                                                     (14,207)
+                        Profit before income tax                                                                                        22,802
+
+                        Segment assets                             1,949,977       1,176,530         249,581                ---      3,376,088
+                        Elimination                                                                                                   (977,758)
+                        Unallocated assets:
+                           Deferred tax                                                                                                 37,015
+                           Derivative assets                                                                                             3,127
+                        Total assets                                                                                                 2,438,472
+
+                        Acquisitions of property, plant and
+                        equipment, intangibles and other non-
+                        current segment assets                        16,440          11,966            6,921               ---         35,327
+
+                        * Included in EBITDA for the half-year ended 31 December 2011 are one-off acquisition related costs and restructuring
+                        costs of $5.1 million which are non-recurring in nature.
+
+                        ** Impairment charge
+                        As at 31 December 2011, the carrying value of assets in the South African CGU were tested for impairment based on fair
+                        value less costs to sell (FVLCTS) calculations. This resulted in an impairment charge of $15.0 million against goodwill
+                        being recognised and the carrying amount of the South African goodwill reducing to $17.1 million. The impairment arose
+                        as a result of extremely difficult trading conditions in South Africa which decreased the estimated future cash flows from
+                        South Africa. The key assumptions in the South African CGU were disclosed in the 30 June 2011 Full Financial Report
+                        and these assumptions were impacted by the trading conditions since 30 June 2011.
+
+                        The cash flow forecasts used in the discounted cash flow model were based on past experience, economic trends such
+                        as GDP growth and inflation as well as industry and market trends. The forecasts also took into account the expected
+                        impact from new product initiatives and further distribution of Group brands into the South African market. The forecasts
+                        were adopted by the Board and were for a period of 9.5 years to reflect the capturing of the benefits of the new product
+                        initiatives.
+
+                        The key assumptions used in performing the impairment test for South African CGU, were average sales growth and
+                        EBITDA margin over the forecast period of 6.5% and 16.4% respectively, terminal growth rate of 5.0% and a pre tax
+                        discount rate of 17.2%.
+
+
+
+
+                        Billabong International Limited                2011-12 Half-Year Financial Report                             Page 14

@@ -1,0 +1,16 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+NXT,2010,,2011-02-24,comparative,finance_costs,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2010,,2011-02-24,comparative,impairment_expense,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2010,,2011-02-24,comparative,ebit,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2011-02-24,current,d_and_a,0.331974,AUD,01155088,6,llm:anthropic/claude-sonnet-5,ok,H1
+NXT,2011,2010-12-31,2011-02-24,current,finance_costs,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2011-02-24,current,impairment_expense,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2011-02-24,current,ebit,,AUD,01155088,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2012-02-27,comparative,d_and_a,0.331974,AUD,01272555,7,llm:anthropic/claude-sonnet-5,ok,H1
+NXT,2011,2010-12-31,2012-02-27,comparative,finance_costs,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2012-02-27,comparative,impairment_expense,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2011,2010-12-31,2012-02-27,comparative,ebit,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2012,2011-12-31,2012-02-27,current,d_and_a,0.244403,AUD,01272555,7,llm:anthropic/claude-sonnet-5,ok,H1
+NXT,2012,2011-12-31,2012-02-27,current,finance_costs,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2012,2011-12-31,2012-02-27,current,impairment_expense,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXT,2012,2011-12-31,2012-02-27,current,ebit,,AUD,01272555,,llm:anthropic/claude-sonnet-5,not_presented,H1

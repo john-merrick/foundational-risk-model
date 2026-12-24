@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+SUL,2009,2008-12-27,2010-02-18,comparative,d_and_a,8.667,AUD,01038457,18,derived:sum_lines,ok,H1
+SUL,2009,2008-12-27,2010-02-18,comparative,finance_costs,6.393,AUD,01038457,11,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2009,2008-12-27,2010-02-18,comparative,impairment_expense,0.0,AUD,01038457,18,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2009,2008-12-27,2010-02-18,comparative,ebit,,AUD,01038457,,llm:anthropic/claude-opus-5-5,not_presented,H1
+SUL,2010,2009-12-26,2010-02-18,current,d_and_a,10.013,AUD,01038457,18,derived:sum_lines,ok,H1
+SUL,2010,2009-12-26,2010-02-18,current,finance_costs,4.831,AUD,01038457,11,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2010,2009-12-26,2010-02-18,current,impairment_expense,2.0,AUD,01038457,18,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2010,2009-12-26,2010-02-18,current,ebit,,AUD,01038457,,llm:anthropic/claude-opus-5-5,not_presented,H1
+SUL,2023,2022-12-31,2024-02-22,comparative,d_and_a,163.6,AUD,02776000,18,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2023,2022-12-31,2024-02-22,comparative,finance_costs,22.6,AUD,02776000,19,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2023,2022-12-31,2024-02-22,comparative,impairment_expense,0.2,AUD,02776000,19,llm:anthropic/claude-opus-5-5,impairment_label,H1
+SUL,2023,2022-12-31,2024-02-22,comparative,ebit,,AUD,02776000,,llm:anthropic/claude-opus-5-5,not_presented,H1
+SUL,2024,2023-12-30,2024-02-22,current,d_and_a,168.7,AUD,02776000,17,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2024,2023-12-30,2024-02-22,current,finance_costs,27.0,AUD,02776000,19,llm:anthropic/claude-opus-5-5,ok,H1
+SUL,2024,2023-12-30,2024-02-22,current,impairment_expense,0.5,AUD,02776000,19,llm:anthropic/claude-opus-5-5,impairment_label,H1
+SUL,2024,2023-12-30,2024-02-22,current,ebit,,AUD,02776000,,llm:anthropic/claude-opus-5-5,not_presented,H1

@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+SFR,2007,2007-06-30,2008-10-20,comparative,d_and_a,0.074262,AUD,00892167,31,llm:anthropic/claude-sonnet-5,ok
+SFR,2007,2007-06-30,2008-10-20,comparative,finance_costs,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2007,2007-06-30,2008-10-20,comparative,impairment_expense,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2007,2007-06-30,2008-10-20,comparative,ebit,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2008,2008-06-30,2008-10-20,current,d_and_a,0.065931,AUD,00892167,31,llm:anthropic/claude-sonnet-5,ok
+SFR,2008,2008-06-30,2008-10-20,current,finance_costs,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2008,2008-06-30,2008-10-20,current,impairment_expense,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2008,2008-06-30,2008-10-20,current,ebit,,AUD,00892167,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2009,2009-06-30,2010-10-28,comparative,d_and_a,0.112,AUD,01113985,48,llm:anthropic/claude-sonnet-5,label
+SFR,2009,2009-06-30,2010-10-28,comparative,finance_costs,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2009,2009-06-30,2010-10-28,comparative,impairment_expense,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2009,2009-06-30,2010-10-28,comparative,ebit,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2010,2010-06-30,2010-10-28,current,d_and_a,0.485,AUD,01113985,48,llm:anthropic/claude-sonnet-5,label
+SFR,2010,2010-06-30,2010-10-28,current,finance_costs,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2010,2010-06-30,2010-10-28,current,impairment_expense,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented
+SFR,2010,2010-06-30,2010-10-28,current,ebit,,AUD,01113985,,llm:anthropic/claude-sonnet-5,not_presented

@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+IFT,2015,2015-03-31,2016-05-27,comparative,d_and_a,,NZD,01744327,,llm:anthropic/claude-sonnet-5,not_presented
+IFT,2015,2015-03-31,2016-05-27,comparative,finance_costs,76.915,NZD,01744327,1,llm:anthropic/claude-sonnet-5,ok
+IFT,2015,2015-03-31,2016-05-27,comparative,impairment_expense,,NZD,01744327,,llm:anthropic/claude-sonnet-5,not_presented
+IFT,2015,2015-03-31,2016-05-27,comparative,ebit,180.143,NZD,01744327,1,llm:anthropic/claude-sonnet-5,ok
+IFT,2016,2016-03-31,2016-05-27,current,d_and_a,,NZD,01744327,,llm:anthropic/claude-sonnet-5,not_presented
+IFT,2016,2016-03-31,2016-05-27,current,finance_costs,75.22,NZD,01744327,1,llm:anthropic/claude-sonnet-5,ok
+IFT,2016,2016-03-31,2016-05-27,current,impairment_expense,,NZD,01744327,,llm:anthropic/claude-sonnet-5,not_presented
+IFT,2016,2016-03-31,2016-05-27,current,ebit,18.281,NZD,01744327,1,llm:anthropic/claude-sonnet-5,ok

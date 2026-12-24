@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+WDS,2011,2011-12-31,2013-02-20,comparative,d_and_a,664.0,USD,01383777,75,llm:anthropic/claude-sonnet-5,ok
+WDS,2011,2011-12-31,2013-02-20,comparative,finance_costs,36.0,USD,01383777,94,llm:anthropic/claude-sonnet-5,ok
+WDS,2011,2011-12-31,2013-02-20,comparative,impairment_expense,-3.0,USD,01383777,75,derived:sum_lines,impairment_label
+WDS,2011,2011-12-31,2013-02-20,comparative,ebit,2212.0,USD,01383777,72,llm:anthropic/claude-sonnet-5,ok
+WDS,2012,2012-12-31,2013-02-20,current,d_and_a,1217.0,USD,01383777,75,llm:anthropic/claude-sonnet-5,ok
+WDS,2012,2012-12-31,2013-02-20,current,finance_costs,145.0,USD,01383777,94,llm:anthropic/claude-sonnet-5,ok
+WDS,2012,2012-12-31,2013-02-20,current,impairment_expense,157.0,USD,01383777,75,derived:sum_lines,ok
+WDS,2012,2012-12-31,2013-02-20,current,ebit,3795.0,USD,01383777,72,llm:anthropic/claude-sonnet-5,ok
+WDS,2018,2018-12-31,2020-02-13,comparative,d_and_a,1497.0,USD,02201871,82,llm:anthropic/claude-sonnet-5,ok
+WDS,2018,2018-12-31,2020-02-13,comparative,finance_costs,216.0,USD,02201871,79,llm:anthropic/claude-sonnet-5,ok
+WDS,2018,2018-12-31,2020-02-13,comparative,impairment_expense,39.0,USD,02201871,82,llm:anthropic/claude-sonnet-5,ok
+WDS,2018,2018-12-31,2020-02-13,comparative,ebit,2278.0,USD,02201871,79,llm:anthropic/claude-sonnet-5,ok
+WDS,2019,2019-12-31,2020-02-13,current,d_and_a,1703.0,USD,02201871,82,derived:sum_lines,ok
+WDS,2019,2019-12-31,2020-02-13,current,finance_costs,320.0,USD,02201871,79,llm:anthropic/claude-sonnet-5,ok
+WDS,2019,2019-12-31,2020-02-13,current,impairment_expense,737.0,USD,02201871,82,llm:anthropic/claude-sonnet-5,ok
+WDS,2019,2019-12-31,2020-02-13,current,ebit,1091.0,USD,02201871,79,llm:anthropic/claude-sonnet-5,ok

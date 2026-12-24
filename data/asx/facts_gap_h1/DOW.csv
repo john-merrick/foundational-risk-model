@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+DOW,2025,2024-12-31,2026-02-19,comparative,d_and_a,163.5,AUD,03062048,22,derived:sum_lines,ok,H1
+DOW,2025,2024-12-31,2026-02-19,comparative,finance_costs,47.4,AUD,03062048,22,derived:sum_lines,ok,H1
+DOW,2025,2024-12-31,2026-02-19,comparative,impairment_expense,4.9,AUD,03062048,22,llm:anthropic/claude-sonnet-5,ok,H1
+DOW,2025,2024-12-31,2026-02-19,comparative,ebit,133.4,AUD,03062048,22,llm:anthropic/claude-sonnet-5,ok,H1
+DOW,2026,2025-12-31,2026-02-19,current,d_and_a,141.8,AUD,03062048,22,derived:sum_lines,ok,H1
+DOW,2026,2025-12-31,2026-02-19,current,finance_costs,41.0,AUD,03062048,22,derived:sum_lines,ok,H1
+DOW,2026,2025-12-31,2026-02-19,current,impairment_expense,7.7,AUD,03062048,22,llm:anthropic/claude-sonnet-5,ok,H1
+DOW,2026,2025-12-31,2026-02-19,current,ebit,175.5,AUD,03062048,22,llm:anthropic/claude-sonnet-5,ok,H1

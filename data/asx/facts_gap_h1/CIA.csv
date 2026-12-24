@@ -1,0 +1,16 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+CIA,2014,2013-09-30,2014-11-06,comparative,finance_costs,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2014,2013-09-30,2014-11-06,comparative,impairment_expense,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2014,2013-09-30,2014-11-06,comparative,ebit,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2015,2014-09-30,2014-11-06,current,d_and_a,0.020027,CAD,01571797,11,llm:anthropic/claude-sonnet-5,ok,H1
+CIA,2015,2014-09-30,2014-11-06,current,finance_costs,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2015,2014-09-30,2014-11-06,current,impairment_expense,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2015,2014-09-30,2014-11-06,current,ebit,,CAD,01571797,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2015,2014-09-30,2015-11-13,comparative,d_and_a,0.020027,CAD,01684595,14,llm:anthropic/claude-sonnet-5,ok,H1
+CIA,2015,2014-09-30,2015-11-13,comparative,finance_costs,,CAD,01684595,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2015,2014-09-30,2015-11-13,comparative,impairment_expense,0.0,CAD,01684595,12,llm:anthropic/claude-sonnet-5,ok,H1
+CIA,2015,2014-09-30,2015-11-13,comparative,ebit,,CAD,01684595,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2016,2015-09-30,2015-11-13,current,d_and_a,0.015698,CAD,01684595,14,llm:anthropic/claude-sonnet-5,ok,H1
+CIA,2016,2015-09-30,2015-11-13,current,finance_costs,,CAD,01684595,,llm:anthropic/claude-sonnet-5,not_presented,H1
+CIA,2016,2015-09-30,2015-11-13,current,impairment_expense,0.512,CAD,01684595,12,llm:anthropic/claude-sonnet-5,ok,H1
+CIA,2016,2015-09-30,2015-11-13,current,ebit,,CAD,01684595,,llm:anthropic/claude-sonnet-5,not_presented,H1

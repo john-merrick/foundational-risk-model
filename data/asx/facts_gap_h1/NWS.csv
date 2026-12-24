@@ -1,0 +1,9 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+NWS,2013,2012-12-31,2014-02-10,comparative,d_and_a,254.0,USD,01489903,6,llm:anthropic/claude-sonnet-5,ok,H1
+NWS,2013,2012-12-31,2014-02-10,comparative,finance_costs,,USD,01489903,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NWS,2013,2012-12-31,2014-02-10,comparative,impairment_expense,177.0,USD,01489903,6,llm:anthropic/claude-sonnet-5,ok,H1
+NWS,2013,2012-12-31,2014-02-10,comparative,ebit,,USD,01489903,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NWS,2014,2013-12-31,2014-02-10,current,d_and_a,279.0,USD,01489903,6,llm:anthropic/claude-sonnet-5,ok,H1
+NWS,2014,2013-12-31,2014-02-10,current,finance_costs,,USD,01489903,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NWS,2014,2013-12-31,2014-02-10,current,impairment_expense,63.0,USD,01489903,6,llm:anthropic/claude-sonnet-5,ok,H1
+NWS,2014,2013-12-31,2014-02-10,current,ebit,,USD,01489903,,llm:anthropic/claude-sonnet-5,not_presented,H1

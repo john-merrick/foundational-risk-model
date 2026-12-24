@@ -1,0 +1,1 @@
+{"tier": "default", "model": "anthropic/claude-opus-5-5", "doc_hash": "7c6ae0a2760f5715", "pages_sent": [], "failed_hint": ["period"], "chars_in": 4894, "chars_out": 107, "est_cost": 0.007883095238095238, "seconds": 3.2, "response": {"period_end": "2008-12-31", "prior_period_end": "2007-12-31", "currency": "USD", "values": [], "not_presented": []}}

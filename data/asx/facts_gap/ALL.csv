@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+ALL,2007,2007-12-31,2009-03-19,comparative,d_and_a,36.435,AUD,00937944,62,llm:anthropic/claude-sonnet-5,ok
+ALL,2007,2007-12-31,2009-03-19,comparative,finance_costs,14.447,AUD,00937944,65,llm:anthropic/claude-sonnet-5,ok
+ALL,2007,2007-12-31,2009-03-19,comparative,impairment_expense,,AUD,00937944,,llm:anthropic/claude-sonnet-5,not_presented
+ALL,2007,2007-12-31,2009-03-19,comparative,ebit,332.258,AUD,00937944,62,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2009-03-19,current,d_and_a,40.231,AUD,00937944,62,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2009-03-19,current,finance_costs,23.865,AUD,00937944,65,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2009-03-19,current,impairment_expense,,AUD,00937944,,llm:anthropic/claude-sonnet-5,not_presented
+ALL,2008,2008-12-31,2009-03-19,current,ebit,156.66,AUD,00937944,62,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2010-03-25,comparative,d_and_a,40.231,AUD,01050039,127,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2010-03-25,comparative,finance_costs,23.865,AUD,01050039,64,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2010-03-25,comparative,impairment_expense,19.877,AUD,01050039,127,llm:anthropic/claude-sonnet-5,ok
+ALL,2008,2008-12-31,2010-03-25,comparative,ebit,,AUD,01050039,,llm:anthropic/claude-sonnet-5,not_presented
+ALL,2009,2009-12-31,2010-03-25,current,d_and_a,42.814,AUD,01050039,127,llm:anthropic/claude-sonnet-5,ok
+ALL,2009,2009-12-31,2010-03-25,current,finance_costs,17.413,AUD,01050039,64,llm:anthropic/claude-sonnet-5,ok
+ALL,2009,2009-12-31,2010-03-25,current,impairment_expense,83.127,AUD,01050039,127,llm:anthropic/claude-sonnet-5,ok
+ALL,2009,2009-12-31,2010-03-25,current,ebit,,AUD,01050039,,llm:anthropic/claude-sonnet-5,not_presented

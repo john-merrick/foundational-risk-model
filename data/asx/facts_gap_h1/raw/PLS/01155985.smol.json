@@ -1,0 +1,1 @@
+{"tier": "smol", "model": "anthropic/claude-sonnet-5", "doc_hash": "2231e826e66a64ea", "pages_sent": [6, 9], "failed_hint": [], "chars_in": 7479, "chars_out": 139, "est_cost": 0.007105571428571428, "seconds": 2.1, "response": {"period_end": "2010-12-31", "prior_period_end": "2009-12-31", "currency": "AUD", "values": [], "not_presented": ["d_and_a", "finance_costs", "ebit"]}}

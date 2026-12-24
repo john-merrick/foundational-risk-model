@@ -1,0 +1,10 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+DRR,2020,,2021-08-18,comparative,impairment_expense,,AUD,02408114,,llm:anthropic/claude-opus-5-5,not_presented
+DRR,2021,2021-06-30,2021-08-18,current,d_and_a,0.365,AUD,02408114,32,llm:anthropic/claude-opus-5-5,ok
+DRR,2021,2021-06-30,2021-08-18,current,finance_costs,0.253,AUD,02408114,32,llm:anthropic/claude-opus-5-5,ok
+DRR,2021,2021-06-30,2021-08-18,current,impairment_expense,,AUD,02408114,,llm:anthropic/claude-opus-5-5,not_presented
+DRR,2021,2021-06-30,2021-08-18,current,ebit,135.366,AUD,02408114,29,llm:anthropic/claude-opus-5-5,scale
+DRR,2024,2024-06-30,2025-08-19,comparative,d_and_a,0.462,AUD,02981794,49,llm:anthropic/claude-opus-5-5,ok
+DRR,2024,2024-06-30,2025-08-19,comparative,ebit,,AUD,02981794,,llm:anthropic/claude-opus-5-5,not_presented
+DRR,2025,2025-06-30,2025-08-19,current,d_and_a,6.336,AUD,02981794,49,llm:anthropic/claude-opus-5-5,ok
+DRR,2025,2025-06-30,2025-08-19,current,ebit,,AUD,02981794,,llm:anthropic/claude-opus-5-5,not_presented

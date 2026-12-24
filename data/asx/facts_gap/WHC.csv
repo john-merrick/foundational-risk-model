@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+WHC,2007,2007-06-30,2008-09-26,comparative,d_and_a,12.295,AUD,00884503,81,derived:sum_lines,ok
+WHC,2007,2007-06-30,2008-09-26,comparative,finance_costs,5.126,AUD,00884503,41,llm:anthropic/claude-opus-5-5,ok
+WHC,2007,2007-06-30,2008-09-26,comparative,ebit,-10.092,AUD,00884503,41,llm:anthropic/claude-opus-5-5,ok
+WHC,2008,2008-06-30,2008-09-26,current,d_and_a,18.091,AUD,00884503,81,derived:sum_lines,ok
+WHC,2008,2008-06-30,2008-09-26,current,finance_costs,7.443,AUD,00884503,41,llm:anthropic/claude-opus-5-5,ok
+WHC,2008,2008-06-30,2008-09-26,current,ebit,72.56,AUD,00884503,41,llm:anthropic/claude-opus-5-5,ok

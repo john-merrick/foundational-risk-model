@@ -1,0 +1,11 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+BSL,2008,2007-12-31,2009-02-23,comparative,finance_costs,66.0,AUD,00929461,3,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2008,2007-12-31,2009-02-23,comparative,impairment_expense,251.0,AUD,00929461,8,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2009,2008-12-31,2009-02-23,current,finance_costs,76.0,AUD,00929461,3,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2009,2008-12-31,2009-02-23,current,impairment_expense,57.0,AUD,00929461,8,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2025,2024-12-31,2026-02-16,comparative,d_and_a,349.7,AUD,03060314,43,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2025,2024-12-31,2026-02-16,comparative,finance_costs,32.5,AUD,03060314,43,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2025,2024-12-31,2026-02-16,comparative,ebit,327.2,AUD,03060314,33,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2026,2025-12-31,2026-02-16,current,d_and_a,357.9,AUD,03060314,43,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2026,2025-12-31,2026-02-16,current,finance_costs,38.2,AUD,03060314,43,llm:anthropic/claude-opus-5-5,ok,H1
+BSL,2026,2025-12-31,2026-02-16,current,ebit,579.7,AUD,03060314,33,llm:anthropic/claude-opus-5-5,ok,H1

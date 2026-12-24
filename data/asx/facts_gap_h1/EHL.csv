@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+EHL,2017,2016-12-31,2018-02-28,comparative,d_and_a,30.05,AUD,01956171,15,llm:anthropic/claude-sonnet-5,ok,H1
+EHL,2017,2016-12-31,2018-02-28,comparative,impairment_expense,,AUD,01956171,,llm:anthropic/claude-sonnet-5,not_presented,H1
+EHL,2017,2016-12-31,2018-02-28,comparative,ebit,1.382,AUD,01956171,15,llm:anthropic/claude-sonnet-5,ok,H1
+EHL,2018,2017-12-31,2018-02-28,current,d_and_a,29.889,AUD,01956171,15,llm:anthropic/claude-sonnet-5,ok,H1
+EHL,2018,2017-12-31,2018-02-28,current,impairment_expense,,AUD,01956171,,llm:anthropic/claude-sonnet-5,not_presented,H1
+EHL,2018,2017-12-31,2018-02-28,current,ebit,22.924,AUD,01956171,15,llm:anthropic/claude-sonnet-5,ok,H1

@@ -1,0 +1,7 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+SIG,2025,2024-12-31,2026-02-26,comparative,d_and_a,19.606,AUD,03065277,15,llm:anthropic/claude-opus-5-5,ok,H1
+SIG,2025,2024-12-31,2026-02-26,comparative,impairment_expense,0.0,AUD,03065277,15,llm:anthropic/claude-opus-5-5,ok,H1
+SIG,2025,2024-12-31,2026-02-26,comparative,ebit,,AUD,03065277,,llm:anthropic/claude-opus-5-5,not_presented,H1
+SIG,2026,2025-12-31,2026-02-26,current,d_and_a,42.449,AUD,03065277,15,llm:anthropic/claude-opus-5-5,ok,H1
+SIG,2026,2025-12-31,2026-02-26,current,impairment_expense,5.955,AUD,03065277,15,llm:anthropic/claude-opus-5-5,ok,H1
+SIG,2026,2025-12-31,2026-02-26,current,ebit,,AUD,03065277,,llm:anthropic/claude-opus-5-5,not_presented,H1

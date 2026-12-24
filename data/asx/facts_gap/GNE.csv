@@ -1,0 +1,8 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+GNE,2021,2021-06-30,2022-08-19,comparative,d_and_a,196.0,NZD,02555141,53,llm:anthropic/claude-sonnet-5,ok
+GNE,2021,2021-06-30,2022-08-19,comparative,finance_costs,55.8,NZD,02555141,53,llm:anthropic/claude-sonnet-5,ok
+GNE,2021,2021-06-30,2022-08-19,comparative,ebit,,NZD,02555141,,llm:anthropic/claude-sonnet-5,not_presented
+GNE,2022,2022-06-30,2022-08-19,current,d_and_a,215.8,NZD,02555141,53,llm:anthropic/claude-sonnet-5,ok
+GNE,2022,2022-06-30,2022-08-19,current,finance_costs,60.0,NZD,02555141,53,llm:anthropic/claude-sonnet-5,ok
+GNE,2022,2022-06-30,2022-08-19,current,impairment_expense,4.3,NZD,02555141,53,llm:anthropic/claude-sonnet-5,ok
+GNE,2022,2022-06-30,2022-08-19,current,ebit,,NZD,02555141,,llm:anthropic/claude-sonnet-5,not_presented

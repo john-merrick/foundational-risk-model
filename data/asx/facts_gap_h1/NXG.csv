@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+NXG,2023,2024-03-31,2025-05-13,comparative,d_and_a,0.516,CAD,02947732,3,llm:anthropic/claude-opus-5-5,ok,H1
+NXG,2023,2024-03-31,2025-05-13,comparative,finance_costs,3.408,CAD,02947732,3,derived:sum_lines,ok,H1
+NXG,2023,2024-03-31,2025-05-13,comparative,impairment_expense,0.0,CAD,02947732,3,llm:anthropic/claude-opus-5-5,ok,H1
+NXG,2023,2024-03-31,2025-05-13,comparative,ebit,,CAD,02947732,,llm:anthropic/claude-opus-5-5,not_presented,H1
+NXG,2024,2025-03-31,2025-05-13,current,d_and_a,0.549,CAD,02947732,3,llm:anthropic/claude-opus-5-5,ok,H1
+NXG,2024,2025-03-31,2025-05-13,current,finance_costs,11.64,CAD,02947732,3,derived:sum_lines,ok,H1
+NXG,2024,2025-03-31,2025-05-13,current,impairment_expense,81.009,CAD,02947732,3,llm:anthropic/claude-opus-5-5,ok,H1
+NXG,2024,2025-03-31,2025-05-13,current,ebit,,CAD,02947732,,llm:anthropic/claude-opus-5-5,not_presented,H1
+NXG,2025,2025-09-30,2026-11-10,comparative,d_and_a,1.636,CAD,03164089,3,llm:anthropic/claude-sonnet-5,ok,H1
+NXG,2025,2025-09-30,2026-11-10,comparative,finance_costs,34.627,CAD,03164089,3,derived:sum_lines,ok,H1
+NXG,2025,2025-09-30,2026-11-10,comparative,impairment_expense,,CAD,03164089,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXG,2025,2025-09-30,2026-11-10,comparative,ebit,,CAD,03164089,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXG,2026,2026-09-30,2026-11-10,current,d_and_a,1.25,CAD,03164089,3,llm:anthropic/claude-sonnet-5,ok,H1
+NXG,2026,2026-09-30,2026-11-10,current,finance_costs,27.538,CAD,03164089,3,derived:sum_lines,ok,H1
+NXG,2026,2026-09-30,2026-11-10,current,impairment_expense,,CAD,03164089,,llm:anthropic/claude-sonnet-5,not_presented,H1
+NXG,2026,2026-09-30,2026-11-10,current,ebit,,CAD,03164089,,llm:anthropic/claude-sonnet-5,not_presented,H1

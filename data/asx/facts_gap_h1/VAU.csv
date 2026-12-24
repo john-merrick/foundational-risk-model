@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+VAU,2024,2023-12-31,2025-02-27,comparative,d_and_a,57.662,AUD,02919632,15,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2024,2023-12-31,2025-02-27,comparative,finance_costs,11.042,AUD,02919632,9,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2024,2023-12-31,2025-02-27,comparative,impairment_expense,,AUD,02919632,,llm:anthropic/claude-sonnet-5,not_presented,H1
+VAU,2024,2023-12-31,2025-02-27,comparative,ebit,39.752,AUD,02919632,9,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2025-02-27,current,d_and_a,162.727,AUD,02919632,15,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2025-02-27,current,finance_costs,7.174,AUD,02919632,9,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2025-02-27,current,impairment_expense,,AUD,02919632,,llm:anthropic/claude-sonnet-5,not_presented,H1
+VAU,2025,2024-12-31,2025-02-27,current,ebit,107.518,AUD,02919632,9,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2026-02-26,comparative,d_and_a,162.727,AUD,03065170,16,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2026-02-26,comparative,finance_costs,7.174,AUD,03065170,10,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2025,2024-12-31,2026-02-26,comparative,impairment_expense,,AUD,03065170,,llm:anthropic/claude-sonnet-5,not_presented,H1
+VAU,2025,2024-12-31,2026-02-26,comparative,ebit,107.518,AUD,03065170,10,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2026,2025-12-31,2026-02-26,current,d_and_a,179.165,AUD,03065170,16,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2026,2025-12-31,2026-02-26,current,finance_costs,5.446,AUD,03065170,10,llm:anthropic/claude-sonnet-5,ok,H1
+VAU,2026,2025-12-31,2026-02-26,current,impairment_expense,,AUD,03065170,,llm:anthropic/claude-sonnet-5,not_presented,H1
+VAU,2026,2025-12-31,2026-02-26,current,ebit,205.289,AUD,03065170,10,llm:anthropic/claude-sonnet-5,ok,H1

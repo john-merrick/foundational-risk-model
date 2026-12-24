@@ -145,3 +145,8 @@ Language-model gap-fill extraction capped at US$500 (owner-set); expected ≈ US
 
 ## 14. Change log
 - 2026-12-24: frozen.
+- 2026-12-24 (data, before any v3 result): gap-fill complete — 1,235 reports, US$31; D&A found for 92% of FY and
+  67% of H1 reports lacking it (rest mostly `not_presented`); audit 44/50 values (impairment weakest: 5 errors), 23/25
+  `not_presented` claims confirmed. Gap rows flagged `cash_line` or `ebit_label` (known mis-reads) are excluded.
+  EBITDA available for non-financial frames: FY 80% → 92%, H1 64% → 86%. DSH FY2015 stays blank (corrupted
+  income-statement text layer).

@@ -1,0 +1,17 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+CPU,2007,2007-06-30,2008-09-26,comparative,d_and_a,32.022,USD,00884017,82,llm:anthropic/claude-sonnet-5,ok
+CPU,2007,2007-06-30,2008-09-26,comparative,finance_costs,31.094,USD,00884017,38,llm:anthropic/claude-sonnet-5,ok
+CPU,2007,2007-06-30,2008-09-26,comparative,impairment_expense,,USD,00884017,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2007,2007-06-30,2008-09-26,comparative,ebit,,USD,00884017,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2008,2008-06-30,2008-09-26,current,d_and_a,41.587,USD,00884017,82,llm:anthropic/claude-sonnet-5,ok
+CPU,2008,2008-06-30,2008-09-26,current,finance_costs,41.53,USD,00884017,38,llm:anthropic/claude-sonnet-5,ok
+CPU,2008,2008-06-30,2008-09-26,current,impairment_expense,,USD,00884017,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2008,2008-06-30,2008-09-26,current,ebit,,USD,00884017,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2008,2008-06-30,2009-09-25,comparative,d_and_a,39.674,USD,00991526,91,llm:anthropic/claude-sonnet-5,ok
+CPU,2008,2008-06-30,2009-09-25,comparative,finance_costs,41.53,USD,00991526,41,llm:anthropic/claude-sonnet-5,ok
+CPU,2008,2008-06-30,2009-09-25,comparative,impairment_expense,,USD,00991526,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2008,2008-06-30,2009-09-25,comparative,ebit,,USD,00991526,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2009,2009-06-30,2009-09-25,current,d_and_a,48.236,USD,00991526,91,llm:anthropic/claude-sonnet-5,ok
+CPU,2009,2009-06-30,2009-09-25,current,finance_costs,35.808,USD,00991526,41,llm:anthropic/claude-sonnet-5,ok
+CPU,2009,2009-06-30,2009-09-25,current,impairment_expense,,USD,00991526,,llm:anthropic/claude-sonnet-5,not_presented
+CPU,2009,2009-06-30,2009-09-25,current,ebit,,USD,00991526,,llm:anthropic/claude-sonnet-5,not_presented

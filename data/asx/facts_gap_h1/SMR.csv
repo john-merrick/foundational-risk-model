@@ -1,0 +1,14 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check,period
+SMR,2009,2008-12-31,2010-03-11,comparative,finance_costs,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2009,2008-12-31,2010-03-11,comparative,impairment_expense,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2009,2008-12-31,2010-03-11,comparative,ebit,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2010,2009-12-31,2010-03-11,current,d_and_a,0.000436,AUD,01045835,6,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2010,2009-12-31,2010-03-11,current,finance_costs,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2010,2009-12-31,2010-03-11,current,impairment_expense,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2010,2009-12-31,2010-03-11,current,ebit,,AUD,01045835,,llm:anthropic/claude-sonnet-5,not_presented,H1
+SMR,2016,2015-12-31,2017-02-28,comparative,finance_costs,0.6,AUD,01833801,18,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2016,2015-12-31,2017-02-28,comparative,ebit,-5.938,AUD,01833801,13,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2017,2016-12-31,2017-02-28,current,d_and_a,0.995,AUD,01833801,18,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2017,2016-12-31,2017-02-28,current,finance_costs,4.724,AUD,01833801,18,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2017,2016-12-31,2017-02-28,current,impairment_expense,0.908,AUD,01833801,18,llm:anthropic/claude-sonnet-5,ok,H1
+SMR,2017,2016-12-31,2017-02-28,current,ebit,-11.512,AUD,01833801,13,llm:anthropic/claude-sonnet-5,ok,H1

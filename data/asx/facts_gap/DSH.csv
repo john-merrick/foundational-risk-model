@@ -1,0 +1,12 @@
+ticker,fiscal_year,period_end,report_date,basis,field,value,currency,doc_ids_id,page,method,check
+DSH,2013,2013-06-30,2014-09-11,comparative,d_and_a,7.295,AUD,01552140,84,llm:anthropic/claude-sonnet-5,ok
+DSH,2013,2013-06-30,2014-09-11,comparative,finance_costs,2.311,AUD,01552140,59,llm:anthropic/claude-sonnet-5,ok
+DSH,2013,2013-06-30,2014-09-11,comparative,ebit,,AUD,01552140,,llm:anthropic/claude-sonnet-5,not_presented
+DSH,2014,2014-06-29,2014-09-11,current,d_and_a,12.11,AUD,01552140,84,llm:anthropic/claude-sonnet-5,ok
+DSH,2014,2014-06-29,2014-09-11,current,finance_costs,2.854,AUD,01552140,59,llm:anthropic/claude-sonnet-5,ok
+DSH,2014,2014-06-29,2014-09-11,current,impairment_expense,0.737,AUD,01552140,84,llm:anthropic/claude-sonnet-5,ok
+DSH,2014,2014-06-29,2014-09-11,current,ebit,,AUD,01552140,,llm:anthropic/claude-sonnet-5,not_presented
+DSH,2014,2014-06-29,2015-08-18,comparative,d_and_a,12.11,AUD,01651299,77,llm:anthropic/claude-opus-5-5,ok
+DSH,2014,2014-06-29,2015-08-18,comparative,impairment_expense,0.737,AUD,01651299,77,llm:anthropic/claude-opus-5-5,ok
+DSH,2015,2015-06-28,2015-08-18,current,d_and_a,14.849,AUD,01651299,77,llm:anthropic/claude-opus-5-5,ok
+DSH,2015,2015-06-28,2015-08-18,current,impairment_expense,0.0,AUD,01651299,77,llm:anthropic/claude-opus-5-5,ok
