@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 from functools import lru_cache
 from pathlib import Path
 from types import SimpleNamespace
@@ -150,6 +151,8 @@ def finetune(cutoff: pd.Timestamp, variant: str) -> Path:
     if any(out.glob("*.pt")):
         return out
     parent = P.pretrain_ckpt(cutoff) if variant == "nodebt" else pretrain_v3.ckpt(cutoff)
+    while not (Path(parent) / "tokenizer.json").exists():  # checkpoint still being pretrained
+        time.sleep(60)
     args = SimpleNamespace(cmd="finetune_v2" if variant == "nogap" else "finetune_v3", cutoff=str(cutoff.date()),
                            out=str(out), epochs=30, batch=32, lr=1e-4, warmup=20, patience=4, max_steps=None,
                            max_companies=None, device=None, seed=SEED, no_amp=False, synthetic=False,
