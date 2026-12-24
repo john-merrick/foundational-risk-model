@@ -40,8 +40,8 @@ def leverage_rank(frames: pd.DataFrame) -> pd.Series:
     return lev.groupby(frames["group"]).rank(pct=True)
 
 
-def _design(frames: pd.DataFrame) -> pd.DataFrame:
-    x = frames.reindex(columns=list(SCORECARD_FEATURES)).astype(float)
+def _design(frames: pd.DataFrame, features=SCORECARD_FEATURES) -> pd.DataFrame:
+    x = frames.reindex(columns=list(features)).astype(float)
     x["interest_cover"] = np.log1p(x["interest_cover"].clip(lower=-0.99, upper=engine.COVER_CAP))
     x["nd_ebitda"] = x["nd_ebitda"].clip(-10, 20)
     x["ebitda_nonpos"] = (frames["ebitda_margin"] <= 0).astype(float)
@@ -50,15 +50,16 @@ def _design(frames: pd.DataFrame) -> pd.DataFrame:
     return x.replace([np.inf, -np.inf], np.nan)
 
 
-def scorecard(train_frames: pd.DataFrame, train_y: pd.Series, frames: pd.DataFrame) -> pd.Series:
+def scorecard(train_frames: pd.DataFrame, train_y: pd.Series, frames: pd.DataFrame,
+              features=SCORECARD_FEATURES) -> pd.Series:
     """Fit on (train_frames, train_y) — origins whose windows closed before the cutoff — and score `frames`."""
-    xt = _design(train_frames)
+    xt = _design(train_frames, features)
     med = xt.median()
     if train_y.nunique() < 2:
         return pd.Series(train_y.mean() if len(train_y) else np.nan, index=frames.index)
     model = make_pipeline(StandardScaler(), LogisticRegression(alpha=2.0, max_iter=2000))
     model.fit(xt.fillna(med).fillna(0.0), train_y.astype(int))
-    return pd.Series(model.predict_proba(_design(frames).fillna(med).fillna(0.0))[:, 1], index=frames.index)
+    return pd.Series(model.predict_proba(_design(frames, features).fillna(med).fillna(0.0))[:, 1], index=frames.index)
 
 
 def altman_z2(frames: pd.DataFrame) -> pd.Series:

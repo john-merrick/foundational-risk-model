@@ -50,6 +50,8 @@ Features (NaN when an input is missing or a denominator is not positive, unless 
   nii_assets       net_interest_income / total_assets (banks)
   credit_imp_loans credit_impairment_expense / loans_advances (banks)
   loans_deposits   loans_advances / deposits (banks)
+  st_debt_share    borrowings_current / borrowings (v3)
+  st_debt_liquidity borrowings_current / (cash + max(cfo, 0)), capped at 10; 0 without current borrowings (v3)
 Benchmark-only ratios (not tokenised): wc_assets (total_current_assets − total_current_liabilities)/total_assets,
 re_assets retained_earnings/total_assets, ebit_assets EBIT/total_assets, equity_liab total_equity/total_liabilities.
 
@@ -74,7 +76,7 @@ TOKEN_FEATURES = (
     "rev_growth", "ebitda_margin", "ebit_margin", "da_rev", "capex_rev", "cfo_rev", "cash_conversion", "nd_ebitda",
     "interest_cover", "liab_assets", "equity_assets", "cash_assets", "lease_assets", "gearing", "div_rev",
     "employee_share", "materials_share", "intang_assets", "share_change", "roa", "rev_assets", "nii_assets",
-    "credit_imp_loans", "loans_deposits",
+    "credit_imp_loans", "loans_deposits", "st_debt_share", "st_debt_liquidity",
 )
 EXTRA_FEATURES = ("wc_assets", "re_assets", "ebit_assets", "equity_liab")
 FEATURES = TOKEN_FEATURES + EXTRA_FEATURES
@@ -173,6 +175,13 @@ def compute_features(w: pd.DataFrame, prev: pd.DataFrame, country: pd.Series) ->
     out["nd_nd_equity"] = _ratio(net_debt, net_debt + g("total_equity"))
     out["gross_debt_debt_equity"] = _ratio(borrowings, borrowings + g("total_equity"))
     out["has_net_debt"] = (net_debt > 0).astype(float).where(net_debt.notna())
+    # v3 debt maturity (SPEC_v3 §4): share of borrowings due within a year, and that debt over liquidity.
+    cur = g("borrowings_current")
+    out["st_debt_share"] = _ratio(cur.fillna(0.0).where(borrowings.notna()), borrowings.where(borrowings > 0))
+    liquidity = g("cash").fillna(0.0) + g("cfo").clip(lower=0).fillna(0.0)
+    out["st_debt_liquidity"] = (cur / liquidity.where(liquidity > 0)).clip(upper=10.0).where(
+        cur > 0, 0.0).where(cur.notna() | borrowings.notna())
+    out["cost_of_debt"] = _ratio(net_fin, borrowings)  # v3 rate pass-through input (not tokenised)
     return out.replace([np.inf, -np.inf], np.nan)
 
 

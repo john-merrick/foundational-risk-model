@@ -163,9 +163,15 @@ def breach(frames: pd.DataFrame, covenants: pd.DataFrame, defaults: pd.DataFrame
     return rule_flags(frames, covenants, defaults, prev).any(axis=1)
 
 
-def derive_path_ratios(paths: pd.DataFrame) -> pd.DataFrame:
-    """Covenant ratios the generative model does not emit, derived from generated features (SPEC_v2 §9)."""
+def derive_path_ratios(paths: pd.DataFrame, fill_ebitda: bool = False) -> pd.DataFrame:
+    """Covenant ratios the generative model does not emit, derived from generated features (SPEC_v2 §9).
+    `fill_ebitda` (SPEC_v3 §2.3): blank EBITDA margin = EBIT margin + D&A/revenue; blank net debt/EBITDA then
+    = gearing / (EBITDA margin × revenue/assets)."""
     p = paths.copy()
+    if fill_ebitda:
+        p["ebitda_margin"] = p["ebitda_margin"].fillna(p["ebit_margin"] + p["da_rev"])
+        ea = p["ebitda_margin"] * p["rev_assets"]
+        p["nd_ebitda"] = p["nd_ebitda"].fillna((p["gearing"] / ea).where(ea > 0))
     ebit_m = p["ebit_margin"].where(p["ebit_margin"].abs() > 1e-9)
     p["ebitda_interest"] = p["interest_cover"] * p["ebitda_margin"] / ebit_m
     p["gross_debt_assets"] = p["gearing"] + p["cash_assets"]
@@ -178,14 +184,39 @@ def derive_path_ratios(paths: pd.DataFrame) -> pd.DataFrame:
     return p
 
 
+def rate_multiplier(p: pd.DataFrame, passthrough: dict) -> np.ndarray:
+    """SPEC_v3 §5.2: m = max(r₀ + λₖΔₖ, 0.5%) / r₀ per path frame (1 where not applicable). `passthrough`:
+    `r0` (company → cost of debt), `st` (company → current-debt share), `delta` (n_paths, horizon) policy-rate
+    change vs origin, in percentage points."""
+    r0 = p["company"].map(passthrough["r0"]).to_numpy(float)
+    r0 = np.clip(r0, 0.01, 0.15)
+    st = p["company"].map(passthrough["st"]).fillna(0.5).to_numpy(float)
+    k = p["step"].to_numpy(int)
+    lam = st + (1 - st) * np.minimum(1.0, k / 4)
+    d = passthrough["delta"]
+    delta = np.where(k >= 1, d[p["path"].to_numpy(int) % d.shape[0], np.clip(k - 1, 0, d.shape[1] - 1)], 0.0) / 100
+    m = np.maximum(r0 + lam * delta, 0.005) / r0
+    ok = (k >= 1) & ~np.isnan(m) & ~p["group"].isin(("bank", "insurer", "divfin")).to_numpy() \
+        & (p["gearing"].to_numpy(float) > 0)
+    return np.where(ok, m, 1.0)
+
+
 def path_breach_probability(paths: pd.DataFrame, horizon: int, classes: pd.Series, cutoff,
-                            covenants: pd.DataFrame, defaults: pd.DataFrame) -> pd.DataFrame:
+                            covenants: pd.DataFrame, defaults: pd.DataFrame, fill_ebitda: bool = False,
+                            passthrough: dict | None = None) -> pd.DataFrame:
     """P(v2 stress within 1..horizon years) per company from sampled paths (`company, path, step, group`, features,
-    events; step 0 = origin). Covenants are those disclosed by `cutoff`; `classes` maps company → covenant class."""
+    events; step 0 = origin). Covenants are those disclosed by `cutoff`; `classes` maps company → covenant class.
+    v3 options: `fill_ebitda` (§2.3), `passthrough` (§5.2). Also returns covenant headroom: per path the minimum
+    scaled headroom over steps 1..H and tests ((value − threshold)/|threshold|, signed so ≥ 0 = inside), summarised
+    per company as `headroom_med` and `headroom_iqr`."""
     p = paths.sort_values(["company", "path", "step"]).reset_index(drop=True)
     p["covenant_class"] = p["company"].map(classes)
     p["available_date"] = pd.Timestamp(cutoff)
-    p = derive_path_ratios(p)
+    p = derive_path_ratios(p, fill_ebitda)
+    if passthrough is not None:
+        m = rate_multiplier(p, passthrough)
+        p["interest_cover"] = p["interest_cover"] / m
+        p["ebitda_interest"] = p["ebitda_interest"] / m
     prev = p.groupby(["company", "path"]).shift(1)
     heads = p.drop_duplicates("company")
     t_co = tests_for(heads, covenants, defaults)
@@ -203,6 +234,24 @@ def path_breach_probability(paths: pd.DataFrame, horizon: int, classes: pd.Serie
     per_path = flags[fwd].groupby([p["company"][fwd], p["path"][fwd]]).any()
     for r in per_path.columns:
         out[f"p_rule_{r}"] = per_path[r].groupby(level=0).mean()
-    out = pd.DataFrame(out)
+    out = pd.DataFrame(out).join(_headroom(p, t, horizon))
     out.index.name = "company"
     return out
+
+
+def _headroom(p: pd.DataFrame, t: pd.DataFrame, horizon: int) -> pd.DataFrame:
+    pos = t["frame"].to_numpy()
+    vals = np.full(len(t), np.nan)
+    cols = t["column"].to_numpy()
+    for c in np.unique(cols):
+        if c in p:
+            sel = cols == c
+            vals[sel] = p[c].to_numpy(float)[pos[sel]]
+    thr = t["threshold"].to_numpy(float)
+    lo = t["metric"].map(DIRECTION).eq("min").to_numpy()
+    room = np.where(lo, vals - thr, thr - vals) / np.abs(thr)
+    r = pd.Series(room, index=pos).groupby(level=0).min().reindex(p.index)
+    fwd = p["step"].between(1, horizon)
+    per_path = r[fwd].groupby([p["company"][fwd], p["path"][fwd]]).min()
+    g = per_path.groupby(level=0)
+    return pd.DataFrame({"headroom_med": g.median(), "headroom_iqr": g.quantile(0.75) - g.quantile(0.25)})

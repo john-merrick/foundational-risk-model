@@ -92,9 +92,12 @@ def load_frames(kind: str, cutoff, synthetic: bool = False, facts_path=None):
     overrides the SEC facts file (pretrain). `finetune_v2`: v2 frames (FY + H1 TTM) as two annual chains per company,
     company id `TICKER|FY` / `TICKER|H1` (SPEC_v2 §9)."""
     macro = F_.load_macro(ROOT / "data")
-    if kind == "finetune_v2":
-        from .halfyear import frames_v2_at
-        fr = frames_v2_at(cutoff, ROOT / "data")
+    if kind in ("finetune_v2", "finetune_v3"):
+        if kind == "finetune_v2":
+            from .halfyear import frames_v2_at as frames_at
+        else:
+            from .v3data import frames_v3_at as frames_at
+        fr = frames_at(cutoff, ROOT / "data")
         return fr.assign(company=fr["company"] + "|" + fr["period"]), macro
     if synthetic:
         facts, groups, events, country = synthetic_facts(), None, None, "US" if kind == "pretrain" else "AU"
