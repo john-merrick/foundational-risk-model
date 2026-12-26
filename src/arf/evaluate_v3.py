@@ -58,7 +58,7 @@ def onset_dates(d: pd.DataFrame, final: pd.DataFrame, events: pd.DataFrame, case
         if cd is not None:
             cand += list(cd[(cd > c) & (cd <= end)])
         out.append(min(cand) if cand else pd.NaT)
-    return np.array(out, dtype="datetime64[ns]")
+    return pd.to_datetime(pd.Series(out, dtype="object")).to_numpy()
 
 
 @lru_cache(maxsize=1)

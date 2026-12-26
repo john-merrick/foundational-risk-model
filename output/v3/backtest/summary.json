@@ -1,0 +1,870 @@
+{
+ "n_cutoffs": 24,
+ "n_evaluable": 3452,
+ "onsets": 628,
+ "base_rate": 0.18192352259559674,
+ "criteria": {
+  "1_brier": {
+   "model": 0.143325749343533,
+   "base": 0.14882735452200616,
+   "scorecard": 0.14822527032001517,
+   "passed": true
+  },
+  "2_auc_vs_scorecard": {
+   "model": 0.6880754249291785,
+   "scorecard": 0.6333407011782537,
+   "diff": 0.055,
+   "ci95": [
+    0.008,
+    0.101
+   ],
+   "passed": true
+  },
+  "3_intervals": {
+   "cov80": 0.7769102363900705,
+   "cov95": 0.9328522965914599,
+   "n": 18571,
+   "passed": true
+  },
+  "4_vs_v2": {
+   "n": 3452,
+   "v3": 0.6880754249291785,
+   "v2": 0.6674441434654734,
+   "diff": 0.021,
+   "ci95": [
+    -0.002,
+    0.046
+   ],
+   "passed": false
+  },
+  "5_gap_parity": {
+   "n": 830,
+   "onsets": 144,
+   "model": 0.6755243764172335,
+   "scorecard": 0.6613722870100421,
+   "passed": true
+  }
+ },
+ "passed": false,
+ "metrics": [
+  {
+   "scorer": "v3 model",
+   "n": 3452,
+   "auc": 0.6880754249291785,
+   "auc_within": 0.6943516020349266,
+   "top_decile_capture": 0.22929936305732485,
+   "brier": 0.143325749343533,
+   "mean": 0.18608906494257124
+  },
+  {
+   "scorer": "v3 raw",
+   "n": 3452,
+   "auc": 0.6839873987297234,
+   "auc_within": 0.6943516020349266,
+   "top_decile_capture": 0.22929936305732485,
+   "brier": 0.14962239397450752,
+   "mean": 0.2303348783314021
+  },
+  {
+   "scorer": "v2 model (v3 labels)",
+   "n": 3452,
+   "auc": 0.6674441434654734,
+   "auc_within": 0.6770359333682331,
+   "top_decile_capture": 0.21178343949044587,
+   "brier": 0.1490074797758916,
+   "mean": 0.18600582484659725
+  },
+  {
+   "scorer": "scorecard (v3 features)",
+   "n": 3452,
+   "auc": 0.6333407011782537,
+   "auc_within": 0.6443173733875622,
+   "top_decile_capture": 0.16401273885350318,
+   "brier": 0.14822527032001517,
+   "mean": 0.19469119667368603
+  },
+  {
+   "scorer": "scorecard (v2 features)",
+   "n": 3452,
+   "auc": 0.6263651188177767,
+   "auc_within": 0.6366528409777312,
+   "top_decile_capture": 0.15605095541401273,
+   "brier": 0.148873037391982,
+   "mean": 0.1942914205465583
+  },
+  {
+   "scorer": "Altman Z''",
+   "n": 2256,
+   "auc": 0.6056728353735312,
+   "auc_within": 0.6053909453054578,
+   "top_decile_capture": 0.13968957871396895
+  },
+  {
+   "scorer": "leverage rank",
+   "n": 3251,
+   "auc": 0.5739378947171155,
+   "auc_within": 0.5760443282429141,
+   "top_decile_capture": 0.09090909090909091
+  }
+ ],
+ "predictability": {
+  "horizon_auc": [
+   {
+    "window": "0-6m",
+    "onsets": 204,
+    "auc_model": 0.7326383102816197,
+    "auc_scorecard": 0.6550600941509749
+   },
+   {
+    "window": "6-12m",
+    "onsets": 162,
+    "auc_model": 0.6988554891057251,
+    "auc_scorecard": 0.6435108680446263
+   },
+   {
+    "window": "12-24m",
+    "onsets": 240,
+    "auc_model": 0.6393885741265345,
+    "auc_scorecard": 0.6267351274787536
+   }
+  ],
+  "event_time": [
+   {
+    "months_before": "0-6",
+    "n": 204,
+    "median_pct_model": 0.7831682969045606,
+    "median_pct_scorecard": 0.6740128003864267
+   },
+   {
+    "months_before": "6-12",
+    "n": 162,
+    "median_pct_model": 0.7189421157684631,
+    "median_pct_scorecard": 0.6656862745098039
+   },
+   {
+    "months_before": "12-18",
+    "n": 142,
+    "median_pct_model": 0.647103825136612,
+    "median_pct_scorecard": 0.6653005464480874
+   },
+   {
+    "months_before": "18-24",
+    "n": 98,
+    "median_pct_model": 0.5923247559893523,
+    "median_pct_scorecard": 0.6535837416076937
+   }
+  ],
+  "event_time_non_onset_median": {
+   "model": 0.45270931370265105,
+   "scorecard": 0.4620617477760335
+  },
+  "lead_vs_false_alarm": [
+   {
+    "threshold": "top 10%",
+    "episodes": 225,
+    "caught": 65,
+    "capture": 0.28888888888888886,
+    "median_lead_months": 3.9093298291721417,
+    "false_alarm_rate": 0.5944444444444444
+   },
+   {
+    "threshold": "top 20%",
+    "episodes": 225,
+    "caught": 104,
+    "capture": 0.4622222222222222,
+    "median_lead_months": 8.04862023653088,
+    "false_alarm_rate": 0.6359773371104815
+   },
+   {
+    "threshold": "top 30%",
+    "episodes": 225,
+    "caught": 131,
+    "capture": 0.5822222222222222,
+    "median_lead_months": 13.994743758212877,
+    "false_alarm_rate": 0.6923809523809524
+   },
+   {
+    "threshold": "top 40%",
+    "episodes": 225,
+    "caught": 152,
+    "capture": 0.6755555555555556,
+    "median_lead_months": 18.495400788436267,
+    "false_alarm_rate": 0.7201145311381532
+   }
+  ],
+  "cap": [
+   {
+    "population": 0.1,
+    "captured": 0.22452229299363058
+   },
+   {
+    "population": 0.2,
+    "captured": 0.4012738853503185
+   },
+   {
+    "population": 0.3,
+    "captured": 0.5079617834394905
+   },
+   {
+    "population": 0.5,
+    "captured": 0.7292993630573248
+   }
+  ],
+  "accuracy_ratio": {
+   "model": 0.37860141011529924,
+   "scorecard": 0.2813227386730661
+  },
+  "gradual_vs_sudden": [
+   {
+    "kind": "gradual",
+    "onsets": 77,
+    "share": 0.12261146496815287,
+    "auc_model": 0.7371463522313381,
+    "auc_scorecard": 0.7594505353003936,
+    "top_quintile_capture": 0.5454545454545454
+   },
+   {
+    "kind": "sudden",
+    "onsets": 388,
+    "share": 0.6178343949044586,
+    "auc_model": 0.6930790207645805,
+    "auc_scorecard": 0.6544780927835051,
+    "top_quintile_capture": 0.42010309278350516
+   },
+   {
+    "kind": "unknown",
+    "onsets": 163,
+    "share": 0.25955414012738853,
+    "auc_model": 0.6577049913971393,
+    "auc_scorecard": 0.5516573541424078,
+    "top_quintile_capture": 0.31901840490797545
+   }
+  ],
+  "cases": [
+   {
+    "company": "BBG",
+    "event_date": "2013-09-19",
+    "path": [
+     {
+      "cutoff": "2013-04-30",
+      "in_stress": true,
+      "p2y": 0.7534534881221473,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "MBN",
+    "event_date": "2014-02-26",
+    "path": [
+     {
+      "cutoff": "2013-04-30",
+      "in_stress": true,
+      "p2y": 0.8461315397188288,
+      "pct": null
+     },
+     {
+      "cutoff": "2013-10-31",
+      "in_stress": true,
+      "p2y": 0.4753663818119874,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "DML",
+    "event_date": "2015-02-27",
+    "path": [
+     {
+      "cutoff": "2013-04-30",
+      "in_stress": false,
+      "p2y": 0.17284731438932702,
+      "pct": 0.6
+     },
+     {
+      "cutoff": "2013-10-31",
+      "in_stress": true,
+      "p2y": 0.559992563497809,
+      "pct": null
+     },
+     {
+      "cutoff": "2014-04-30",
+      "in_stress": true,
+      "p2y": 0.38928424623037344,
+      "pct": null
+     },
+     {
+      "cutoff": "2014-10-31",
+      "in_stress": true,
+      "p2y": 0.8298514883205427,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "DSH",
+    "event_date": "2016-01-05",
+    "path": [
+     {
+      "cutoff": "2014-04-30",
+      "in_stress": false,
+      "p2y": 0.21066789954937076,
+      "pct": 0.6859504132231405
+     },
+     {
+      "cutoff": "2014-10-31",
+      "in_stress": false,
+      "p2y": 0.0788700761353976,
+      "pct": 0.25
+     },
+     {
+      "cutoff": "2015-04-30",
+      "in_stress": false,
+      "p2y": 0.08797897083623635,
+      "pct": 0.3237704918032787
+     },
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": false,
+      "p2y": 0.08222115747149153,
+      "pct": 0.2734375
+     }
+    ]
+   },
+   {
+    "company": "ARI",
+    "event_date": "2016-04-07",
+    "path": [
+     {
+      "cutoff": "2014-04-30",
+      "in_stress": true,
+      "p2y": 0.6539540266616072,
+      "pct": null
+     },
+     {
+      "cutoff": "2014-10-31",
+      "in_stress": true,
+      "p2y": 0.6035136709276055,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-04-30",
+      "in_stress": true,
+      "p2y": 0.6698575426322169,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.9933460462851952,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "AGO",
+    "event_date": "2016-04-22",
+    "path": [
+     {
+      "cutoff": "2014-04-30",
+      "in_stress": false,
+      "p2y": 0.3482877352545579,
+      "pct": 0.8347107438016529
+     },
+     {
+      "cutoff": "2014-10-31",
+      "in_stress": true,
+      "p2y": 0.827100492975147,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-04-30",
+      "in_stress": true,
+      "p2y": 0.6913726579903277,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.7426778652509312,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "EHL",
+    "event_date": "2016-09-23",
+    "path": [
+     {
+      "cutoff": "2014-10-31",
+      "in_stress": false,
+      "p2y": 0.1144409438529207,
+      "pct": 0.4016393442622951
+     },
+     {
+      "cutoff": "2015-04-30",
+      "in_stress": true,
+      "p2y": 0.9880914050473192,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": false,
+      "p2y": 0.4611083628979463,
+      "pct": 0.890625
+     },
+     {
+      "cutoff": "2016-04-30",
+      "in_stress": true,
+      "p2y": 0.8887965053515483,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "BLY",
+    "event_date": "2017-04-03",
+    "path": [
+     {
+      "cutoff": "2015-04-30",
+      "in_stress": true,
+      "p2y": 0.9821722293121723,
+      "pct": null
+     },
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.967081095875329,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-04-30",
+      "in_stress": true,
+      "p2y": 0.9333132881138445,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-10-31",
+      "in_stress": true,
+      "p2y": 0.9752135985558192,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "TEN",
+    "event_date": "2017-06-14",
+    "path": [
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.9703338787596272,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-04-30",
+      "in_stress": true,
+      "p2y": 0.7427956083936552,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-10-31",
+      "in_stress": true,
+      "p2y": 0.9107610930002321,
+      "pct": null
+     },
+     {
+      "cutoff": "2017-04-30",
+      "in_stress": true,
+      "p2y": 0.7419862400038993,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "SGH_6353",
+    "event_date": "2017-06-29",
+    "path": [
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.4529368240096186,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-04-30",
+      "in_stress": true,
+      "p2y": 0.9204183980869658,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-10-31",
+      "in_stress": true,
+      "p2y": 0.967027420329109,
+      "pct": null
+     },
+     {
+      "cutoff": "2017-04-30",
+      "in_stress": true,
+      "p2y": 0.9669657892346892,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "PDN",
+    "event_date": "2017-07-03",
+    "path": [
+     {
+      "cutoff": "2015-10-31",
+      "in_stress": true,
+      "p2y": 0.983431339295257,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-04-30",
+      "in_stress": true,
+      "p2y": 0.972872856328376,
+      "pct": null
+     },
+     {
+      "cutoff": "2016-10-31",
+      "in_stress": true,
+      "p2y": 0.9861873519132585,
+      "pct": null
+     },
+     {
+      "cutoff": "2017-04-30",
+      "in_stress": true,
+      "p2y": 0.9604641142383233,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "RCR",
+    "event_date": "2018-11-22",
+    "path": [
+     {
+      "cutoff": "2017-04-30",
+      "in_stress": false,
+      "p2y": 0.6369592135692198,
+      "pct": 0.9785714285714285
+     },
+     {
+      "cutoff": "2017-10-31",
+      "in_stress": false,
+      "p2y": 0.32184174530536747,
+      "pct": 0.8142857142857143
+     },
+     {
+      "cutoff": "2018-04-30",
+      "in_stress": false,
+      "p2y": 0.24896707677675092,
+      "pct": 0.7226027397260274
+     },
+     {
+      "cutoff": "2018-10-31",
+      "in_stress": true,
+      "p2y": 0.28858675756965363,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "RFG",
+    "event_date": "2019-10-11",
+    "path": [
+     {
+      "cutoff": "2017-10-31",
+      "in_stress": false,
+      "p2y": 0.33990684174391106,
+      "pct": 0.8321428571428572
+     },
+     {
+      "cutoff": "2018-04-30",
+      "in_stress": true,
+      "p2y": 0.5458500917171296,
+      "pct": null
+     },
+     {
+      "cutoff": "2018-10-31",
+      "in_stress": true,
+      "p2y": 0.7766371439809064,
+      "pct": null
+     },
+     {
+      "cutoff": "2019-04-30",
+      "in_stress": true,
+      "p2y": 0.8647849918821615,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "VAH",
+    "event_date": "2020-04-21",
+    "path": [
+     {
+      "cutoff": "2018-04-30",
+      "in_stress": true,
+      "p2y": 0.8772682371751407,
+      "pct": null
+     },
+     {
+      "cutoff": "2018-10-31",
+      "in_stress": true,
+      "p2y": 0.6955829437009893,
+      "pct": null
+     },
+     {
+      "cutoff": "2019-04-30",
+      "in_stress": true,
+      "p2y": 0.7544922778601971,
+      "pct": null
+     },
+     {
+      "cutoff": "2019-10-31",
+      "in_stress": true,
+      "p2y": 0.8803711139200808,
+      "pct": null
+     }
+    ]
+   },
+   {
+    "company": "SDA",
+    "event_date": "2020-04-23",
+    "path": [
+     {
+      "cutoff": "2018-04-30",
+      "in_stress": true,
+      "p2y": 0.584348415607878,
+      "pct": null
+     },
+     {
+      "cutoff": "2018-10-31",
+      "in_stress": true,
+      "p2y": 0.7447761545469501,
+      "pct": null
+     },
+     {
+      "cutoff": "2019-04-30",
+      "in_stress": true,
+      "p2y": 0.9173361794100012,
+      "pct": null
+     },
+     {
+      "cutoff": "2019-10-31",
+      "in_stress": true,
+      "p2y": 0.9355137402704095,
+      "pct": null
+     }
+    ]
+   }
+  ]
+ },
+ "leverage": {
+  "operating_leverage": {
+   "n": 2468,
+   "n_hist": 1737,
+   "median_model": 0.9283966611497929,
+   "median_historical": 1.258530574307387,
+   "rho_model_historical": 0.03522525531216688,
+   "rho_model_realised": 0.08674073064568671,
+   "rho_historical_realised": 0.06238375169888882
+  },
+  "cover_elasticity": {
+   "n": 1764,
+   "median": 0.7267475019847544,
+   "iqr": [
+    0.449725069759271,
+    0.8820192945353874
+   ]
+  },
+  "passthrough_by_maturity": [
+   {
+    "st_debt_share": "<10%",
+    "n": 1001,
+    "mean_change_p2y": 0.008685314685314685
+   },
+   {
+    "st_debt_share": "10-40%",
+    "n": 636,
+    "mean_change_p2y": 0.011100628930817608
+   },
+   {
+    "st_debt_share": ">40%",
+    "n": 345,
+    "mean_change_p2y": 0.00663768115942029
+   }
+  ],
+  "dispersion": [
+   {
+    "feature": "ebitda_margin",
+    "n": 5898,
+    "rho_spread_error": 0.6841327732385435,
+    "cov80_by_tercile": {
+     "low": 0.7756866734486266,
+     "mid": 0.7650050864699899,
+     "high": 0.8056968463886063
+    }
+   },
+   {
+    "feature": "nd_ebitda",
+    "n": 4970,
+    "rho_spread_error": 0.3812619013150225,
+    "cov80_by_tercile": {
+     "low": 0.7501508750754375,
+     "mid": 0.7735507246376812,
+     "high": 0.8014484007242003
+    }
+   },
+   {
+    "feature": "rev_growth",
+    "n": 7703,
+    "rho_spread_error": 0.434489873177194,
+    "cov80_by_tercile": {
+     "low": 0.7457165109034268,
+     "mid": 0.7939228671601091,
+     "high": 0.7827102803738317
+    }
+   }
+  ],
+  "structural": {
+   "n": 2740,
+   "auc_z": 0.645485095614227,
+   "auc_model": 0.6867132562317105,
+   "coef_z_std": {
+    "coef": -0.09588131408745564,
+    "ci95": [
+     -0.3790300550316427,
+     0.22506347937269566
+    ]
+   },
+   "coef_model_std": {
+    "coef": 0.7416226288092238,
+    "ci95": [
+     0.5142964565119481,
+     1.0012289928876297
+    ]
+   }
+  },
+  "macro_beta": {
+   "n": 2008,
+   "cmdty": {
+    "rho_all": -0.027222456800904994,
+    "median_model": 0.00013693729661602618,
+    "median_hist": 0.0005975060202621108,
+    "rho_resources": -0.06253200390142116,
+    "median_model_resources": 0.00015235542321094696,
+    "median_hist_resources": 0.004913922349039376
+   },
+   "fx": {
+    "rho_all": -0.00830536209146859,
+    "median_model": 0.007831197411209932,
+    "median_hist": 0.08462545301580479
+   },
+   "gdp": {
+    "rho_all": -0.01466444195756652,
+    "median_model": 0.001672910120801683,
+    "median_hist": 0.002941076313345547
+   }
+  }
+ },
+ "ablations": [
+  {
+   "variant": "v3 (all changes)",
+   "auc": 0.6880754249291785,
+   "brier": 0.143325749343533
+  },
+  {
+   "variant": "minus no rate pass-through",
+   "auc": 0.6867709216722903,
+   "brier": 0.143975600684405,
+   "v3_minus_this": 0.001,
+   "ci95": [
+    -0.001,
+    0.003
+   ]
+  },
+  {
+   "variant": "minus no EBITDA fill in paths",
+   "auc": 0.68790344589596,
+   "brier": 0.1433672109255583,
+   "v3_minus_this": 0.0,
+   "ci95": [
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "variant": "minus uniform macro scenarios",
+   "auc": 0.6882775707764205,
+   "brier": 0.14302145241605424,
+   "v3_minus_this": -0.0,
+   "ci95": [
+    -0.002,
+    0.002
+   ]
+  },
+  {
+   "variant": "minus no post-period event tokens",
+   "auc": 0.6886071502679489,
+   "brier": 0.1431746749166789,
+   "v3_minus_this": -0.001,
+   "ci95": [
+    -0.001,
+    0.0
+   ]
+  },
+  {
+   "variant": "raw (no calibration)",
+   "auc": 0.6839873987297234,
+   "brier": 0.14962239397450752
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "corporate",
+   "n": 1504,
+   "onsets": 309,
+   "auc_model": 0.7344842994678474,
+   "auc_scorecard": 0.6982897997318926
+  },
+  {
+   "cls": "financial",
+   "n": 699,
+   "onsets": 85,
+   "auc_model": 0.6775340103468097,
+   "auc_scorecard": 0.622360605479977
+  },
+  {
+   "cls": "infrastructure",
+   "n": 116,
+   "onsets": 34,
+   "auc_model": 0.7679340028694405,
+   "auc_scorecard": 0.3479196556671449
+  },
+  {
+   "cls": "reit",
+   "n": 299,
+   "onsets": 34,
+   "auc_model": 0.5796892341842398,
+   "auc_scorecard": 0.42153163152053275
+  },
+  {
+   "cls": "resources",
+   "n": 732,
+   "onsets": 141,
+   "auc_model": 0.5866784269959558,
+   "auc_scorecard": 0.5851723848267751
+  },
+  {
+   "cls": "utility",
+   "n": 102,
+   "onsets": 25,
+   "auc_model": 0.571948051948052,
+   "auc_scorecard": 0.5501298701298701
+  }
+ ]
+}
