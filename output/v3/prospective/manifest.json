@@ -1,0 +1,15 @@
+{
+ "cutoff": "2026-10-31",
+ "commit": "d37509532c5bfecd2dfaaff6bab6c457fe1f04b1",
+ "dirty": false,
+ "model_files": {
+  "config.json": "77160a2742b4fb3318c8991c7e3a25b49242ed265a37ea38186ce99df05b0e35",
+  "meta.json": "e5e7ce4f3db57bf7e873cd74a35173e601f8fd75478b1c94bb4058e5a19ce835",
+  "model.pt": "80252d69e1cb05caedacd1b72bdf6b32c5383c469ea59d78aabffa55adaa4fe3",
+  "tokenizer.json": "9ac13b5065aa00b423e24c9b42bfb55a76c71e86efb4ed62b7ff45c8a7ecd750",
+  "train.log": "34037b1766bf5129255b15cd3b0760ce81c828d2e8f4601d56258ff6dac73cc9"
+ },
+ "scores_sha256": "bb4f01517d573a3570d89216c41c9bed198a5930957c39e27e87a07c1aabbcbc",
+ "n_companies": 200,
+ "n_at_risk": 173
+}

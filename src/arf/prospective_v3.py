@@ -32,6 +32,8 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (B3.OUT / "main").mkdir(parents=True, exist_ok=True)
     out = B3.run_cutoff(CUTOFF, "main")
+    # run_cutoff writes its generative file to the backtest folder; keep the backtest clean
+    (B3.OUT / "main" / f"gen_{CUTOFF.date()}.parquet").rename(OUT / f"gen_{CUTOFF.date()}.parquet")
     keep = ["company", "group", "covenant_class", "fiscal_year", "period", "seq", "period_end", "available_date",
             "cutoff", "breach_at_origin", "raw_main", "raw_main_1y", "p_main", "scorecard_2y", "scorecard_v2_2y",
             "altman_z2", "leverage_rank", "hist_base_rate"]
