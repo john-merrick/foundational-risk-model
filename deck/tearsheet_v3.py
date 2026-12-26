@@ -218,7 +218,7 @@ maturities. Ablation: AUC {ci(A['minus rate pass-through']['v3_minus_this'], A['
 <td>Simulated revenue barely responds to scenario macro (median commodity beta {mb['cmdty']['median_model']:.4f} vs
 {mb['cmdty']['median_hist']:.4f} historically; resources {mb['cmdty']['median_model_resources']:.4f} vs {mb['cmdty']['median_hist_resources']:.4f}) and the
 company ranking does not match history (ρ {mb['cmdty']['rho_all']:+.2f} commodity, {mb['fx']['rho_all']:+.2f} AUD, {mb['gdp']['rho_all']:+.2f} GDP).
-Regime-weighted scenarios change AUC by {A['minus regime-weighted scenarios']['v3_minus_this']:+.3f}.</td>
+Regime-weighted scenarios change AUC by {ci(A['minus regime-weighted scenarios']['v3_minus_this'], A['minus regime-weighted scenarios']['ci95'])}.</td>
 <td class="v no">No</td></tr>
 </table>
 <div class="cols"><div>
