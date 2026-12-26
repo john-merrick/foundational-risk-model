@@ -23,8 +23,8 @@ from .exploratory import bootstrap_auc_diff
 ROOT = Path(__file__).resolve().parents[2]
 OUT = B3.OUT
 NONFIN = ("corporate", "resources", "infrastructure", "utility")
-ABLATIONS = {"no rate pass-through": "p_nopass", "no EBITDA fill in paths": "p_nofill",
-             "uniform macro scenarios": "p_uniform", "no post-period event tokens": "p_noevents"}
+ABLATIONS = {"rate pass-through": "p_nopass", "EBITDA fill in paths": "p_nofill",
+             "regime-weighted scenarios": "p_uniform", "post-period event tokens": "p_noevents"}
 
 
 def _read(variant: str) -> pd.DataFrame:

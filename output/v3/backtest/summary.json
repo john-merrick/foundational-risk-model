@@ -778,7 +778,7 @@
    "brier": 0.143325749343533
   },
   {
-   "variant": "minus no rate pass-through",
+   "variant": "minus rate pass-through",
    "auc": 0.6867709216722903,
    "brier": 0.143975600684405,
    "v3_minus_this": 0.001,
@@ -788,7 +788,7 @@
    ]
   },
   {
-   "variant": "minus no EBITDA fill in paths",
+   "variant": "minus EBITDA fill in paths",
    "auc": 0.68790344589596,
    "brier": 0.1433672109255583,
    "v3_minus_this": 0.0,
@@ -798,7 +798,7 @@
    ]
   },
   {
-   "variant": "minus uniform macro scenarios",
+   "variant": "minus regime-weighted scenarios",
    "auc": 0.6882775707764205,
    "brier": 0.14302145241605424,
    "v3_minus_this": -0.0,
@@ -808,13 +808,35 @@
    ]
   },
   {
-   "variant": "minus no post-period event tokens",
+   "variant": "minus post-period event tokens",
    "auc": 0.6886071502679489,
    "brier": 0.1431746749166789,
    "v3_minus_this": -0.001,
    "ci95": [
     -0.001,
     0.0
+   ]
+  },
+  {
+   "variant": "minus debt-maturity tokens",
+   "n": 3452,
+   "auc": 0.6837232276573861,
+   "brier": 0.14518239143691883,
+   "v3_minus_this": 0.004,
+   "ci95": [
+    -0.01,
+    0.019
+   ]
+  },
+  {
+   "variant": "minus gap fill and D&A imputation",
+   "n": 3452,
+   "auc": 0.6718141025062702,
+   "brier": 0.14700539763840906,
+   "v3_minus_this": 0.016,
+   "ci95": [
+    -0.0,
+    0.034
    ]
   },
   {
